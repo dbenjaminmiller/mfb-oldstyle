@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tccurlmod" format="2">
+  <advance width="473"/>
+  <unicode hex="107AB"/>
+  <anchor x="100" y="248" name="dotbelow"/>
+  <anchor x="433" y="795" name="top"/>
+  <outline>
+    <contour>
+      <point x="159" y="354"/>
+      <point x="190" y="380" type="curve"/>
+      <point x="204" y="341"/>
+      <point x="253" y="320"/>
+      <point x="263" y="319" type="curve"/>
+      <point x="252" y="291"/>
+      <point x="243" y="264"/>
+      <point x="236" y="240" type="curve"/>
+      <point x="263" y="232" type="line"/>
+      <point x="272" y="259"/>
+      <point x="282" y="290"/>
+      <point x="293" y="320" type="curve"/>
+      <point x="350" y="329"/>
+      <point x="417" y="368"/>
+      <point x="417" y="422" type="curve" smooth="yes"/>
+      <point x="417" y="449"/>
+      <point x="403" y="468"/>
+      <point x="373" y="468" type="curve" smooth="yes"/>
+      <point x="338" y="468"/>
+      <point x="304" y="414"/>
+      <point x="277" y="352" type="curve"/>
+      <point x="268" y="353"/>
+      <point x="260" y="357"/>
+      <point x="255" y="363" type="curve"/>
+      <point x="247" y="373"/>
+      <point x="242" y="387"/>
+      <point x="242" y="405" type="curve" smooth="yes"/>
+      <point x="242" y="438"/>
+      <point x="256" y="495"/>
+      <point x="276" y="545" type="curve"/>
+      <point x="296" y="594"/>
+      <point x="321" y="636"/>
+      <point x="357" y="636" type="curve" smooth="yes"/>
+      <point x="364" y="636"/>
+      <point x="370" y="634"/>
+      <point x="370" y="625" type="curve" smooth="yes"/>
+      <point x="370" y="619"/>
+      <point x="368" y="613"/>
+      <point x="368" y="606" type="curve" smooth="yes"/>
+      <point x="368" y="590"/>
+      <point x="378" y="571"/>
+      <point x="401" y="571" type="curve" smooth="yes"/>
+      <point x="419" y="571"/>
+      <point x="434" y="585"/>
+      <point x="434" y="607" type="curve" smooth="yes"/>
+      <point x="434" y="634"/>
+      <point x="410" y="664"/>
+      <point x="365" y="664" type="curve" smooth="yes"/>
+      <point x="320" y="664"/>
+      <point x="283" y="635"/>
+      <point x="254" y="601" type="curve"/>
+      <point x="211" y="552"/>
+      <point x="181" y="489"/>
+      <point x="181" y="431" type="curve" smooth="yes"/>
+      <point x="181" y="422"/>
+      <point x="182" y="415"/>
+      <point x="183" y="406" type="curve"/>
+      <point x="155" y="384"/>
+      <point x="127" y="361"/>
+      <point x="107" y="361" type="curve" smooth="yes"/>
+      <point x="100" y="361"/>
+      <point x="99" y="367"/>
+      <point x="99" y="370" type="curve" smooth="yes"/>
+      <point x="99" y="379"/>
+      <point x="102" y="396"/>
+      <point x="106" y="409" type="curve"/>
+      <point x="163" y="625" type="line"/>
+      <point x="231" y="625" type="line"/>
+      <point x="239" y="655" type="line"/>
+      <point x="172" y="655" type="line"/>
+      <point x="205" y="781" type="line"/>
+      <point x="144" y="781" type="line"/>
+      <point x="112" y="655" type="line"/>
+      <point x="65" y="655" type="line"/>
+      <point x="57" y="625" type="line"/>
+      <point x="103" y="625" type="line"/>
+      <point x="46" y="409" type="line"/>
+      <point x="42" y="394"/>
+      <point x="37" y="377"/>
+      <point x="37" y="363" type="curve" smooth="yes"/>
+      <point x="37" y="338"/>
+      <point x="49" y="317"/>
+      <point x="78" y="317" type="curve" smooth="yes"/>
+      <point x="114" y="317"/>
+    </contour>
+    <contour>
+      <point x="347" y="440"/>
+      <point x="368" y="440" type="curve" smooth="yes"/>
+      <point x="382" y="440"/>
+      <point x="388" y="431"/>
+      <point x="388" y="416" type="curve" smooth="yes"/>
+      <point x="388" y="387"/>
+      <point x="344" y="361"/>
+      <point x="306" y="354" type="curve"/>
+      <point x="326" y="402"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+02A8, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>tccurl</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Live repaired U+02A8 body at.70 with5-unit optical compensation,baseline327; obsolete first-draft topology removed.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

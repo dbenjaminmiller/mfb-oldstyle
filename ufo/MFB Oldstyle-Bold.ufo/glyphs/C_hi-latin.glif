@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Chi-latin" format="2">
+  <advance width="694"/>
+  <unicode hex="A7B3"/>
+  <anchor x="405" y="-184" name="attachcedilla"/>
+  <anchor x="347" y="-174" name="bottom"/>
+  <anchor x="347" y="234" name="center"/>
+  <anchor x="347" y="-174" name="commaaccentbelow"/>
+  <anchor x="347" y="-176" name="dotbelow"/>
+  <anchor x="639" y="-167" name="ogonek"/>
+  <anchor x="533.44" y="-167.718" name="palatalhook"/>
+  <anchor x="533.504" y="-167.718" name="retroflexhook"/>
+  <anchor x="347" y="797" name="top"/>
+  <outline>
+    <contour>
+      <point x="283.526" y="228.775" type="line"/>
+      <point x="151.994" y="-49.184" type="line"/>
+      <point x="129.753" y="-96.184"/>
+      <point x="71" y="-137.407"/>
+      <point x="32" y="-137.407" type="curve" smooth="yes"/>
+      <point x="-8" y="-137.407" type="line"/>
+      <point x="-8" y="-181" type="line"/>
+      <point x="300.9" y="-181" type="line"/>
+      <point x="300.9" y="-137.248" type="line"/>
+      <point x="253" y="-137.248" type="line" smooth="yes"/>
+      <point x="219.979" y="-137.248"/>
+      <point x="212.667" y="-120.926"/>
+      <point x="212.667" y="-104" type="curve" smooth="yes"/>
+      <point x="212.667" y="-85"/>
+      <point x="211.806" y="-79.14"/>
+      <point x="222.155" y="-55.14" type="curve"/>
+      <point x="314.835" y="159.789" type="line"/>
+      <point x="417.34" y="-81.362" type="line"/>
+      <point x="427.117" y="-104.362"/>
+      <point x="452.305" y="-105"/>
+      <point x="452.305" y="-119" type="curve" smooth="yes"/>
+      <point x="452.305" y="-133.134"/>
+      <point x="431.792" y="-137.231"/>
+      <point x="414" y="-137.231" type="curve" smooth="yes"/>
+      <point x="364.1" y="-137.231" type="line"/>
+      <point x="364.1" y="-181" type="line"/>
+      <point x="702" y="-181" type="line"/>
+      <point x="702" y="-134.487" type="line"/>
+      <point x="640" y="-134.487"/>
+      <point x="599.941" y="-96.059"/>
+      <point x="580.65" y="-51.059" type="curve"/>
+      <point x="407.678" y="352.434" type="line"/>
+      <point x="525.412" y="590.373" type="line"/>
+      <point x="551.142" y="642.373"/>
+      <point x="613" y="677.376"/>
+      <point x="642" y="677.376" type="curve" smooth="yes"/>
+      <point x="679" y="677.376" type="line"/>
+      <point x="679" y="721" type="line"/>
+      <point x="388.5" y="721" type="line"/>
+      <point x="388.5" y="677.378" type="line"/>
+      <point x="415" y="677.378" type="line" smooth="yes"/>
+      <point x="462.219" y="677.378"/>
+      <point x="471.513" y="660.709"/>
+      <point x="471.513" y="650" type="curve" smooth="yes"/>
+      <point x="471.513" y="637"/>
+      <point x="468.871" y="631.412"/>
+      <point x="460.32" y="611.412" type="curve"/>
+      <point x="376.762" y="415.97" type="line"/>
+      <point x="287.27" y="621.182" type="line"/>
+      <point x="277.676" y="643.182"/>
+      <point x="253.985" y="645"/>
+      <point x="253.985" y="656" type="curve" smooth="yes"/>
+      <point x="253.985" y="671.463"/>
+      <point x="271.75" y="677.231"/>
+      <point x="290" y="677.231" type="curve" smooth="yes"/>
+      <point x="332.5" y="677.231" type="line"/>
+      <point x="332.5" y="721" type="line"/>
+      <point x="0" y="721" type="line"/>
+      <point x="0" y="674.49" type="line"/>
+      <point x="66" y="674.49"/>
+      <point x="102.554" y="636.544"/>
+      <point x="121.194" y="594.544" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Phonetic capital Latin chi: native Latin X terminal geometry, with middle diagonals extended to the native flat descender.</string>
+          <key>donor</key>
+          <string>X</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Chi-latin</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

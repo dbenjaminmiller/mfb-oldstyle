@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sha-cy.loclBGR" format="2">
+  <advance width="959"/>
+  <anchor x="480" y="0" name="bottom"/>
+  <anchor x="480" y="238" name="center"/>
+  <anchor x="480" y="0" name="dotbelow"/>
+  <anchor x="480" y="573" name="top"/>
+  <outline>
+    <contour>
+      <point x="111.36" y="37.095"/>
+      <point x="138.206" y="19.553" type="curve"/>
+      <point x="169.121" y="-0.017"/>
+      <point x="214.199" y="-14.232"/>
+      <point x="260.638" y="-14.232" type="curve" smooth="yes"/>
+      <point x="355.828" y="-14.232"/>
+      <point x="403.995" y="30.189"/>
+      <point x="435.332" y="64.838" type="curve"/>
+      <point x="441.516" y="38.52"/>
+      <point x="445.987" y="23.973"/>
+      <point x="452.019" y="19.715" type="curve"/>
+      <point x="480.823" y="0.069"/>
+      <point x="525.437" y="-14.232"/>
+      <point x="573.832" y="-14.232" type="curve" smooth="yes"/>
+      <point x="664.583" y="-14.232"/>
+      <point x="711.472" y="23.497"/>
+      <point x="741.387" y="52.468" type="curve"/>
+      <point x="741.387" y="-9.149" type="line"/>
+      <point x="934.253" y="0" type="line"/>
+      <point x="934.253" y="45.306" type="line"/>
+      <point x="875.803" y="46.118"/>
+      <point x="863.024" y="48.584"/>
+      <point x="863.024" y="110.863" type="curve" smooth="yes"/>
+      <point x="863.024" y="497.831" type="line"/>
+      <point x="648.724" y="457.64" type="line"/>
+      <point x="648.724" y="412.845" type="line"/>
+      <point x="721.471" y="402.874"/>
+      <point x="731.599" y="400.311"/>
+      <point x="731.599" y="342.761" type="curve" smooth="yes"/>
+      <point x="731.599" y="140.854" type="line"/>
+      <point x="695.938" y="95.323"/>
+      <point x="657.66" y="64.6"/>
+      <point x="612.058" y="64.6" type="curve" smooth="yes"/>
+      <point x="592.371" y="64.6"/>
+      <point x="571.301" y="71.522"/>
+      <point x="562.507" y="88.814" type="curve"/>
+      <point x="553.702" y="107.833"/>
+      <point x="549.446" y="136.652"/>
+      <point x="549.446" y="171.889" type="curve" smooth="yes"/>
+      <point x="549.446" y="497.831" type="line"/>
+      <point x="335.544" y="457.638" type="line"/>
+      <point x="335.544" y="412.841" type="line"/>
+      <point x="404.633" y="403.343"/>
+      <point x="418.223" y="400.554"/>
+      <point x="418.223" y="342.761" type="curve" smooth="yes"/>
+      <point x="418.223" y="133.362" type="line"/>
+      <point x="396.714" y="92.565"/>
+      <point x="359.588" y="64.6"/>
+      <point x="298.871" y="64.6" type="curve" smooth="yes"/>
+      <point x="279.225" y="64.6"/>
+      <point x="258.174" y="71.515"/>
+      <point x="249.315" y="88.817" type="curve"/>
+      <point x="240.45" y="107.7"/>
+      <point x="236.231" y="136.374"/>
+      <point x="236.231" y="171.889" type="curve" smooth="yes"/>
+      <point x="236.231" y="497.831" type="line"/>
+      <point x="26" y="457.633" type="line"/>
+      <point x="26" y="412.903" type="line"/>
+      <point x="95.296" y="402.939"/>
+      <point x="104.971" y="400.372"/>
+      <point x="104.971" y="342.761" type="curve" smooth="yes"/>
+      <point x="104.971" y="170.872" type="line" smooth="yes"/>
+      <point x="104.971" y="87.424"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>sha-cy.loclBGR</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

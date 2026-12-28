@@ -2,14 +2,15 @@
 <glyph name="rdblgrave" format="2">
   <advance width="488"/>
   <unicode hex="0211"/>
+  <anchor x="505" y="727" name="top"/>
   <outline>
     <component base="r"/>
-    <component base="dblgravecomb" xOffset="-10"/>
+    <component base="dblgravecomb" xOffset="52" yOffset="1"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

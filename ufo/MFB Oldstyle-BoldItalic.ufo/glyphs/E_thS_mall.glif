@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="EthSmall" format="2">
+  <advance width="600"/>
+  <unicode hex="1D06"/>
+  <anchor x="197.776" y="-3" name="attachcedilla"/>
+  <anchor x="197.776" y="0" name="bottom"/>
+  <anchor x="262.352" y="241" name="center"/>
+  <anchor x="197.776" y="0" name="commaaccentbelow"/>
+  <anchor x="189" y="0" name="dotbelow"/>
+  <anchor x="233.926" y="0" name="ogonek"/>
+  <anchor x="136.214" y="-0.718" name="palatalhook"/>
+  <anchor x="136.62" y="-0.718" name="retroflexhook"/>
+  <anchor x="502" y="494" name="top"/>
+  <outline>
+    <component base="eth.sc" xScale="0.97" yScale="0.934" yxScale="-0.0096" xOffset="0.97" identifier="412B91F3"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native optical Italic small capital fitted to lowercase height, retaining its15-degree slant.</string>
+          <key>donor</key>
+          <string>eth.sc</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>EthSmall</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>412B91F3</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

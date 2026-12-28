@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vhookmod" format="2">
+  <advance width="417"/>
+  <unicode hex="1DB9"/>
+  <anchor x="208" y="322" name="dotbelow"/>
+  <anchor x="208" y="751" name="top"/>
+  <outline>
+    <contour>
+      <point x="290.338" y="361.175"/>
+      <point x="234.614" y="361.175" type="curve" smooth="yes"/>
+      <point x="200.717" y="361.175"/>
+      <point x="180.402" y="386.055"/>
+      <point x="180.402" y="444.475" type="curve" smooth="yes"/>
+      <point x="180.402" y="675.482" type="line"/>
+      <point x="37.005" y="646.714" type="line"/>
+      <point x="37.005" y="615.476" type="line"/>
+      <point x="82.42" y="608.085"/>
+      <point x="88.379" y="601.884"/>
+      <point x="88.379" y="564.084" type="curve" smooth="yes"/>
+      <point x="88.379" y="434.507" type="line" smooth="yes"/>
+      <point x="88.379" y="357.193"/>
+      <point x="132.512" y="317.038"/>
+      <point x="211.539" y="317.038" type="curve" smooth="yes"/>
+      <point x="312.174" y="317.038"/>
+      <point x="379.995" y="420.113"/>
+      <point x="379.995" y="540.59" type="curve" smooth="yes"/>
+      <point x="379.995" y="614.441"/>
+      <point x="358.382" y="669.925"/>
+      <point x="311.002" y="669.925" type="curve" smooth="yes"/>
+      <point x="286.069" y="669.925"/>
+      <point x="267.666" y="655.322"/>
+      <point x="267.666" y="637.417" type="curve" smooth="yes"/>
+      <point x="267.666" y="602.075"/>
+      <point x="282.872" y="590.602"/>
+      <point x="295.661" y="581.563" type="curve"/>
+      <point x="323.681" y="562.181"/>
+      <point x="337.383" y="544.135"/>
+      <point x="337.383" y="518.519" type="curve" smooth="yes"/>
+      <point x="337.383" y="425.96"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+028B body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>vhook</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

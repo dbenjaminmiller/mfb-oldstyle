@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedmod" format="2">
+  <advance width="306"/>
+  <unicode hex="02BB"/>
+  <anchor x="55" y="497" name="dotbelow"/>
+  <anchor x="315" y="753" name="top"/>
+  <outline>
+    <contour>
+      <point x="49" y="631.713"/>
+      <point x="49" y="553.408" type="curve" smooth="yes"/>
+      <point x="49" y="504.421"/>
+      <point x="101.297" y="487.967"/>
+      <point x="143.639" y="487.967" type="curve" smooth="yes"/>
+      <point x="187.467" y="487.967"/>
+      <point x="220.254" y="514.398"/>
+      <point x="220.253" y="553.662" type="curve"/>
+      <point x="220.253" y="602.533"/>
+      <point x="169.416" y="602.464"/>
+      <point x="169.416" y="623.479" type="curve" smooth="yes"/>
+      <point x="169.416" y="646.882"/>
+      <point x="227.491" y="688.919"/>
+      <point x="256.941" y="709.133" type="curve"/>
+      <point x="220.104" y="741" type="line"/>
+      <point x="140.478" y="700.62"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>commaturnedmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wturned" format="2">
+  <advance width="669"/>
+  <unicode hex="028D"/>
+  <anchor x="49.152" y="-23.534" name="attachcedilla"/>
+  <anchor x="268.298" y="-6.534" name="bottom"/>
+  <anchor x="334.624" y="241" name="center"/>
+  <anchor x="268.298" y="-6.534" name="commaaccentbelow"/>
+  <anchor x="268.298" y="-6.534" name="dotbelow"/>
+  <anchor x="549.271" y="-6.534" name="ogonek"/>
+  <anchor x="536.2" y="-7" name="palatalhook"/>
+  <anchor x="536.2" y="-7" name="retroflexhook"/>
+  <anchor x="539" y="506" name="top"/>
+  <outline>
+    <component base="w" xScale="-1" yScale="-1" xOffset="669" yOffset="468" identifier="EAE12E35"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>EAE12E35</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

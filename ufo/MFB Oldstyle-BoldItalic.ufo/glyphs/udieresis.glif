@@ -2,6 +2,7 @@
 <glyph name="udieresis" format="2">
   <advance width="701"/>
   <unicode hex="00FC"/>
+  <anchor x="202" y="-5" name="dotbelow"/>
   <outline>
     <component base="u"/>
     <component base="dieresiscomb" xOffset="164"/>

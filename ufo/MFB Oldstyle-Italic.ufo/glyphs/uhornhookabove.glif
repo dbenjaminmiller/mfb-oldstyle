@@ -2,9 +2,10 @@
 <glyph name="uhornhookabove" format="2">
   <advance width="639"/>
   <unicode hex="1EED"/>
+  <anchor x="570" y="737" name="top"/>
   <outline>
     <component base="uhorn"/>
-    <component base="hookabovecomb" xOffset="113"/>
+    <component base="hookabovecomb" xOffset="251" yOffset="98"/>
   </outline>
   <lib>
     <dict>

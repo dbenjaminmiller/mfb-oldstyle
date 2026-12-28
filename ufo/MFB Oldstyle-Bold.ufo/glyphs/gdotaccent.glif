@@ -2,9 +2,11 @@
 <glyph name="gdotaccent" format="2">
   <advance width="535"/>
   <unicode hex="0121"/>
+  <anchor x="272" y="-177" name="dotbelow"/>
+  <anchor x="245" y="787" name="top"/>
   <outline>
     <component base="g"/>
-    <component base="dotaccentcomb" xOffset="169"/>
+    <component base="dotaccentcomb" xOffset="169" yOffset="68"/>
   </outline>
   <lib>
     <dict>

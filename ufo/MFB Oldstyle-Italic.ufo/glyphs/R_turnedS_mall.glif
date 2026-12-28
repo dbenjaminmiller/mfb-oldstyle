@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="RturnedSmall" format="2">
+  <advance width="494"/>
+  <unicode hex="1D1A"/>
+  <anchor x="180.585" y="-2.944" name="attachcedilla"/>
+  <anchor x="180.585" y="0" name="bottom"/>
+  <anchor x="245.161" y="241" name="center"/>
+  <anchor x="180.585" y="0" name="commaaccentbelow"/>
+  <anchor x="86" y="0" name="dotbelow"/>
+  <anchor x="344.783" y="0" name="ogonek"/>
+  <anchor x="228.1" y="-11" name="palatalhook"/>
+  <anchor x="228.1" y="-11" name="retroflexhook"/>
+  <anchor x="393" y="494" name="top"/>
+  <outline>
+    <component base="r.sc" xScale="-0.97" yScale="-0.934" yxScale="0.0096" xOffset="494" yOffset="482" identifier="0101DDD8"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native optical Italic small capital fitted to lowercase height, then turnd within the slanted coordinate system.</string>
+          <key>donor</key>
+          <string>r.sc</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>0101DDD8</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

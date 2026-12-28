@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lmiddletilde" format="2">
+  <advance width="420"/>
+  <unicode hex="026B"/>
+  <anchor x="142.869" y="-17" name="attachcedilla"/>
+  <anchor x="113.208" y="0" name="bottom"/>
+  <anchor x="191.639" y="241" name="center"/>
+  <anchor x="138.855" y="0" name="commaaccentbelow"/>
+  <anchor x="61" y="0" name="dotbelow"/>
+  <anchor x="169.493" y="0" name="ogonek"/>
+  <anchor x="153.3" y="0" name="palatalhook"/>
+  <anchor x="153.3" y="0" name="retroflexhook"/>
+  <anchor x="435" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="119" y="-14"/>
+      <point x="151" y="-14" type="curve" smooth="yes"/>
+      <point x="205" y="-14"/>
+      <point x="252" y="49"/>
+      <point x="315" y="149" type="curve"/>
+      <point x="285" y="169" type="line"/>
+      <point x="255" y="126"/>
+      <point x="215" y="57"/>
+      <point x="193" y="57" type="curve" smooth="yes"/>
+      <point x="186" y="57"/>
+      <point x="181" y="63"/>
+      <point x="181" y="69" type="curve" smooth="yes"/>
+      <point x="181" y="80"/>
+      <point x="196" y="140"/>
+      <point x="207" y="181" type="curve"/>
+      <point x="235.552" y="287.438" type="line"/>
+      <point x="248.432" y="281.758"/>
+      <point x="261.567" y="278"/>
+      <point x="275" y="278" type="curve" smooth="yes"/>
+      <point x="317" y="278"/>
+      <point x="358" y="315"/>
+      <point x="393" y="368" type="curve"/>
+      <point x="364" y="386" type="line"/>
+      <point x="342" y="359"/>
+      <point x="320" y="342"/>
+      <point x="298" y="342" type="curve" smooth="yes"/>
+      <point x="283.868" y="342"/>
+      <point x="269.17" y="347.946"/>
+      <point x="253.993" y="356.184" type="curve"/>
+      <point x="354" y="729" type="line"/>
+      <point x="188" y="699" type="line"/>
+      <point x="180" y="670" type="line"/>
+      <point x="218" y="667"/>
+      <point x="239" y="661"/>
+      <point x="239" y="634" type="curve" smooth="yes"/>
+      <point x="239" y="632.7"/>
+      <point x="239.051" y="631.755"/>
+      <point x="239.095" y="630.929" type="curve"/>
+      <point x="239.391" y="625.407"/>
+      <point x="239.4" y="625.249"/>
+      <point x="222" y="560" type="curve"/>
+      <point x="178.744" y="398.019" type="line"/>
+      <point x="167.642" y="402.3"/>
+      <point x="156.385" y="405"/>
+      <point x="145" y="405" type="curve" smooth="yes"/>
+      <point x="99" y="405"/>
+      <point x="54" y="365"/>
+      <point x="20" y="314" type="curve"/>
+      <point x="49" y="296" type="line"/>
+      <point x="72" y="322"/>
+      <point x="96" y="341"/>
+      <point x="122" y="341" type="curve" smooth="yes"/>
+      <point x="134.709" y="341"/>
+      <point x="147.558" y="336.583"/>
+      <point x="160.603" y="330.089" type="curve"/>
+      <point x="128" y="208" type="line"/>
+      <point x="109" y="137"/>
+      <point x="92" y="78"/>
+      <point x="92" y="47" type="curve" smooth="yes"/>
+      <point x="92" y="8"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic l with a full-width native tilde crossing the middle of its stem.</string>
+          <key>donor</key>
+          <string>l + tildecomb</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native l body; native tilde at350, span370.0, height111. Projection and crossing voids receive individual optical review.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilonstroke" format="2">
+  <advance width="589"/>
+  <unicode hex="1D7F"/>
+  <anchor x="291" y="558" name="top"/>
+  <anchor x="291" y="0" name="bottom"/>
+  <anchor x="291" y="0" name="dotbelow"/>
+  <anchor x="291" y="234" name="center"/>
+  <anchor x="290.9" y="-25" name="palatalhook"/>
+  <anchor x="290.9" y="-25" name="retroflexhook"/>
+  <anchor x="291" y="0" name="commaaccentbelow"/>
+  <anchor x="291" y="-17" name="attachcedilla"/>
+  <anchor x="344.17" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="155.071" y="-14"/>
+      <point x="291" y="-14" type="curve" smooth="yes"/>
+      <point x="425.302" y="-14"/>
+      <point x="510.12" y="105.752"/>
+      <point x="510.993" y="234" type="curve"/>
+      <point x="557" y="234" type="line"/>
+      <point x="557" y="273" type="line"/>
+      <point x="507.618" y="273" type="line"/>
+      <point x="496.865" y="330.443"/>
+      <point x="462.993" y="368.344"/>
+      <point x="443" y="400" type="curve" smooth="yes"/>
+      <point x="431" y="419"/>
+      <point x="442" y="428"/>
+      <point x="500" y="428" type="curve"/>
+      <point x="500" y="468" type="line"/>
+      <point x="340" y="468" type="line"/>
+      <point x="375.337" y="401.532"/>
+      <point x="405.719" y="339.312"/>
+      <point x="414.469" y="273" type="curve"/>
+      <point x="167.609" y="273" type="line"/>
+      <point x="176.461" y="339.681"/>
+      <point x="206.768" y="401.729"/>
+      <point x="242" y="468" type="curve"/>
+      <point x="82" y="468" type="line"/>
+      <point x="82" y="428" type="line"/>
+      <point x="140" y="428"/>
+      <point x="151" y="419"/>
+      <point x="139" y="400" type="curve" smooth="yes"/>
+      <point x="118.939" y="368.237"/>
+      <point x="84.905" y="330.186"/>
+      <point x="74.273" y="273" type="curve"/>
+      <point x="25" y="273" type="line"/>
+      <point x="25" y="234" type="line"/>
+      <point x="71.015" y="234" type="line"/>
+      <point x="72.301" y="107.085"/>
+    </contour>
+    <contour>
+      <point x="165" y="120"/>
+      <point x="165" y="234" type="curve"/>
+      <point x="416.999" y="234" type="line"/>
+      <point x="416.742" y="120.428"/>
+      <point x="372.76" y="23"/>
+      <point x="291" y="23" type="curve" smooth="yes"/>
+      <point x="209" y="23"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Latin phonetic base with a projecting39-unit transverse stroke and optical end bearings.</string>
+          <key>donor</key>
+          <string>upsilon-latin</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

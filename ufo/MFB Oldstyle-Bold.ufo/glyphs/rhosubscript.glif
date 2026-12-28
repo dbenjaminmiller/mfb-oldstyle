@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rhosubscript" format="2">
+  <advance width="421"/>
+  <unicode hex="1D68"/>
+  <anchor x="210" y="-279" name="dotbelow"/>
+  <anchor x="210" y="269" name="top"/>
+  <outline>
+    <contour>
+      <point x="302.9" y="-204.6"/>
+      <point x="233.6" y="-204.6" type="curve" smooth="yes"/>
+      <point x="169.2" y="-204.6"/>
+      <point x="142.6" y="-179.4"/>
+      <point x="142.6" y="-117.1" type="curve"/>
+      <point x="169.2" y="-145.8"/>
+      <point x="193" y="-159.8"/>
+      <point x="221" y="-159.8" type="curve" smooth="yes"/>
+      <point x="313.4" y="-159.8"/>
+      <point x="384.1" y="-85.6"/>
+      <point x="384.1" y="17.3" type="curve" smooth="yes"/>
+      <point x="384.1" y="116"/>
+      <point x="311.3" y="193"/>
+      <point x="208.4" y="193" type="curve" smooth="yes"/>
+      <point x="120.9" y="193"/>
+      <point x="36.9" y="119.5"/>
+      <point x="36.9" y="16.6" type="curve" smooth="yes"/>
+      <point x="36.9" y="-182.9"/>
+      <point x="99.9" y="-266.9"/>
+      <point x="237.8" y="-266.9" type="curve" smooth="yes"/>
+      <point x="286.8" y="-266.9"/>
+      <point x="305.7" y="-267.6"/>
+      <point x="306.4" y="-284.4" type="curve"/>
+      <point x="338.6" y="-284.4" type="line"/>
+      <point x="338.6" y="-224.2"/>
+    </contour>
+    <contour>
+      <point x="142.6" y="-65.171"/>
+      <point x="142.6" y="16.963" type="curve" smooth="yes"/>
+      <point x="142.6" y="99.098"/>
+      <point x="160.923" y="158.7"/>
+      <point x="197.028" y="158.7" type="curve" smooth="yes"/>
+      <point x="245.528" y="158.7"/>
+      <point x="278.4" y="107.82"/>
+      <point x="278.4" y="17.691" type="curve" smooth="yes"/>
+      <point x="278.4" y="-71.713"/>
+      <point x="253.611" y="-125.5"/>
+      <point x="205.65" y="-125.5" type="curve" smooth="yes"/>
+      <point x="166.311" y="-125.5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+03C1 body, 0.70 scale, 5-unit optical compensation, baseline-150</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>rho</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

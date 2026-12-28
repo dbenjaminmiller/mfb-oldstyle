@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="charactertie" format="2">
+  <advance width="744"/>
+  <unicode hex="2040"/>
+  <outline>
+    <contour>
+      <point x="52" y="575.544" type="curve"/>
+      <point x="81.538" y="558" type="line"/>
+      <point x="151.446" y="623.304"/>
+      <point x="254.831" y="656.443"/>
+      <point x="372" y="656.443" type="curve" smooth="yes"/>
+      <point x="489.169" y="656.443"/>
+      <point x="592.554" y="623.304"/>
+      <point x="662.462" y="558" type="curve"/>
+      <point x="692" y="575.544" type="line"/>
+      <point x="629.969" y="667.165"/>
+      <point x="501.969" y="712"/>
+      <point x="372" y="712" type="curve" smooth="yes"/>
+      <point x="242.031" y="712"/>
+      <point x="114.031" y="667.165"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Authored hairline tie with flowing curvature and oblique terminals</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

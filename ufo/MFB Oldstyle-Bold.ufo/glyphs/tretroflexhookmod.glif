@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tretroflexhookmod" format="2">
+  <advance width="314"/>
+  <unicode hex="107AF"/>
+  <anchor x="157" y="198" name="dotbelow"/>
+  <anchor x="157" y="849" name="top"/>
+  <outline>
+    <contour>
+      <point x="185.729" y="244.992"/>
+      <point x="175.647" y="244.992" type="curve" smooth="yes"/>
+      <point x="171.636" y="244.992"/>
+      <point x="172.266" y="251.129"/>
+      <point x="173.589" y="264.021" type="curve"/>
+      <point x="174.622" y="274.085"/>
+      <point x="176.078" y="288.265"/>
+      <point x="176.078" y="306.855" type="curve" smooth="yes"/>
+      <point x="176.078" y="628.874" type="line"/>
+      <point x="277.05" y="628.874" type="line"/>
+      <point x="277.05" y="660.2" type="line"/>
+      <point x="170.591" y="660.2" type="line"/>
+      <point x="170.591" y="772.731" type="line"/>
+      <point x="129.481" y="772.731" type="line"/>
+      <point x="118.355" y="695.084"/>
+      <point x="71.097" y="663.274"/>
+      <point x="36.95" y="653.22" type="curve"/>
+      <point x="36.95" y="627.894" type="line"/>
+      <point x="84.731" y="627.894" type="line"/>
+      <point x="84.731" y="342.615" type="line" smooth="yes"/>
+      <point x="84.731" y="217.392"/>
+      <point x="171.681" y="193.3"/>
+      <point x="208.547" y="193.3" type="curve" smooth="yes"/>
+      <point x="239.766" y="193.3"/>
+      <point x="267.192" y="209.269"/>
+      <point x="267.192" y="235.203" type="curve" smooth="yes"/>
+      <point x="267.192" y="263.685"/>
+      <point x="245.091" y="282.629"/>
+      <point x="219.747" y="282.629" type="curve" smooth="yes"/>
+      <point x="186.648" y="282.629"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0288 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>tretroflexhook</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

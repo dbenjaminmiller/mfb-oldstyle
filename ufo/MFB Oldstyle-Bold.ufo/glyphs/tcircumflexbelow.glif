@@ -2,6 +2,8 @@
 <glyph name="tcircumflexbelow" format="2">
   <advance width="369"/>
   <unicode hex="1E71"/>
+  <anchor x="203" y="-243" name="dotbelow"/>
+  <anchor x="197" y="697" name="top"/>
   <outline>
     <component base="t"/>
     <component base="circumflexbelowcomb" xOffset="55" yOffset="-17"/>

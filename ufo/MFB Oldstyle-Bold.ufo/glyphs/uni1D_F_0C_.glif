@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF0C" format="2">
+  <advance width="500"/>
+  <unicode hex="1DF0C"/>
+  <anchor x="143.682" y="-263" name="attachcedilla"/>
+  <anchor x="143.682" y="-246" name="bottom"/>
+  <anchor x="276" y="238" name="center"/>
+  <anchor x="143.682" y="-246" name="commaaccentbelow"/>
+  <anchor x="222" y="-253" name="dotbelow"/>
+  <anchor x="177.682" y="-246" name="ogonek"/>
+  <anchor x="138.011" y="-270.718" name="palatalhook"/>
+  <anchor x="138.075" y="-270.718" name="retroflexhook"/>
+  <anchor x="244" y="819" name="top"/>
+  <outline>
+    <contour>
+      <point x="73" y="333" type="line"/>
+      <point x="73" y="291" type="line"/>
+      <point x="171" y="291" type="line"/>
+      <point x="171" y="0" type="line" smooth="yes"/>
+      <point x="171" y="-14"/>
+      <point x="170" y="-27"/>
+      <point x="170" y="-40" type="curve"/>
+      <point x="148" y="-27"/>
+      <point x="126" y="-19"/>
+      <point x="105" y="-19" type="curve" smooth="yes"/>
+      <point x="44" y="-19"/>
+      <point x="-4" y="-61"/>
+      <point x="-4" y="-153" type="curve" smooth="yes"/>
+      <point x="-4" y="-210"/>
+      <point x="36" y="-258"/>
+      <point x="101" y="-258" type="curve" smooth="yes"/>
+      <point x="170" y="-258"/>
+      <point x="221" y="-236"/>
+      <point x="254" y="-186" type="curve"/>
+      <point x="271" y="-206"/>
+      <point x="286" y="-226"/>
+      <point x="298" y="-243" type="curve"/>
+      <point x="337" y="-213" type="line"/>
+      <point x="324" y="-192"/>
+      <point x="303" y="-163"/>
+      <point x="278" y="-134" type="curve"/>
+      <point x="289" y="-99"/>
+      <point x="295" y="-54"/>
+      <point x="295" y="0" type="curve" smooth="yes"/>
+      <point x="295" y="291" type="line"/>
+      <point x="396" y="291" type="line"/>
+      <point x="396" y="333" type="line"/>
+      <point x="300" y="333" type="line"/>
+      <point x="300" y="395" type="line"/>
+      <point x="396" y="395" type="line"/>
+      <point x="396" y="436" type="line"/>
+      <point x="301" y="436" type="line"/>
+      <point x="301" y="580" type="line" smooth="yes"/>
+      <point x="301" y="639"/>
+      <point x="330" y="663"/>
+      <point x="338" y="663" type="curve" smooth="yes"/>
+      <point x="351" y="663"/>
+      <point x="354" y="613"/>
+      <point x="401" y="613" type="curve" smooth="yes"/>
+      <point x="438" y="613"/>
+      <point x="469" y="640"/>
+      <point x="469" y="679" type="curve" smooth="yes"/>
+      <point x="469" y="716"/>
+      <point x="430" y="738"/>
+      <point x="385" y="738" type="curve" smooth="yes"/>
+      <point x="335" y="738"/>
+      <point x="171" y="704"/>
+      <point x="171" y="530" type="curve" smooth="yes"/>
+      <point x="171" y="436" type="line"/>
+      <point x="73" y="436" type="line"/>
+      <point x="73" y="395" type="line"/>
+      <point x="170" y="395" type="line"/>
+      <point x="170" y="333" type="line"/>
+    </contour>
+    <contour>
+      <point x="144" y="-85"/>
+      <point x="166" y="-101" type="curve"/>
+      <point x="159" y="-161"/>
+      <point x="141" y="-203"/>
+      <point x="101" y="-203" type="curve" smooth="yes"/>
+      <point x="72" y="-203"/>
+      <point x="54" y="-179"/>
+      <point x="54" y="-142" type="curve" smooth="yes"/>
+      <point x="54" y="-101"/>
+      <point x="74" y="-74"/>
+      <point x="105" y="-74" type="curve" smooth="yes"/>
+      <point x="123" y="-74"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native esh construction with two matching 39-unit crossbars, each projecting clearly beyond the stem.</string>
+          <key>donor</key>
+          <string>eshcurl</string>
+        </dict>
+        <key>com.mfb.release22.crossedCurl</key>
+        <string>Native upper body/stem; larger open crossed eye with original contrast. Optical bearings and below axis fit the live loop.</string>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>uni1DF0C</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Icapitalsmall" format="2">
+  <advance width="368"/>
+  <unicode hex="A7AE"/>
+  <anchor x="110" y="-3" name="attachcedilla"/>
+  <anchor x="185.48" y="241" name="center"/>
+  <anchor x="110" y="0" name="commaaccentbelow"/>
+  <anchor x="110" y="0" name="dotbelow"/>
+  <anchor x="129" y="0" name="ogonek"/>
+  <anchor x="128.1" y="0" name="palatalhook"/>
+  <anchor x="128.1" y="0" name="retroflexhook"/>
+  <anchor x="363" y="741" name="top"/>
+  <outline>
+    <component base="I" identifier="86CA999B"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=I</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=I</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>86CA999B</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

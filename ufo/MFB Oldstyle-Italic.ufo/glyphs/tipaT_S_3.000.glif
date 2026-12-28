@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.000" format="2">
+  <advance width="226"/>
+  <outline>
+    <contour>
+      <point x="-6.219" y="-194"/>
+      <point x="40.781" y="-194" type="curve" smooth="yes"/>
+      <point x="104.781" y="-194"/>
+      <point x="136.001" y="-160"/>
+      <point x="153.151" y="-128" type="curve"/>
+      <point x="191.199" y="-57"/>
+      <point x="149.099" y="-18"/>
+      <point x="118.745" y="0" type="curve"/>
+      <point x="80.745" y="0" type="line"/>
+      <point x="108.275" y="-27"/>
+      <point x="125.519" y="-62"/>
+      <point x="102.475" y="-105" type="curve"/>
+      <point x="89.615" y="-129"/>
+      <point x="68.433" y="-148"/>
+      <point x="32.433" y="-148" type="curve" smooth="yes"/>
+      <point x="8.433" y="-148"/>
+      <point x="-2.281" y="-140"/>
+      <point x="-10.065" y="-134" type="curve"/>
+      <point x="-37.215" y="-166" type="line"/>
+      <point x="-27.037" y="-175"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>TS3:0</string>
+          <key>legacy_name</key>
+          <string>revpolhook</string>
+          <key>native_donor</key>
+          <string>ogonekcomb</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

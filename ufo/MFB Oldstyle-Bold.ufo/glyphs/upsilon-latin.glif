@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilon-latin" format="2">
+  <advance width="628"/>
+  <unicode hex="028A"/>
+  <anchor x="314" y="-17" name="attachcedilla"/>
+  <anchor x="314" y="-7" name="bottom"/>
+  <anchor x="314" y="238" name="center"/>
+  <anchor x="314" y="-7" name="commaaccentbelow"/>
+  <anchor x="314" y="-9" name="dotbelow"/>
+  <anchor x="376" y="0" name="ogonek"/>
+  <anchor x="314.439" y="-24.718" name="palatalhook"/>
+  <anchor x="314.503" y="-24.718" name="retroflexhook"/>
+  <anchor x="314" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="41" y="310.435"/>
+      <point x="41" y="241.051" type="curve" smooth="yes"/>
+      <point x="41" y="109.458"/>
+      <point x="142.798" y="-14.232"/>
+      <point x="314.191" y="-14.232" type="curve" smooth="yes"/>
+      <point x="483.123" y="-14.232"/>
+      <point x="587.374" y="107.377"/>
+      <point x="587.374" y="240.034" type="curve" smooth="yes"/>
+      <point x="587.374" y="310.327"/>
+      <point x="527.272" y="375"/>
+      <point x="493.424" y="410.615" type="curve"/>
+      <point x="482.596" y="422.009"/>
+      <point x="499.791" y="425.813"/>
+      <point x="574.016" y="425.813" type="curve"/>
+      <point x="574.016" y="476" type="line"/>
+      <point x="349.257" y="476" type="line"/>
+      <point x="396.808" y="389.978"/>
+      <point x="436.223" y="313.456"/>
+      <point x="436.223" y="239.017" type="curve" smooth="yes"/>
+      <point x="436.223" y="126.844"/>
+      <point x="395.9" y="32.501"/>
+      <point x="314.191" y="32.501" type="curve" smooth="yes"/>
+      <point x="232.438" y="32.501"/>
+      <point x="192.156" y="125.817"/>
+      <point x="192.156" y="238" type="curve" smooth="yes"/>
+      <point x="192.156" y="313.386"/>
+      <point x="231.571" y="389.949"/>
+      <point x="279.124" y="476" type="curve"/>
+      <point x="54.364" y="476" type="line"/>
+      <point x="54.364" y="426.175" type="line"/>
+      <point x="128.815" y="426.175"/>
+      <point x="145.926" y="422.153"/>
+      <point x="134.952" y="410.617" type="curve"/>
+      <point x="101.105" y="375.035"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Latin horseshoe upsilon: native Latin o lower curves and contrast, paired bracketed top serifs; no Greek upsilon component.</string>
+          <key>donor</key>
+          <string>o</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>upsilon-latin</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

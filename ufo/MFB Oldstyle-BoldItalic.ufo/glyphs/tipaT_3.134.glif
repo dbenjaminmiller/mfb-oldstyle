@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaT3.134" format="2">
+  <advance width="353"/>
+  <outline>
+    <contour>
+      <point x="348.623" y="402.245" type="line"/>
+      <point x="-27.097" y="-0.782" type="line"/>
+      <point x="6.982" y="-32.552" type="line"/>
+      <point x="382.703" y="370.474" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaT3.134</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>T3:134</string>
+          <key>legacy_name</key>
+          <string>longrisingtone2</string>
+          <key>native_donor</key>
+          <string>native geometric IPA stroke</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

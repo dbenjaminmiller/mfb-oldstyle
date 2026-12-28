@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rlonglegmod" format="2">
+  <advance width="289"/>
+  <unicode hex="107A6"/>
+  <anchor x="144.5" y="915.8" name="top"/>
+  <anchor x="144.5" y="323.1" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="188.9" y="741.349"/>
+      <point x="188.9" y="730.2" type="curve" smooth="yes"/>
+      <point x="188.9" y="432.9" type="line"/>
+      <point x="188.584" y="432.518"/>
+      <point x="188.183" y="432.033"/>
+      <point x="187.697" y="431.445" type="curve"/>
+      <point x="170.392" y="410.511"/>
+      <point x="158.251" y="396.884"/>
+      <point x="151.277" y="390.565" type="curve"/>
+      <point x="140.856" y="381.122"/>
+      <point x="131.13" y="376.4"/>
+      <point x="122.1" y="376.4" type="curve" smooth="yes"/>
+      <point x="116.868" y="376.4"/>
+      <point x="109.917" y="378.519"/>
+      <point x="101.245" y="382.757" type="curve"/>
+      <point x="96.153" y="385.245"/>
+      <point x="92.166" y="386.971"/>
+      <point x="89.282" y="387.936" type="curve"/>
+      <point x="84.37" y="389.579"/>
+      <point x="79.442" y="390.4"/>
+      <point x="74.5" y="390.4" type="curve" smooth="yes"/>
+      <point x="64.249" y="390.4"/>
+      <point x="55.669" y="387.267"/>
+      <point x="48.758" y="381.002" type="curve"/>
+      <point x="40.919" y="373.895"/>
+      <point x="37" y="364.061"/>
+      <point x="37" y="351.5" type="curve" smooth="yes"/>
+      <point x="37" y="326.967"/>
+      <point x="52.3" y="314.7"/>
+      <point x="82.9" y="314.7" type="curve" smooth="yes"/>
+      <point x="103.484" y="314.7"/>
+      <point x="122.42" y="321.227"/>
+      <point x="139.707" y="334.28" type="curve"/>
+      <point x="154.227" y="345.244"/>
+      <point x="170.625" y="363.32"/>
+      <point x="188.9" y="388.506" type="curve"/>
+      <point x="188.9" y="311.6" type="line" smooth="yes"/>
+      <point x="188.9" y="310.91"/>
+      <point x="189.144" y="310.32"/>
+      <point x="189.632" y="309.832" type="curve" smooth="yes"/>
+      <point x="190.12" y="309.344"/>
+      <point x="190.71" y="309.1"/>
+      <point x="191.4" y="309.1" type="curve" smooth="yes"/>
+      <point x="191.659" y="309.1"/>
+      <point x="191.911" y="309.139"/>
+      <point x="192.157" y="309.217" type="curve"/>
+      <point x="250.257" y="327.686" type="line"/>
+      <point x="251.419" y="328.056"/>
+      <point x="252" y="328.85"/>
+      <point x="252" y="330.069" type="curve" smooth="yes"/>
+      <point x="252" y="837.3" type="line" smooth="yes"/>
+      <point x="252" y="837.99"/>
+      <point x="251.756" y="838.58"/>
+      <point x="251.268" y="839.068" type="curve" smooth="yes"/>
+      <point x="250.78" y="839.556"/>
+      <point x="250.19" y="839.8"/>
+      <point x="249.5" y="839.8" type="curve" smooth="yes"/>
+      <point x="249.241" y="839.8"/>
+      <point x="248.989" y="839.761"/>
+      <point x="248.743" y="839.682" type="curve"/>
+      <point x="143.043" y="806.083" type="line"/>
+      <point x="141.881" y="805.713"/>
+      <point x="141.3" y="804.919"/>
+      <point x="141.3" y="803.7" type="curve" smooth="yes"/>
+      <point x="141.3" y="782.7" type="line" smooth="yes"/>
+      <point x="141.3" y="781.272"/>
+      <point x="142.006" y="780.449"/>
+      <point x="143.417" y="780.23" type="curve" smooth="yes"/>
+      <point x="154.905" y="778.447"/>
+      <point x="162.991" y="776.883"/>
+      <point x="167.676" y="775.539" type="curve" smooth="yes"/>
+      <point x="173.745" y="773.798"/>
+      <point x="178.202" y="771.487"/>
+      <point x="181.046" y="768.606" type="curve"/>
+      <point x="183.992" y="765.623"/>
+      <point x="186.05" y="761.2"/>
+      <point x="187.22" y="755.337" type="curve"/>
+      <point x="188.34" y="749.728"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+027A body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

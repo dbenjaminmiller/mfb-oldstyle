@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.085" format="2">
+  <advance width="480"/>
+  <anchor x="151.561" y="-3" name="attachcedilla"/>
+  <anchor x="250.032" y="234" name="center"/>
+  <anchor x="151.561" y="0" name="commaaccentbelow"/>
+  <anchor x="151.561" y="0" name="dotbelow"/>
+  <anchor x="234.233" y="0" name="ogonek"/>
+  <anchor x="156.7" y="0" name="palatalhook"/>
+  <anchor x="156.7" y="0" name="retroflexhook"/>
+  <anchor x="351.719" y="747" name="top"/>
+  <outline>
+    <contour>
+      <point x="187.705" y="290"/>
+      <point x="171.628" y="230" type="curve" smooth="yes"/>
+      <point x="136.795" y="100" type="line"/>
+      <point x="132.792" y="85" type="line"/>
+      <point x="120.993" y="40.76"/>
+      <point x="94.688" y="40.013"/>
+      <point x="60.797" y="39.05" type="curve"/>
+      <point x="60.796" y="39.05" type="line"/>
+      <point x="60.215" y="39.033"/>
+      <point x="59.631" y="39.017"/>
+      <point x="59.043" y="39" type="curve"/>
+      <point x="48.063" y="0" type="line"/>
+      <point x="265.107" y="0" type="line"/>
+      <point x="276.087" y="39" type="line"/>
+      <point x="240.395" y="39"/>
+      <point x="210.511" y="41"/>
+      <point x="210.681" y="59" type="curve"/>
+      <point x="210.719" y="63"/>
+      <point x="211.75" y="70"/>
+      <point x="215.751" y="85" type="curve"/>
+      <point x="219.795" y="100" type="line"/>
+      <point x="254.628" y="230" type="line"/>
+      <point x="273.385" y="300"/>
+      <point x="332.442" y="345"/>
+      <point x="376.18" y="400" type="curve"/>
+      <point x="423.969" y="444"/>
+      <point x="452.223" y="486"/>
+      <point x="452" y="529" type="curve"/>
+      <point x="452" y="639"/>
+      <point x="383" y="735"/>
+      <point x="278" y="735" type="curve" smooth="yes"/>
+      <point x="215" y="735"/>
+      <point x="164" y="700"/>
+      <point x="164" y="657" type="curve" smooth="yes"/>
+      <point x="164" y="630"/>
+      <point x="184" y="608"/>
+      <point x="210" y="608" type="curve" smooth="yes"/>
+      <point x="257" y="608"/>
+      <point x="264" y="681"/>
+      <point x="314" y="681" type="curve" smooth="yes"/>
+      <point x="348" y="681"/>
+      <point x="383" y="648"/>
+      <point x="383" y="574" type="curve"/>
+      <point x="382.903" y="496"/>
+      <point x="338.969" y="444"/>
+      <point x="284.5" y="390" type="curve"/>
+      <point x="226.227" y="333"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>TS3</string>
+          <key>legacy_name</key>
+          <string>uni0294.var2</string>
+          <key>native_donor</key>
+          <string>native question/glottal body; exact named terminal variant</string>
+          <key>slot</key>
+          <integer>85</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

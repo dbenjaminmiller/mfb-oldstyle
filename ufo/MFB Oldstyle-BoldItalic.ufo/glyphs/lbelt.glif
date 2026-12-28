@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lbelt" format="2">
+  <advance width="486"/>
+  <unicode hex="026C"/>
+  <anchor x="194" y="-17" name="attachcedilla"/>
+  <anchor x="130" y="-7" name="bottom"/>
+  <anchor x="198" y="245" name="center"/>
+  <anchor x="130" y="-7" name="commaaccentbelow"/>
+  <anchor x="130" y="-7" name="dotbelow"/>
+  <anchor x="226" y="0" name="ogonek"/>
+  <anchor x="196.794" y="-0.718" name="palatalhook"/>
+  <anchor x="197.201" y="-0.718" name="retroflexhook"/>
+  <anchor x="482" y="747" name="top"/>
+  <outline>
+    <contour>
+      <point x="150.554" y="-14"/>
+      <point x="198.554" y="-14" type="curve" smooth="yes"/>
+      <point x="254.554" y="-14"/>
+      <point x="328.554" y="48"/>
+      <point x="397.554" y="157" type="curve"/>
+      <point x="361.554" y="177" type="line"/>
+      <point x="324.554" y="126"/>
+      <point x="270.554" y="60"/>
+      <point x="243.554" y="60" type="curve" smooth="yes"/>
+      <point x="238.554" y="60"/>
+      <point x="235.554" y="63"/>
+      <point x="235.554" y="65" type="curve" smooth="yes"/>
+      <point x="235.554" y="76"/>
+      <point x="258.554" y="142"/>
+      <point x="269.554" y="183" type="curve"/>
+      <point x="277.96" y="215" type="line"/>
+      <point x="321.554" y="215"/>
+      <point x="398.554" y="257"/>
+      <point x="460.554" y="289" type="curve"/>
+      <point x="432.554" y="330" type="line"/>
+      <point x="373.554" y="292"/>
+      <point x="319.554" y="274.374"/>
+      <point x="293.556" y="274.374" type="curve"/>
+      <point x="414.554" y="735" type="line"/>
+      <point x="212.554" y="715" type="line"/>
+      <point x="199.554" y="670" type="line"/>
+      <point x="247.554" y="666"/>
+      <point x="274.554" y="662"/>
+      <point x="274.554" y="638" type="curve" smooth="yes"/>
+      <point x="274.554" y="630"/>
+      <point x="273.554" y="627"/>
+      <point x="256.554" y="569" type="curve"/>
+      <point x="222.312" y="454" type="line"/>
+      <point x="138.554" y="454"/>
+      <point x="45.554" y="400"/>
+      <point x="27.554" y="335" type="curve"/>
+      <point x="9.554" y="265"/>
+      <point x="63.554" y="215"/>
+      <point x="143.554" y="215" type="curve" smooth="yes"/>
+      <point x="151.15" y="215" type="line"/>
+      <point x="150.554" y="213" type="line"/>
+      <point x="128.554" y="139"/>
+      <point x="109.554" y="73"/>
+      <point x="109.554" y="45" type="curve" smooth="yes"/>
+      <point x="109.554" y="8"/>
+    </contour>
+    <contour>
+      <point x="154.554" y="399.262"/>
+      <point x="206.014" y="399.262" type="curve"/>
+      <point x="168.828" y="274.374" type="line"/>
+      <point x="121.554" y="274.374"/>
+      <point x="90.554" y="300.847"/>
+      <point x="99.554" y="335.477" type="curve"/>
+      <point x="108.554" y="371.049"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native l with a round exposed belt counter and a curved lower return through the measured stem; no horizontal shelf under the loop.</string>
+          <key>donor</key>
+          <string>l + authored belt</string>
+          <key>status</key>
+          <string>initial anatomy draft; five complete visual cycles pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native l with a taller round belt and stronger native-weight lower turn; a longer curved exit makes the continuous crossing distinct at reading size.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>lbelt</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

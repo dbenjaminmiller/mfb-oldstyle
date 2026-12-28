@@ -2,6 +2,8 @@
 <glyph name="Gacute" format="2">
   <advance width="777"/>
   <unicode hex="01F4"/>
+  <anchor x="395" y="-13" name="dotbelow"/>
+  <anchor x="387" y="1028" name="top"/>
   <outline>
     <component base="G"/>
     <component base="acutecomb" xOffset="309" yOffset="255"/>

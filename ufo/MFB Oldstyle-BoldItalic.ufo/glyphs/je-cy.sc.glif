@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="je-cy.sc" format="2">
+  <advance width="396"/>
+  <anchor x="115.737" y="-106.874" name="bottom"/>
+  <anchor x="210.022" y="245" name="center"/>
+  <anchor x="115.737" y="-106.874" name="dotbelow"/>
+  <anchor x="282.904" y="517" name="top"/>
+  <outline>
+    <contour>
+      <point x="-5" y="-120.874"/>
+      <point x="52" y="-120.874" type="curve" smooth="yes"/>
+      <point x="119" y="-120.874"/>
+      <point x="184" y="-71.874"/>
+      <point x="210" y="-45.874" type="curve" smooth="yes"/>
+      <point x="231" y="-24.874"/>
+      <point x="253" y="-2.874"/>
+      <point x="277" y="81.126" type="curve"/>
+      <point x="372.565" y="420" type="line"/>
+      <point x="390.565" y="484"/>
+      <point x="407.565" y="482"/>
+      <point x="458.565" y="484" type="curve"/>
+      <point x="469.565" y="525" type="line"/>
+      <point x="193.565" y="525" type="line"/>
+      <point x="182.565" y="484" type="line"/>
+      <point x="249.565" y="484"/>
+      <point x="249.565" y="472"/>
+      <point x="249.565" y="460" type="curve" smooth="yes"/>
+      <point x="249.565" y="451"/>
+      <point x="248.565" y="443"/>
+      <point x="245.565" y="432" type="curve"/>
+      <point x="135" y="19.126" type="line"/>
+      <point x="122" y="-30.874"/>
+      <point x="108" y="-63.874"/>
+      <point x="93" y="-63.874" type="curve" smooth="yes"/>
+      <point x="86" y="-63.874"/>
+      <point x="86" y="-38.874"/>
+      <point x="86" y="-25.874" type="curve" smooth="yes"/>
+      <point x="86" y="12.126"/>
+      <point x="74" y="34.126"/>
+      <point x="36" y="34.126" type="curve" smooth="yes"/>
+      <point x="-3" y="34.126"/>
+      <point x="-50" y="5.126"/>
+      <point x="-50" y="-47.874" type="curve" smooth="yes"/>
+      <point x="-50" y="-90.874"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>j.sc</string>
+          <key>smallcap</key>
+          <integer>1</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0458</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>j.sc</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>je-cy.sc</string>
+          <key>method</key>
+          <string>exact heavy-native alias</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

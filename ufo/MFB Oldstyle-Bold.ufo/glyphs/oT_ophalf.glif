@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oTophalf" format="2">
+  <advance width="628"/>
+  <unicode hex="1D16"/>
+  <anchor x="147" y="235" name="attachcedilla"/>
+  <anchor x="314" y="0" name="bottom"/>
+  <anchor x="314" y="238" name="center"/>
+  <anchor x="314" y="0" name="commaaccentbelow"/>
+  <anchor x="314" y="0" name="dotbelow"/>
+  <anchor x="314" y="0" name="ogonek"/>
+  <anchor x="513.347" y="251.282" name="palatalhook"/>
+  <anchor x="513.411" y="251.282" name="retroflexhook"/>
+  <anchor x="314" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="439.705" y="349.67"/>
+      <point x="439.705" y="239.017" type="curve"/>
+      <point x="439.614" y="238" type="line"/>
+      <point x="586.456" y="238" type="line"/>
+      <point x="586.456" y="238.665"/>
+      <point x="586.724" y="239.337"/>
+      <point x="586.724" y="240.034" type="curve" smooth="yes"/>
+      <point x="586.724" y="387.862"/>
+      <point x="457.654" y="489.893"/>
+      <point x="316.115" y="489.893" type="curve" smooth="yes"/>
+      <point x="177.347" y="489.893"/>
+      <point x="41" y="392.942"/>
+      <point x="41" y="241.051" type="curve" smooth="yes"/>
+      <point x="41" y="240.011"/>
+      <point x="41.363" y="239.002"/>
+      <point x="41.363" y="238" type="curve"/>
+      <point x="192.151" y="238" type="line"/>
+      <point x="192.151" y="349.283"/>
+      <point x="231.173" y="443.498"/>
+      <point x="313.813" y="443.498" type="curve" smooth="yes"/>
+      <point x="397.086" y="443.498"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native o upper half, cut at its horizontal centre without changing the curved stress.</string>
+          <key>donor</key>
+          <string>o</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>oTophalf</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

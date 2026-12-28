@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dbdigraph" format="2">
+  <advance width="941"/>
+  <unicode hex="0238"/>
+  <anchor x="447" y="-21" name="attachcedilla"/>
+  <anchor x="470" y="-4" name="bottom"/>
+  <anchor x="470" y="238" name="center"/>
+  <anchor x="470" y="-4" name="commaaccentbelow"/>
+  <anchor x="470" y="-9" name="dotbelow"/>
+  <anchor x="697" y="-4" name="ogonek"/>
+  <anchor x="660.672" y="-7.718" name="palatalhook"/>
+  <anchor x="660.736" y="-7.718" name="retroflexhook"/>
+  <anchor x="470" y="819" name="top"/>
+  <outline>
+    <contour>
+      <point x="391.317" y="9.983"/>
+      <point x="417.433" y="38.984" type="curve"/>
+      <point x="417.433" y="0" type="line"/>
+      <point x="580.261" y="0" type="line"/>
+      <point x="603.574" y="0"/>
+      <point x="629.717" y="-14.232"/>
+      <point x="658.412" y="-14.232" type="curve" smooth="yes"/>
+      <point x="806.795" y="-14.232"/>
+      <point x="900.547" y="109.418"/>
+      <point x="900.547" y="244.103" type="curve" smooth="yes"/>
+      <point x="900.547" y="384.295"/>
+      <point x="784.468" y="490.885"/>
+      <point x="657.369" y="490.885" type="curve" smooth="yes"/>
+      <point x="606.234" y="490.885"/>
+      <point x="573.567" y="473.266"/>
+      <point x="540.516" y="453.706" type="curve"/>
+      <point x="540.516" y="735" type="line"/>
+      <point x="522.233" y="734.686" type="line"/>
+      <point x="522.233" y="735" type="line"/>
+      <point x="328.724" y="706.182" type="line"/>
+      <point x="328.724" y="653.229" type="line"/>
+      <point x="395.602" y="642.392"/>
+      <point x="403.744" y="639.922"/>
+      <point x="403.744" y="583.582" type="curve" smooth="yes"/>
+      <point x="403.744" y="450.684" type="line"/>
+      <point x="383.835" y="463.901"/>
+      <point x="343.433" y="489.893"/>
+      <point x="282.734" y="489.893" type="curve" smooth="yes"/>
+      <point x="155.185" y="489.893"/>
+      <point x="40" y="382.338"/>
+      <point x="40" y="241.051" type="curve" smooth="yes"/>
+      <point x="40" y="111.442"/>
+      <point x="127.611" y="-14.232"/>
+      <point x="275.158" y="-14.232" type="curve" smooth="yes"/>
+      <point x="345.788" y="-14.232"/>
+    </contour>
+    <contour>
+      <point x="383.537" y="382.436"/>
+      <point x="406.263" y="358.021" type="curve"/>
+      <point x="406.263" y="127.156" type="line"/>
+      <point x="378.147" y="75.517"/>
+      <point x="335.48" y="48.767"/>
+      <point x="295.957" y="48.767" type="curve" smooth="yes"/>
+      <point x="247.971" y="48.767"/>
+      <point x="191.131" y="88.051"/>
+      <point x="191.131" y="227.829" type="curve" smooth="yes"/>
+      <point x="191.131" y="344.264"/>
+      <point x="231.265" y="423.037"/>
+      <point x="302.89" y="423.037" type="curve" smooth="yes"/>
+      <point x="344.887" y="423.037"/>
+    </contour>
+    <contour>
+      <point x="749.423" y="366.75"/>
+      <point x="749.423" y="231.897" type="curve" smooth="yes"/>
+      <point x="749.423" y="106.443"/>
+      <point x="705.275" y="49.801"/>
+      <point x="635.292" y="49.801" type="curve" smooth="yes"/>
+      <point x="599.641" y="49.801"/>
+      <point x="567.682" y="82.973"/>
+      <point x="537.652" y="118.258" type="curve"/>
+      <point x="537.652" y="361.952" type="line"/>
+      <point x="554.769" y="379.407"/>
+      <point x="599.353" y="424.047"/>
+      <point x="638.76" y="424.047" type="curve" smooth="yes"/>
+      <point x="698.062" y="424.047"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native d and b bowls share one 83-unit central stem and ascender.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>dbdigraph</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

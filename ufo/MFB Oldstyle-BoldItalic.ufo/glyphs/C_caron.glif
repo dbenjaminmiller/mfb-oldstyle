@@ -2,6 +2,8 @@
 <glyph name="Ccaron" format="2">
   <advance width="712"/>
   <unicode hex="010C"/>
+  <anchor x="272" y="-9" name="dotbelow"/>
+  <anchor x="675" y="963" name="top"/>
   <outline>
     <component base="C"/>
     <component base="caroncomb" xOffset="245" yOffset="247"/>

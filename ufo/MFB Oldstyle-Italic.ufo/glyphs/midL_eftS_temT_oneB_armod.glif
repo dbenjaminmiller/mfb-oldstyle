@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="midLeftStemToneBarmod" format="2">
+  <advance width="373"/>
+  <unicode hex="A714"/>
+  <anchor x="89.904" y="0" name="dotbelow"/>
+  <anchor x="286.311" y="733" name="top"/>
+  <outline>
+    <contour>
+      <point x="375.656" y="339" type="line"/>
+      <point x="387.178" y="382" type="line"/>
+      <point x="132.178" y="382" type="line"/>
+      <point x="223.013" y="721" type="line"/>
+      <point x="179.013" y="721" type="line"/>
+      <point x="-14.179" y="0" type="line"/>
+      <point x="29.821" y="0" type="line"/>
+      <point x="120.656" y="339" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native15-degree geometric axis; horizontal levels, stroke area and original advance retained. Individual reading and pair clearance required.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

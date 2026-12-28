@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="NReversedmod" format="2">
+  <advance width="452"/>
+  <unicode hex="1D3B"/>
+  <anchor x="225" y="332" name="dotbelow"/>
+  <anchor x="221.17" y="799.55" name="top"/>
+  <outline>
+    <contour>
+      <point x="366.95" y="352.3"/>
+      <point x="414.8" y="350.65" type="curve"/>
+      <point x="414.8" y="327" type="line"/>
+      <point x="288.3" y="327" type="line"/>
+      <point x="288.3" y="350.65" type="line"/>
+      <point x="336.7" y="352.3"/>
+      <point x="337.8" y="404.55"/>
+      <point x="337.8" y="440.3" type="curve" smooth="yes"/>
+      <point x="337.8" y="643.8" type="line"/>
+      <point x="138.15" y="327" type="line"/>
+      <point x="85.9" y="327" type="line"/>
+      <point x="85.9" y="610.25" type="line" smooth="yes"/>
+      <point x="85.9" y="646.55"/>
+      <point x="84.8" y="698.25"/>
+      <point x="36.95" y="699.9" type="curve"/>
+      <point x="36.95" y="723.55" type="line"/>
+      <point x="163.45" y="723.55" type="line"/>
+      <point x="163.45" y="699.9" type="line"/>
+      <point x="115.05" y="698.25"/>
+      <point x="113.95" y="646.55"/>
+      <point x="113.95" y="610.25" type="curve" smooth="yes"/>
+      <point x="113.95" y="443.05" type="line"/>
+      <point x="290.5" y="723.55" type="line"/>
+      <point x="414.8" y="723.55" type="line"/>
+      <point x="414.8" y="699.9" type="line"/>
+      <point x="379.05" y="694.95"/>
+      <point x="365.85" y="679"/>
+      <point x="365.85" y="674.05" type="curve" smooth="yes"/>
+      <point x="365.85" y="440.3" type="line" smooth="yes"/>
+      <point x="365.85" y="404.55"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+1D0E body, 0.55 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>NReversedmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

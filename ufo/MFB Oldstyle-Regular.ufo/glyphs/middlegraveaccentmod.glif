@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="middlegraveaccentmod" format="2">
+  <advance width="229"/>
+  <unicode hex="02F4"/>
+  <anchor x="114.5" y="441" name="top"/>
+  <anchor x="114.5" y="224" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="51.692" y="300.182"/>
+      <point x="66.384" y="288.909" type="curve"/>
+      <point x="168.493" y="210" type="line"/>
+      <point x="192" y="216.576" type="line"/>
+      <point x="103.114" y="331.182" type="line"/>
+      <point x="84.749" y="354.667"/>
+      <point x="75.199" y="365"/>
+      <point x="63.445" y="365" type="curve" smooth="yes"/>
+      <point x="48.754" y="365"/>
+      <point x="37" y="349.97"/>
+      <point x="37" y="332.121" type="curve" smooth="yes"/>
+      <point x="37" y="311.455"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eopenreversedhook" format="2">
+  <advance width="764"/>
+  <unicode hex="025D"/>
+  <anchor x="333" y="-17" name="attachcedilla"/>
+  <anchor x="374" y="-7" name="bottom"/>
+  <anchor x="374" y="238" name="center"/>
+  <anchor x="374" y="-7" name="commaaccentbelow"/>
+  <anchor x="293" y="-9" name="dotbelow"/>
+  <anchor x="380" y="0" name="ogonek"/>
+  <anchor x="305.527" y="-18.718" name="palatalhook"/>
+  <anchor x="305.591" y="-18.718" name="retroflexhook"/>
+  <anchor x="283" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="623.636" y="424.953" type="line"/>
+      <point x="534.505" y="368.594" type="line"/>
+      <point x="534.505" y="437.53"/>
+      <point x="434.69" y="489.893"/>
+      <point x="275.187" y="489.893" type="curve" smooth="yes"/>
+      <point x="169.617" y="489.893"/>
+      <point x="68.808" y="458.89"/>
+      <point x="68.808" y="410.906" type="curve" smooth="yes"/>
+      <point x="68.808" y="370.77"/>
+      <point x="99.856" y="338.912"/>
+      <point x="137.153" y="338.912" type="curve" smooth="yes"/>
+      <point x="169.778" y="338.912"/>
+      <point x="198.584" y="356.767"/>
+      <point x="217.028" y="390.375" type="curve"/>
+      <point x="232.365" y="418.323"/>
+      <point x="255.291" y="443.48"/>
+      <point x="300.998" y="443.48" type="curve" smooth="yes"/>
+      <point x="353.69" y="443.48"/>
+      <point x="384.599" y="415.35"/>
+      <point x="384.599" y="361.068" type="curve" smooth="yes"/>
+      <point x="384.599" y="297.105"/>
+      <point x="350.976" y="260.841"/>
+      <point x="286.409" y="260.841" type="curve" smooth="yes"/>
+      <point x="223.57" y="260.841" type="line"/>
+      <point x="223.57" y="216.184" type="line"/>
+      <point x="288.653" y="216.184" type="line" smooth="yes"/>
+      <point x="357.26" y="216.184"/>
+      <point x="399.146" y="187.721"/>
+      <point x="399.146" y="133.239" type="curve" smooth="yes"/>
+      <point x="399.146" y="69.174"/>
+      <point x="340.908" y="37.621"/>
+      <point x="265.087" y="37.621" type="curve" smooth="yes"/>
+      <point x="199.29" y="37.621"/>
+      <point x="138.596" y="70.824"/>
+      <point x="87.565" y="115.985" type="curve"/>
+      <point x="43" y="84.249" type="line"/>
+      <point x="117.35" y="22.327"/>
+      <point x="200.639" y="-14.232"/>
+      <point x="279.676" y="-14.232" type="curve" smooth="yes"/>
+      <point x="441.714" y="-14.232"/>
+      <point x="559.675" y="34.384"/>
+      <point x="559.675" y="120.017" type="curve" smooth="yes"/>
+      <point x="559.675" y="178.226"/>
+      <point x="518.55" y="224.282"/>
+      <point x="445.884" y="239.433" type="curve"/>
+      <point x="477.471" y="244.637"/>
+      <point x="500.151" y="254.819"/>
+      <point x="511.002" y="269.642" type="curve"/>
+      <point x="564.772" y="292.549" type="line"/>
+      <point x="564.772" y="275.632" type="line" smooth="yes"/>
+      <point x="564.772" y="209.862"/>
+      <point x="585.036" y="172.035"/>
+      <point x="633.92" y="172.035" type="curve" smooth="yes"/>
+      <point x="664.756" y="172.035"/>
+      <point x="693.902" y="203.185"/>
+      <point x="735.449" y="263.128" type="curve"/>
+      <point x="693.977" y="280.669" type="line"/>
+      <point x="678.975" y="252.755"/>
+      <point x="661.534" y="230.559"/>
+      <point x="640.972" y="230.559" type="curve" smooth="yes"/>
+      <point x="624.503" y="230.559"/>
+      <point x="623.636" y="245.079"/>
+      <point x="623.636" y="277.667" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Latin reversed open e retained; the fitted rhotic branch projects20 units farther, with its open return stroke and curve unchanged.</string>
+          <key>donor</key>
+          <string>eopenreversed</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>eopenreversedhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gamma-latin" format="2">
+  <advance width="566"/>
+  <unicode hex="0263"/>
+  <anchor x="293.693" y="-246" name="attachcedilla"/>
+  <anchor x="295" y="-7" name="bottom"/>
+  <anchor x="282" y="238" name="center"/>
+  <anchor x="294" y="-236" name="commaaccentbelow"/>
+  <anchor x="294" y="-238" name="dotbelow"/>
+  <anchor x="321.693" y="-229" name="ogonek"/>
+  <anchor x="283" y="-254" name="palatalhook"/>
+  <anchor x="283" y="-254" name="retroflexhook"/>
+  <anchor x="282" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="265" y="427" type="curve"/>
+      <point x="265" y="476" type="line"/>
+      <point x="-8" y="476" type="line"/>
+      <point x="-8" y="427" type="line"/>
+      <point x="41" y="427"/>
+      <point x="70.64" y="400"/>
+      <point x="88.475" y="359" type="curve" smooth="yes"/>
+      <point x="238.956" y="13.066" type="line"/>
+      <point x="208.508" y="-54"/>
+      <point x="171" y="-104"/>
+      <point x="171" y="-154" type="curve" smooth="yes"/>
+      <point x="171" y="-211"/>
+      <point x="213" y="-243"/>
+      <point x="283" y="-243" type="curve" smooth="yes"/>
+      <point x="350" y="-243"/>
+      <point x="392" y="-211"/>
+      <point x="392" y="-154" type="curve" smooth="yes"/>
+      <point x="392" y="-97"/>
+      <point x="365.99" y="-10"/>
+      <point x="329.044" y="74.934" type="curve"/>
+      <point x="458.918" y="361" type="line" smooth="yes"/>
+      <point x="479.802" y="407"/>
+      <point x="523" y="427"/>
+      <point x="573" y="427" type="curve"/>
+      <point x="573" y="476" type="line"/>
+      <point x="320" y="476" type="line"/>
+      <point x="320" y="433" type="line"/>
+      <point x="343" y="433" type="line" smooth="yes"/>
+      <point x="389" y="433"/>
+      <point x="410" y="423"/>
+      <point x="410" y="400" type="curve" smooth="yes"/>
+      <point x="410" y="388"/>
+      <point x="401.912" y="372"/>
+      <point x="393.74" y="354" type="curve" smooth="yes"/>
+      <point x="298.706" y="144.675" type="line"/>
+      <point x="194.6" y="384" type="line" smooth="yes"/>
+      <point x="188.945" y="397"/>
+      <point x="187" y="405"/>
+      <point x="187" y="411" type="curve" smooth="yes"/>
+      <point x="187" y="424"/>
+      <point x="206" y="427"/>
+    </contour>
+    <contour>
+      <point x="249.624" y="-100"/>
+      <point x="269.294" y="-56.675" type="curve"/>
+      <point x="288.575" y="-101"/>
+      <point x="318" y="-132"/>
+      <point x="318" y="-159" type="curve" smooth="yes"/>
+      <point x="318" y="-184"/>
+      <point x="302" y="-198"/>
+      <point x="275" y="-198" type="curve" smooth="yes"/>
+      <point x="246" y="-198"/>
+      <point x="231" y="-185"/>
+      <point x="231" y="-161" type="curve" smooth="yes"/>
+      <point x="231" y="-137"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Latin v serifs and contrasting diagonals continue into a narrower symmetric loop; loop entry tangents match the upper v angles. No Greek gamma outlines.</string>
+          <key>donor</key>
+          <string>v</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>gamma-latin</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

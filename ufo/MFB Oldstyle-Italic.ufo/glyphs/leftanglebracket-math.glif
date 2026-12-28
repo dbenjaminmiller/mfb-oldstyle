@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="leftanglebracket-math" format="2">
+  <advance width="391"/>
+  <unicode hex="27E8"/>
+  <outline>
+    <contour>
+      <point x="110" y="270" type="line"/>
+      <point x="334" y="699" type="line"/>
+      <point x="291" y="721" type="line"/>
+      <point x="58" y="270" type="line"/>
+      <point x="291" y="-181" type="line"/>
+      <point x="334" y="-159" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex-shared</key>
+        <dict>
+          <key>construction</key>
+          <string>Upright operator convention; native bracket vertical extent, diagonal hairline weight.</string>
+          <key>status</key>
+          <string>source refinement candidate; native review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

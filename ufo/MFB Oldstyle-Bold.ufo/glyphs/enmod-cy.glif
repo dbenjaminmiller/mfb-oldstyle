@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="enmod-cy" format="2">
+  <advance width="476"/>
+  <unicode hex="1D78"/>
+  <anchor x="238" y="341" name="bottom"/>
+  <anchor x="238" y="491" name="center"/>
+  <anchor x="238" y="332" name="dotbelow"/>
+  <anchor x="238" y="736" name="top"/>
+  <outline>
+    <contour>
+      <point x="92.836" y="628.931"/>
+      <point x="92.836" y="593.693" type="curve" smooth="yes"/>
+      <point x="92.836" y="392.842" type="line" smooth="yes"/>
+      <point x="92.836" y="357.615"/>
+      <point x="76.154" y="355.394"/>
+      <point x="56.645" y="355.394" type="curve" smooth="yes"/>
+      <point x="37.175" y="355.394" type="line"/>
+      <point x="37.175" y="327" type="line"/>
+      <point x="225.128" y="327" type="line"/>
+      <point x="225.128" y="355.385" type="line"/>
+      <point x="210.568" y="355.385" type="line" smooth="yes"/>
+      <point x="191.594" y="355.385"/>
+      <point x="176.647" y="357.258"/>
+      <point x="176.647" y="392.842" type="curve" smooth="yes"/>
+      <point x="176.647" y="483.909" type="line"/>
+      <point x="299.351" y="483.909" type="line"/>
+      <point x="299.351" y="392.842" type="line" smooth="yes"/>
+      <point x="299.351" y="357.258"/>
+      <point x="284.404" y="355.385"/>
+      <point x="265.431" y="355.385" type="curve" smooth="yes"/>
+      <point x="250.871" y="355.385" type="line"/>
+      <point x="250.871" y="327" type="line"/>
+      <point x="438.825" y="327" type="line"/>
+      <point x="438.825" y="355.394" type="line"/>
+      <point x="419.353" y="355.394" type="line" smooth="yes"/>
+      <point x="399.844" y="355.394"/>
+      <point x="383.162" y="357.615"/>
+      <point x="383.162" y="392.842" type="curve" smooth="yes"/>
+      <point x="383.162" y="593.693" type="line" smooth="yes"/>
+      <point x="383.162" y="628.931"/>
+      <point x="399.879" y="631.807"/>
+      <point x="419.353" y="631.807" type="curve" smooth="yes"/>
+      <point x="438.825" y="631.807" type="line"/>
+      <point x="438.825" y="660.2" type="line"/>
+      <point x="250.871" y="660.2" type="line"/>
+      <point x="250.871" y="631.816" type="line"/>
+      <point x="265.431" y="631.816" type="line" smooth="yes"/>
+      <point x="284.349" y="631.816"/>
+      <point x="299.279" y="629.407"/>
+      <point x="299.279" y="593.693" type="curve" smooth="yes"/>
+      <point x="299.279" y="513.932" type="line"/>
+      <point x="176.719" y="513.932" type="line"/>
+      <point x="176.719" y="593.693" type="line" smooth="yes"/>
+      <point x="176.719" y="629.407"/>
+      <point x="191.65" y="631.816"/>
+      <point x="210.568" y="631.816" type="curve" smooth="yes"/>
+      <point x="225.128" y="631.816" type="line"/>
+      <point x="225.128" y="660.2" type="line"/>
+      <point x="37.175" y="660.2" type="line"/>
+      <point x="37.175" y="631.807" type="line"/>
+      <point x="56.645" y="631.807" type="line" smooth="yes"/>
+      <point x="76.12" y="631.807"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.modifiers</key>
+        <dict>
+          <key>donor</key>
+          <string>043D</string>
+          <key>kind</key>
+          <string>super</string>
+          <key>recipe</key>
+          <string>Native encoded Cyrillic U+043D; 0.70 scale, 5-unit optical stroke compensation, baseline 327.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native encoded Cyrillic U+043D; 0.70 scale, 5-unit optical stroke compensation, baseline 327.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>en-cy</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

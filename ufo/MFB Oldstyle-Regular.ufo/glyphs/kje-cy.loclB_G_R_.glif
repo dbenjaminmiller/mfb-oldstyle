@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kje-cy.loclBGR" format="2">
+  <advance width="509"/>
+  <anchor x="267.5" y="973" name="top"/>
+  <anchor x="267.5" y="0" name="bottom"/>
+  <anchor x="267.5" y="0" name="dotbelow"/>
+  <anchor x="267.5" y="234" name="center"/>
+  <outline>
+    <component base="ka-cy.loclBGR" identifier="0EF9C763"/>
+    <component base="acutecomb" xOffset="197.5" yOffset="247" identifier="278C2BE7"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=ka-cy</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=ka-cy</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string>ka-cy</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>0EF9C763</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>278C2BE7</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

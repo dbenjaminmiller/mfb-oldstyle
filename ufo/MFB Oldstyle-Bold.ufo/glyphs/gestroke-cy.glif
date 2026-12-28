@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gestroke-cy" format="2">
+  <advance width="462"/>
+  <unicode hex="0493"/>
+  <anchor x="236.452" y="0" name="bottom"/>
+  <anchor x="236.452" y="238" name="center"/>
+  <anchor x="236.452" y="0" name="dotbelow"/>
+  <anchor x="236.452" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="86.763" y="432.868"/>
+      <point x="86.763" y="381.79" type="curve" smooth="yes"/>
+      <point x="86.763" y="258.28" type="line"/>
+      <point x="17.963" y="258.28" type="line"/>
+      <point x="17.963" y="218.72" type="line"/>
+      <point x="86.763" y="218.72" type="line"/>
+      <point x="86.763" y="94.258" type="line" smooth="yes"/>
+      <point x="86.763" y="43.329"/>
+      <point x="65.509" y="40.648"/>
+      <point x="39.341" y="40.648" type="curve" smooth="yes"/>
+      <point x="12" y="40.648" type="line"/>
+      <point x="12" y="0" type="line"/>
+      <point x="265.19" y="0" type="line"/>
+      <point x="265.19" y="40.689" type="line"/>
+      <point x="259.229" y="40.689" type="line" smooth="yes"/>
+      <point x="231.026" y="40.689"/>
+      <point x="216.033" y="43.629"/>
+      <point x="216.033" y="94.258" type="curve" smooth="yes"/>
+      <point x="216.033" y="218.72" type="line"/>
+      <point x="349.333" y="218.72" type="line"/>
+      <point x="349.333" y="258.28" type="line"/>
+      <point x="216.033" y="258.28" type="line"/>
+      <point x="216.033" y="405.592" type="line" smooth="yes"/>
+      <point x="216.033" y="428.104"/>
+      <point x="227.699" y="429.769"/>
+      <point x="259.229" y="429.769" type="curve" smooth="yes"/>
+      <point x="364.997" y="429.769"/>
+      <point x="391.509" y="369.423"/>
+      <point x="417.197" y="299.017" type="curve"/>
+      <point x="460.904" y="314.515" type="line"/>
+      <point x="403.519" y="477" type="line"/>
+      <point x="21.222" y="477" type="line"/>
+      <point x="21.222" y="436.353" type="line"/>
+      <point x="39.341" y="436.353" type="line" smooth="yes"/>
+      <point x="65.45" y="436.353"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>ge-cy</string>
+          <key>recipe</key>
+          <string>Ghe crossed by a full 43-unit bar extending on both sides of the stem.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Ghe crossed by a full 43-unit bar extending on both sides of the stem.</string>
+          <key>donor</key>
+          <string>ge-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>gestroke-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

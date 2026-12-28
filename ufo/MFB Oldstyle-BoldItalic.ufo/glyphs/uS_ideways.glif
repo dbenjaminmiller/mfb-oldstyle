@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uSideways" format="2">
+  <advance width="573"/>
+  <unicode hex="1D1D"/>
+  <anchor x="253" y="-22" name="attachcedilla"/>
+  <anchor x="266" y="-82" name="bottom"/>
+  <anchor x="354" y="245" name="center"/>
+  <anchor x="266" y="-82" name="commaaccentbelow"/>
+  <anchor x="136" y="-82" name="dotbelow"/>
+  <anchor x="251" y="-5" name="ogonek"/>
+  <anchor x="250.466" y="-32.718" name="palatalhook"/>
+  <anchor x="250.873" y="-32.718" name="retroflexhook"/>
+  <anchor x="489" y="564" name="top"/>
+  <outline>
+    <contour>
+      <point x="539" y="2.5"/>
+      <point x="539" y="55.5" type="curve" smooth="yes"/>
+      <point x="539" y="121.5"/>
+      <point x="469" y="188.5"/>
+      <point x="418" y="231.5" type="curve"/>
+      <point x="379" y="264.5"/>
+      <point x="334" y="295.5"/>
+      <point x="273" y="336.5" type="curve"/>
+      <point x="343" y="316.5"/>
+      <point x="462" y="282.5"/>
+      <point x="470" y="282.5" type="curve" smooth="yes"/>
+      <point x="515" y="282.5"/>
+      <point x="537" y="325.5"/>
+      <point x="537" y="366.5" type="curve" smooth="yes"/>
+      <point x="537" y="422.5"/>
+      <point x="475" y="496.5"/>
+      <point x="366" y="565.5" type="curve"/>
+      <point x="346" y="529.5" type="line"/>
+      <point x="397" y="492.5"/>
+      <point x="463" y="438.5"/>
+      <point x="463" y="411.5" type="curve" smooth="yes"/>
+      <point x="463" y="406.5"/>
+      <point x="460" y="403.5"/>
+      <point x="458" y="403.5" type="curve" smooth="yes"/>
+      <point x="434" y="403.5"/>
+      <point x="326" y="438.5"/>
+      <point x="244" y="467.5" type="curve"/>
+      <point x="194" y="485.5"/>
+      <point x="104" y="520.5"/>
+      <point x="34" y="545.5" type="curve"/>
+      <point x="34" y="424.5" type="line"/>
+      <point x="156" y="353.5"/>
+      <point x="302" y="268.5"/>
+      <point x="359" y="221.5" type="curve"/>
+      <point x="388" y="197.5"/>
+      <point x="464" y="134.5"/>
+      <point x="464" y="96.5" type="curve" smooth="yes"/>
+      <point x="464" y="85.5"/>
+      <point x="458" y="79.5"/>
+      <point x="449" y="79.5" type="curve" smooth="yes"/>
+      <point x="429" y="79.5"/>
+      <point x="382" y="106.5"/>
+      <point x="282" y="143.5" type="curve"/>
+      <point x="188" y="178.5"/>
+      <point x="128" y="201.5"/>
+      <point x="95" y="201.5" type="curve" smooth="yes"/>
+      <point x="61" y="201.5"/>
+      <point x="34" y="166.5"/>
+      <point x="34" y="116.5" type="curve" smooth="yes"/>
+      <point x="34" y="43.5"/>
+      <point x="130" y="-36.5"/>
+      <point x="200" y="-89.5" type="curve"/>
+      <point x="224" y="-44.5" type="line"/>
+      <point x="183" y="-12.5"/>
+      <point x="101" y="50.5"/>
+      <point x="101" y="69.5" type="curve" smooth="yes"/>
+      <point x="101" y="72.5"/>
+      <point x="104" y="76.5"/>
+      <point x="106" y="76.5" type="curve" smooth="yes"/>
+      <point x="118" y="76.5"/>
+      <point x="152" y="61.5"/>
+      <point x="225" y="34.5" type="curve"/>
+      <point x="356" y="-14.5"/>
+      <point x="437" y="-44.5"/>
+      <point x="471" y="-44.5" type="curve" smooth="yes"/>
+      <point x="510" y="-44.5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Actual native Italic donor quarter-turned without deskewing; bowl axis, terminal inclination and stroke stress rotate together. Independent bearings.</string>
+          <key>donor</key>
+          <string>u</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>uSideways</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

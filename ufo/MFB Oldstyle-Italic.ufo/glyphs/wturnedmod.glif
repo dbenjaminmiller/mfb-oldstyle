@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wturnedmod" format="2">
+  <advance width="507"/>
+  <unicode hex="AB69"/>
+  <anchor x="208.314" y="324.12" name="dotbelow"/>
+  <anchor x="449" y="687" name="top"/>
+  <outline>
+    <contour>
+      <point x="427.6" y="664.4"/>
+      <point x="396.1" y="664.4" type="curve" smooth="yes"/>
+      <point x="338.7" y="664.4"/>
+      <point x="291.1" y="576.2"/>
+      <point x="254.7" y="495" type="curve"/>
+      <point x="258.9" y="523"/>
+      <point x="264.5" y="555.2"/>
+      <point x="264.5" y="579" type="curve" smooth="yes"/>
+      <point x="264.5" y="622.4"/>
+      <point x="245.6" y="664.4"/>
+      <point x="205" y="664.4" type="curve" smooth="yes"/>
+      <point x="148.3" y="664.4"/>
+      <point x="99.3" y="583.2"/>
+      <point x="68.5" y="503.4" type="curve" smooth="yes"/>
+      <point x="53.1" y="463.5"/>
+      <point x="37" y="409.6"/>
+      <point x="37" y="375.3" type="curve" smooth="yes"/>
+      <point x="37" y="339.6"/>
+      <point x="53.8" y="317.2"/>
+      <point x="79" y="317.2" type="curve" smooth="yes"/>
+      <point x="98.6" y="317.2"/>
+      <point x="107" y="331.2"/>
+      <point x="107" y="349.4" type="curve" smooth="yes"/>
+      <point x="107" y="380.9"/>
+      <point x="81.8" y="392.1"/>
+      <point x="81.8" y="427.1" type="curve" smooth="yes"/>
+      <point x="81.8" y="461.4"/>
+      <point x="104.2" y="507.6"/>
+      <point x="120.3" y="541.2" type="curve"/>
+      <point x="140.6" y="583.2"/>
+      <point x="165.1" y="623.1"/>
+      <point x="189.6" y="623.1" type="curve" smooth="yes"/>
+      <point x="207.1" y="623.1"/>
+      <point x="209.2" y="601.4"/>
+      <point x="209.2" y="586" type="curve" smooth="yes"/>
+      <point x="209.2" y="543.3"/>
+      <point x="193.8" y="461.4"/>
+      <point x="178.4" y="406.8" type="curve"/>
+      <point x="156" y="327" type="line"/>
+      <point x="211.3" y="327" type="line"/>
+      <point x="239.3" y="399.8"/>
+      <point x="269.4" y="476.8"/>
+      <point x="308.6" y="545.4" type="curve" smooth="yes"/>
+      <point x="328.2" y="579.7"/>
+      <point x="357.6" y="624.5"/>
+      <point x="382.1" y="624.5" type="curve" smooth="yes"/>
+      <point x="389.8" y="624.5"/>
+      <point x="394.7" y="619.6"/>
+      <point x="394.7" y="607.7" type="curve" smooth="yes"/>
+      <point x="394.7" y="588.1"/>
+      <point x="381.4" y="551.7"/>
+      <point x="356.9" y="483.8" type="curve"/>
+      <point x="342.2" y="443.2"/>
+      <point x="319.8" y="392.8"/>
+      <point x="319.8" y="364.1" type="curve" smooth="yes"/>
+      <point x="319.8" y="338.9"/>
+      <point x="337.3" y="321.4"/>
+      <point x="359" y="321.4" type="curve" smooth="yes"/>
+      <point x="391.9" y="321.4"/>
+      <point x="436.7" y="362.7"/>
+      <point x="469.6" y="423.6" type="curve"/>
+      <point x="446.5" y="439.7" type="line"/>
+      <point x="426.9" y="404"/>
+      <point x="396.1" y="365.5"/>
+      <point x="382.8" y="365.5" type="curve" smooth="yes"/>
+      <point x="380" y="365.5"/>
+      <point x="378.6" y="367.6"/>
+      <point x="378.6" y="371.8" type="curve" smooth="yes"/>
+      <point x="378.6" y="380.2"/>
+      <point x="385.6" y="398.4"/>
+      <point x="402.4" y="443.2" type="curve"/>
+      <point x="431.1" y="519.5"/>
+      <point x="450.7" y="570.6"/>
+      <point x="450.7" y="603.5" type="curve" smooth="yes"/>
+      <point x="450.7" y="638.5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+028D, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>wturned</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native small-cap diagonal/apex structure retained; capital baseline serifs replaced by rounded lowercase terminals and a serifless middle vertex. Raised forms derive from the same repaired parents.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

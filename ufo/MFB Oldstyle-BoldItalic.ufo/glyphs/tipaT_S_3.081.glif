@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.081" format="2">
+  <advance width="749"/>
+  <anchor x="70" y="-199" name="attachcedilla"/>
+  <anchor x="350" y="238" name="center"/>
+  <anchor x="213" y="-182" name="commaaccentbelow"/>
+  <anchor x="213" y="-182" name="dotbelow"/>
+  <anchor x="122" y="-182" name="ogonek"/>
+  <anchor x="83.608" y="-215.718" name="palatalhook"/>
+  <anchor x="84.014" y="-215.718" name="retroflexhook"/>
+  <anchor x="462" y="747" name="top"/>
+  <outline>
+    <contour>
+      <point x="63.574" y="-164"/>
+      <point x="27.503" y="-168" type="curve"/>
+      <point x="20" y="-196" type="line"/>
+      <point x="241.699" y="-171" type="line"/>
+      <point x="287.518" y="0" type="line"/>
+      <point x="495.556" y="30"/>
+      <point x="666.371" y="145"/>
+      <point x="710.582" y="310" type="curve" smooth="yes"/>
+      <point x="738.717" y="415"/>
+      <point x="701.813" y="490"/>
+      <point x="603.813" y="490" type="curve" smooth="yes"/>
+      <point x="538.813" y="490"/>
+      <point x="478.722" y="471"/>
+      <point x="400.057" y="420" type="curve"/>
+      <point x="484.461" y="735" type="line"/>
+      <point x="254.102" y="715" type="line"/>
+      <point x="242.044" y="670" type="line"/>
+      <point x="305.972" y="666"/>
+      <point x="344.9" y="662"/>
+      <point x="338.47" y="638" type="curve"/>
+      <point x="132.685" y="-130" type="line"/>
+      <point x="128.665" y="-145"/>
+    </contour>
+    <contour>
+      <point x="437.346" y="74"/>
+      <point x="300.38" y="48" type="curve"/>
+      <point x="378.621" y="340" type="line"/>
+      <point x="427.554" y="392"/>
+      <point x="491.004" y="431"/>
+      <point x="543.004" y="431" type="curve" smooth="yes"/>
+      <point x="593.004" y="431"/>
+      <point x="609.875" y="382"/>
+      <point x="587.903" y="300" type="curve" smooth="yes"/>
+      <point x="549.05" y="155"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.081</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>TS3</string>
+          <key>legacy_name</key>
+          <string>thorn.var2</string>
+          <key>native_donor</key>
+          <string>native l/j stem terminals; round p-stress bowl with rising lower hairline</string>
+          <key>slot</key>
+          <integer>81</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

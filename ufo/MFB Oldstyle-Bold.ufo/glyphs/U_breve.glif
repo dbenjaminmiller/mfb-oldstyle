@@ -2,6 +2,8 @@
 <glyph name="Ubreve" format="2">
   <advance width="751"/>
   <unicode hex="016C"/>
+  <anchor x="384" y="-16" name="dotbelow"/>
+  <anchor x="396" y="1033" name="top"/>
   <outline>
     <component base="U"/>
     <component base="brevecomb" xOffset="252" yOffset="272"/>

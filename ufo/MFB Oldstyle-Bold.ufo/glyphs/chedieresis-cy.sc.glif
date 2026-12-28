@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chedieresis-cy.sc" format="2">
+  <advance width="589"/>
+  <anchor x="295" y="0" name="bottom"/>
+  <anchor x="295" y="250" name="center"/>
+  <anchor x="295" y="0" name="dotbelow"/>
+  <anchor x="295" y="726" name="top"/>
+  <outline>
+    <component base="che-cy.sc" identifier="1CD8BA15"/>
+    <component base="dieresiscomb.sc" xOffset="144" identifier="71BD14D0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked native small-cap Cyrillic base and family accent.</string>
+          <key>uppercase</key>
+          <string>04F4</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native small-cap Cyrillic base and family accent.</string>
+          <key>donor</key>
+          <string>che-cy.sc</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>chedieresis-cy.sc</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>1CD8BA15</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>71BD14D0</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

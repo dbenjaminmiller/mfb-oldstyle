@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omod" format="2">
+  <advance width="462"/>
+  <unicode hex="1D3C"/>
+  <anchor x="114" y="326" name="dotbelow"/>
+  <anchor x="418" y="745" name="top"/>
+  <outline>
+    <contour>
+      <point x="102.3" y="317.1"/>
+      <point x="193.6" y="317.1" type="curve" smooth="yes"/>
+      <point x="320.65" y="317.1"/>
+      <point x="425.15" y="458.45"/>
+      <point x="425.15" y="571.2" type="curve" smooth="yes"/>
+      <point x="425.15" y="650.95"/>
+      <point x="365.75" y="733.45"/>
+      <point x="268.4" y="733.45" type="curve" smooth="yes"/>
+      <point x="149.6" y="733.45"/>
+      <point x="36.85" y="602.55"/>
+      <point x="36.85" y="476.05" type="curve" smooth="yes"/>
+      <point x="36.85" y="386.4"/>
+    </contour>
+    <contour>
+      <point x="283.8" y="341.85"/>
+      <point x="191.4" y="341.85" type="curve" smooth="yes"/>
+      <point x="140.8" y="341.85"/>
+      <point x="120.45" y="385.85"/>
+      <point x="120.45" y="449.1" type="curve" smooth="yes"/>
+      <point x="120.45" y="517.85"/>
+      <point x="155.65" y="628.95"/>
+      <point x="192.5" y="676.25" type="curve"/>
+      <point x="210.1" y="698.8"/>
+      <point x="239.25" y="709.25"/>
+      <point x="267.3" y="709.25" type="curve" smooth="yes"/>
+      <point x="314.6" y="709.25"/>
+      <point x="338.25" y="672.4"/>
+      <point x="338.25" y="593.75" type="curve" smooth="yes"/>
+      <point x="338.25" y="487.6"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+004F, uniform0.55 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>O</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>O</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

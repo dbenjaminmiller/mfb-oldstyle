@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="en-cy.sc" format="2">
+  <advance width="574"/>
+  <anchor x="131" y="-17" name="attachcedilla"/>
+  <anchor x="288" y="0" name="dotbelow"/>
+  <anchor x="288" y="558" name="top"/>
+  <anchor x="424.5" y="0" name="palatalhook"/>
+  <anchor x="424.5" y="0" name="retroflexhook"/>
+  <anchor x="288" y="0" name="bottom"/>
+  <anchor x="287" y="250.5" name="center"/>
+  <outline>
+    <component base="h.sc" identifier="5CCB5021"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=h.sc</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=h.sc</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>uppercase</key>
+          <string>041D</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>donor</key>
+          <string>h.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>5CCB5021</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

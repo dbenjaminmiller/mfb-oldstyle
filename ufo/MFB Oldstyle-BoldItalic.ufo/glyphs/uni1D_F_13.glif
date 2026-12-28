@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF13" format="2">
+  <advance width="508"/>
+  <unicode hex="1DF13"/>
+  <anchor x="181" y="-198" name="attachcedilla"/>
+  <anchor x="130" y="-188" name="bottom"/>
+  <anchor x="216" y="245" name="center"/>
+  <anchor x="130" y="-188" name="commaaccentbelow"/>
+  <anchor x="52" y="-188" name="dotbelow"/>
+  <anchor x="208" y="-181" name="ogonek"/>
+  <anchor x="186.149" y="-181.718" name="palatalhook"/>
+  <anchor x="186.555" y="-181.718" name="retroflexhook"/>
+  <anchor x="479" y="747" name="top"/>
+  <outline>
+    <contour>
+      <point x="150.232" y="-14"/>
+      <point x="198.232" y="-14" type="curve" smooth="yes"/>
+      <point x="233.232" y="-14"/>
+      <point x="254.006" y="20"/>
+      <point x="274.006" y="33" type="curve"/>
+      <point x="245.068" y="-75" type="line"/>
+      <point x="241.049" y="-90"/>
+      <point x="235.164" y="-114"/>
+      <point x="230.164" y="-114" type="curve" smooth="yes"/>
+      <point x="221.164" y="-114"/>
+      <point x="210.164" y="-85"/>
+      <point x="181.164" y="-85" type="curve" smooth="yes"/>
+      <point x="150.164" y="-85"/>
+      <point x="130.164" y="-112"/>
+      <point x="123.164" y="-144" type="curve"/>
+      <point x="118.164" y="-174"/>
+      <point x="143.164" y="-195"/>
+      <point x="188.164" y="-195" type="curve" smooth="yes"/>
+      <point x="297.164" y="-195"/>
+      <point x="350.877" y="-16"/>
+      <point x="362.935" y="29" type="curve" smooth="yes"/>
+      <point x="397.232" y="157" type="line"/>
+      <point x="361.232" y="177" type="line"/>
+      <point x="324.232" y="126"/>
+      <point x="270.232" y="60"/>
+      <point x="243.232" y="60" type="curve" smooth="yes"/>
+      <point x="238.232" y="60"/>
+      <point x="235.232" y="63"/>
+      <point x="235.232" y="65" type="curve" smooth="yes"/>
+      <point x="235.232" y="76"/>
+      <point x="258.232" y="142"/>
+      <point x="269.232" y="183" type="curve"/>
+      <point x="277.638" y="215" type="line"/>
+      <point x="321.232" y="215"/>
+      <point x="398.232" y="257"/>
+      <point x="460.232" y="289" type="curve"/>
+      <point x="432.232" y="330" type="line"/>
+      <point x="373.232" y="292"/>
+      <point x="319.232" y="274.374"/>
+      <point x="293.234" y="274.374" type="curve"/>
+      <point x="414.232" y="735" type="line"/>
+      <point x="212.232" y="715" type="line"/>
+      <point x="199.232" y="670" type="line"/>
+      <point x="247.232" y="666"/>
+      <point x="274.232" y="662"/>
+      <point x="274.232" y="638" type="curve" smooth="yes"/>
+      <point x="274.232" y="630"/>
+      <point x="273.232" y="627"/>
+      <point x="256.232" y="569" type="curve"/>
+      <point x="221.99" y="454" type="line"/>
+      <point x="138.232" y="454"/>
+      <point x="45.232" y="400"/>
+      <point x="27.232" y="335" type="curve"/>
+      <point x="9.232" y="265"/>
+      <point x="63.232" y="215"/>
+      <point x="143.232" y="215" type="curve" smooth="yes"/>
+      <point x="150.828" y="215" type="line"/>
+      <point x="150.232" y="213" type="line"/>
+      <point x="128.232" y="139"/>
+      <point x="109.232" y="73"/>
+      <point x="109.232" y="45" type="curve" smooth="yes"/>
+      <point x="109.232" y="8"/>
+    </contour>
+    <contour>
+      <point x="154.232" y="399.262"/>
+      <point x="205.692" y="399.262" type="curve"/>
+      <point x="168.506" y="274.374" type="line"/>
+      <point x="121.232" y="274.374"/>
+      <point x="90.232" y="300.847"/>
+      <point x="99.232" y="335.477" type="curve"/>
+      <point x="108.232" y="371.049"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with measured leftward native-j return; joined at its own lower ink. Baseline terminal overlap requires optical review.</string>
+          <key>donor</key>
+          <string>620</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>uni1DF13</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

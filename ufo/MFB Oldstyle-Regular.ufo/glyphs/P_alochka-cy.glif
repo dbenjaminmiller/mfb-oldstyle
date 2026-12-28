@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Palochka-cy" format="2">
+  <advance width="354"/>
+  <unicode hex="04C0"/>
+  <anchor x="177" y="0" name="dotbelow"/>
+  <anchor x="173" y="0" name="ogonek"/>
+  <anchor x="177" y="813" name="top"/>
+  <anchor x="176.5" y="234" name="center"/>
+  <anchor x="176.5" y="0" name="palatalhook"/>
+  <anchor x="176.5" y="0" name="retroflexhook"/>
+  <anchor x="177" y="0" name="commaaccentbelow"/>
+  <anchor x="177" y="-3" name="attachcedilla"/>
+  <anchor x="177" y="0" name="bottom"/>
+  <outline>
+    <component base="I" identifier="A14D4775"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=I</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=I</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>I</string>
+          <key>recipe</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+          <key>donor</key>
+          <string>I</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>A14D4775</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

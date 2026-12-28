@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="shhadescender-cy" format="2">
+  <advance width="661"/>
+  <unicode hex="0527"/>
+  <anchor x="368" y="-67" name="bottom"/>
+  <anchor x="339" y="238" name="center"/>
+  <anchor x="334" y="-76" name="dotbelow"/>
+  <anchor x="320" y="811" name="top"/>
+  <outline>
+    <contour>
+      <point x="105.6" y="639.201"/>
+      <point x="105.6" y="583.282" type="curve" smooth="yes"/>
+      <point x="105.6" y="99.771" type="line" smooth="yes"/>
+      <point x="105.6" y="61.213"/>
+      <point x="102.403" y="43.088"/>
+      <point x="56.083" y="43.088" type="curve" smooth="yes"/>
+      <point x="28" y="43.088" type="line"/>
+      <point x="28" y="0" type="line"/>
+      <point x="302.012" y="0" type="line"/>
+      <point x="302.012" y="49.8" type="line"/>
+      <point x="239.913" y="49.8"/>
+      <point x="233.317" y="58.526"/>
+      <point x="233.317" y="99.675" type="curve" smooth="yes"/>
+      <point x="233.317" y="340.234" type="line"/>
+      <point x="269.914" y="393.203"/>
+      <point x="308.545" y="423.87"/>
+      <point x="354.869" y="423.87" type="curve" smooth="yes"/>
+      <point x="391.819" y="423.87"/>
+      <point x="416.56" y="402.47"/>
+      <point x="416.56" y="328.521" type="curve" smooth="yes"/>
+      <point x="416.56" y="96.624" type="line" smooth="yes"/>
+      <point x="416.56" y="57.907"/>
+      <point x="413.042" y="43.058"/>
+      <point x="366.438" y="43.058" type="curve" smooth="yes"/>
+      <point x="348.725" y="43.058" type="line"/>
+      <point x="348.725" y="0" type="line"/>
+      <point x="495.873" y="0" type="line" smooth="yes"/>
+      <point x="550.665" y="0"/>
+      <point x="574.815" y="-31.295"/>
+      <point x="598.469" y="-81.326" type="curve"/>
+      <point x="629.859" y="-81.326" type="line"/>
+      <point x="599.023" y="64.802" type="line"/>
+      <point x="566.968" y="64.802" type="line"/>
+      <point x="547.719" y="66.993"/>
+      <point x="547.326" y="73.752"/>
+      <point x="547.326" y="99.675" type="curve" smooth="yes"/>
+      <point x="547.326" y="334.624" type="line" smooth="yes"/>
+      <point x="547.326" y="448.787"/>
+      <point x="464.855" y="490.885"/>
+      <point x="380.48" y="490.885" type="curve" smooth="yes"/>
+      <point x="310.903" y="490.885"/>
+      <point x="272.724" y="473.545"/>
+      <point x="236.479" y="440.536" type="curve"/>
+      <point x="236.479" y="735" type="line"/>
+      <point x="28.367" y="706.353" type="line"/>
+      <point x="28.367" y="653.229" type="line"/>
+      <point x="96.203" y="641.91"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>shha-cy</string>
+          <key>recipe</key>
+          <string>Shha with the native bracketed short right descender.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Shha with the native bracketed short right descender.</string>
+          <key>donor</key>
+          <string>shha-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>shhadescender-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

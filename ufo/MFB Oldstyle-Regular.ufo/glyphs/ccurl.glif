@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ccurl" format="2">
+  <advance width="488"/>
+  <unicode hex="0255"/>
+  <anchor x="248.5" y="558" name="top"/>
+  <anchor x="219.5" y="-119" name="bottom"/>
+  <anchor x="238" y="-119" name="dotbelow"/>
+  <anchor x="243" y="234" name="center"/>
+  <anchor x="219.5" y="-119" name="commaaccentbelow"/>
+  <anchor x="244" y="-129" name="palatalhook"/>
+  <anchor x="244" y="-129" name="retroflexhook"/>
+  <anchor x="187.756" y="-136" name="attachcedilla"/>
+  <anchor x="183.1" y="-119" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="41" y="364"/>
+      <point x="41" y="219" type="curve" smooth="yes"/>
+      <point x="41" y="138"/>
+      <point x="73" y="70"/>
+      <point x="124" y="29" type="curve"/>
+      <point x="160" y="0"/>
+      <point x="201" y="-14"/>
+      <point x="240" y="-17" type="curve"/>
+      <point x="232" y="-56"/>
+      <point x="227" y="-95"/>
+      <point x="223" y="-128" type="curve"/>
+      <point x="264" y="-132" type="line"/>
+      <point x="268" y="-96"/>
+      <point x="273" y="-55"/>
+      <point x="280" y="-16" type="curve"/>
+      <point x="366" y="-7"/>
+      <point x="439" y="54"/>
+      <point x="439" y="126" type="curve" smooth="yes"/>
+      <point x="439" y="176"/>
+      <point x="406" y="203"/>
+      <point x="364" y="203" type="curve" smooth="yes"/>
+      <point x="312" y="203"/>
+      <point x="277" y="129"/>
+      <point x="254" y="42" type="curve"/>
+      <point x="234" y="47"/>
+      <point x="218" y="55"/>
+      <point x="201" y="68" type="curve"/>
+      <point x="159" y="102"/>
+      <point x="134" y="166"/>
+      <point x="134" y="249" type="curve" smooth="yes"/>
+      <point x="134" y="363"/>
+      <point x="181" y="442"/>
+      <point x="252" y="442" type="curve" smooth="yes"/>
+      <point x="335" y="442"/>
+      <point x="308" y="336"/>
+      <point x="374" y="336" type="curve" smooth="yes"/>
+      <point x="405" y="336"/>
+      <point x="427" y="360"/>
+      <point x="427" y="387" type="curve" smooth="yes"/>
+      <point x="427" y="436"/>
+      <point x="352" y="482"/>
+      <point x="272" y="482" type="curve" smooth="yes"/>
+      <point x="145" y="482"/>
+    </contour>
+    <contour>
+      <point x="328" y="161"/>
+      <point x="361" y="161" type="curve" smooth="yes"/>
+      <point x="381" y="161"/>
+      <point x="393" y="149"/>
+      <point x="393" y="118" type="curve" smooth="yes"/>
+      <point x="393" y="77"/>
+      <point x="346" y="41"/>
+      <point x="291" y="39" type="curve"/>
+      <point x="306" y="107"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native c upper bowl; lower stroke flows through an open curl and crossing tail.</string>
+          <key>donor</key>
+          <string>c</string>
+        </dict>
+        <key>com.mfb.release22.ccurlRefinement</key>
+        <string>Native c body; broader lower eye, continuous rising lower return. Live t-c digraph and optically compensated modifiers.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

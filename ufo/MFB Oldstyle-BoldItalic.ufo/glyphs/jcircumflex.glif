@@ -2,6 +2,8 @@
 <glyph name="jcircumflex" format="2">
   <advance width="372"/>
   <unicode hex="0135"/>
+  <anchor x="21" y="-186" name="dotbelow"/>
+  <anchor x="427" y="716" name="top"/>
   <outline>
     <component base="jdotless"/>
     <component base="circumflexcomb" xOffset="10"/>

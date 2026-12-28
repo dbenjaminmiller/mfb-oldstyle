@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="E-cy" format="2">
+  <advance width="654"/>
+  <unicode hex="0404"/>
+  <anchor x="329" y="813" name="top"/>
+  <anchor x="329" y="0" name="bottom"/>
+  <anchor x="329" y="0" name="dotbelow"/>
+  <anchor x="329" y="360" name="center"/>
+  <outline>
+    <contour>
+      <point x="166" y="-14"/>
+      <point x="337" y="-14" type="curve" smooth="yes"/>
+      <point x="458" y="-14"/>
+      <point x="563" y="58"/>
+      <point x="615" y="192" type="curve"/>
+      <point x="576" y="209" type="line"/>
+      <point x="543" y="128"/>
+      <point x="470" y="63"/>
+      <point x="375" y="63" type="curve" smooth="yes"/>
+      <point x="269.421" y="63"/>
+      <point x="162.033" y="143.519"/>
+      <point x="151.795" y="345" type="curve"/>
+      <point x="479" y="345" type="line"/>
+      <point x="479" y="394" type="line"/>
+      <point x="151.22" y="394" type="line"/>
+      <point x="156.087" y="580.769"/>
+      <point x="241.289" y="692"/>
+      <point x="351" y="692" type="curve" smooth="yes"/>
+      <point x="451" y="692"/>
+      <point x="542" y="600"/>
+      <point x="575" y="524" type="curve"/>
+      <point x="615" y="541" type="line"/>
+      <point x="554" y="729" type="line"/>
+      <point x="537" y="723"/>
+      <point x="502" y="709"/>
+      <point x="481" y="709" type="curve" smooth="yes"/>
+      <point x="453" y="709"/>
+      <point x="423" y="735"/>
+      <point x="355" y="735" type="curve" smooth="yes"/>
+      <point x="157" y="735"/>
+      <point x="43" y="513"/>
+      <point x="43" y="324" type="curve" smooth="yes"/>
+      <point x="43" y="128"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

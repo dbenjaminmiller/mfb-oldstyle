@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="LstrokeSmall" format="2">
+  <advance width="558"/>
+  <unicode hex="1D0C"/>
+  <anchor x="220" y="-3" name="attachcedilla"/>
+  <anchor x="220" y="0" name="bottom"/>
+  <anchor x="285" y="241" name="center"/>
+  <anchor x="220" y="0" name="commaaccentbelow"/>
+  <anchor x="173" y="0" name="dotbelow"/>
+  <anchor x="424" y="0" name="ogonek"/>
+  <anchor x="242.471" y="-15.718" name="palatalhook"/>
+  <anchor x="242.878" y="-15.718" name="retroflexhook"/>
+  <anchor x="486" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="71.413" y="39.478"/>
+      <point x="31.017" y="37.642" type="curve"/>
+      <point x="20" y="0" type="line"/>
+      <point x="437.733" y="0" type="line"/>
+      <point x="498.327" y="119.352" type="line"/>
+      <point x="454.259" y="146.895" type="line"/>
+      <point x="396.419" y="95.482"/>
+      <point x="345.924" y="42.232"/>
+      <point x="245.851" y="42.232" type="curve" smooth="yes"/>
+      <point x="220.145" y="42.232"/>
+      <point x="220.145" y="46.823"/>
+      <point x="220.145" y="54.168" type="curve" smooth="yes"/>
+      <point x="220.145" y="66.103"/>
+      <point x="222.899" y="72.53"/>
+      <point x="225.653" y="82.629" type="curve"/>
+      <point x="266.469" y="233.97" type="line"/>
+      <point x="459.623" y="321.214" type="line"/>
+      <point x="442.525" y="357.007" type="line"/>
+      <point x="279.969" y="284.023" type="line"/>
+      <point x="307.364" y="385.6" type="line"/>
+      <point x="322.971" y="444.358"/>
+      <point x="340.415" y="442.522"/>
+      <point x="386.32" y="444.358" type="curve"/>
+      <point x="397.337" y="482" type="line"/>
+      <point x="143.025" y="482" type="line"/>
+      <point x="132.007" y="444.358" type="line"/>
+      <point x="196.274" y="444.358"/>
+      <point x="196.274" y="431.505"/>
+      <point x="196.274" y="420.488" type="curve" smooth="yes"/>
+      <point x="196.274" y="416.815"/>
+      <point x="196.274" y="416.815"/>
+      <point x="190.766" y="396.617" type="curve"/>
+      <point x="143.798" y="222.886" type="line"/>
+      <point x="53.999" y="182.568" type="line"/>
+      <point x="71.126" y="145.736" type="line"/>
+      <point x="130.148" y="172.395" type="line"/>
+      <point x="105.383" y="80.792" type="line"/>
+      <point x="96.202" y="46.823"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic small-cap Lslash with its rising diagonal, full foot and native stem weight; height fitted to the phonetic482-unit small capitals.</string>
+          <key>donor</key>
+          <string>lslash.sc</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>LstrokeSmall</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="doubleapostrophemod" format="2">
+  <advance width="368"/>
+  <unicode hex="02EE"/>
+  <anchor x="177" y="539" name="dotbelow"/>
+  <anchor x="177" y="800" name="top"/>
+  <outline>
+    <contour>
+      <point x="245.256" y="640.845"/>
+      <point x="245.256" y="623.698" type="curve" smooth="yes"/>
+      <point x="245.256" y="604.869"/>
+      <point x="215.219" y="574.069"/>
+      <point x="194.112" y="553.927" type="curve"/>
+      <point x="223.667" y="533.556" type="line"/>
+      <point x="263.172" y="571.021"/>
+      <point x="330.593" y="635.663"/>
+      <point x="330.593" y="670.135" type="curve" smooth="yes"/>
+      <point x="330.593" y="705.492"/>
+      <point x="292.208" y="724.084"/>
+      <point x="256.983" y="724.084" type="curve" smooth="yes"/>
+      <point x="229.425" y="724.084"/>
+      <point x="200.136" y="709.835"/>
+      <point x="200.136" y="681.062" type="curve" smooth="yes"/>
+      <point x="200.136" y="638.352"/>
+    </contour>
+    <contour>
+      <point x="88.144" y="640.917"/>
+      <point x="88.144" y="623.698" type="curve" smooth="yes"/>
+      <point x="88.144" y="604.869"/>
+      <point x="58.107" y="574.069"/>
+      <point x="37" y="553.927" type="curve"/>
+      <point x="66.555" y="533.556" type="line"/>
+      <point x="103.184" y="568.293"/>
+      <point x="165.817" y="628.54"/>
+      <point x="165.817" y="670.135" type="curve" smooth="yes"/>
+      <point x="165.817" y="706.509"/>
+      <point x="132.022" y="724.084"/>
+      <point x="99.871" y="724.084" type="curve" smooth="yes"/>
+      <point x="72.165" y="724.084"/>
+      <point x="42.663" y="709.794"/>
+      <point x="42.663" y="681.062" type="curve" smooth="yes"/>
+      <point x="42.663" y="638.255"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>doubleapostrophemod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

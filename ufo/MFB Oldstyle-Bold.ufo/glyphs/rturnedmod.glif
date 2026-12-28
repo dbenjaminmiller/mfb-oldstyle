@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rturnedmod" format="2">
+  <advance width="366"/>
+  <unicode hex="02B4"/>
+  <anchor x="183" y="317" name="dotbelow"/>
+  <anchor x="183" y="727" name="top"/>
+  <outline>
+    <contour>
+      <point x="282.05" y="626.6"/>
+      <point x="326.15" y="626.6" type="curve"/>
+      <point x="326.15" y="654.6" type="line"/>
+      <point x="135.05" y="654.6" type="line"/>
+      <point x="135.05" y="626.6" type="line"/>
+      <point x="184.75" y="626.6"/>
+      <point x="187.55" y="614.7"/>
+      <point x="187.55" y="582.5" type="curve" smooth="yes"/>
+      <point x="187.55" y="434.8" type="line"/>
+      <point x="174.95" y="414.5"/>
+      <point x="158.15" y="394.9"/>
+      <point x="142.75" y="394.9" type="curve" smooth="yes"/>
+      <point x="126.65" y="394.9"/>
+      <point x="109.15" y="415.9"/>
+      <point x="85.35" y="415.9" type="curve" smooth="yes"/>
+      <point x="62.25" y="415.9"/>
+      <point x="37.05" y="396.3"/>
+      <point x="37.05" y="364.1" type="curve" smooth="yes"/>
+      <point x="37.05" y="333.3"/>
+      <point x="60.15" y="311.6"/>
+      <point x="90.25" y="311.6" type="curve" smooth="yes"/>
+      <point x="135.05" y="311.6"/>
+      <point x="170.75" y="361.3"/>
+      <point x="187.55" y="393.5" type="curve"/>
+      <point x="187.55" y="311.6" type="line"/>
+      <point x="328.95" y="350.8" type="line"/>
+      <point x="328.95" y="377.4" type="line"/>
+      <point x="288.35" y="380.9"/>
+      <point x="278.55" y="387.2"/>
+      <point x="278.55" y="430.6" type="curve" smooth="yes"/>
+      <point x="278.55" y="582.5" type="line" smooth="yes"/>
+      <point x="278.55" y="614.7"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native rturned reduced to 70 percent and optically strengthened; baseline 327 like native superior figures</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>rturned</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

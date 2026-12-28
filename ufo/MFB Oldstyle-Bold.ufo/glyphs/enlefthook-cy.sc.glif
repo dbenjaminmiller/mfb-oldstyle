@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="enlefthook-cy.sc" format="2">
+  <advance width="670"/>
+  <anchor x="316" y="-174" name="bottom"/>
+  <anchor x="316" y="250" name="center"/>
+  <anchor x="316" y="-174" name="dotbelow"/>
+  <anchor x="316" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="279.159" y="-153.029"/>
+      <point x="279.159" y="22" type="curve" smooth="yes"/>
+      <point x="279.159" y="236" type="line"/>
+      <point x="424.51" y="236" type="line"/>
+      <point x="424.51" y="99" type="line" smooth="yes"/>
+      <point x="424.51" y="44.554"/>
+      <point x="409.724" y="41.689"/>
+      <point x="387.68" y="41.689" type="curve" smooth="yes"/>
+      <point x="354.964" y="41.689" type="line"/>
+      <point x="354.964" y="0" type="line"/>
+      <point x="629.68" y="0" type="line"/>
+      <point x="629.68" y="41.696" type="line"/>
+      <point x="589.68" y="41.696" type="line" smooth="yes"/>
+      <point x="569.749" y="41.696"/>
+      <point x="558.001" y="44.561"/>
+      <point x="558.001" y="99" type="curve" smooth="yes"/>
+      <point x="558.001" y="401" type="line" smooth="yes"/>
+      <point x="558.001" y="456.387"/>
+      <point x="569.83" y="459.303"/>
+      <point x="589.68" y="459.303" type="curve" smooth="yes"/>
+      <point x="629.68" y="459.303" type="line"/>
+      <point x="629.68" y="501" type="line"/>
+      <point x="368.58" y="501" type="line"/>
+      <point x="368.58" y="459.31" type="line"/>
+      <point x="387.68" y="459.31" type="line" smooth="yes"/>
+      <point x="409.639" y="459.31"/>
+      <point x="424.479" y="456.395"/>
+      <point x="424.479" y="401" type="curve" smooth="yes"/>
+      <point x="424.479" y="281" type="line"/>
+      <point x="278.881" y="281" type="line"/>
+      <point x="278.881" y="401" type="line" smooth="yes"/>
+      <point x="278.881" y="456.395"/>
+      <point x="293.721" y="459.31"/>
+      <point x="315.68" y="459.31" type="curve" smooth="yes"/>
+      <point x="334.78" y="459.31" type="line"/>
+      <point x="334.78" y="501" type="line"/>
+      <point x="73.68" y="501" type="line"/>
+      <point x="73.68" y="459.303" type="line"/>
+      <point x="113.68" y="459.303" type="line" smooth="yes"/>
+      <point x="135.053" y="459.303"/>
+      <point x="150.177" y="456.387"/>
+      <point x="150.177" y="401" type="curve" smooth="yes"/>
+      <point x="150.177" y="-28" type="line" smooth="yes"/>
+      <point x="150.177" y="-86"/>
+      <point x="148" y="-109"/>
+      <point x="139" y="-109" type="curve" smooth="yes"/>
+      <point x="123" y="-109"/>
+      <point x="135.68" y="-62.666"/>
+      <point x="87.68" y="-62.666" type="curve" smooth="yes"/>
+      <point x="51.485" y="-62.666"/>
+      <point x="20" y="-89.124"/>
+      <point x="20" y="-129" type="curve" smooth="yes"/>
+      <point x="20" y="-165.377"/>
+      <point x="59.233" y="-188"/>
+      <point x="103.68" y="-188" type="curve" smooth="yes"/>
+      <point x="155.055" y="-188"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>uppercase</key>
+          <string>0528</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>enlefthook-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

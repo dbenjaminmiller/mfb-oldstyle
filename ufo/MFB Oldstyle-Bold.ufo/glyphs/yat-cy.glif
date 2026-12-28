@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yat-cy" format="2">
+  <advance width="580"/>
+  <unicode hex="0463"/>
+  <anchor x="274" y="0" name="bottom"/>
+  <anchor x="274" y="238" name="center"/>
+  <anchor x="274" y="0" name="dotbelow"/>
+  <anchor x="261" y="811" name="top"/>
+  <outline>
+    <contour>
+      <point x="537.718" y="67.953"/>
+      <point x="537.718" y="131.114" type="curve" smooth="yes"/>
+      <point x="537.718" y="223.839"/>
+      <point x="444.256" y="267.474"/>
+      <point x="330.024" y="267.474" type="curve"/>
+      <point x="222.454" y="267.474" type="line"/>
+      <point x="222.454" y="444.859" type="line"/>
+      <point x="228.715" y="444.859" type="line" smooth="yes"/>
+      <point x="260.922" y="444.859"/>
+      <point x="274.906" y="435.173"/>
+      <point x="289.988" y="400.3" type="curve"/>
+      <point x="325.907" y="400.3" type="line"/>
+      <point x="310.124" y="490.885" type="line"/>
+      <point x="224.339" y="490.885" type="line"/>
+      <point x="224.339" y="735" type="line"/>
+      <point x="16.954" y="705.818" type="line"/>
+      <point x="16.954" y="653.229" type="line"/>
+      <point x="81.884" y="642.395"/>
+      <point x="89.693" y="639.942"/>
+      <point x="89.693" y="583.596" type="curve" smooth="yes"/>
+      <point x="89.693" y="490.885" type="line"/>
+      <point x="4.783" y="490.885" type="line"/>
+      <point x="-11" y="400.3" type="line"/>
+      <point x="24.919" y="400.3" type="line"/>
+      <point x="40.002" y="435.173"/>
+      <point x="53.985" y="444.859"/>
+      <point x="86.192" y="444.859" type="curve" smooth="yes"/>
+      <point x="92.363" y="444.859" type="line"/>
+      <point x="92.363" y="99.675" type="line" smooth="yes"/>
+      <point x="92.363" y="60.974"/>
+      <point x="89.78" y="43.088"/>
+      <point x="44.67" y="43.088" type="curve" smooth="yes"/>
+      <point x="24.915" y="43.088" type="line"/>
+      <point x="24.915" y="0" type="line"/>
+      <point x="290.527" y="0" type="line" smooth="yes"/>
+      <point x="327.612" y="0"/>
+      <point x="383.807" y="7.199"/>
+      <point x="463.285" y="25.082" type="curve"/>
+      <point x="503.899" y="34.743"/>
+    </contour>
+    <contour>
+      <point x="367.816" y="49.816"/>
+      <point x="273.604" y="49.816" type="curve" smooth="yes"/>
+      <point x="240.736" y="49.816"/>
+      <point x="229.78" y="55.125"/>
+      <point x="229.78" y="94.06" type="curve" smooth="yes"/>
+      <point x="229.78" y="229.322" type="line"/>
+      <point x="266.579" y="229.322" type="line" smooth="yes"/>
+      <point x="338.469" y="229.322"/>
+      <point x="398.119" y="218.734"/>
+      <point x="398.119" y="131.114" type="curve" smooth="yes"/>
+      <point x="398.119" y="71.028"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB historical Cyrillic; visual reference only to Unicode, Noto, Old Standard, Monomakh.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>yat-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

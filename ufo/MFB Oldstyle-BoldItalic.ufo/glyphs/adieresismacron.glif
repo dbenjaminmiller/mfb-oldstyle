@@ -2,15 +2,16 @@
 <glyph name="adieresismacron" format="2">
   <advance width="636"/>
   <unicode hex="01DF"/>
+  <anchor x="130" y="-5" name="dotbelow"/>
   <outline>
     <component base="a"/>
     <component base="dieresiscomb" xOffset="158"/>
-    <component base="macroncomb" xOffset="222" yOffset="198"/>
+    <component base="macroncomb" xOffset="241" yOffset="200"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

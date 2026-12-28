@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="E-cy" format="2">
+  <advance width="701"/>
+  <unicode hex="0404"/>
+  <anchor x="357" y="0" name="bottom"/>
+  <anchor x="357" y="360" name="center"/>
+  <anchor x="357" y="-9" name="dotbelow"/>
+  <anchor x="357" y="813" name="top"/>
+  <outline>
+    <contour>
+      <point x="43" y="512.828"/>
+      <point x="43" y="324" type="curve" smooth="yes"/>
+      <point x="43" y="125.132"/>
+      <point x="174.839" y="-14"/>
+      <point x="365.445" y="-14" type="curve" smooth="yes"/>
+      <point x="488.818" y="-14"/>
+      <point x="594.235" y="58.934"/>
+      <point x="648.672" y="197.176" type="curve"/>
+      <point x="602.025" y="217.509" type="line"/>
+      <point x="577.659" y="140.87"/>
+      <point x="508.595" y="81.117"/>
+      <point x="403.445" y="81.117" type="curve" smooth="yes"/>
+      <point x="314.659" y="81.117"/>
+      <point x="220.74" y="156.752"/>
+      <point x="208.607" y="342.526" type="curve"/>
+      <point x="533.445" y="342.526" type="line"/>
+      <point x="533.445" y="396.474" type="line"/>
+      <point x="206.789" y="396.474" type="line"/>
+      <point x="208.529" y="579.98"/>
+      <point x="280.219" y="687.5"/>
+      <point x="379.445" y="687.5" type="curve" smooth="yes"/>
+      <point x="472.916" y="687.5"/>
+      <point x="569.03" y="591.842"/>
+      <point x="603.355" y="516.524" type="curve"/>
+      <point x="662.022" y="541.457" type="line"/>
+      <point x="590.958" y="729" type="line"/>
+      <point x="572.754" y="723.313"/>
+      <point x="529.105" y="709.951"/>
+      <point x="509.445" y="709.951" type="curve" smooth="yes"/>
+      <point x="481.359" y="709.951"/>
+      <point x="451.218" y="735"/>
+      <point x="383.445" y="735" type="curve" smooth="yes"/>
+      <point x="167.757" y="735"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>E-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

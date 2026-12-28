@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cheabkhasian-cy.sc" format="2">
+  <advance width="723"/>
+  <anchor x="293" y="-4" name="bottom"/>
+  <anchor x="363" y="258" name="center"/>
+  <anchor x="293" y="-4" name="dotbelow"/>
+  <anchor x="433" y="518" name="top"/>
+  <outline>
+    <contour>
+      <point x="319.213" y="239" type="curve"/>
+      <point x="712.383" y="239" type="line"/>
+      <point x="716" y="279"/>
+      <point x="710" y="317"/>
+      <point x="703" y="350" type="curve"/>
+      <point x="683" y="444"/>
+      <point x="628" y="534"/>
+      <point x="493.905" y="534" type="curve" smooth="yes"/>
+      <point x="382.827" y="534"/>
+      <point x="236.044" y="433.278"/>
+      <point x="195.945" y="283.626" type="curve"/>
+      <point x="189.146" y="283.626" type="line" smooth="yes"/>
+      <point x="181.214" y="283.626"/>
+      <point x="161.424" y="356.258"/>
+      <point x="207.452" y="383.102" type="curve"/>
+      <point x="186.537" y="422.851" type="line"/>
+      <point x="110.341" y="381.115"/>
+      <point x="137.783" y="236.623"/>
+      <point x="159.552" y="236.623" type="curve" smooth="yes"/>
+      <point x="179.318" y="236.623" type="line"/>
+      <point x="178.815" y="226.931"/>
+      <point x="179.362" y="217.331"/>
+      <point x="179.919" y="207.526" type="curve"/>
+      <point x="180.335" y="200.223"/>
+      <point x="180.757" y="192.807"/>
+      <point x="180.757" y="185.153" type="curve" smooth="yes"/>
+      <point x="180.757" y="117.955"/>
+      <point x="229.646" y="-18"/>
+      <point x="406.113" y="-18" type="curve" smooth="yes"/>
+      <point x="538.047" y="-18"/>
+      <point x="612.022" y="88.992"/>
+      <point x="648.896" y="152.596" type="curve"/>
+      <point x="609.448" y="177.747" type="line"/>
+      <point x="587.666" y="141.762"/>
+      <point x="535.576" y="59.1"/>
+      <point x="434.921" y="59.1" type="curve" smooth="yes"/>
+      <point x="338.236" y="59.1"/>
+      <point x="319.561" y="152.744"/>
+      <point x="319.561" y="205.448" type="curve" smooth="yes"/>
+      <point x="319.561" y="208.691"/>
+      <point x="319.413" y="212.143"/>
+      <point x="319.255" y="215.807" type="curve"/>
+      <point x="318.956" y="222.766"/>
+      <point x="318.624" y="230.489"/>
+    </contour>
+    <contour>
+      <point x="575.26" y="464.836"/>
+      <point x="575.26" y="342.589" type="curve"/>
+      <point x="575.261" y="329.531"/>
+      <point x="573.915" y="308.588"/>
+      <point x="571.404" y="281" type="curve"/>
+      <point x="335.531" y="281" type="line"/>
+      <point x="349.31" y="355.636"/>
+      <point x="378.186" y="421.798"/>
+      <point x="398.957" y="447.309" type="curve"/>
+      <point x="425.544" y="477.972"/>
+      <point x="466.268" y="482.789"/>
+      <point x="486.973" y="482.789" type="curve" smooth="yes"/>
+      <point x="525.008" y="482.789"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>o.sc / c.sc</string>
+          <key>smallcap</key>
+          <integer>1</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04BD</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>cheabkhasian-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

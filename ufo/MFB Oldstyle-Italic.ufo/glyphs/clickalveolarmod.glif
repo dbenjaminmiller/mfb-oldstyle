@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clickalveolarmod" format="2">
+  <advance width="300"/>
+  <unicode hex="107B8"/>
+  <anchor x="23" y="341" name="dotbelow"/>
+  <anchor x="345" y="846" name="top"/>
+  <outline>
+    <contour>
+      <point x="181.624" y="609.45" type="line"/>
+      <point x="255.123" y="609.45" type="line"/>
+      <point x="263.189" y="639.55" type="line"/>
+      <point x="189.689" y="639.55" type="line"/>
+      <point x="241.175" y="831.7" type="line"/>
+      <point x="197.075" y="831.7" type="line"/>
+      <point x="145.589" y="639.55" type="line"/>
+      <point x="72.089" y="639.55" type="line"/>
+      <point x="64.024" y="609.45" type="line"/>
+      <point x="137.523" y="609.45" type="line"/>
+      <point x="118.392" y="538.05" type="line"/>
+      <point x="44.892" y="538.05" type="line"/>
+      <point x="36.827" y="507.95" type="line"/>
+      <point x="110.327" y="507.95" type="line"/>
+      <point x="61.841" y="327" type="line"/>
+      <point x="105.941" y="327" type="line"/>
+      <point x="154.427" y="507.95" type="line"/>
+      <point x="227.927" y="507.95" type="line"/>
+      <point x="235.992" y="538.05" type="line"/>
+      <point x="162.492" y="538.05" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+01C2, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>clickalveolar</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

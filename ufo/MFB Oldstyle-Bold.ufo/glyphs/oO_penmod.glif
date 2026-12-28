@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oOpenmod" format="2">
+  <advance width="388"/>
+  <unicode hex="1D53"/>
+  <anchor x="194" y="317" name="dotbelow"/>
+  <anchor x="194" y="740" name="top"/>
+  <outline>
+    <contour>
+      <point x="283.6" y="664.4"/>
+      <point x="191.2" y="664.4" type="curve" smooth="yes"/>
+      <point x="110.7" y="664.4"/>
+      <point x="60.3" y="614"/>
+      <point x="37.2" y="567.1" type="curve"/>
+      <point x="62.4" y="549.6" type="line"/>
+      <point x="82" y="581.1"/>
+      <point x="114.9" y="610.5"/>
+      <point x="156.9" y="610.5" type="curve" smooth="yes"/>
+      <point x="223.4" y="610.5"/>
+      <point x="249.3" y="535.6"/>
+      <point x="249.3" y="462.1" type="curve" smooth="yes"/>
+      <point x="249.3" y="383"/>
+      <point x="219.2" y="343.1"/>
+      <point x="182.8" y="343.1" type="curve" smooth="yes"/>
+      <point x="126.8" y="343.1"/>
+      <point x="165.3" y="439"/>
+      <point x="98.1" y="439" type="curve" smooth="yes"/>
+      <point x="68" y="439"/>
+      <point x="47.7" y="420.1"/>
+      <point x="47.7" y="392.1" type="curve" smooth="yes"/>
+      <point x="47.7" y="344.5"/>
+      <point x="107.9" y="311.6"/>
+      <point x="168.8" y="311.6" type="curve" smooth="yes"/>
+      <point x="268.2" y="311.6"/>
+      <point x="350.8" y="399.1"/>
+      <point x="350.8" y="504.1" type="curve" smooth="yes"/>
+      <point x="350.8" y="598.6"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0254 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>oopen</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

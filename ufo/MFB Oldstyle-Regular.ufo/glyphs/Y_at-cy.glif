@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yat-cy" format="2">
+  <advance width="663"/>
+  <unicode hex="0462"/>
+  <anchor x="305" y="813" name="top"/>
+  <anchor x="305" y="0" name="bottom"/>
+  <anchor x="305" y="0" name="dotbelow"/>
+  <anchor x="305" y="360.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="619" y="148"/>
+      <point x="619" y="195" type="curve" smooth="yes"/>
+      <point x="619" y="340"/>
+      <point x="445" y="407"/>
+      <point x="294" y="407" type="curve" smooth="yes"/>
+      <point x="227" y="407" type="line"/>
+      <point x="227" y="547" type="line"/>
+      <point x="343" y="547" type="line" smooth="yes"/>
+      <point x="391" y="547"/>
+      <point x="403" y="529"/>
+      <point x="413" y="475" type="curve"/>
+      <point x="448" y="475" type="line"/>
+      <point x="441" y="590" type="line"/>
+      <point x="227" y="590" type="line"/>
+      <point x="227" y="599" type="line" smooth="yes"/>
+      <point x="227" y="662"/>
+      <point x="242" y="679"/>
+      <point x="297" y="679" type="curve" smooth="yes"/>
+      <point x="321" y="679" type="line"/>
+      <point x="321" y="721" type="line"/>
+      <point x="32" y="721" type="line"/>
+      <point x="32" y="679" type="line"/>
+      <point x="56" y="679" type="line" smooth="yes"/>
+      <point x="111" y="679"/>
+      <point x="126" y="662"/>
+      <point x="126" y="599" type="curve" smooth="yes"/>
+      <point x="126" y="590" type="line"/>
+      <point x="-9" y="590" type="line"/>
+      <point x="-5" y="475" type="line"/>
+      <point x="28" y="475" type="line"/>
+      <point x="39" y="529"/>
+      <point x="54" y="547"/>
+      <point x="92" y="547" type="curve" smooth="yes"/>
+      <point x="126" y="547" type="line"/>
+      <point x="126" y="131" type="line" smooth="yes"/>
+      <point x="126" y="53"/>
+      <point x="109" y="42"/>
+      <point x="55" y="42" type="curve" smooth="yes"/>
+      <point x="32" y="42" type="line"/>
+      <point x="32" y="0" type="line"/>
+      <point x="334" y="0" type="line" smooth="yes"/>
+      <point x="425" y="0"/>
+      <point x="516" y="15"/>
+      <point x="572" y="76" type="curve"/>
+      <point x="600" y="106.5"/>
+    </contour>
+    <contour>
+      <point x="453" y="42"/>
+      <point x="306" y="42" type="curve" smooth="yes"/>
+      <point x="242" y="42"/>
+      <point x="227" y="58"/>
+      <point x="227" y="131" type="curve" smooth="yes"/>
+      <point x="227" y="361" type="line"/>
+      <point x="252" y="363"/>
+      <point x="271" y="363"/>
+      <point x="294" y="363" type="curve" smooth="yes"/>
+      <point x="374" y="363"/>
+      <point x="508" y="363"/>
+      <point x="508" y="196" type="curve" smooth="yes"/>
+      <point x="508" y="89"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular.release22refinement</key>
+        <dict>
+          <key>recipe</key>
+          <string>Native Yat bowl with a more projecting bar and clearer separation from the top serif.</string>
+          <key>review</key>
+          <string>root-focus-01</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB historical Cyrillic; visual reference only to Unicode, Noto, Old Standard, Monomakh.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="raisedcolonmod" format="2">
+  <advance width="179"/>
+  <unicode hex="02F8"/>
+  <anchor x="90" y="360.509" name="dotbelow"/>
+  <anchor x="90" y="746" name="top"/>
+  <outline>
+    <contour>
+      <point x="37" y="661.615"/>
+      <point x="37" y="630.841" type="curve" smooth="yes"/>
+      <point x="37" y="600.068"/>
+      <point x="61.619" y="577.757"/>
+      <point x="90.084" y="577.757" type="curve" smooth="yes"/>
+      <point x="118.55" y="577.757"/>
+      <point x="142.4" y="600.068"/>
+      <point x="142.4" y="630.841" type="curve" smooth="yes"/>
+      <point x="142.4" y="661.615"/>
+      <point x="118.55" y="683.157"/>
+      <point x="90.084" y="683.157" type="curve" smooth="yes"/>
+      <point x="61.619" y="683.157"/>
+    </contour>
+    <contour>
+      <point x="37" y="430.368"/>
+      <point x="37" y="399.594" type="curve" smooth="yes"/>
+      <point x="37" y="368.821"/>
+      <point x="61.619" y="346.509"/>
+      <point x="90.084" y="346.509" type="curve" smooth="yes"/>
+      <point x="118.55" y="346.509"/>
+      <point x="142.4" y="368.821"/>
+      <point x="142.4" y="399.594" type="curve" smooth="yes"/>
+      <point x="142.4" y="430.368"/>
+      <point x="118.55" y="451.909"/>
+      <point x="90.084" y="451.909" type="curve" smooth="yes"/>
+      <point x="61.619" y="451.909"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>raisedcolonmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

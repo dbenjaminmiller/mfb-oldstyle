@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gsmall" format="2">
+  <advance width="588"/>
+  <unicode hex="0262"/>
+  <anchor x="270" y="-16.1" name="attachcedilla"/>
+  <anchor x="270.63" y="234" name="center"/>
+  <anchor x="270" y="-10" name="commaaccentbelow"/>
+  <anchor x="292" y="-12" name="dotbelow"/>
+  <anchor x="315.8" y="0" name="ogonek"/>
+  <anchor x="294.116" y="-27.718" name="palatalhook"/>
+  <anchor x="294.18" y="-27.718" name="retroflexhook"/>
+  <anchor x="292" y="558" name="top"/>
+  <outline>
+    <component base="g.sc" xScale="0.97" yScale="0.934" xOffset="2.91" identifier="C33B7DE4"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native text small capital fitted to IPA x-height; stem width retained optically.</string>
+          <key>donor</key>
+          <string>g.sc</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Gsmall</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>C33B7DE4</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

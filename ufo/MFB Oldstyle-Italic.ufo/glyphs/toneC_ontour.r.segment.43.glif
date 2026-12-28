@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="toneContour.r.segment.43" format="2">
+  <advance width="277"/>
+  <anchor x="100.905" y="0" name="bottom"/>
+  <anchor x="100.905" y="0" name="dotbelow"/>
+  <anchor x="298.651" y="738" name="top"/>
+  <outline>
+    <contour>
+      <point x="355.384" y="352.602"/>
+      <point x="357.5" y="360.5" type="curve"/>
+      <point x="360.682" y="372.374"/>
+      <point x="353.635" y="382"/>
+      <point x="341.761" y="382" type="curve" smooth="yes"/>
+      <point x="337.525" y="382"/>
+      <point x="333.248" y="380.775"/>
+      <point x="329.352" y="378.66" type="curve"/>
+      <point x="7.656" y="209.539" type="line"/>
+      <point x="0.308" y="205.802"/>
+      <point x="-5.801" y="198.898"/>
+      <point x="-7.917" y="191" type="curve"/>
+      <point x="-11.099" y="179.126"/>
+      <point x="-4.052" y="169.5"/>
+      <point x="7.822" y="169.5" type="curve" smooth="yes"/>
+      <point x="12.058" y="169.5"/>
+      <point x="16.336" y="170.725"/>
+      <point x="20.232" y="172.84" type="curve"/>
+      <point x="341.927" y="341.961" type="line"/>
+      <point x="349.275" y="345.699"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.contour-tone</key>
+        <dict>
+          <key>construction</key>
+          <string>Native43-unit contour and44-unit staff; contextual continuous segment.</string>
+          <key>review</key>
+          <string>Source proposal; optical and native checks required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native15-degree geometric axis; horizontal levels, stroke area and original advance retained. Individual reading and pair clearance required.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

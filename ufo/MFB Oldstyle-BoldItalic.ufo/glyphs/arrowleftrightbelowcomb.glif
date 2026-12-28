@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arrowleftrightbelowcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="034D"/>
+  <anchor x="14" y="0" name="_dotbelow"/>
+  <anchor x="14" y="-169" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="113.306" y="-152.94" type="line"/>
+      <point x="113.306" y="-198.422" type="line"/>
+      <point x="198.504" y="-124.668" type="line"/>
+      <point x="115.075" y="-52.444" type="line"/>
+      <point x="115.075" y="-97.06" type="line"/>
+      <point x="-84.801" y="-97.06" type="line"/>
+      <point x="-84.801" y="-51.578" type="line"/>
+      <point x="-170" y="-125.332" type="line"/>
+      <point x="-86.57" y="-197.556" type="line"/>
+      <point x="-86.569" y="-152.94" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>arrowleftrightbelowcomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.initial</key>
+        <dict>
+          <key>donor</key>
+          <string></string>
+          <key>status</key>
+          <string>initial review drawing; native export and refinement pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

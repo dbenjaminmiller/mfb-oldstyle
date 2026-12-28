@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eturned" format="2">
+  <advance width="386"/>
+  <unicode hex="01DD"/>
+  <anchor x="127.521" y="-17" name="attachcedilla"/>
+  <anchor x="202.876" y="241" name="center"/>
+  <anchor x="138.3" y="0" name="commaaccentbelow"/>
+  <anchor x="63" y="0" name="dotbelow"/>
+  <anchor x="149.938" y="0" name="ogonek"/>
+  <anchor x="116" y="-26" name="palatalhook"/>
+  <anchor x="116" y="-26" name="retroflexhook"/>
+  <anchor x="335" y="494" name="top"/>
+  <outline>
+    <component base="schwa" identifier="C130457D"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=schwa</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=schwa</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.transliteration.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native Italic schwa drawing as distinct turned-e encoding, with case pair018E.</string>
+          <key>donor</key>
+          <string>schwa</string>
+          <key>status</key>
+          <string>initial baseline; five review rounds pending</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>C130457D</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

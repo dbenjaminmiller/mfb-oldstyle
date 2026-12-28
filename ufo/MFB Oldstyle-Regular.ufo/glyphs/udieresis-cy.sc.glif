@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresis-cy.sc" format="2">
+  <advance width="481"/>
+  <anchor x="236.5" y="726" name="top"/>
+  <anchor x="236.5" y="-1.287" name="bottom"/>
+  <anchor x="236.5" y="0" name="dotbelow"/>
+  <anchor x="236.5" y="250.5" name="center"/>
+  <outline>
+    <component base="u-cy.sc" identifier="415B88A9"/>
+    <component base="dieresiscomb.sc" xOffset="98.5" identifier="49305D9F"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked native small-cap Cyrillic base and family accent.</string>
+          <key>uppercase</key>
+          <string>04F0</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native small-cap Cyrillic base and family accent.</string>
+          <key>donor</key>
+          <string>u-cy.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>415B88A9</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>49305D9F</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

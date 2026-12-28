@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.002" format="2">
+  <advance width="319"/>
+  <outline>
+    <contour>
+      <point x="29.999" y="-112.359"/>
+      <point x="30" y="-144.441" type="curve"/>
+      <point x="30" y="-175.034"/>
+      <point x="59.59" y="-195"/>
+      <point x="107.634" y="-195" type="curve" smooth="yes"/>
+      <point x="172.783" y="-195"/>
+      <point x="228.145" y="-70.52"/>
+      <point x="252.995" y="-2.032" type="curve"/>
+      <point x="289.323" y="134.92" type="line"/>
+      <point x="236.323" y="134.92" type="line"/>
+      <point x="199.533" y="-2.032" type="line"/>
+      <point x="179.837" y="-75.19" type="line"/>
+      <point x="176.352" y="-88.133"/>
+      <point x="166.429" y="-115.145"/>
+      <point x="154.739" y="-115.145" type="curve" smooth="yes"/>
+      <point x="143.771" y="-115.145"/>
+      <point x="129.668" y="-82.345"/>
+      <point x="92.829" y="-82.345" type="curve" smooth="yes"/>
+      <point x="51.064" y="-82.345"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.002</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>TS3:2</string>
+          <key>legacy_name</key>
+          <string>palhooklong</string>
+          <key>native_donor</key>
+          <string>jdotless</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

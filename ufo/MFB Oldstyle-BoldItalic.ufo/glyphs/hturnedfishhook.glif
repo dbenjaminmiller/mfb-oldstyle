@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hturnedfishhook" format="2">
+  <advance width="682"/>
+  <unicode hex="02AE"/>
+  <anchor x="359.445" y="-270" name="attachcedilla"/>
+  <anchor x="282" y="-260" name="bottom"/>
+  <anchor x="392" y="245" name="center"/>
+  <anchor x="282" y="-260" name="commaaccentbelow"/>
+  <anchor x="142" y="-260" name="dotbelow"/>
+  <anchor x="407.445" y="-253" name="ogonek"/>
+  <anchor x="392.677" y="-236.718" name="palatalhook"/>
+  <anchor x="393.436" y="-236.718" name="retroflexhook"/>
+  <anchor x="461" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="276.532" y="216.627"/>
+      <point x="297.191" y="281.08" type="curve"/>
+      <point x="299.905" y="289.461"/>
+      <point x="302.372" y="297.447"/>
+      <point x="304.875" y="305.046" type="curve"/>
+      <point x="309.8" y="329.129" type="line"/>
+      <point x="331.23" y="441.205"/>
+      <point x="231.35" y="490"/>
+      <point x="131.784" y="490" type="curve" smooth="yes"/>
+      <point x="75" y="490"/>
+      <point x="28" y="472"/>
+      <point x="28" y="429" type="curve" smooth="yes"/>
+      <point x="28" y="399"/>
+      <point x="48" y="382"/>
+      <point x="77" y="382" type="curve" smooth="yes"/>
+      <point x="106" y="382"/>
+      <point x="126" y="402"/>
+      <point x="126" y="424" type="curve" smooth="yes"/>
+      <point x="126" y="438"/>
+      <point x="146" y="437.293"/>
+      <point x="171.922" y="437.293" type="curve" smooth="yes"/>
+      <point x="215.506" y="437.293"/>
+      <point x="206.567" y="390.62"/>
+      <point x="189.909" y="328.452" type="curve"/>
+      <point x="182.684" y="305.545" type="line"/>
+      <point x="151.895" y="215.923"/>
+      <point x="116.271" y="111.431"/>
+      <point x="116.271" y="72.424" type="curve" smooth="yes"/>
+      <point x="116.271" y="32.041"/>
+      <point x="158.495" y="0"/>
+      <point x="219.369" y="0" type="curve" smooth="yes"/>
+      <point x="280.618" y="0"/>
+      <point x="344.482" y="67.421"/>
+      <point x="391.405" y="123.82" type="curve"/>
+      <point x="421.748" y="159.667"/>
+      <point x="454.531" y="214.544"/>
+      <point x="482.448" y="262.21" type="curve"/>
+      <point x="340.647" y="-267" type="line"/>
+      <point x="550.061" y="-230" type="line"/>
+      <point x="558.518" y="-194.677" type="line"/>
+      <point x="518.802" y="-191.932"/>
+      <point x="485.109" y="-186.704"/>
+      <point x="485.109" y="-163.225" type="curve" smooth="yes"/>
+      <point x="485.109" y="-150.597"/>
+      <point x="492.947" y="-119.495"/>
+      <point x="499.704" y="-94.277" type="curve" smooth="yes"/>
+      <point x="656.26" y="490" type="line"/>
+      <point x="536.196" y="490" type="line"/>
+      <point x="472.518" y="379.531"/>
+      <point x="447.45" y="269.737"/>
+      <point x="370.88" y="185.357" type="curve"/>
+      <point x="331.738" y="140.978"/>
+      <point x="269.208" y="70.505"/>
+      <point x="250.851" y="70.505" type="curve" smooth="yes"/>
+      <point x="239.201" y="70.505"/>
+      <point x="233.446" y="76.505"/>
+      <point x="233.446" y="85.641" type="curve" smooth="yes"/>
+      <point x="233.446" y="116.057"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native turned-h bowl/right descender with a measured fishhook-r head on the left arm; local head-to-bowl transition remains provisional.</string>
+          <key>donor</key>
+          <string>613</string>
+          <key>status</key>
+          <string>complete-scope initial drawing; all refinement and native review remain pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>hturnedfishhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

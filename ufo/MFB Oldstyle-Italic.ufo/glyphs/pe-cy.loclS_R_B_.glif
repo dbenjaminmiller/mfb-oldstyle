@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pe-cy.loclSRB" format="2">
+  <advance width="572"/>
+  <anchor x="226.023" y="0" name="bottom"/>
+  <anchor x="288.723" y="234" name="center"/>
+  <anchor x="226.023" y="0" name="dotbelow"/>
+  <anchor x="388.132" y="605" name="top"/>
+  <outline>
+    <contour>
+      <point x="95" y="-14"/>
+      <point x="130" y="-14" type="curve" smooth="yes"/>
+      <point x="183" y="-14"/>
+      <point x="241" y="55"/>
+      <point x="277" y="105" type="curve"/>
+      <point x="305" y="144"/>
+      <point x="337" y="195"/>
+      <point x="383" y="274" type="curve"/>
+      <point x="377.355" y="253.116"/>
+      <point x="370.596" y="230.719"/>
+      <point x="363.801" y="208.202" type="curve"/>
+      <point x="363.797" y="208.189" type="line"/>
+      <point x="346.515" y="150.924"/>
+      <point x="329" y="92.886"/>
+      <point x="329" y="57" type="curve" smooth="yes"/>
+      <point x="329" y="11"/>
+      <point x="357" y="-12"/>
+      <point x="384" y="-12" type="curve" smooth="yes"/>
+      <point x="445" y="-12"/>
+      <point x="516" y="104"/>
+      <point x="551" y="157" type="curve"/>
+      <point x="519" y="178" type="line"/>
+      <point x="492" y="136"/>
+      <point x="432" y="56"/>
+      <point x="415" y="56" type="curve" smooth="yes"/>
+      <point x="409" y="56"/>
+      <point x="409" y="67"/>
+      <point x="409" y="75" type="curve" smooth="yes"/>
+      <point x="409" y="104"/>
+      <point x="437" y="202"/>
+      <point x="465" y="279" type="curve"/>
+      <point x="482" y="326"/>
+      <point x="516" y="412"/>
+      <point x="541" y="483" type="curve"/>
+      <point x="453" y="483" type="line"/>
+      <point x="399" y="378"/>
+      <point x="332" y="250"/>
+      <point x="271" y="164" type="curve"/>
+      <point x="249" y="133"/>
+      <point x="197" y="54"/>
+      <point x="165" y="54" type="curve" smooth="yes"/>
+      <point x="155" y="54"/>
+      <point x="149" y="62"/>
+      <point x="149" y="74" type="curve" smooth="yes"/>
+      <point x="149" y="90.674"/>
+      <point x="161.511" y="126.81"/>
+      <point x="185.374" y="195.736" type="curve"/>
+      <point x="190.134" y="209.484"/>
+      <point x="195.346" y="224.537"/>
+      <point x="201" y="241" type="curve"/>
+      <point x="202.167" y="244.395"/>
+      <point x="203.32" y="247.742"/>
+      <point x="204.456" y="251.041" type="curve"/>
+      <point x="204.462" y="251.059" type="line"/>
+      <point x="234.436" y="338.131"/>
+      <point x="252.999" y="392.061"/>
+      <point x="253" y="420" type="curve"/>
+      <point x="253" y="454"/>
+      <point x="226" y="483"/>
+      <point x="192" y="483" type="curve" smooth="yes"/>
+      <point x="148" y="483"/>
+      <point x="101" y="434"/>
+      <point x="31" y="328" type="curve"/>
+      <point x="65" y="306" type="line"/>
+      <point x="90" y="343"/>
+      <point x="139" y="418"/>
+      <point x="160" y="418" type="curve" smooth="yes"/>
+      <point x="166" y="418"/>
+      <point x="169" y="413"/>
+      <point x="169" y="407" type="curve"/>
+      <point x="169.001" y="397.667"/>
+      <point x="161.081" y="374.654"/>
+      <point x="143.409" y="323.301" type="curve"/>
+      <point x="140.253" y="314.132"/>
+      <point x="136.787" y="304.059"/>
+      <point x="133" y="293" type="curve"/>
+      <point x="130.361" y="285.328"/>
+      <point x="127.786" y="277.853"/>
+      <point x="125.278" y="270.569" type="curve"/>
+      <point x="86.907" y="159.171"/>
+      <point x="64" y="92.668"/>
+      <point x="64" y="57" type="curve" smooth="yes"/>
+      <point x="64" y="16"/>
+    </contour>
+    <contour>
+      <point x="524.412" y="550" type="line"/>
+      <point x="535.934" y="593" type="line"/>
+      <point x="135.737" y="593" type="line"/>
+      <point x="124.215" y="550" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>u</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>043F</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>u</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

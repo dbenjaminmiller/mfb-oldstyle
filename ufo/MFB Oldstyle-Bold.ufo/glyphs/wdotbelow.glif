@@ -2,9 +2,10 @@
 <glyph name="wdotbelow" format="2">
   <advance width="800"/>
   <unicode hex="1E89"/>
+  <anchor x="399" y="-196" name="dotbelow"/>
   <outline>
     <component base="w"/>
-    <component base="dotbelowcomb" xOffset="318"/>
+    <component base="dotbelowcomb" xOffset="318" yOffset="-3"/>
   </outline>
   <lib>
     <dict>

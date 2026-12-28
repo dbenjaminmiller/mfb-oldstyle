@@ -2,6 +2,8 @@
 <glyph name="apostrophemod" format="2">
   <advance width="254"/>
   <unicode hex="02BC"/>
+  <anchor x="130" y="496" name="dotbelow"/>
+  <anchor x="383" y="745" name="top"/>
   <outline>
     <component base="quoteright"/>
   </outline>

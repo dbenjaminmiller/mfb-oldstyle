@@ -2,9 +2,11 @@
 <glyph name="ecircumflexdotbelow" format="2">
   <advance width="548"/>
   <unicode hex="1EC7"/>
+  <anchor x="279" y="-196" name="dotbelow"/>
+  <anchor x="288" y="772" name="top"/>
   <outline>
     <component base="e"/>
-    <component base="dotbelowcomb" xOffset="213"/>
+    <component base="dotbelowcomb" xOffset="213" yOffset="-9"/>
     <component base="circumflexcomb" xOffset="140"/>
   </outline>
   <lib>

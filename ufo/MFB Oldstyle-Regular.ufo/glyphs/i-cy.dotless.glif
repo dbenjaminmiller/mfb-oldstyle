@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="i-cy.dotless" format="2">
+  <advance width="270"/>
+  <anchor x="141" y="0" name="dotbelow"/>
+  <anchor x="135" y="0" name="ogonek"/>
+  <anchor x="141" y="558" name="top"/>
+  <anchor x="141" y="558" name="top_dot"/>
+  <anchor x="140" y="234" name="center"/>
+  <anchor x="140" y="0" name="palatalhook"/>
+  <anchor x="140" y="0" name="retroflexhook"/>
+  <anchor x="141" y="0" name="commaaccentbelow"/>
+  <anchor x="141" y="-3" name="attachcedilla"/>
+  <outline>
+    <component base="idotless" identifier="8D886611"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=idotless</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=idotless</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native dotless Cyrillic accent body.</string>
+          <key>donor</key>
+          <string>idotless</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>8D886611</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

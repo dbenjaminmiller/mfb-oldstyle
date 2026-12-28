@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphaturned-latin" format="2">
+  <advance width="488"/>
+  <unicode hex="0252"/>
+  <anchor x="177.676" y="-17" name="attachcedilla"/>
+  <anchor x="177.676" y="-14" name="bottom"/>
+  <anchor x="246.124" y="241" name="center"/>
+  <anchor x="177.676" y="-14" name="commaaccentbelow"/>
+  <anchor x="127" y="-14" name="dotbelow"/>
+  <anchor x="196.707" y="-14" name="ogonek"/>
+  <anchor x="184.627" y="-26" name="palatalhook"/>
+  <anchor x="184.627" y="-26" name="retroflexhook"/>
+  <anchor x="441" y="502" name="top"/>
+  <outline>
+    <contour>
+      <point x="265" y="407"/>
+      <point x="244" y="378" type="curve"/>
+      <point x="251" y="400"/>
+      <point x="257" y="423"/>
+      <point x="257" y="442" type="curve" smooth="yes"/>
+      <point x="257" y="470"/>
+      <point x="245" y="482"/>
+      <point x="223" y="482" type="curve" smooth="yes"/>
+      <point x="185" y="482"/>
+      <point x="128" y="458"/>
+      <point x="83" y="435" type="curve"/>
+      <point x="85" y="405" type="line"/>
+      <point x="110" y="413"/>
+      <point x="131" y="418"/>
+      <point x="147" y="418" type="curve" smooth="yes"/>
+      <point x="158" y="418"/>
+      <point x="162" y="413"/>
+      <point x="162" y="404" type="curve" smooth="yes"/>
+      <point x="162" y="366"/>
+      <point x="73" y="121"/>
+      <point x="20" y="-14" type="curve"/>
+      <point x="113" y="20" type="line"/>
+      <point x="129" y="53" type="line"/>
+      <point x="137" y="20"/>
+      <point x="158" y="-6"/>
+      <point x="206" y="-6" type="curve" smooth="yes"/>
+      <point x="341" y="-6"/>
+      <point x="505" y="201"/>
+      <point x="505" y="357" type="curve" smooth="yes"/>
+      <point x="505" y="439"/>
+      <point x="460" y="490"/>
+      <point x="398" y="490" type="curve" smooth="yes"/>
+      <point x="319" y="490"/>
+    </contour>
+    <contour>
+      <point x="191" y="208"/>
+      <point x="215" y="258" type="curve"/>
+      <point x="248" y="326"/>
+      <point x="319" y="447"/>
+      <point x="384" y="447" type="curve" smooth="yes"/>
+      <point x="416" y="447"/>
+      <point x="423" y="418"/>
+      <point x="423" y="386" type="curve" smooth="yes"/>
+      <point x="423" y="311"/>
+      <point x="384" y="225"/>
+      <point x="342" y="153" type="curve" smooth="yes"/>
+      <point x="314" y="105"/>
+      <point x="265" y="30"/>
+      <point x="211" y="30" type="curve" smooth="yes"/>
+      <point x="180" y="30"/>
+      <point x="160" y="54"/>
+      <point x="160" y="88" type="curve" smooth="yes"/>
+      <point x="160" y="131"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Whole native Latin alpha turned180 degrees; independent bearings.</string>
+          <key>donor</key>
+          <string>593</string>
+          <key>status</key>
+          <string>initial anatomy draft; five complete visual cycles pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dze-cy.sc" format="2">
+  <advance width="426"/>
+  <anchor x="158" y="-17" name="attachcedilla"/>
+  <anchor x="167.131" y="-4" name="bottom"/>
+  <anchor x="237.333" y="258" name="center"/>
+  <anchor x="177" y="0" name="commaaccentbelow"/>
+  <anchor x="177" y="0" name="dotbelow"/>
+  <anchor x="338" y="518" name="top"/>
+  <outline>
+    <component base="s.sc" identifier="81EC0043"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=s.sc</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=s.sc</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>s.sc</string>
+          <key>smallcap</key>
+          <integer>1</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0455</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>s.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>81EC0043</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

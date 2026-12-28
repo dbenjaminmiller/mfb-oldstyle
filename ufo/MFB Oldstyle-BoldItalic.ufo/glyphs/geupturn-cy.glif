@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="geupturn-cy" format="2">
+  <advance width="563"/>
+  <unicode hex="0491"/>
+  <anchor x="234.71" y="0" name="bottom"/>
+  <anchor x="298.482" y="238" name="center"/>
+  <anchor x="166" y="-5" name="dotbelow"/>
+  <anchor x="520" y="647" name="top"/>
+  <outline>
+    <contour>
+      <point x="224.962" y="393"/>
+      <point x="170.962" y="329" type="curve"/>
+      <point x="144.962" y="355" type="line"/>
+      <point x="259.962" y="604" type="line"/>
+      <point x="276.962" y="627"/>
+      <point x="289.962" y="643"/>
+      <point x="314.962" y="643" type="curve" smooth="yes"/>
+      <point x="369.962" y="643"/>
+      <point x="379.962" y="623"/>
+      <point x="365.962" y="600" type="curve"/>
+      <point x="283.962" y="463" type="line"/>
+      <point x="297.962" y="482"/>
+      <point x="314.962" y="490"/>
+      <point x="344.962" y="490" type="curve" smooth="yes"/>
+      <point x="442.962" y="490"/>
+      <point x="503.962" y="449"/>
+      <point x="503.962" y="390" type="curve" smooth="yes"/>
+      <point x="503.962" y="314"/>
+      <point x="380.962" y="261"/>
+      <point x="297.962" y="210" type="curve"/>
+      <point x="208.962" y="155"/>
+      <point x="199.962" y="135"/>
+      <point x="199.962" y="105" type="curve" smooth="yes"/>
+      <point x="199.962" y="65"/>
+      <point x="211.962" y="45"/>
+      <point x="239.962" y="45" type="curve" smooth="yes"/>
+      <point x="277.962" y="45"/>
+      <point x="335.962" y="85"/>
+      <point x="390.962" y="145" type="curve"/>
+      <point x="419.962" y="117" type="line"/>
+      <point x="351.962" y="42"/>
+      <point x="300.962" y="-14"/>
+      <point x="227.962" y="-14" type="curve" smooth="yes"/>
+      <point x="143.962" y="-14"/>
+      <point x="91.962" y="23"/>
+      <point x="91.962" y="80" type="curve" smooth="yes"/>
+      <point x="91.962" y="164"/>
+      <point x="194.962" y="235"/>
+      <point x="283.962" y="289" type="curve"/>
+      <point x="356.962" y="333"/>
+      <point x="381.962" y="355"/>
+      <point x="381.962" y="394" type="curve" smooth="yes"/>
+      <point x="381.962" y="425"/>
+      <point x="376.962" y="448"/>
+      <point x="344.962" y="448" type="curve" smooth="yes"/>
+      <point x="289.962" y="448"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>gamma.sc</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0491</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>gamma.sc</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>geupturn-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sha-cy.loclBGR" format="2">
+  <advance width="811"/>
+  <anchor x="406" y="566" name="top"/>
+  <anchor x="406" y="0" name="bottom"/>
+  <anchor x="406" y="0" name="dotbelow"/>
+  <anchor x="406" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="174" y="-14"/>
+      <point x="215" y="-14" type="curve" smooth="yes"/>
+      <point x="285" y="-14"/>
+      <point x="334" y="32"/>
+      <point x="368" y="68" type="curve"/>
+      <point x="374.854" y="75.257" type="line"/>
+      <point x="379.304" y="53.889"/>
+      <point x="386.319" y="37.003"/>
+      <point x="397" y="24" type="curve"/>
+      <point x="415" y="2"/>
+      <point x="448" y="-14"/>
+      <point x="489" y="-14" type="curve" smooth="yes"/>
+      <point x="559" y="-14"/>
+      <point x="608" y="32"/>
+      <point x="642" y="68" type="curve"/>
+      <point x="642" y="-9" type="line"/>
+      <point x="786" y="0" type="line"/>
+      <point x="786" y="36" type="line"/>
+      <point x="738" y="37"/>
+      <point x="725" y="42"/>
+      <point x="725" y="109" type="curve" smooth="yes"/>
+      <point x="725" y="490" type="line"/>
+      <point x="573" y="442" type="line"/>
+      <point x="573" y="412" type="line"/>
+      <point x="632" y="403"/>
+      <point x="642" y="399"/>
+      <point x="642" y="337" type="curve" smooth="yes"/>
+      <point x="642" y="116" type="line"/>
+      <point x="605" y="78"/>
+      <point x="563" y="51"/>
+      <point x="522" y="51" type="curve" smooth="yes"/>
+      <point x="501" y="51"/>
+      <point x="479" y="58"/>
+      <point x="467" y="78" type="curve"/>
+      <point x="456" y="96"/>
+      <point x="451" y="127"/>
+      <point x="451" y="169" type="curve" smooth="yes"/>
+      <point x="451" y="490" type="line"/>
+      <point x="299" y="442" type="line"/>
+      <point x="299" y="412" type="line"/>
+      <point x="354.394" y="403.55"/>
+      <point x="366.594" y="399.508"/>
+      <point x="367.879" y="347.733" type="curve"/>
+      <point x="367.963" y="344.363"/>
+      <point x="368" y="340.79"/>
+      <point x="368" y="337" type="curve" smooth="yes"/>
+      <point x="368" y="116" type="line"/>
+      <point x="331" y="78"/>
+      <point x="289" y="51"/>
+      <point x="248" y="51" type="curve" smooth="yes"/>
+      <point x="227" y="51"/>
+      <point x="205" y="58"/>
+      <point x="193" y="78" type="curve"/>
+      <point x="182" y="96"/>
+      <point x="177" y="127"/>
+      <point x="177" y="169" type="curve" smooth="yes"/>
+      <point x="177" y="490" type="line"/>
+      <point x="26" y="442" type="line"/>
+      <point x="26" y="412" type="line"/>
+      <point x="84" y="403"/>
+      <point x="94" y="399"/>
+      <point x="94" y="337" type="curve" smooth="yes"/>
+      <point x="94" y="168" type="line" smooth="yes"/>
+      <point x="94" y="98"/>
+      <point x="100" y="52"/>
+      <point x="123" y="24" type="curve"/>
+      <point x="141" y="2"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

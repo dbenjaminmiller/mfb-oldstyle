@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lambdastroke-latin" format="2">
+  <advance width="516"/>
+  <unicode hex="019B"/>
+  <anchor x="353.002" y="-17" name="attachcedilla"/>
+  <anchor x="157.904" y="0" name="bottom"/>
+  <anchor x="230.48" y="241" name="center"/>
+  <anchor x="157.904" y="0" name="commaaccentbelow"/>
+  <anchor x="113" y="0" name="dotbelow"/>
+  <anchor x="380.821" y="0" name="ogonek"/>
+  <anchor x="363.3" y="0" name="palatalhook"/>
+  <anchor x="363.3" y="0" name="retroflexhook"/>
+  <anchor x="488" y="747" name="top"/>
+  <outline>
+    <contour>
+      <point x="93" y="696"/>
+      <point x="56" y="625" type="curve"/>
+      <point x="91" y="614" type="line"/>
+      <point x="109" y="654"/>
+      <point x="130" y="681"/>
+      <point x="150" y="681" type="curve" smooth="yes"/>
+      <point x="160" y="681"/>
+      <point x="167.925" y="670"/>
+      <point x="176.651" y="620" type="curve" smooth="yes"/>
+      <point x="204.366" y="461.199" type="line"/>
+      <point x="114.058" y="400.879" type="line"/>
+      <point x="137.942" y="365.121" type="line"/>
+      <point x="212.449" y="414.887" type="line"/>
+      <point x="216.33" y="392.648" type="line"/>
+      <point x="16" y="0" type="line"/>
+      <point x="68.193" y="0" type="line"/>
+      <point x="229.946" y="314.636" type="line"/>
+      <point x="267.406" y="100" type="line" smooth="yes"/>
+      <point x="276.132" y="50"/>
+      <point x="306" y="-14"/>
+      <point x="361" y="-14" type="curve" smooth="yes"/>
+      <point x="413" y="-14"/>
+      <point x="465" y="44"/>
+      <point x="493" y="111" type="curve"/>
+      <point x="460" y="131" type="line"/>
+      <point x="449" y="93"/>
+      <point x="426" y="56"/>
+      <point x="412" y="56" type="curve" smooth="yes"/>
+      <point x="381" y="56"/>
+      <point x="363.94" y="80"/>
+      <point x="358.237" y="115" type="curve" smooth="yes"/>
+      <point x="299.858" y="473.271" type="line"/>
+      <point x="399.942" y="540.121" type="line"/>
+      <point x="376.058" y="575.879" type="line"/>
+      <point x="292.259" y="519.906" type="line"/>
+      <point x="275.949" y="620" type="line" smooth="yes"/>
+      <point x="266.172" y="680"/>
+      <point x="246" y="735"/>
+      <point x="193" y="735" type="curve" smooth="yes"/>
+      <point x="134" y="735"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic lambda with the left branch attached lower, and a projected diagonal diagnostic stroke. Lower-leg stress and local joins require enlarged review.</string>
+          <key>donor</key>
+          <string>lambda</string>
+          <key>status</key>
+          <string>complete-scope initial drawing; all refinement and native review remain pending</string>
+        </dict>
+        <key>com.mfb.release22.problematic-repair</key>
+        <dict>
+          <key>construction</key>
+          <string>Reuse the isolated post-native03 repair at proofs/ipa/italic-20261017/diagnostic-strokes-01/MFB Oldstyle-Italic.glyphs</string>
+          <key>status</key>
+          <string>isolated source proposal; five-cycle review incomplete</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

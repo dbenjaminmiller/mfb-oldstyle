@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ha-cy.sc" format="2">
+  <advance width="522"/>
+  <anchor x="264" y="0" name="bottom"/>
+  <anchor x="264" y="238" name="center"/>
+  <anchor x="264" y="0" name="dotbelow"/>
+  <anchor x="268" y="558" name="top"/>
+  <outline>
+    <component base="x.sc" identifier="A447EE5E"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>uppercase</key>
+          <string>0425</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>donor</key>
+          <string>x.sc</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ha-cy.sc</string>
+          <key>method</key>
+          <string>exact heavy-native alias</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>A447EE5E</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

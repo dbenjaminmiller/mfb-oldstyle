@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="shortequalmod" format="2">
+  <advance width="376"/>
+  <unicode hex="A78A"/>
+  <anchor x="188" y="119.778" name="dotbelow"/>
+  <anchor x="188" y="385.197" name="top"/>
+  <outline>
+    <contour>
+      <point x="339" y="263.427" type="line"/>
+      <point x="339" y="309.197" type="line"/>
+      <point x="37" y="309.197" type="line"/>
+      <point x="37" y="263.427" type="line"/>
+    </contour>
+    <contour>
+      <point x="339" y="105.778" type="line"/>
+      <point x="339" y="151.547" type="line"/>
+      <point x="37" y="151.547" type="line"/>
+      <point x="37" y="105.778" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>shortequalmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

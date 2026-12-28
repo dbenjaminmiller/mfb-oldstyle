@@ -2,6 +2,8 @@
 <glyph name="ucaron" format="2">
   <advance width="632"/>
   <unicode hex="01D4"/>
+  <anchor x="312" y="-9" name="dotbelow"/>
+  <anchor x="315" y="772" name="top"/>
   <outline>
     <component base="u"/>
     <component base="caroncomb" xOffset="167"/>

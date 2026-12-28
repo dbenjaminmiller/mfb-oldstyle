@@ -2,6 +2,8 @@
 <glyph name="jcaron" format="2">
   <advance width="372"/>
   <unicode hex="01F0"/>
+  <anchor x="21" y="-186" name="dotbelow"/>
+  <anchor x="400" y="716" name="top"/>
   <outline>
     <component base="jdotless"/>
     <component base="caroncomb" xOffset="17"/>

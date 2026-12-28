@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rhotichookmod" format="2">
+  <advance width="280"/>
+  <unicode hex="02DE"/>
+  <anchor x="116.565" y="244.296" name="bottom"/>
+  <anchor x="115.682" y="241" name="center"/>
+  <anchor x="116.565" y="244.296" name="dotbelow"/>
+  <anchor x="183.473" y="437" name="top"/>
+  <outline>
+    <contour>
+      <point x="103.119" y="279" type="curve" smooth="yes"/>
+      <point x="127.502" y="370" type="line"/>
+      <point x="32.105" y="320" type="line"/>
+      <point x="24" y="342" type="line"/>
+      <point x="158.239" y="425" type="line"/>
+      <point x="182.56" y="415" type="line"/>
+      <point x="147.994" y="286" type="line"/>
+      <point x="136.205" y="242"/>
+      <point x="188.009" y="245"/>
+      <point x="234.282" y="302" type="curve"/>
+      <point x="253.798" y="289" type="line"/>
+      <point x="200.434" y="213"/>
+      <point x="85.166" y="212"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Conventional inclined rhotic hook with rising entry,43-unit downstroke and an open right return; reviewed against non-Andron anatomy.</string>
+          <key>donor</key>
+          <string>authored native-weight return</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native43-unit inclined rhotic staff with a larger open return and longer rising entry; exact native vowel body preserved and explicit union closes the root.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

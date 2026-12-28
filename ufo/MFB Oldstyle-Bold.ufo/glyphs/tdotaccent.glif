@@ -2,9 +2,10 @@
 <glyph name="tdotaccent" format="2">
   <advance width="369"/>
   <unicode hex="1E6B"/>
+  <anchor x="197" y="918" name="top"/>
   <outline>
     <component base="t"/>
-    <component base="dotaccentcomb" xOffset="121" yOffset="131"/>
+    <component base="dotaccentcomb" xOffset="121" yOffset="139"/>
   </outline>
   <lib>
     <dict>

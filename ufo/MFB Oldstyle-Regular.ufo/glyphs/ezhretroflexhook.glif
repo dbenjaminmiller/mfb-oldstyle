@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ezhretroflexhook" format="2">
+  <advance width="469"/>
+  <unicode hex="1D9A"/>
+  <anchor x="224" y="558" name="top"/>
+  <anchor x="224" y="-344" name="bottom"/>
+  <anchor x="224" y="-344" name="dotbelow"/>
+  <anchor x="224" y="234" name="center"/>
+  <anchor x="224" y="-344" name="commaaccentbelow"/>
+  <anchor x="134.8" y="-344" name="palatalhook"/>
+  <anchor x="134.8" y="-344" name="retroflexhook"/>
+  <anchor x="145.42" y="-361" name="attachcedilla"/>
+  <anchor x="155.263" y="-344" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="263" y="230"/>
+      <point x="258.797" y="225" type="curve"/>
+      <point x="405" y="435" type="line"/>
+      <point x="395" y="468" type="line"/>
+      <point x="101" y="468" type="line"/>
+      <point x="42" y="322" type="line"/>
+      <point x="72" y="306" type="line"/>
+      <point x="135" y="395"/>
+      <point x="166" y="428"/>
+      <point x="262" y="428" type="curve" smooth="yes"/>
+      <point x="305" y="428" type="line"/>
+      <point x="138.377" y="192" type="line"/>
+      <point x="153.377" y="165" type="line"/>
+      <point x="185" y="185"/>
+      <point x="215" y="196"/>
+      <point x="252" y="196" type="curve" smooth="yes"/>
+      <point x="314" y="196"/>
+      <point x="336" y="133"/>
+      <point x="336" y="41" type="curve" smooth="yes"/>
+      <point x="336" y="28.641"/>
+      <point x="335.593" y="16.664"/>
+      <point x="334.781" y="5.134" type="curve"/>
+      <point x="334.66" y="3.413"/>
+      <point x="334.53" y="1.701"/>
+      <point x="334.39" y="0" type="curve"/>
+      <point x="326.931" y="-91.084"/>
+      <point x="293.578" y="-153"/>
+      <point x="235" y="-153" type="curve" smooth="yes"/>
+      <point x="164" y="-153"/>
+      <point x="107" y="-115"/>
+      <point x="78" y="-80" type="curve"/>
+      <point x="55" y="-52"/>
+      <point x="18" y="-54"/>
+      <point x="18" y="-90" type="curve" smooth="yes"/>
+      <point x="18" y="-148" type="line" smooth="yes"/>
+      <point x="18" y="-324"/>
+      <point x="91" y="-358"/>
+      <point x="136" y="-358" type="curve" smooth="yes"/>
+      <point x="173" y="-358"/>
+      <point x="206" y="-335"/>
+      <point x="206" y="-299" type="curve" smooth="yes"/>
+      <point x="206" y="-267"/>
+      <point x="181" y="-246"/>
+      <point x="152" y="-246" type="curve" smooth="yes"/>
+      <point x="108" y="-246"/>
+      <point x="104" y="-293"/>
+      <point x="89" y="-293" type="curve" smooth="yes"/>
+      <point x="78" y="-293"/>
+      <point x="67" y="-264"/>
+      <point x="67" y="-198" type="curve" smooth="yes"/>
+      <point x="67" y="-157" type="line"/>
+      <point x="101" y="-179"/>
+      <point x="169" y="-190"/>
+      <point x="230" y="-190" type="curve" smooth="yes"/>
+      <point x="333.939" y="-190"/>
+      <point x="412.186" y="-111.32"/>
+      <point x="427.334" y="0" type="curve"/>
+      <point x="427.345" y="0.083"/>
+      <point x="427.357" y="0.167"/>
+      <point x="427.368" y="0.25" type="curve"/>
+      <point x="429.104" y="13.09"/>
+      <point x="430" y="26.364"/>
+      <point x="430" y="40" type="curve" smooth="yes"/>
+      <point x="430" y="164"/>
+      <point x="357" y="233"/>
+      <point x="276" y="233" type="curve" smooth="yes"/>
+      <point x="268" y="233"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Current ezh head and stressed bowl retained; the old ball becomes one continuous lower-left retroflex return.</string>
+          <key>donor</key>
+          <string>ezh</string>
+        </dict>
+        <key>com.mfb.release22.retroflexMouths</key>
+        <string>Native ezh head/right bowl and full retroflex return retained; rounded lower-left entrance removes the pointed cap and forced flattened transition.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

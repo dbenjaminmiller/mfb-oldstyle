@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clickalveolarmod" format="2">
+  <advance width="259"/>
+  <unicode hex="107B8"/>
+  <anchor x="25" y="320" name="dotbelow"/>
+  <anchor x="358" y="846" name="top"/>
+  <outline>
+    <contour>
+      <point x="161.433" y="500.091" type="line"/>
+      <point x="237.141" y="500.091" type="line"/>
+      <point x="246.281" y="534.206" type="line"/>
+      <point x="170.573" y="534.206" type="line"/>
+      <point x="189.081" y="603.276" type="line"/>
+      <point x="264.789" y="603.276" type="line"/>
+      <point x="273.93" y="637.391" type="line"/>
+      <point x="198.222" y="637.391" type="line"/>
+      <point x="250.834" y="833.741" type="line"/>
+      <point x="201.668" y="833.741" type="line"/>
+      <point x="149.056" y="637.391" type="line"/>
+      <point x="73.348" y="637.391" type="line"/>
+      <point x="64.207" y="603.276" type="line"/>
+      <point x="139.915" y="603.276" type="line"/>
+      <point x="121.408" y="534.206" type="line"/>
+      <point x="45.7" y="534.206" type="line"/>
+      <point x="36.559" y="500.091" type="line"/>
+      <point x="112.267" y="500.091" type="line"/>
+      <point x="61.557" y="310.838" type="line"/>
+      <point x="110.723" y="310.838" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+01C2, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>clickalveolar</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>clickalveolarmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

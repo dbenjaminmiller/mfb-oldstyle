@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.050.dotless" format="2">
+  <advance width="378"/>
+  <anchor x="123.946" y="-226" name="attachcedilla"/>
+  <anchor x="176" y="238" name="center"/>
+  <anchor x="178" y="-209" name="commaaccentbelow"/>
+  <anchor x="178" y="-209" name="dotbelow"/>
+  <anchor x="147.204" y="-209" name="ogonek"/>
+  <anchor x="114.794" y="-236.718" name="palatalhook"/>
+  <anchor x="114.858" y="-236.718" name="retroflexhook"/>
+  <anchor x="203" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="276.092" y="-152.441"/>
+      <point x="276.092" y="-38.63" type="curve"/>
+      <point x="342.97" y="-38.63" type="line"/>
+      <point x="342.97" y="1.017" type="line"/>
+      <point x="270.825" y="1.017" type="line"/>
+      <point x="270.825" y="497.831" type="line"/>
+      <point x="61.169" y="457.633" type="line"/>
+      <point x="61.169" y="412.903" type="line"/>
+      <point x="130.635" y="402.915"/>
+      <point x="140.395" y="400.336"/>
+      <point x="140.395" y="342.761" type="curve" smooth="yes"/>
+      <point x="140.395" y="2.493" type="line"/>
+      <point x="125.586" y="2.493" type="line" smooth="yes"/>
+      <point x="48.326" y="2.493"/>
+      <point x="20" y="-42.326"/>
+      <point x="20" y="-117.923" type="curve" smooth="yes"/>
+      <point x="20" y="-172.845"/>
+      <point x="45.394" y="-223"/>
+      <point x="103" y="-223" type="curve" smooth="yes"/>
+      <point x="192.434" y="-223"/>
+    </contour>
+    <contour>
+      <point x="63.016" y="-156.119"/>
+      <point x="63.016" y="-117.923" type="curve" smooth="yes"/>
+      <point x="63.016" y="-68.975"/>
+      <point x="97.002" y="-40.275"/>
+      <point x="132.444" y="-40.275" type="curve" smooth="yes"/>
+      <point x="150.24" y="-40.275" type="line"/>
+      <point x="150.24" y="-41.27" type="line" smooth="yes"/>
+      <point x="150.24" y="-133.661"/>
+      <point x="136.088" y="-178.413"/>
+      <point x="100" y="-178.413" type="curve" smooth="yes"/>
+      <point x="85.251" y="-178.413"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.050.dotless</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.heavySupport</key>
+        <string>Exact current heavy parent; separate dot only removed.</string>
+        <key>com.mfb.release22.heavySupportPending</key>
+        <integer>0</integer>
+        <key>com.mfb.release22.regularTexRefinement</key>
+        <string>Native j head/dot and 83-unit shaft retained; taller rounded lower eye and original horizontal crossing weight.</string>
+        <key>com.mfb.tex.dotless</key>
+        <dict>
+          <key>donor</key>
+          <string>tipaTS3.050</string>
+          <key>removed</key>
+          <string>separate dot contour only</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

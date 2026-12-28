@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dje-cy.sc" format="2">
+  <advance width="585"/>
+  <anchor x="269.248" y="558" name="top"/>
+  <anchor x="269.248" y="-120.11" name="bottom"/>
+  <anchor x="269.248" y="-120.11" name="dotbelow"/>
+  <anchor x="269.248" y="250.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="136" y="40" type="curve" smooth="yes"/>
+      <point x="120" y="40" type="line"/>
+      <point x="120" y="0" type="line"/>
+      <point x="355" y="0" type="line"/>
+      <point x="355" y="40" type="line"/>
+      <point x="338" y="40" type="line" smooth="yes"/>
+      <point x="306" y="40"/>
+      <point x="279" y="43"/>
+      <point x="279" y="99" type="curve" smooth="yes"/>
+      <point x="279" y="227.473" type="line"/>
+      <point x="320.77" y="266.277"/>
+      <point x="365.82" y="293.234"/>
+      <point x="406.856" y="293.234" type="curve" smooth="yes"/>
+      <point x="448.548" y="293.234"/>
+      <point x="455.497" y="264.745"/>
+      <point x="455.497" y="202.902" type="curve" smooth="yes"/>
+      <point x="455.497" y="-29.879"/>
+      <point x="431.176" y="-104.925"/>
+      <point x="390.179" y="-113.264" type="curve"/>
+      <point x="390.179" y="-134.11" type="line"/>
+      <point x="536.412" y="-122.992"/>
+      <point x="538.497" y="43.082"/>
+      <point x="538.497" y="202.902" type="curve" smooth="yes"/>
+      <point x="538.497" y="282.117"/>
+      <point x="488.85" y="323.809"/>
+      <point x="419.363" y="323.809" type="curve" smooth="yes"/>
+      <point x="365.451" y="323.809"/>
+      <point x="322.538" y="294.861"/>
+      <point x="279" y="258.105" type="curve"/>
+      <point x="279" y="426" type="line" smooth="yes"/>
+      <point x="279" y="457"/>
+      <point x="282" y="461"/>
+      <point x="300" y="461" type="curve" smooth="yes"/>
+      <point x="359" y="461"/>
+      <point x="397" y="416"/>
+      <point x="439" y="354" type="curve"/>
+      <point x="475" y="369" type="line"/>
+      <point x="435" y="501" type="line"/>
+      <point x="40" y="501" type="line"/>
+      <point x="0" y="369" type="line"/>
+      <point x="36" y="354" type="line"/>
+      <point x="78" y="416"/>
+      <point x="116" y="461"/>
+      <point x="175" y="461" type="curve" smooth="yes"/>
+      <point x="192" y="461"/>
+      <point x="196" y="457"/>
+      <point x="196" y="426" type="curve" smooth="yes"/>
+      <point x="196" y="99" type="line" smooth="yes"/>
+      <point x="196" y="43"/>
+      <point x="169" y="40"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Native 501-unit Cyrillic small-cap anatomy; 83-unit stems and family serifs.</string>
+          <key>uppercase</key>
+          <string>0402</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native 501-unit Cyrillic small-cap anatomy; 83-unit stems and family serifs.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

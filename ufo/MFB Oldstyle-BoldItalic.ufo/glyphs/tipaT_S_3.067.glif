@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.067" format="2">
+  <advance width="767"/>
+  <anchor x="295" y="-241" name="attachcedilla"/>
+  <anchor x="418" y="238" name="center"/>
+  <anchor x="295" y="-224" name="commaaccentbelow"/>
+  <anchor x="295" y="-224" name="dotbelow"/>
+  <anchor x="377" y="-224" name="ogonek"/>
+  <anchor x="311.885" y="-245.718" name="palatalhook"/>
+  <anchor x="312.292" y="-245.718" name="retroflexhook"/>
+  <anchor x="526" y="506" name="top"/>
+  <outline>
+    <contour>
+      <point x="739.568" y="288.793"/>
+      <point x="739.568" y="347.05" type="curve" smooth="yes"/>
+      <point x="739.568" y="420.946"/>
+      <point x="643.501" y="493.968"/>
+      <point x="480.828" y="493.968" type="curve" smooth="yes"/>
+      <point x="308.034" y="493.968"/>
+      <point x="170.784" y="396.74"/>
+      <point x="170.784" y="258.222" type="curve" smooth="yes"/>
+      <point x="170.784" y="173.209"/>
+      <point x="225.052" y="138.462"/>
+      <point x="291.721" y="118.128" type="curve"/>
+      <point x="207.23" y="118.128"/>
+      <point x="103.4" y="26.047"/>
+      <point x="103.4" y="-91.229" type="curve" smooth="yes"/>
+      <point x="103.4" y="-174.209"/>
+      <point x="191.788" y="-238"/>
+      <point x="312.885" y="-238" type="curve" smooth="yes"/>
+      <point x="427.423" y="-238"/>
+      <point x="533.977" y="-175.878"/>
+      <point x="533.976" y="-104.213" type="curve"/>
+      <point x="533.976" y="-67.967"/>
+      <point x="508.273" y="-34.995"/>
+      <point x="460.71" y="-34.995" type="curve" smooth="yes"/>
+      <point x="368.467" y="-34.995"/>
+      <point x="407.713" y="-187.968"/>
+      <point x="310.305" y="-187.968" type="curve" smooth="yes"/>
+      <point x="263.137" y="-187.968"/>
+      <point x="250.53" y="-154.466"/>
+      <point x="250.53" y="-100.878" type="curve" smooth="yes"/>
+      <point x="250.53" y="-5.509"/>
+      <point x="319.62" y="78.342"/>
+      <point x="405.456" y="78.342" type="curve" smooth="yes"/>
+      <point x="440" y="78.342"/>
+      <point x="470" y="78.342"/>
+      <point x="485" y="78.342" type="curve"/>
+      <point x="503" y="78.342"/>
+      <point x="513" y="89"/>
+      <point x="513" y="105.671" type="curve"/>
+      <point x="513" y="122"/>
+      <point x="503" y="133"/>
+      <point x="485" y="133" type="curve"/>
+      <point x="407.662" y="133" type="line"/>
+      <point x="343.033" y="133"/>
+      <point x="321.364" y="190.376"/>
+      <point x="321.364" y="238.136" type="curve" smooth="yes"/>
+      <point x="321.364" y="320.356"/>
+      <point x="382.775" y="443.281"/>
+      <point x="496.833" y="443.281" type="curve" smooth="yes"/>
+      <point x="559.852" y="443.281"/>
+      <point x="590.663" y="417.908"/>
+      <point x="590.664" y="393.728" type="curve"/>
+      <point x="590.664" y="384.863"/>
+      <point x="587.182" y="376.458"/>
+      <point x="583.437" y="367.42" type="curve" smooth="yes"/>
+      <point x="579.08" y="356.905"/>
+      <point x="574.368" y="345.532"/>
+      <point x="574.369" y="331.577" type="curve"/>
+      <point x="574.369" y="284.738"/>
+      <point x="606.819" y="252.154"/>
+      <point x="652.711" y="252.154" type="curve" smooth="yes"/>
+      <point x="695.663" y="252.154"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.067</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>TS3</string>
+          <key>legacy_name</key>
+          <string>threeturned</string>
+          <key>native_donor</key>
+          <string>exact native three.lf rotated180degrees to x-height</string>
+          <key>slot</key>
+          <integer>67</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

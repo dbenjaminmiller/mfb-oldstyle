@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="odieresis-cy.sc" format="2">
+  <advance width="530"/>
+  <anchor x="386" y="368" name="attachhorn"/>
+  <anchor x="264" y="0" name="dotbelow"/>
+  <anchor x="296" y="0" name="ogonek"/>
+  <anchor x="263" y="726" name="top"/>
+  <anchor x="265" y="-26" name="palatalhook"/>
+  <anchor x="265" y="-26" name="retroflexhook"/>
+  <anchor x="264" y="0" name="bottom"/>
+  <anchor x="265" y="250.5" name="center"/>
+  <outline>
+    <component base="o-cy.sc" identifier="6FE8CE82"/>
+    <component base="dieresiscomb.sc" xOffset="125" identifier="68EC4AEF"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked native small-cap Cyrillic base and family accent.</string>
+          <key>uppercase</key>
+          <string>04E6</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native small-cap Cyrillic base and family accent.</string>
+          <key>donor</key>
+          <string>o-cy.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>68EC4AEF</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>6FE8CE82</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

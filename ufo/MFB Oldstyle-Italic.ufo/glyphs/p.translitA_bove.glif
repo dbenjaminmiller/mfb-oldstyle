@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="p.translitAbove" format="2">
+  <advance width="501"/>
+  <anchor x="99.16" y="-190" name="attachcedilla"/>
+  <anchor x="210.091" y="241" name="center"/>
+  <anchor x="99.16" y="-173" name="commaaccentbelow"/>
+  <anchor x="99.16" y="-173" name="dotbelow"/>
+  <anchor x="144.211" y="-173" name="ogonek"/>
+  <anchor x="59.8" y="-173" name="palatalhook"/>
+  <anchor x="59.8" y="-173" name="retroflexhook"/>
+  <anchor x="458.924" y="643" name="top"/>
+  <outline>
+    <component base="p" identifier="B3CF4D32"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=p</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=p</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.transliteration</key>
+        <dict>
+          <key>role</key>
+          <string>contextual macron attachment</string>
+          <key>status</key>
+          <string>refinement candidate; native verification pending</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>B3CF4D32</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

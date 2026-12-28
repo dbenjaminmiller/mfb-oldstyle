@@ -2,14 +2,15 @@
 <glyph name="bdotbelow" format="2">
   <advance width="563"/>
   <unicode hex="1E05"/>
+  <anchor x="83" y="-190" name="dotbelow"/>
   <outline>
     <component base="b"/>
-    <component base="dotbelowcomb" xOffset="130"/>
+    <component base="dotbelowcomb" xOffset="97" yOffset="-5"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

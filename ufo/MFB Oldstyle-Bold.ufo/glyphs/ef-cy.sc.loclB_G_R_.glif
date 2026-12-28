@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ef-cy.sc.loclBGR" format="2">
+  <advance width="717"/>
+  <anchor x="359" y="0" name="bottom"/>
+  <anchor x="359" y="250" name="center"/>
+  <anchor x="359" y="0" name="dotbelow"/>
+  <anchor x="359" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="111.515" y="70.19"/>
+      <point x="236.369" y="43.035" type="curve"/>
+      <point x="211.679" y="41.814" type="line"/>
+      <point x="211.679" y="0" type="line"/>
+      <point x="505.745" y="0" type="line"/>
+      <point x="505.745" y="41.813" type="line"/>
+      <point x="481.414" y="42.991" type="line"/>
+      <point x="606.001" y="70.091"/>
+      <point x="676.426" y="151.368"/>
+      <point x="676.426" y="250.921" type="curve" smooth="yes"/>
+      <point x="676.426" y="350.282"/>
+      <point x="606.014" y="431.034"/>
+      <point x="481.577" y="458.028" type="curve"/>
+      <point x="505.745" y="459.187" type="line"/>
+      <point x="505.745" y="501" type="line"/>
+      <point x="211.679" y="501" type="line"/>
+      <point x="211.679" y="459.609" type="line"/>
+      <point x="229.347" y="459.609" type="line"/>
+      <point x="109.705" y="433.656"/>
+      <point x="41" y="351.344"/>
+      <point x="41" y="250.921" type="curve" smooth="yes"/>
+      <point x="41" y="151.393"/>
+    </contour>
+    <contour>
+      <point x="419.934" y="94.392"/>
+      <point x="419.934" y="99" type="curve" smooth="yes"/>
+      <point x="419.934" y="401" type="line" smooth="yes"/>
+      <point x="419.934" y="405.742"/>
+      <point x="418.6" y="409.915"/>
+      <point x="417.422" y="413.6" type="curve"/>
+      <point x="416.091" y="417.764"/>
+      <point x="414.959" y="421.304"/>
+      <point x="416.179" y="424.335" type="curve"/>
+      <point x="489.4" y="399.968"/>
+      <point x="536.819" y="341.154"/>
+      <point x="536.819" y="251.762" type="curve" smooth="yes"/>
+      <point x="536.819" y="163.197"/>
+      <point x="489.055" y="102.367"/>
+      <point x="415.6" y="76.388" type="curve"/>
+      <point x="414.421" y="79.381"/>
+      <point x="415.673" y="82.79"/>
+      <point x="417.129" y="86.755" type="curve"/>
+      <point x="418.448" y="90.346"/>
+    </contour>
+    <contour>
+      <point x="297.519" y="405.735"/>
+      <point x="297.519" y="401" type="curve" smooth="yes"/>
+      <point x="297.519" y="99" type="line" smooth="yes"/>
+      <point x="297.519" y="94.398"/>
+      <point x="299.002" y="90.354"/>
+      <point x="300.318" y="86.764" type="curve"/>
+      <point x="301.773" y="82.797"/>
+      <point x="303.024" y="79.384"/>
+      <point x="301.847" y="76.384" type="curve"/>
+      <point x="229.089" y="102.289"/>
+      <point x="180.609" y="162.774"/>
+      <point x="180.609" y="251.762" type="curve" smooth="yes"/>
+      <point x="180.609" y="340.261"/>
+      <point x="228.072" y="399.559"/>
+      <point x="301.273" y="424.339" type="curve"/>
+      <point x="302.495" y="421.3"/>
+      <point x="301.361" y="417.755"/>
+      <point x="300.029" y="413.588" type="curve"/>
+      <point x="298.852" y="409.904"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>localized</key>
+          <string>BGR</string>
+          <key>recipe</key>
+          <string>Bulgarian capital skeleton in native 501-unit small-cap weight.</string>
+          <key>uppercase</key>
+          <string>0424</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Bulgarian capital skeleton in native 501-unit small-cap weight.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ef-cy.sc.loclBGR</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

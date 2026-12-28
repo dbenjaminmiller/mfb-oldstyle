@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oopen" format="2">
+  <advance width="703"/>
+  <unicode hex="0186"/>
+  <anchor x="180" y="-21" name="attachcedilla"/>
+  <anchor x="186" y="-11" name="bottom"/>
+  <anchor x="253" y="241" name="center"/>
+  <anchor x="186" y="-11" name="commaaccentbelow"/>
+  <anchor x="186" y="-11" name="dotbelow"/>
+  <anchor x="221" y="-4" name="ogonek"/>
+  <anchor x="153.625" y="-4.718" name="palatalhook"/>
+  <anchor x="154.031" y="-4.718" name="retroflexhook"/>
+  <anchor x="529" y="751" name="top"/>
+  <outline>
+    <contour>
+      <point x="0.945" y="146.728"/>
+      <point x="-2.421" y="230.074" type="curve"/>
+      <point x="-55.548" y="204.549" type="line"/>
+      <point x="-50.9" y="75.523"/>
+      <point x="0.587" y="-18"/>
+      <point x="142.472" y="-18" type="curve" smooth="yes"/>
+      <point x="320.683" y="-18"/>
+      <point x="501.318" y="100.102"/>
+      <point x="587.438" y="260.004" type="curve" smooth="yes"/>
+      <point x="708.705" y="485.166"/>
+      <point x="633.754" y="739"/>
+      <point x="421.148" y="739" type="curve" smooth="yes"/>
+      <point x="347.513" y="739"/>
+      <point x="291.461" y="704.786"/>
+      <point x="259.334" y="704.786" type="curve" smooth="yes"/>
+      <point x="247.307" y="704.786"/>
+      <point x="220.755" y="718.798"/>
+      <point x="201.953" y="729" type="curve"/>
+      <point x="47.787" y="511.299" type="line"/>
+      <point x="96.861" y="503.708" type="line"/>
+      <point x="192.393" y="606.701"/>
+      <point x="297.49" y="694.5"/>
+      <point x="390.507" y="694.5" type="curve" smooth="yes"/>
+      <point x="536.588" y="694.5"/>
+      <point x="527.713" y="460.607"/>
+      <point x="433.999" y="282.937" type="curve" smooth="yes"/>
+      <point x="367.022" y="155.959"/>
+      <point x="263.92" y="66.454"/>
+      <point x="154.394" y="66.454" type="curve" smooth="yes"/>
+      <point x="28.628" y="66.454"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body reflected within slanted coordinates; forward inclination retained.</string>
+          <key>donor</key>
+          <string>C</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Oopen</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

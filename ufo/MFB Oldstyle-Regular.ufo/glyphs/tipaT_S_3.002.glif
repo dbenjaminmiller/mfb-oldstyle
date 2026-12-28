@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.002" format="2">
+  <advance width="248"/>
+  <outline>
+    <contour>
+      <point x="63" y="-188"/>
+      <point x="100" y="-188" type="curve" smooth="yes"/>
+      <point x="109.601" y="-188"/>
+      <point x="208.615" y="-157.136"/>
+      <point x="217.886" y="-2" type="curve"/>
+      <point x="218" y="-2" type="line"/>
+      <point x="218" y="125" type="line"/>
+      <point x="169" y="125" type="line"/>
+      <point x="169" y="-28" type="line" smooth="yes"/>
+      <point x="169" y="-94"/>
+      <point x="158" y="-123"/>
+      <point x="147" y="-123" type="curve" smooth="yes"/>
+      <point x="132" y="-123"/>
+      <point x="128" y="-76"/>
+      <point x="84" y="-76" type="curve" smooth="yes"/>
+      <point x="55" y="-76"/>
+      <point x="30" y="-97"/>
+      <point x="30" y="-129" type="curve" smooth="yes"/>
+      <point x="30" y="-165"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>TS3:2</string>
+          <key>legacy_name</key>
+          <string>palhooklong</string>
+          <key>native_donor</key>
+          <string>jdotless</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

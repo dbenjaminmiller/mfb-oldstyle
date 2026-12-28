@@ -2,6 +2,7 @@
 <glyph name="rdotbelowmacron" format="2">
   <advance width="451"/>
   <unicode hex="1E5D"/>
+  <anchor x="243" y="-196" name="dotbelow"/>
   <outline>
     <component base="r"/>
     <component base="dotbelowcomb" xOffset="96"/>

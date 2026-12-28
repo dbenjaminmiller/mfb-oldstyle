@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ertick-cy" format="2">
+  <advance width="687"/>
+  <unicode hex="048F"/>
+  <anchor x="322" y="-170" name="bottom"/>
+  <anchor x="340" y="238" name="center"/>
+  <anchor x="322" y="-179" name="dotbelow"/>
+  <anchor x="320" y="573" name="top"/>
+  <outline>
+    <contour>
+      <point x="111.187" y="400.049"/>
+      <point x="111.187" y="342.647" type="curve" smooth="yes"/>
+      <point x="111.187" y="-83.483" type="line" smooth="yes"/>
+      <point x="111.187" y="-121.939"/>
+      <point x="108.786" y="-140.886"/>
+      <point x="73" y="-140.886" type="curve" smooth="yes"/>
+      <point x="34" y="-140.886" type="line"/>
+      <point x="34" y="-184" type="line"/>
+      <point x="317.259" y="-184" type="line"/>
+      <point x="317.259" y="-140.891" type="line"/>
+      <point x="278.132" y="-140.891" type="line" smooth="yes"/>
+      <point x="241.843" y="-140.891"/>
+      <point x="239.212" y="-128.973"/>
+      <point x="239.212" y="-83.824" type="curve" smooth="yes"/>
+      <point x="239.212" y="24.179" type="line"/>
+      <point x="265.783" y="5.092"/>
+      <point x="296.811" y="-14.232"/>
+      <point x="354.317" y="-14.232" type="curve" smooth="yes"/>
+      <point x="402.811" y="-14.232"/>
+      <point x="441.668" y="-2.121"/>
+      <point x="485.637" y="19.147" type="curve"/>
+      <point x="526.778" y="-52.987" type="line"/>
+      <point x="561.353" y="-32.781" type="line"/>
+      <point x="525.387" y="27.972" type="line"/>
+      <point x="571.562" y="65.039"/>
+      <point x="601.268" y="140.211"/>
+      <point x="601.268" y="238" type="curve" smooth="yes"/>
+      <point x="601.268" y="378.776"/>
+      <point x="502.453" y="489.893"/>
+      <point x="364.985" y="489.893" type="curve" smooth="yes"/>
+      <point x="307.215" y="489.893"/>
+      <point x="262.836" y="469.78"/>
+      <point x="230.458" y="446.581" type="curve"/>
+      <point x="230.458" y="497.831" type="line"/>
+      <point x="34.119" y="458.038" type="line"/>
+      <point x="34.119" y="412.302" type="line"/>
+      <point x="101.414" y="402.626"/>
+    </contour>
+    <contour>
+      <point x="446.333" y="146.635" type="curve"/>
+      <point x="424.952" y="178.484" type="line"/>
+      <point x="386.489" y="158.479" type="line"/>
+      <point x="422.28" y="105.166" type="line"/>
+      <point x="405.221" y="67.638"/>
+      <point x="375.709" y="50.841"/>
+      <point x="336.097" y="50.841" type="curve" smooth="yes"/>
+      <point x="288.779" y="50.841"/>
+      <point x="264.848" y="76.021"/>
+      <point x="238.863" y="104.512" type="curve"/>
+      <point x="238.863" y="362.153" type="line"/>
+      <point x="263.872" y="401.457"/>
+      <point x="293.312" y="429.253"/>
+      <point x="337.253" y="429.253" type="curve" smooth="yes"/>
+      <point x="399.508" y="429.253"/>
+      <point x="450.122" y="385.195"/>
+      <point x="450.122" y="240.034" type="curve" smooth="yes"/>
+      <point x="450.122" y="181.671"/>
+      <point x="448.993" y="151.995"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>er-cy</string>
+          <key>recipe</key>
+          <string>Native er with a fine diagonal tick crossing its lower bowl.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native er with a fine diagonal tick crossing its lower bowl.</string>
+          <key>donor</key>
+          <string>er-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ertick-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

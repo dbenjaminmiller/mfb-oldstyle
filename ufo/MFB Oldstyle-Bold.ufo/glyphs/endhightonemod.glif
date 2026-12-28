@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endhightonemod" format="2">
+  <advance width="325"/>
+  <unicode hex="02FA"/>
+  <anchor x="177" y="312.24" name="dotbelow"/>
+  <anchor x="177" y="658" name="top"/>
+  <outline>
+    <contour>
+      <point x="37" y="527" type="line"/>
+      <point x="230" y="527" type="line"/>
+      <point x="230" y="299" type="line"/>
+      <point x="288" y="299" type="line"/>
+      <point x="288" y="585" type="line"/>
+      <point x="37" y="585" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>endhightonemod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

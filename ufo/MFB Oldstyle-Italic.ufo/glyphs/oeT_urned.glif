@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oeTurned" format="2">
+  <advance width="679"/>
+  <unicode hex="1D14"/>
+  <anchor x="378.818" y="-3" name="attachcedilla"/>
+  <anchor x="272.549" y="0" name="bottom"/>
+  <anchor x="337.124" y="241" name="center"/>
+  <anchor x="272.549" y="0" name="commaaccentbelow"/>
+  <anchor x="203" y="0" name="dotbelow"/>
+  <anchor x="409.377" y="0" name="ogonek"/>
+  <anchor x="397.2" y="-12" name="palatalhook"/>
+  <anchor x="397.2" y="-12" name="retroflexhook"/>
+  <anchor x="514" y="508" name="top"/>
+  <outline>
+    <contour>
+      <point x="579" y="496"/>
+      <point x="506" y="496" type="curve" smooth="yes"/>
+      <point x="426" y="496"/>
+      <point x="377" y="431"/>
+      <point x="357" y="401" type="curve"/>
+      <point x="350" y="473"/>
+      <point x="297" y="496"/>
+      <point x="255" y="496" type="curve" smooth="yes"/>
+      <point x="176" y="496"/>
+      <point x="94" y="414"/>
+      <point x="43" y="351" type="curve"/>
+      <point x="70" y="326" type="line"/>
+      <point x="114" y="381"/>
+      <point x="181" y="450"/>
+      <point x="236" y="450" type="curve" smooth="yes"/>
+      <point x="273" y="450"/>
+      <point x="288" y="418"/>
+      <point x="288" y="364" type="curve" smooth="yes"/>
+      <point x="288" y="349"/>
+      <point x="287" y="343"/>
+      <point x="285" y="332" type="curve"/>
+      <point x="132" y="262"/>
+      <point x="24" y="165"/>
+      <point x="24" y="79" type="curve" smooth="yes"/>
+      <point x="24" y="27"/>
+      <point x="63" y="0"/>
+      <point x="111" y="0" type="curve" smooth="yes"/>
+      <point x="167" y="0"/>
+      <point x="224" y="36"/>
+      <point x="275" y="95" type="curve"/>
+      <point x="303" y="13"/>
+      <point x="358" y="0"/>
+      <point x="397" y="0" type="curve" smooth="yes"/>
+      <point x="436" y="0"/>
+      <point x="487" y="13"/>
+      <point x="547" y="79" type="curve"/>
+      <point x="606" y="144"/>
+      <point x="654" y="237"/>
+      <point x="654" y="329" type="curve" smooth="yes"/>
+      <point x="654" y="443"/>
+    </contour>
+    <contour>
+      <point x="467" y="460"/>
+      <point x="509" y="460" type="curve" smooth="yes"/>
+      <point x="562" y="460"/>
+      <point x="570" y="407"/>
+      <point x="570" y="371" type="curve" smooth="yes"/>
+      <point x="570" y="298"/>
+      <point x="536" y="184"/>
+      <point x="502" y="120" type="curve"/>
+      <point x="471" y="62"/>
+      <point x="434" y="36"/>
+      <point x="399" y="36" type="curve" smooth="yes"/>
+      <point x="361" y="36"/>
+      <point x="340" y="67"/>
+      <point x="340" y="122" type="curve" smooth="yes"/>
+      <point x="340" y="193"/>
+      <point x="374" y="302"/>
+      <point x="402" y="362" type="curve"/>
+      <point x="431" y="425"/>
+    </contour>
+    <contour>
+      <point x="258" y="276"/>
+      <point x="288" y="295" type="curve"/>
+      <point x="253" y="162"/>
+      <point x="193" y="36"/>
+      <point x="122" y="36" type="curve" smooth="yes"/>
+      <point x="98" y="36"/>
+      <point x="91" y="51"/>
+      <point x="91" y="74" type="curve" smooth="yes"/>
+      <point x="91" y="138"/>
+      <point x="142" y="194"/>
+      <point x="193" y="233" type="curve"/>
+      <point x="228" y="260"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native Italic body turned180degrees; terminal and stress rotate with the donor. Independent turned-oe bearings retain24-unit left clearance without changing the contour.</string>
+          <key>donor</key>
+          <string>oe</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

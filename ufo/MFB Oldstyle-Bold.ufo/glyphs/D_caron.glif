@@ -2,6 +2,7 @@
 <glyph name="Dcaron" format="2">
   <advance width="779"/>
   <unicode hex="010E"/>
+  <anchor x="356" y="1027" name="top"/>
   <outline>
     <component base="D"/>
     <component base="caroncomb" xOffset="208" yOffset="255"/>

@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="o-cy.sc" format="2">
+  <advance width="578"/>
+  <anchor x="424" y="368" name="attachhorn"/>
+  <anchor x="288" y="0" name="dotbelow"/>
+  <anchor x="323" y="0" name="ogonek"/>
+  <anchor x="287" y="558" name="top"/>
+  <outline>
+    <component base="o.sc" identifier="A3ACF141"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>uppercase</key>
+          <string>041E</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>donor</key>
+          <string>o.sc</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>o-cy.sc</string>
+          <key>method</key>
+          <string>exact heavy-native alias</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>A3ACF141</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jdotlessstrokehookmod" format="2">
+  <advance width="374"/>
+  <unicode hex="10798"/>
+  <anchor x="187" y="198" name="dotbelow"/>
+  <anchor x="187" y="920" name="top"/>
+  <outline>
+    <contour>
+      <point x="36.924" y="263.685"/>
+      <point x="36.924" y="235.203" type="curve" smooth="yes"/>
+      <point x="36.924" y="209.269"/>
+      <point x="64.35" y="193.3"/>
+      <point x="95.569" y="193.3" type="curve" smooth="yes"/>
+      <point x="132.351" y="193.3"/>
+      <point x="218.349" y="217.416"/>
+      <point x="218.349" y="342.616" type="curve" smooth="yes"/>
+      <point x="218.349" y="446.61" type="line"/>
+      <point x="280.616" y="446.61" type="line"/>
+      <point x="280.616" y="475.801" type="line"/>
+      <point x="215.547" y="475.801" type="line"/>
+      <point x="215.547" y="732.527" type="line" smooth="yes"/>
+      <point x="215.547" y="773.809"/>
+      <point x="239.332" y="791.125"/>
+      <point x="245.53" y="791.125" type="curve" smooth="yes"/>
+      <point x="254.099" y="791.125"/>
+      <point x="256.564" y="756.218"/>
+      <point x="289.63" y="756.218" type="curve" smooth="yes"/>
+      <point x="314.963" y="756.218"/>
+      <point x="337.076" y="774.763"/>
+      <point x="337.076" y="802.6" type="curve" smooth="yes"/>
+      <point x="337.076" y="828.063"/>
+      <point x="309.692" y="843.6"/>
+      <point x="278.43" y="843.6" type="curve" smooth="yes"/>
+      <point x="243.359" y="843.6"/>
+      <point x="129.906" y="820.225"/>
+      <point x="129.906" y="697.818" type="curve" smooth="yes"/>
+      <point x="129.906" y="475.801" type="line"/>
+      <point x="67.116" y="475.801" type="line"/>
+      <point x="67.116" y="446.61" type="line"/>
+      <point x="128.454" y="446.61" type="line"/>
+      <point x="128.454" y="306.794" type="line" smooth="yes"/>
+      <point x="128.454" y="288.681"/>
+      <point x="129.757" y="274.757"/>
+      <point x="130.692" y="264.75" type="curve"/>
+      <point x="131.946" y="251.344"/>
+      <point x="132.543" y="244.968"/>
+      <point x="128.469" y="244.968" type="curve" smooth="yes"/>
+      <point x="118.386" y="244.968"/>
+      <point x="117.478" y="282.629"/>
+      <point x="84.369" y="282.629" type="curve" smooth="yes"/>
+      <point x="59.024" y="282.629"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0284 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>jdotlessstrokehook</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

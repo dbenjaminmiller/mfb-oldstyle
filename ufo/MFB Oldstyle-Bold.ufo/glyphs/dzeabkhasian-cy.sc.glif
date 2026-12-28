@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzeabkhasian-cy.sc" format="2">
+  <advance width="501"/>
+  <anchor x="242" y="-2" name="bottom"/>
+  <anchor x="242" y="250" name="center"/>
+  <anchor x="242" y="-2" name="dotbelow"/>
+  <anchor x="242" y="574" name="top"/>
+  <outline>
+    <contour>
+      <point x="463.7" y="62.413"/>
+      <point x="463.7" y="170.458" type="curve" smooth="yes"/>
+      <point x="463.7" y="273.42"/>
+      <point x="386.807" y="342.062"/>
+      <point x="296.54" y="342.062" type="curve"/>
+      <point x="441.129" y="489.575" type="line"/>
+      <point x="430.788" y="516.5" type="line"/>
+      <point x="99.65" y="516.5" type="line"/>
+      <point x="40.49" y="398.621" type="line"/>
+      <point x="82.536" y="380.453" type="line"/>
+      <point x="151.042" y="454.33"/>
+      <point x="187.01" y="483.011"/>
+      <point x="272.745" y="483.011" type="curve" smooth="yes"/>
+      <point x="288.857" y="483.011" type="line"/>
+      <point x="121.816" y="291.757" type="line"/>
+      <point x="145.139" y="257.746" type="line"/>
+      <point x="175.355" y="271.991"/>
+      <point x="209.655" y="279.666"/>
+      <point x="262.765" y="279.666" type="curve" smooth="yes"/>
+      <point x="310.36" y="279.666"/>
+      <point x="323.345" y="236.858"/>
+      <point x="323.345" y="171.266" type="curve" smooth="yes"/>
+      <point x="323.345" y="78.315"/>
+      <point x="296.205" y="16.348"/>
+      <point x="245.8" y="16.348" type="curve" smooth="yes"/>
+      <point x="191.224" y="16.348"/>
+      <point x="181.868" y="46.024"/>
+      <point x="181.868" y="74.976" type="curve" smooth="yes"/>
+      <point x="181.868" y="119.129"/>
+      <point x="155.36" y="143.014"/>
+      <point x="120.275" y="143.014" type="curve" smooth="yes"/>
+      <point x="85.191" y="143.014"/>
+      <point x="61.022" y="118.405"/>
+      <point x="61.022" y="84.386" type="curve" smooth="yes"/>
+      <point x="61.022" y="16.348"/>
+      <point x="156.14" y="-15.5"/>
+      <point x="240.81" y="-15.5" type="curve" smooth="yes"/>
+      <point x="371.28" y="-15.5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>uppercase</key>
+          <string>04E0</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>dzeabkhasian-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dzeabkhasian-cy" format="2">
+  <advance width="600"/>
+  <unicode hex="04E0"/>
+  <anchor x="302.08" y="813" name="top"/>
+  <anchor x="302.08" y="0" name="bottom"/>
+  <anchor x="302.08" y="0" name="dotbelow"/>
+  <anchor x="302.08" y="360.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="386.56" y="34.032"/>
+      <point x="300.8" y="34.032" type="curve"/>
+      <point x="229.51483" y="34.03191"/>
+      <point x="191.41413" y="64.19149"/>
+      <point x="191.41413" y="95.46809" type="curve"/>
+      <point x="191.41413" y="107.75532"/>
+      <point x="197.5594" y="118.92553"/>
+      <point x="197.5594" y="137.91489" type="curve"/>
+      <point x="197.5594" y="171.42553"/>
+      <point x="179.12358" y="208.28723"/>
+      <point x="127.50328" y="208.28723" type="curve"/>
+      <point x="83.25731" y="208.28723"/>
+      <point x="53.76" y="180.3617"/>
+      <point x="53.76" y="134.56383" type="curve"/>
+      <point x="53.76" y="34.03191"/>
+      <point x="198.78846" y="-14"/>
+      <point x="294.4" y="-14" type="curve" smooth="yes"/>
+      <point x="442.88" y="-14"/>
+      <point x="550.4" y="95.468"/>
+      <point x="550.4" y="242.915" type="curve" smooth="yes"/>
+      <point x="550.4" y="381.426"/>
+      <point x="456.96" y="458.5"/>
+      <point x="353.28" y="458.5" type="curve" smooth="yes"/>
+      <point x="343.04" y="458.5"/>
+      <point x="336.64" y="455.149"/>
+      <point x="331.26" y="449.564" type="curve"/>
+      <point x="518.4" y="684.138" type="line"/>
+      <point x="505.6" y="721" type="line"/>
+      <point x="129.28" y="721" type="line"/>
+      <point x="53.76" y="557.915" type="line"/>
+      <point x="92.16" y="540.043" type="line"/>
+      <point x="172.8" y="639.457"/>
+      <point x="212.48" y="676.319"/>
+      <point x="335.36" y="676.319" type="curve" smooth="yes"/>
+      <point x="390.4" y="676.319" type="line"/>
+      <point x="177.123" y="412.702" type="line"/>
+      <point x="196.323" y="382.543" type="line"/>
+      <point x="236.8" y="404.883"/>
+      <point x="275.2" y="417.17"/>
+      <point x="322.56" y="417.17" type="curve" smooth="yes"/>
+      <point x="401.92" y="417.17"/>
+      <point x="430.08" y="346.798"/>
+      <point x="430.08" y="244.032" type="curve" smooth="yes"/>
+      <point x="430.08" y="121.16"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string></string>
+          <key>recipe</key>
+          <string>Capital Abkhaz dze: native ezh body fitted to capital height, preserving its continuous bowl and diagonal.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Capital Abkhaz dze: native ezh body fitted to capital height, preserving its continuous bowl and diagonal.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

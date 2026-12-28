@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.072" format="2">
+  <advance width="450"/>
+  <outline>
+    <contour>
+      <point x="248.775" y="742" type="line"/>
+      <point x="201.449" y="742" type="line"/>
+      <point x="201.449" y="505.84" type="line"/>
+      <point x="19" y="505.84" type="line"/>
+      <point x="19" y="460.647" type="line"/>
+      <point x="201.449" y="460.647" type="line"/>
+      <point x="201.449" y="265.344" type="line"/>
+      <point x="19" y="265.344" type="line"/>
+      <point x="19" y="218.65" type="line"/>
+      <point x="201.449" y="218.65" type="line"/>
+      <point x="201.449" y="-21.348" type="line"/>
+      <point x="248.775" y="-21.348" type="line"/>
+      <point x="248.775" y="218.65" type="line"/>
+      <point x="431.224" y="218.65" type="line"/>
+      <point x="431.224" y="265.344" type="line"/>
+      <point x="248.775" y="265.344" type="line"/>
+      <point x="248.775" y="460.647" type="line"/>
+      <point x="431.224" y="460.647" type="line"/>
+      <point x="431.224" y="505.84" type="line"/>
+      <point x="248.775" y="505.84" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.072</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>TS3:72</string>
+          <key>legacy_name</key>
+          <string>uni01C2.var</string>
+          <key>native_donor</key>
+          <string>native click stroke; TIPA cap-height alternative</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

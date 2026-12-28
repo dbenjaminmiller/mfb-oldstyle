@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="verticallineabovecomb" format="2">
+  <advance width="0"/>
+  <unicode hex="030D"/>
+  <anchor x="0" y="558" name="_top"/>
+  <anchor x="0" y="776" name="top"/>
+  <outline>
+    <contour>
+      <point x="26" y="542" type="line"/>
+      <point x="26" y="716" type="line"/>
+      <point x="-26" y="716" type="line"/>
+      <point x="-26" y="542" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB above mark; zero advance; explicit top stack anchors</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

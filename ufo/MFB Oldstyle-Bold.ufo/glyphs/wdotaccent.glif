@@ -2,6 +2,8 @@
 <glyph name="wdotaccent" format="2">
   <advance width="800"/>
   <unicode hex="1E87"/>
+  <anchor x="383" y="-3" name="dotbelow"/>
+  <anchor x="403" y="787" name="top"/>
   <outline>
     <component base="w"/>
     <component base="dotaccentcomb" xOffset="327"/>

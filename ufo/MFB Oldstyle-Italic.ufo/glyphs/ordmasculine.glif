@@ -2,6 +2,14 @@
 <glyph name="ordmasculine" format="2">
   <advance width="312"/>
   <unicode hex="00BA"/>
+  <anchor x="194.282" y="399" name="attachcedilla"/>
+  <anchor x="156.534" y="241" name="center"/>
+  <anchor x="91.958" y="0" name="commaaccentbelow"/>
+  <anchor x="91.958" y="0" name="dotbelow"/>
+  <anchor x="91.958" y="0" name="ogonek"/>
+  <anchor x="207.8" y="382" name="palatalhook"/>
+  <anchor x="207.8" y="382" name="retroflexhook"/>
+  <anchor x="283.542" y="715" name="top"/>
   <outline>
     <contour>
       <point x="205" y="402" type="curve" smooth="yes"/>

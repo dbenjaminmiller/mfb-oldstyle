@@ -2,6 +2,7 @@
 <glyph name="Scommaaccent" format="2">
   <advance width="602"/>
   <unicode hex="0218"/>
+  <anchor x="110" y="-254" name="dotbelow"/>
   <outline>
     <component base="S"/>
     <component base="commaaccentcomb" xOffset="214"/>

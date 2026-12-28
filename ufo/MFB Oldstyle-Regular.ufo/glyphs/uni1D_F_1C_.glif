@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF1C" format="2">
+  <advance width="583"/>
+  <unicode hex="1DF1C"/>
+  <anchor x="294" y="808" name="top"/>
+  <anchor x="294" y="-314" name="dotbelow"/>
+  <anchor x="294" y="-314" name="bottom"/>
+  <anchor x="294" y="234" name="center"/>
+  <anchor x="294" y="-314" name="commaaccentbelow"/>
+  <anchor x="273.7" y="-314" name="palatalhook"/>
+  <anchor x="273.7" y="-314" name="retroflexhook"/>
+  <anchor x="285.129" y="-331" name="attachcedilla"/>
+  <anchor x="295.263" y="-314" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="99" y="-14"/>
+      <point x="206" y="-14" type="curve" smooth="yes"/>
+      <point x="239.668" y="-14"/>
+      <point x="267.8" y="-5.144"/>
+      <point x="292" y="10.237" type="curve"/>
+      <point x="292" y="-28" type="line" smooth="yes"/>
+      <point x="292" y="-94"/>
+      <point x="281" y="-123"/>
+      <point x="260" y="-123" type="curve" smooth="yes"/>
+      <point x="235" y="-123"/>
+      <point x="215" y="-106"/>
+      <point x="195" y="-106" type="curve" smooth="yes"/>
+      <point x="172" y="-106"/>
+      <point x="153" y="-114"/>
+      <point x="153" y="-132" type="curve" smooth="yes"/>
+      <point x="153" y="-294"/>
+      <point x="231" y="-328"/>
+      <point x="276" y="-328" type="curve" smooth="yes"/>
+      <point x="313" y="-328"/>
+      <point x="346" y="-305"/>
+      <point x="346" y="-269" type="curve" smooth="yes"/>
+      <point x="346" y="-237"/>
+      <point x="321" y="-216"/>
+      <point x="292" y="-216" type="curve" smooth="yes"/>
+      <point x="248" y="-216"/>
+      <point x="244" y="-263"/>
+      <point x="229" y="-263" type="curve" smooth="yes"/>
+      <point x="218" y="-263"/>
+      <point x="207" y="-234"/>
+      <point x="207" y="-168" type="curve" smooth="yes"/>
+      <point x="207" y="-155.697"/>
+      <point x="220.547" y="-157.876"/>
+      <point x="236.786" y="-160.488" type="curve"/>
+      <point x="244.306" y="-161.698"/>
+      <point x="252.404" y="-163"/>
+      <point x="260" y="-163" type="curve" smooth="yes"/>
+      <point x="340" y="-163"/>
+      <point x="375" y="-90"/>
+      <point x="375" y="22" type="curve" smooth="yes"/>
+      <point x="375" y="572" type="line" smooth="yes"/>
+      <point x="375" y="638"/>
+      <point x="426" y="667"/>
+      <point x="437" y="667" type="curve" smooth="yes"/>
+      <point x="452" y="667"/>
+      <point x="456" y="620"/>
+      <point x="500" y="620" type="curve" smooth="yes"/>
+      <point x="529" y="620"/>
+      <point x="554" y="641"/>
+      <point x="554" y="673" type="curve" smooth="yes"/>
+      <point x="554" y="709"/>
+      <point x="521" y="732"/>
+      <point x="484" y="732" type="curve" smooth="yes"/>
+      <point x="439" y="732"/>
+      <point x="292" y="698"/>
+      <point x="292" y="522" type="curve" smooth="yes"/>
+      <point x="292" y="468" type="line"/>
+      <point x="183" y="468" type="line"/>
+      <point x="183" y="630" type="line"/>
+      <point x="142" y="630" type="line"/>
+      <point x="128" y="512"/>
+      <point x="76" y="472"/>
+      <point x="34" y="458" type="curve"/>
+      <point x="34" y="425" type="line"/>
+      <point x="99" y="425" type="line"/>
+      <point x="99" y="128" type="line" smooth="yes"/>
+      <point x="99" y="74"/>
+    </contour>
+    <contour>
+      <point x="183" y="54"/>
+      <point x="183" y="148" type="curve" smooth="yes"/>
+      <point x="183" y="425" type="line"/>
+      <point x="292" y="425" type="line"/>
+      <point x="292" y="62.839" type="line"/>
+      <point x="276.363" y="50.405"/>
+      <point x="261.09" y="43"/>
+      <point x="238" y="43" type="curve" smooth="yes"/>
+      <point x="210" y="43"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native tesh upper body and esh left return; the original terminal ball is replaced by a continuous right-facing retroflex descent.</string>
+          <key>donor</key>
+          <string>tesh</string>
+        </dict>
+        <key>com.mfb.release22.curlReturns</key>
+        <string>Preserved t/esh body and retroflex return; tiny upward spur and14-unit inner ledge replaced with continuous cap and inner sweep.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

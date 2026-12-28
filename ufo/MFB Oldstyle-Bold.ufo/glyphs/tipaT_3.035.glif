@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaT3.035" format="2">
+  <advance width="337"/>
+  <outline>
+    <contour>
+      <point x="312.158" y="207.571"/>
+      <point x="312.158" y="248.171" type="curve" smooth="yes"/>
+      <point x="312.158" y="299.54"/>
+      <point x="271.9" y="333.744"/>
+      <point x="228.478" y="333.744" type="curve" smooth="yes"/>
+      <point x="181.178" y="333.744"/>
+      <point x="25" y="290.219"/>
+      <point x="25" y="94.59" type="curve" smooth="yes"/>
+      <point x="25" y="65.094" type="line"/>
+      <point x="25.756" y="65.094" type="line"/>
+      <point x="25.756" y="0" type="line"/>
+      <point x="154.066" y="0" type="line"/>
+      <point x="154.066" y="145.444" type="line" smooth="yes"/>
+      <point x="154.066" y="208.586"/>
+      <point x="172.942" y="235"/>
+      <point x="181.478" y="235" type="curve" smooth="yes"/>
+      <point x="194.727" y="235"/>
+      <point x="195.915" y="180.613"/>
+      <point x="244.478" y="180.613" type="curve" smooth="yes"/>
+      <point x="280.656" y="180.613"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaT3.035</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>T3:35</string>
+          <key>legacy_name</key>
+          <string>hooktop</string>
+          <key>native_donor</key>
+          <string>jdotless</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

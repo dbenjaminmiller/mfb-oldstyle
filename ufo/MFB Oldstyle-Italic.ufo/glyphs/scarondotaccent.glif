@@ -2,10 +2,11 @@
 <glyph name="scarondotaccent" format="2">
   <advance width="377"/>
   <unicode hex="1E67"/>
+  <anchor x="407" y="811" name="top"/>
   <outline>
     <component base="s"/>
     <component base="caroncomb" xOffset="20"/>
-    <component base="dotaccentcomb" xOffset="104" yOffset="85"/>
+    <component base="dotaccentcomb" xOffset="144" yOffset="131"/>
   </outline>
   <lib>
     <dict>

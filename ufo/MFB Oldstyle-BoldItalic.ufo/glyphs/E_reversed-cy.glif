@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ereversed-cy" format="2">
+  <advance width="703"/>
+  <unicode hex="042D"/>
+  <anchor x="317.918" y="-4" name="bottom"/>
+  <anchor x="415.451" y="360" name="center"/>
+  <anchor x="257" y="-9" name="dotbelow"/>
+  <anchor x="638" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="109.136" y="146.728"/>
+      <point x="105.771" y="230.074" type="curve"/>
+      <point x="52.644" y="204.549" type="line"/>
+      <point x="57.291" y="75.523"/>
+      <point x="108.779" y="-18"/>
+      <point x="250.664" y="-18" type="curve" smooth="yes"/>
+      <point x="428.758" y="-18"/>
+      <point x="609.356" y="100.089"/>
+      <point x="695.591" y="260.015" type="curve" smooth="yes"/>
+      <point x="817.094" y="485.347"/>
+      <point x="742.18" y="739"/>
+      <point x="529.338" y="739" type="curve" smooth="yes"/>
+      <point x="455.793" y="739"/>
+      <point x="339.816" y="705.336"/>
+      <point x="307.672" y="705.336" type="curve" smooth="yes"/>
+      <point x="295.173" y="705.336"/>
+      <point x="268.991" y="719.029"/>
+      <point x="250.446" y="729" type="curve"/>
+      <point x="180.621" y="536" type="line"/>
+      <point x="228.745" y="529" type="line"/>
+      <point x="293.396" y="621"/>
+      <point x="382.912" y="694.369"/>
+      <point x="498.662" y="694.369" type="curve" smooth="yes"/>
+      <point x="615.453" y="694.369"/>
+      <point x="631.223" y="546.978"/>
+      <point x="587.699" y="395.878" type="curve"/>
+      <point x="271.618" y="395.878" type="line"/>
+      <point x="257.482" y="343.122" type="line"/>
+      <point x="577.787" y="343.122" type="line"/>
+      <point x="566.438" y="322.681"/>
+      <point x="552.924" y="303.112"/>
+      <point x="542.128" y="282.954" type="curve"/>
+      <point x="474.183" y="155.861"/>
+      <point x="371.211" y="66.454"/>
+      <point x="262.585" y="66.454" type="curve" smooth="yes"/>
+      <point x="136.819" y="66.454"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>C</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>042D</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>C</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Ereversed-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

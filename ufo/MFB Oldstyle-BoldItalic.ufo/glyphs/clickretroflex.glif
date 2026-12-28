@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clickretroflex" format="2">
+  <advance width="362"/>
+  <unicode hex="01C3"/>
+  <anchor x="107" y="-17" name="attachcedilla"/>
+  <anchor x="88" y="-17" name="bottom"/>
+  <anchor x="157" y="241" name="center"/>
+  <anchor x="88" y="-17" name="commaaccentbelow"/>
+  <anchor x="34" y="-17" name="dotbelow"/>
+  <anchor x="130" y="0" name="ogonek"/>
+  <anchor x="113.375" y="-10.718" name="palatalhook"/>
+  <anchor x="113.781" y="-10.718" name="retroflexhook"/>
+  <anchor x="421" y="755" name="top"/>
+  <outline>
+    <contour>
+      <point x="187.506" y="723.224"/>
+      <point x="187.867" y="557.846" type="curve"/>
+      <point x="187.885" y="459.983"/>
+      <point x="155.698" y="317.153"/>
+      <point x="130.281" y="205.941" type="curve"/>
+      <point x="174.492" y="194.638" type="line"/>
+      <point x="227.75" y="393.398" type="line" smooth="yes"/>
+      <point x="244.128" y="454.522"/>
+      <point x="269.944" y="504.995"/>
+      <point x="292.433" y="548.965" type="curve" smooth="yes"/>
+      <point x="317.042" y="597.081"/>
+      <point x="337.669" y="637.408"/>
+      <point x="337.586" y="675.38" type="curve"/>
+      <point x="337.484" y="721.558"/>
+      <point x="315.445" y="757.212"/>
+      <point x="273.224" y="757.212" type="curve" smooth="yes"/>
+      <point x="242.884" y="757.212"/>
+    </contour>
+    <contour>
+      <point x="41.194" y="96.242"/>
+      <point x="41" y="51.921" type="curve" smooth="yes"/>
+      <point x="40.806" y="7.601"/>
+      <point x="75.09" y="-23.877"/>
+      <point x="115.245" y="-23.877" type="curve" smooth="yes"/>
+      <point x="155.4" y="-23.877"/>
+      <point x="188.806" y="7.601"/>
+      <point x="189" y="51.921" type="curve" smooth="yes"/>
+      <point x="189.194" y="96.242"/>
+      <point x="156.055" y="126.566"/>
+      <point x="115.9" y="126.566" type="curve" smooth="yes"/>
+      <point x="75.745" y="126.566"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native exclamation anatomy for the encoded retroflex click; letter spacing will be reviewed.</string>
+          <key>donor</key>
+          <string>exclam</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>clickretroflex</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

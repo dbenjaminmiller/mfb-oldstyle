@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kastroke-cy.sc" format="2">
+  <advance width="561"/>
+  <anchor x="277" y="558" name="top"/>
+  <anchor x="277" y="0" name="bottom"/>
+  <anchor x="277" y="0" name="dotbelow"/>
+  <anchor x="277" y="250.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="72" y="40"/>
+      <point x="40" y="40" type="curve" smooth="yes"/>
+      <point x="31" y="40" type="line"/>
+      <point x="31" y="0" type="line"/>
+      <point x="250" y="0" type="line"/>
+      <point x="250" y="40" type="line"/>
+      <point x="242" y="40" type="line" smooth="yes"/>
+      <point x="209" y="40"/>
+      <point x="182" y="43"/>
+      <point x="182" y="99" type="curve" smooth="yes"/>
+      <point x="182" y="200.594" type="line"/>
+      <point x="247" y="259" type="line"/>
+      <point x="357" y="81" type="line" smooth="yes"/>
+      <point x="365.8" y="66.76"/>
+      <point x="372" y="56"/>
+      <point x="372" y="53" type="curve" smooth="yes"/>
+      <point x="372" y="43"/>
+      <point x="364" y="40"/>
+      <point x="336" y="40" type="curve" smooth="yes"/>
+      <point x="321" y="40" type="line"/>
+      <point x="321" y="0" type="line"/>
+      <point x="522.999" y="0" type="line"/>
+      <point x="522.999" y="40" type="line"/>
+      <point x="498" y="40"/>
+      <point x="471" y="52"/>
+      <point x="457" y="74" type="curve"/>
+      <point x="306" y="311" type="line"/>
+      <point x="405" y="410" type="line" smooth="yes"/>
+      <point x="447" y="452"/>
+      <point x="465" y="461"/>
+      <point x="499" y="461" type="curve"/>
+      <point x="499" y="501" type="line"/>
+      <point x="316" y="501" type="line"/>
+      <point x="316" y="461" type="line"/>
+      <point x="343" y="461" type="line" smooth="yes"/>
+      <point x="369" y="461"/>
+      <point x="382" y="454"/>
+      <point x="382" y="446" type="curve" smooth="yes"/>
+      <point x="382" y="435"/>
+      <point x="370" y="419"/>
+      <point x="361" y="410" type="curve"/>
+      <point x="182" y="240.781" type="line"/>
+      <point x="182" y="373.38" type="line"/>
+      <point x="227.09" y="373.38" type="line"/>
+      <point x="227.09" y="408.18" type="line"/>
+      <point x="182.159" y="408.18" type="line"/>
+      <point x="184.418" y="457.349"/>
+      <point x="210.47" y="461"/>
+      <point x="242" y="461" type="curve" smooth="yes"/>
+      <point x="250" y="461" type="line"/>
+      <point x="250" y="501" type="line"/>
+      <point x="31" y="501" type="line"/>
+      <point x="31" y="461" type="line"/>
+      <point x="40" y="461" type="line" smooth="yes"/>
+      <point x="70.574" y="461"/>
+      <point x="96.584" y="457.349"/>
+      <point x="98.841" y="408.18" type="curve"/>
+      <point x="53.91" y="408.18" type="line"/>
+      <point x="53.91" y="373.38" type="line"/>
+      <point x="99" y="373.38" type="line"/>
+      <point x="99" y="99" type="line" smooth="yes"/>
+      <point x="99" y="43"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>uppercase</key>
+          <string>049E</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

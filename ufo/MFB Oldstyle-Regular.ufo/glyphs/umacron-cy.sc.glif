@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="umacron-cy.sc" format="2">
+  <advance width="481"/>
+  <anchor x="236.5" y="726" name="top"/>
+  <anchor x="236.5" y="-1.287" name="bottom"/>
+  <anchor x="236.5" y="0" name="dotbelow"/>
+  <anchor x="236.5" y="250.5" name="center"/>
+  <outline>
+    <component base="u-cy.sc" identifier="B4AF3289"/>
+    <component base="macroncomb.sc" xOffset="116.5" identifier="F59DD15E"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked native small-cap Cyrillic base and family accent.</string>
+          <key>uppercase</key>
+          <string>04EE</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native small-cap Cyrillic base and family accent.</string>
+          <key>donor</key>
+          <string>u-cy.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>B4AF3289</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>F59DD15E</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="spirantVoicedlaryngeal" format="2">
+  <advance width="522"/>
+  <unicode hex="1D24"/>
+  <anchor x="269" y="-17" name="attachcedilla"/>
+  <anchor x="269" y="-7" name="bottom"/>
+  <anchor x="269" y="238" name="center"/>
+  <anchor x="269" y="-7" name="commaaccentbelow"/>
+  <anchor x="269" y="-9" name="dotbelow"/>
+  <anchor x="362" y="0" name="ogonek"/>
+  <anchor x="290.859" y="-18.718" name="palatalhook"/>
+  <anchor x="290.923" y="-18.718" name="retroflexhook"/>
+  <anchor x="263" y="762" name="top"/>
+  <outline>
+    <contour>
+      <point x="463.334" y="501.906"/>
+      <point x="463.334" y="558.559" type="curve" smooth="yes"/>
+      <point x="463.334" y="632.219"/>
+      <point x="358.092" y="686.375"/>
+      <point x="215.969" y="686.375" type="curve" smooth="yes"/>
+      <point x="136.061" y="686.375"/>
+      <point x="91.073" y="655.818"/>
+      <point x="91.073" y="616.912" type="curve" smooth="yes"/>
+      <point x="91.073" y="582.4"/>
+      <point x="117.586" y="558.136"/>
+      <point x="150.969" y="558.136" type="curve" smooth="yes"/>
+      <point x="213.231" y="558.136"/>
+      <point x="224.33" y="591.542"/>
+      <point x="218.425" y="628.543" type="curve"/>
+      <point x="216.258" y="641.783"/>
+      <point x="218.902" y="644.414"/>
+      <point x="227.969" y="644.414" type="curve" smooth="yes"/>
+      <point x="282.48" y="644.414"/>
+      <point x="318.979" y="609.497"/>
+      <point x="318.979" y="564.318" type="curve" smooth="yes"/>
+      <point x="318.979" y="526.287"/>
+      <point x="293.096" y="501.479"/>
+      <point x="256.496" y="482.946" type="curve"/>
+      <point x="196.028" y="454.69"/>
+      <point x="191.992" y="438.162"/>
+      <point x="187.268" y="393.663" type="curve"/>
+      <point x="184.379" y="366.332"/>
+      <point x="172.736" y="350.208"/>
+      <point x="145.305" y="336.796" type="curve"/>
+      <point x="70.19" y="297.739"/>
+      <point x="40" y="247.852"/>
+      <point x="40" y="173.923" type="curve" smooth="yes"/>
+      <point x="40" y="65.385"/>
+      <point x="145.28" y="-14.232"/>
+      <point x="287.482" y="-14.232" type="curve" smooth="yes"/>
+      <point x="396.941" y="-14.232"/>
+      <point x="481.879" y="26.4"/>
+      <point x="481.879" y="80.35" type="curve" smooth="yes"/>
+      <point x="481.879" y="114.994"/>
+      <point x="454.858" y="141.156"/>
+      <point x="423.272" y="141.156" type="curve" smooth="yes"/>
+      <point x="364.169" y="141.156"/>
+      <point x="356.164" y="94.758"/>
+      <point x="351.803" y="62.438" type="curve"/>
+      <point x="349.09" y="47.248"/>
+      <point x="335.361" y="37.532"/>
+      <point x="304.316" y="37.532" type="curve" smooth="yes"/>
+      <point x="233.678" y="37.532"/>
+      <point x="191.351" y="89.174"/>
+      <point x="191.351" y="159.684" type="curve" smooth="yes"/>
+      <point x="191.351" y="198.043"/>
+      <point x="212.239" y="219.71"/>
+      <point x="249.119" y="236.628" type="curve"/>
+      <point x="315.145" y="267.584"/>
+      <point x="322.44" y="300.921"/>
+      <point x="326.321" y="362.242" type="curve"/>
+      <point x="329.128" y="393.109"/>
+      <point x="336.909" y="412.473"/>
+      <point x="364.766" y="426.638" type="curve"/>
+      <point x="435.366" y="461.298"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Authored voiced laryngeal spirant with native alternating Latin stress and full round terminals.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>spirantVoicedlaryngeal</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

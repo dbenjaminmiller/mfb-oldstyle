@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.057" format="2">
+  <advance width="810"/>
+  <anchor x="405" y="801" name="top"/>
+  <anchor x="405" y="0" name="dotbelow"/>
+  <anchor x="405" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="203.416" y="-5"/>
+      <point x="405" y="-5" type="curve" smooth="yes"/>
+      <point x="606.584" y="-5"/>
+      <point x="770" y="158.416"/>
+      <point x="770" y="360" type="curve" smooth="yes"/>
+      <point x="770" y="561.584"/>
+      <point x="606.584" y="725"/>
+      <point x="405" y="725" type="curve" smooth="yes"/>
+      <point x="203.416" y="725"/>
+      <point x="40" y="561.584"/>
+      <point x="40" y="360" type="curve" smooth="yes"/>
+      <point x="40" y="158.416"/>
+    </contour>
+    <contour>
+      <point x="591.672" y="22"/>
+      <point x="405" y="22" type="curve" smooth="yes"/>
+      <point x="218.328" y="22"/>
+      <point x="67" y="173.328"/>
+      <point x="67" y="360" type="curve" smooth="yes"/>
+      <point x="67" y="546.672"/>
+      <point x="218.328" y="698"/>
+      <point x="405" y="698" type="curve" smooth="yes"/>
+      <point x="591.672" y="698"/>
+      <point x="743" y="546.672"/>
+      <point x="743" y="360" type="curve" smooth="yes"/>
+      <point x="743" y="173.328"/>
+    </contour>
+    <contour>
+      <point x="378.49" y="312"/>
+      <point x="405" y="312" type="curve" smooth="yes"/>
+      <point x="431.51" y="312"/>
+      <point x="453" y="333.49"/>
+      <point x="453" y="360" type="curve" smooth="yes"/>
+      <point x="453" y="386.51"/>
+      <point x="431.51" y="408"/>
+      <point x="405" y="408" type="curve" smooth="yes"/>
+      <point x="378.49" y="408"/>
+      <point x="357" y="386.51"/>
+      <point x="357" y="360" type="curve" smooth="yes"/>
+      <point x="357" y="333.49"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>TS3</string>
+          <key>legacy_name</key>
+          <string>uni0298.old</string>
+          <key>native_donor</key>
+          <string>native circular sign geometry; thin large old bullseye</string>
+          <key>slot</key>
+          <integer>57</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -2,9 +2,10 @@
 <glyph name="Uhorntilde" format="2">
   <advance width="869"/>
   <unicode hex="1EEE"/>
+  <anchor x="655" y="910" name="top"/>
   <outline>
     <component base="Uhorn"/>
-    <component base="tildecomb" xOffset="279" yOffset="247"/>
+    <component base="tildecomb" xOffset="429" yOffset="323"/>
   </outline>
   <lib>
     <dict>

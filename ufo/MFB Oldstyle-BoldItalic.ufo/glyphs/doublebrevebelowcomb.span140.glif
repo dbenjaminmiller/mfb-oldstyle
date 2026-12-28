@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="doublebrevebelowcomb.span140" format="2">
+  <advance width="0"/>
+  <anchor x="0" y="0" name="_dotbelow"/>
+  <anchor x="-92.513" y="-345" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="3.718" y="-367.364"/>
+      <point x="128.979" y="-367.364" type="curve" smooth="yes"/>
+      <point x="254.239" y="-367.364"/>
+      <point x="387.787" y="-310.246"/>
+      <point x="506.888" y="-202.375" type="curve"/>
+      <point x="465.806" y="-202.375" type="line"/>
+      <point x="377.573" y="-262.826"/>
+      <point x="267.312" y="-288.653"/>
+      <point x="150.07" y="-288.653" type="curve" smooth="yes"/>
+      <point x="32.828" y="-288.653"/>
+      <point x="-63.594" y="-262.826"/>
+      <point x="-119.431" y="-202.375" type="curve"/>
+      <point x="-160.513" y="-202.375" type="line"/>
+      <point x="-99.22" y="-310.246"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Below-spanning mark lowered by an additional 140 units for the actual native anchor/ink depths of both letters.</string>
+          <key>donor</key>
+          <string>doublebrevebelowcomb</string>
+        </dict>
+        <key>com.mfb.release22.heavySupport</key>
+        <string>Fresh profile measured from heavy source and current attachment anchors.</string>
+        <key>com.mfb.release22.heavySupportPending</key>
+        <integer>0</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

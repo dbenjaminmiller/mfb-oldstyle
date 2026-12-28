@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="xabovecomb" format="2">
+  <advance width="0"/>
+  <unicode hex="033D"/>
+  <anchor x="37" y="494" name="_top"/>
+  <anchor x="103" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="-35.444" y="629" type="line"/>
+      <point x="-114.483" y="566.664" type="line"/>
+      <point x="-80.563" y="520.328" type="line"/>
+      <point x="-1.524" y="582.664" type="line"/>
+      <point x="44.109" y="520.328" type="line"/>
+      <point x="102.861" y="566.664" type="line"/>
+      <point x="57.228" y="629" type="line"/>
+      <point x="136.267" y="691.336" type="line"/>
+      <point x="102.347" y="737.672" type="line"/>
+      <point x="23.308" y="675.336" type="line"/>
+      <point x="-22.325" y="737.672" type="line"/>
+      <point x="-81.077" y="691.336" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic above accent/sign; top anchors are provisional until native shaping review.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>xabovecomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native15-degree geometric axis; horizontal levels, stroke area and original advance retained. Individual reading and pair clearance required.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaT3.060" format="2">
+  <advance width="720"/>
+  <outline>
+    <contour>
+      <point x="695" y="145" type="curve"/>
+      <point x="666" y="164" type="line"/>
+      <point x="540" y="13"/>
+      <point x="180" y="13"/>
+      <point x="54" y="164" type="curve"/>
+      <point x="25" y="145" type="line"/>
+      <point x="152" y="-71"/>
+      <point x="568" y="-71"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaT3.060</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>T3:60</string>
+          <key>legacy_name</key>
+          <string>uni203F</string>
+          <key>native_donor</key>
+          <string>native 43-unit IPA line weight; optical tapered arc</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

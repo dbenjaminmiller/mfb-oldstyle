@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="extraHighLeftStemToneBarmod" format="2">
+  <advance width="419"/>
+  <unicode hex="A712"/>
+  <anchor x="209.5" y="-12" name="bottom"/>
+  <anchor x="209.5" y="-12" name="dotbelow"/>
+  <anchor x="209.5" y="738" name="top"/>
+  <outline>
+    <contour>
+      <point x="382" y="654" type="line"/>
+      <point x="382" y="721" type="line"/>
+      <point x="37" y="721" type="line"/>
+      <point x="37" y="0" type="line"/>
+      <point x="105" y="0" type="line"/>
+      <point x="105" y="654" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>extraHighLeftStemToneBarmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.heavyTone</key>
+        <dict>
+          <key>construction</key>
+          <string>Coherent monoline system from measured heavy native bar cross-section and plus width.</string>
+          <key>contour</key>
+          <integer>67</integer>
+          <key>kind</key>
+          <string>standalone</string>
+          <key>staff</key>
+          <integer>68</integer>
+          <key>status</key>
+          <string>Source regenerated; native/spacing review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

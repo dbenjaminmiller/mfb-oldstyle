@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Osmall" format="2">
+  <advance width="572"/>
+  <unicode hex="1D0F"/>
+  <anchor x="286" y="-16" name="attachcedilla"/>
+  <anchor x="286" y="234" name="center"/>
+  <anchor x="286" y="0" name="commaaccentbelow"/>
+  <anchor x="286" y="-8" name="dotbelow"/>
+  <anchor x="335" y="0" name="ogonek"/>
+  <anchor x="286.599" y="-30.718" name="palatalhook"/>
+  <anchor x="286.663" y="-30.718" name="retroflexhook"/>
+  <anchor x="286" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="39.77" y="370.991"/>
+      <point x="39.77" y="234.467" type="curve" smooth="yes"/>
+      <point x="39.77" y="98.016"/>
+      <point x="150.915" y="-13.078"/>
+      <point x="286.212" y="-13.078" type="curve" smooth="yes"/>
+      <point x="421.499" y="-13.078"/>
+      <point x="532.654" y="98.026"/>
+      <point x="532.654" y="234.467" type="curve" smooth="yes"/>
+      <point x="532.654" y="370.97"/>
+      <point x="421.586" y="481.078"/>
+      <point x="286.212" y="481.078" type="curve" smooth="yes"/>
+      <point x="150.818" y="481.078"/>
+    </contour>
+    <contour>
+      <point x="396.782" y="367.648"/>
+      <point x="396.782" y="235.401" type="curve" smooth="yes"/>
+      <point x="396.782" y="103.192"/>
+      <point x="351.85" y="25.051"/>
+      <point x="286.212" y="25.051" type="curve" smooth="yes"/>
+      <point x="221.423" y="25.051"/>
+      <point x="175.642" y="102.28"/>
+      <point x="175.642" y="235.401" type="curve" smooth="yes"/>
+      <point x="175.642" y="366.715"/>
+      <point x="220.527" y="442.949"/>
+      <point x="286.212" y="442.949" type="curve" smooth="yes"/>
+      <point x="351.923" y="442.949"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; o.sc</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Osmall</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

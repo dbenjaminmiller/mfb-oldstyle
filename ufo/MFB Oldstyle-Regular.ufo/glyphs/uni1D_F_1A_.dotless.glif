@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF1A.dotless" format="2">
+  <advance width="353"/>
+  <anchor x="169.5" y="558" name="top"/>
+  <anchor x="169.5" y="-174" name="dotbelow"/>
+  <anchor x="169.5" y="-174" name="bottom"/>
+  <anchor x="169.5" y="234" name="center"/>
+  <anchor x="248.4" y="-174" name="palatalhook"/>
+  <anchor x="248.4" y="-174" name="retroflexhook"/>
+  <anchor x="169.5" y="-174" name="commaaccentbelow"/>
+  <anchor x="240.716" y="-191" name="attachcedilla"/>
+  <anchor x="273.263" y="-174" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="185" y="-94"/>
+      <point x="185" y="-28" type="curve" smooth="yes"/>
+      <point x="185" y="234.5" type="line"/>
+      <point x="264" y="234.5" type="line"/>
+      <point x="264" y="271.5" type="line"/>
+      <point x="185" y="271.5" type="line"/>
+      <point x="185" y="490" type="line"/>
+      <point x="34" y="442" type="line"/>
+      <point x="34" y="412" type="line"/>
+      <point x="92" y="403"/>
+      <point x="102" y="399"/>
+      <point x="102" y="337" type="curve" smooth="yes"/>
+      <point x="102" y="271.5" type="line"/>
+      <point x="15" y="271.5" type="line"/>
+      <point x="15" y="234.5" type="line"/>
+      <point x="102" y="234.5" type="line"/>
+      <point x="102" y="22" type="line" smooth="yes"/>
+      <point x="102" y="-154"/>
+      <point x="209" y="-188"/>
+      <point x="254" y="-188" type="curve" smooth="yes"/>
+      <point x="291" y="-188"/>
+      <point x="324" y="-165"/>
+      <point x="324" y="-129" type="curve" smooth="yes"/>
+      <point x="324" y="-97"/>
+      <point x="299" y="-76"/>
+      <point x="270" y="-76" type="curve" smooth="yes"/>
+      <point x="226" y="-76"/>
+      <point x="222" y="-123"/>
+      <point x="207" y="-123" type="curve" smooth="yes"/>
+      <point x="196" y="-123"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=uni1DF1A</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=uni1DF1A</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native uni1DF1A body with only its separate dot contour removed.</string>
+          <key>donor</key>
+          <string>uni1DF1A</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

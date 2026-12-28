@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hturnedfishhook" format="2">
+  <advance width="557"/>
+  <unicode hex="02AE"/>
+  <anchor x="255.005" y="-264" name="attachcedilla"/>
+  <anchor x="180.073" y="-247" name="bottom"/>
+  <anchor x="310.832" y="241" name="center"/>
+  <anchor x="180.073" y="-247" name="commaaccentbelow"/>
+  <anchor x="69" y="-247" name="dotbelow"/>
+  <anchor x="302.72" y="-247" name="ogonek"/>
+  <anchor x="286.4" y="-252" name="palatalhook"/>
+  <anchor x="286.4" y="-252" name="retroflexhook"/>
+  <anchor x="378.623" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="209.48" y="213"/>
+      <point x="229.48" y="277" type="curve" smooth="yes"/>
+      <point x="279.48" y="437"/>
+      <point x="186.648" y="482"/>
+      <point x="112.183" y="482" type="curve" smooth="yes"/>
+      <point x="58.633" y="482"/>
+      <point x="15.283" y="452.25"/>
+      <point x="15.283" y="415.7" type="curve" smooth="yes"/>
+      <point x="15.283" y="392.75"/>
+      <point x="32.283" y="374.05"/>
+      <point x="54.383" y="374.05" type="curve" smooth="yes"/>
+      <point x="94.333" y="374.05"/>
+      <point x="100.283" y="436.1"/>
+      <point x="142.783" y="436.1" type="curve" smooth="yes"/>
+      <point x="200" y="436.1"/>
+      <point x="90.48" y="160"/>
+      <point x="90.48" y="75" type="curve" smooth="yes"/>
+      <point x="90.48" y="34"/>
+      <point x="119.48" y="0"/>
+      <point x="160.48" y="0" type="curve" smooth="yes"/>
+      <point x="217.48" y="0"/>
+      <point x="269.48" y="67"/>
+      <point x="304.48" y="122" type="curve"/>
+      <point x="331.48" y="164"/>
+      <point x="361.48" y="220"/>
+      <point x="387.48" y="269" type="curve"/>
+      <point x="246.729" y="-261" type="line"/>
+      <point x="414.729" y="-224" type="line"/>
+      <point x="421.729" y="-196" type="line"/>
+      <point x="390.729" y="-194"/>
+      <point x="363.729" y="-187"/>
+      <point x="363.729" y="-162" type="curve" smooth="yes"/>
+      <point x="363.729" y="-149"/>
+      <point x="371.729" y="-117"/>
+      <point x="378.729" y="-90" type="curve"/>
+      <point x="531.48" y="482" type="line"/>
+      <point x="445.48" y="482" type="line"/>
+      <point x="391.48" y="372"/>
+      <point x="349.48" y="275"/>
+      <point x="293.48" y="181" type="curve"/>
+      <point x="266.48" y="136"/>
+      <point x="219.48" y="63"/>
+      <point x="187.48" y="63" type="curve" smooth="yes"/>
+      <point x="177.48" y="63"/>
+      <point x="172.48" y="71"/>
+      <point x="172.48" y="83" type="curve" smooth="yes"/>
+      <point x="172.48" y="113"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native turned-h bowl/right descender with a measured fishhook-r head on the left arm; local head-to-bowl transition remains provisional.</string>
+          <key>donor</key>
+          <string>613</string>
+          <key>status</key>
+          <string>complete-scope initial drawing; all refinement and native review remain pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

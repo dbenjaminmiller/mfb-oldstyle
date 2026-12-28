@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="es-cy.sc" format="2">
+  <advance width="502"/>
+  <anchor x="241" y="-17" name="attachcedilla"/>
+  <anchor x="244" y="558" name="top"/>
+  <anchor x="253.7" y="-4" name="palatalhook"/>
+  <anchor x="253.7" y="-4" name="retroflexhook"/>
+  <anchor x="248" y="0" name="bottom"/>
+  <anchor x="248" y="0" name="dotbelow"/>
+  <anchor x="251" y="250.5" name="center"/>
+  <outline>
+    <component base="c.sc" identifier="E672221F"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=c.sc</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=c.sc</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>uppercase</key>
+          <string>0421</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>donor</key>
+          <string>c.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>E672221F</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

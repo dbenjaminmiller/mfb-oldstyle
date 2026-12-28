@@ -2,15 +2,17 @@
 <glyph name="Sacutedotaccent" format="2">
   <advance width="602"/>
   <unicode hex="1E64"/>
+  <anchor x="225" y="-9" name="dotbelow"/>
+  <anchor x="673" y="1177" name="top"/>
   <outline>
     <component base="S"/>
     <component base="acutecomb" xOffset="260" yOffset="247"/>
-    <component base="dotaccentcomb" xOffset="323" yOffset="384"/>
+    <component base="dotaccentcomb" xOffset="283" yOffset="420"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

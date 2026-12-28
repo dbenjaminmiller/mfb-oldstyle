@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="blank" format="2">
+  <advance width="270"/>
+  <unicode hex="2423"/>
+  <outline>
+    <contour>
+      <point x="14" y="70" type="line"/>
+      <point x="14" y="-113" type="line"/>
+      <point x="256" y="-113" type="line"/>
+      <point x="256" y="70" type="line"/>
+      <point x="206" y="70" type="line"/>
+      <point x="206" y="-63" type="line"/>
+      <point x="64" y="-63" type="line"/>
+      <point x="64" y="70" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex-shared</key>
+        <dict>
+          <key>construction</key>
+          <string>Open-box visible-space sign using the exact native word-space advance and native50-unit underscore rule weight.</string>
+          <key>status</key>
+          <string>source refinement candidate; native review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

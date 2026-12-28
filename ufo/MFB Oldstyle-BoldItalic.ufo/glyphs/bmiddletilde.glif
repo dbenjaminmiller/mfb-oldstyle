@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bmiddletilde" format="2">
+  <advance width="572"/>
+  <unicode hex="1D6C"/>
+  <anchor x="187" y="-17" name="attachcedilla"/>
+  <anchor x="182" y="-7" name="bottom"/>
+  <anchor x="250" y="245" name="center"/>
+  <anchor x="182" y="-7" name="commaaccentbelow"/>
+  <anchor x="137" y="-7" name="dotbelow"/>
+  <anchor x="257" y="0" name="ogonek"/>
+  <anchor x="203.161" y="-18.718" name="palatalhook"/>
+  <anchor x="203.567" y="-18.718" name="retroflexhook"/>
+  <anchor x="517" y="747" name="top"/>
+  <outline>
+    <contour>
+      <point x="115" y="-14"/>
+      <point x="207" y="-14" type="curve" smooth="yes"/>
+      <point x="376" y="-14"/>
+      <point x="548" y="184"/>
+      <point x="548" y="345" type="curve" smooth="yes"/>
+      <point x="548" y="448"/>
+      <point x="460" y="491"/>
+      <point x="376" y="491" type="curve" smooth="yes"/>
+      <point x="321" y="491"/>
+      <point x="286" y="479"/>
+      <point x="267" y="460" type="curve"/>
+      <point x="286.059" y="535.96" type="line"/>
+      <point x="321.062" y="536.019"/>
+      <point x="376.004" y="588.744"/>
+      <point x="384" y="596.28" type="curve"/>
+      <point x="349" y="604.4" type="line"/>
+      <point x="336" y="593.38"/>
+      <point x="319" y="578.88"/>
+      <point x="307" y="578.88" type="curve" smooth="yes"/>
+      <point x="304.066" y="578.88"/>
+      <point x="300.737" y="579.257"/>
+      <point x="297.09" y="579.925" type="curve"/>
+      <point x="336" y="735" type="line"/>
+      <point x="129" y="711" type="line"/>
+      <point x="117" y="664" type="line"/>
+      <point x="161" y="660"/>
+      <point x="190" y="652"/>
+      <point x="190" y="633" type="curve" smooth="yes"/>
+      <point x="190" y="628.761"/>
+      <point x="188.003" y="619.42"/>
+      <point x="185.16" y="608.215" type="curve"/>
+      <point x="151.202" y="604.843"/>
+      <point x="111.994" y="567.512"/>
+      <point x="91" y="548.14" type="curve"/>
+      <point x="126" y="540.02" type="line"/>
+      <point x="143" y="553.94"/>
+      <point x="156" y="565.54"/>
+      <point x="169" y="565.54" type="curve" smooth="yes"/>
+      <point x="170.297" y="565.54"/>
+      <point x="171.699" y="565.454"/>
+      <point x="173.196" y="565.29" type="curve"/>
+      <point x="58" y="177" type="line"/>
+      <point x="50" y="150"/>
+      <point x="42" y="118"/>
+      <point x="42" y="93" type="curve" smooth="yes"/>
+      <point x="42" y="33"/>
+    </contour>
+    <contour>
+      <point x="280" y="40"/>
+      <point x="230" y="40" type="curve" smooth="yes"/>
+      <point x="192" y="40"/>
+      <point x="168" y="62"/>
+      <point x="168" y="99" type="curve" smooth="yes"/>
+      <point x="168" y="146"/>
+      <point x="207" y="279"/>
+      <point x="245" y="349" type="curve"/>
+      <point x="277" y="409"/>
+      <point x="312" y="430"/>
+      <point x="346" y="430" type="curve" smooth="yes"/>
+      <point x="382" y="430"/>
+      <point x="401" y="406"/>
+      <point x="401" y="352" type="curve" smooth="yes"/>
+      <point x="401" y="286"/>
+      <point x="371" y="195"/>
+      <point x="353" y="153" type="curve"/>
+      <point x="323" y="82"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic tilde through measured body ink at full accent weight; authored body remains exact outside crossing.</string>
+          <key>donor</key>
+          <string>b</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>bmiddletilde</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

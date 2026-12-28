@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zsmall" format="2">
+  <advance width="437"/>
+  <unicode hex="1D22"/>
+  <anchor x="218.25" y="558" name="top"/>
+  <anchor x="218.25" y="0" name="dotbelow"/>
+  <anchor x="218.25" y="234" name="center"/>
+  <anchor x="200.2" y="-11" name="palatalhook"/>
+  <anchor x="200.2" y="-11" name="retroflexhook"/>
+  <anchor x="218.25" y="0" name="commaaccentbelow"/>
+  <anchor x="218.25" y="-3" name="attachcedilla"/>
+  <anchor x="328.424" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="246.38" y="430.635" type="curve" smooth="yes"/>
+      <point x="297.79" y="430.635" type="line"/>
+      <point x="28.13" y="21.485" type="line"/>
+      <point x="41.71" y="0" type="line"/>
+      <point x="358.9" y="0" type="line"/>
+      <point x="408.37" y="129.844" type="line"/>
+      <point x="373.45" y="145.725" type="line"/>
+      <point x="328.83" y="78.467"/>
+      <point x="291.97" y="37.365"/>
+      <point x="180.42" y="37.365" type="curve" smooth="yes"/>
+      <point x="129.98" y="37.365" type="line"/>
+      <point x="399.64" y="447.449" type="line"/>
+      <point x="385.09" y="468" type="line"/>
+      <point x="86.33" y="468" type="line"/>
+      <point x="38.8" y="346.563" type="line"/>
+      <point x="73.72" y="330.683" type="line"/>
+      <point x="113.49" y="388.599"/>
+      <point x="155.2" y="430.635"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; z.sc</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

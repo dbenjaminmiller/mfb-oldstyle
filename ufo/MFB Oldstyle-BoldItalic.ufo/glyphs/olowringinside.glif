@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="olowringinside" format="2">
+  <advance width="564"/>
+  <unicode hex="2C7A"/>
+  <anchor x="219" y="-17" name="attachcedilla"/>
+  <anchor x="216" y="-7" name="bottom"/>
+  <anchor x="284" y="245" name="center"/>
+  <anchor x="216" y="-7" name="commaaccentbelow"/>
+  <anchor x="157" y="-7" name="dotbelow"/>
+  <anchor x="277" y="0" name="ogonek"/>
+  <anchor x="227.798" y="-9.718" name="palatalhook"/>
+  <anchor x="228.205" y="-9.718" name="retroflexhook"/>
+  <anchor x="472" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="108" y="-14"/>
+      <point x="223" y="-14" type="curve" smooth="yes"/>
+      <point x="322" y="-14"/>
+      <point x="396" y="35"/>
+      <point x="445" y="86" type="curve"/>
+      <point x="510" y="153"/>
+      <point x="540" y="239"/>
+      <point x="540" y="319" type="curve" smooth="yes"/>
+      <point x="540" y="417"/>
+      <point x="458" y="490"/>
+      <point x="342" y="490" type="curve" smooth="yes"/>
+      <point x="288" y="490"/>
+      <point x="235" y="472"/>
+      <point x="184" y="440" type="curve"/>
+      <point x="98" y="386"/>
+      <point x="24" y="272"/>
+      <point x="24" y="153" type="curve" smooth="yes"/>
+      <point x="24" y="54"/>
+    </contour>
+    <contour>
+      <point x="382.785" y="242.336"/>
+      <point x="359.38" y="170.345" type="curve"/>
+      <point x="346.015" y="196.896"/>
+      <point x="318.467" y="214"/>
+      <point x="282.341" y="214" type="curve" smooth="yes"/>
+      <point x="234.284" y="214"/>
+      <point x="185.187" y="183.733"/>
+      <point x="157.901" y="141.223" type="curve"/>
+      <point x="165.641" y="203.483"/>
+      <point x="195.821" y="296.881"/>
+      <point x="226" y="365" type="curve"/>
+      <point x="250" y="419"/>
+      <point x="287" y="444"/>
+      <point x="335" y="444" type="curve" smooth="yes"/>
+      <point x="381" y="444"/>
+      <point x="408" y="416"/>
+      <point x="408" y="363" type="curve" smooth="yes"/>
+      <point x="408" y="332.86"/>
+    </contour>
+    <contour>
+      <point x="320.978" y="134.271"/>
+      <point x="313.135" y="105" type="curve" smooth="yes"/>
+      <point x="305.292" y="75.729"/>
+      <point x="272.07" y="52"/>
+      <point x="238.933" y="52" type="curve" smooth="yes"/>
+      <point x="205.796" y="52"/>
+      <point x="185.292" y="75.729"/>
+      <point x="193.135" y="105" type="curve" smooth="yes"/>
+      <point x="200.978" y="134.271"/>
+      <point x="234.199" y="158"/>
+      <point x="267.336" y="158" type="curve" smooth="yes"/>
+      <point x="300.473" y="158"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native o with an optically open low ring, joined into its bottom stroke; the ring keeps its own counter and native round stress.</string>
+          <key>donor</key>
+          <string>o</string>
+          <key>status</key>
+          <string>initial anatomy draft; five complete visual cycles pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native o with a separately weighted round low ring; counter enlarged optically and connected to the original lower bowl.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>olowringinside</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

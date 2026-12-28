@@ -2,10 +2,11 @@
 <glyph name="Odotaccentmacron" format="2">
   <advance width="765"/>
   <unicode hex="0230"/>
+  <anchor x="381" y="-13" name="dotbelow"/>
   <outline>
     <component base="O"/>
     <component base="dotaccentcomb" xOffset="305" yOffset="255"/>
-    <component base="macroncomb" xOffset="245" yOffset="467"/>
+    <component base="macroncomb" xOffset="245" yOffset="490"/>
   </outline>
   <lib>
     <dict>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dze-cy" format="2">
+  <advance width="568"/>
+  <unicode hex="0405"/>
+  <anchor x="284" y="813" name="top"/>
+  <anchor x="284" y="0" name="bottom"/>
+  <anchor x="284" y="0" name="dotbelow"/>
+  <anchor x="284" y="360" name="center"/>
+  <outline>
+    <component base="S" identifier="B11CBBA8"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=S</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=S</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string>S</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>B11CBBA8</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

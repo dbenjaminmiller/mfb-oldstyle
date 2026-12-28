@@ -2,10 +2,11 @@
 <glyph name="idieresisacute" format="2">
   <advance width="317"/>
   <unicode hex="1E2F"/>
+  <anchor x="160" y="941" name="top"/>
   <outline>
     <component base="idotless"/>
     <component base="dieresiscomb" xOffset="9"/>
-    <component base="acutecomb" xOffset="82" yOffset="168"/>
+    <component base="acutecomb" xOffset="82" yOffset="202"/>
   </outline>
   <lib>
     <dict>

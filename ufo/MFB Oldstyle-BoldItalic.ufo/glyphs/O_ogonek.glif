@@ -2,6 +2,7 @@
 <glyph name="Oogonek" format="2">
   <advance width="768"/>
   <unicode hex="01EA"/>
+  <anchor x="208" y="-186" name="dotbelow"/>
   <outline>
     <component base="O"/>
     <component base="ogonekcomb" xOffset="330"/>

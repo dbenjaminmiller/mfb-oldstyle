@@ -2,10 +2,11 @@
 <glyph name="utildeacute" format="2">
   <advance width="572"/>
   <unicode hex="1E79"/>
+  <anchor x="592" y="857" name="top"/>
   <outline>
     <component base="u"/>
     <component base="tildecomb" xOffset="116"/>
-    <component base="acutecomb" xOffset="246" yOffset="165"/>
+    <component base="acutecomb" xOffset="254" yOffset="172"/>
   </outline>
   <lib>
     <dict>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hardsign-cy.loclBGR" format="2">
+  <advance width="685"/>
+  <anchor x="324" y="-4" name="bottom"/>
+  <anchor x="324" y="238" name="center"/>
+  <anchor x="324" y="-4" name="dotbelow"/>
+  <anchor x="312" y="672" name="top"/>
+  <outline>
+    <contour>
+      <point x="318.269" y="473.225"/>
+      <point x="285.167" y="453.616" type="curve"/>
+      <point x="285.167" y="597.065" type="line"/>
+      <point x="42.612" y="597.065" type="line"/>
+      <point x="19" y="489.992" type="line"/>
+      <point x="64.003" y="474.421" type="line"/>
+      <point x="94.851" y="520.682"/>
+      <point x="118.838" y="546.445"/>
+      <point x="154.309" y="546.445" type="curve"/>
+      <point x="154.309" y="-13.215" type="line"/>
+      <point x="206.113" y="-18.298" type="line"/>
+      <point x="254.528" y="40.541" type="line"/>
+      <point x="282.482" y="12.493"/>
+      <point x="331.504" y="-14.232"/>
+      <point x="403.042" y="-14.232" type="curve" smooth="yes"/>
+      <point x="551.388" y="-14.232"/>
+      <point x="645.122" y="109.421"/>
+      <point x="645.122" y="244.103" type="curve" smooth="yes"/>
+      <point x="645.122" y="384.292"/>
+      <point x="529.067" y="490.885"/>
+      <point x="402" y="490.885" type="curve" smooth="yes"/>
+      <point x="350.964" y="490.885"/>
+    </contour>
+    <contour>
+      <point x="493.999" y="366.75"/>
+      <point x="493.999" y="231.897" type="curve" smooth="yes"/>
+      <point x="493.999" y="106.443"/>
+      <point x="449.877" y="49.801"/>
+      <point x="379.935" y="49.801" type="curve" smooth="yes"/>
+      <point x="322.62" y="49.801"/>
+      <point x="298.585" y="80.285"/>
+      <point x="281.628" y="113.18" type="curve"/>
+      <point x="281.628" y="361.459" type="line"/>
+      <point x="298.933" y="379.041"/>
+      <point x="344.036" y="424.047"/>
+      <point x="383.401" y="424.047" type="curve" smooth="yes"/>
+      <point x="442.668" y="424.047"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>hardsign-cy.loclBGR</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

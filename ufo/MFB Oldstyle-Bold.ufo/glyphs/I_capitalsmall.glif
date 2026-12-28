@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Icapitalsmall" format="2">
+  <advance width="408"/>
+  <unicode hex="A7AE"/>
+  <anchor x="192" y="0" name="dotbelow"/>
+  <anchor x="195" y="0" name="ogonek"/>
+  <anchor x="203" y="813" name="top"/>
+  <outline>
+    <component base="I" identifier="D50D2A55"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=I</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=I</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>D50D2A55</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

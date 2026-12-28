@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eshretroflexhook" format="2">
+  <advance width="690"/>
+  <unicode hex="1D98"/>
+  <anchor x="103.784" y="-342" name="attachcedilla"/>
+  <anchor x="195" y="-338" name="bottom"/>
+  <anchor x="350.069" y="241" name="center"/>
+  <anchor x="195" y="-338" name="commaaccentbelow"/>
+  <anchor x="136" y="-346" name="dotbelow"/>
+  <anchor x="117.89" y="-325" name="ogonek"/>
+  <anchor x="96.8" y="-325" name="palatalhook"/>
+  <anchor x="96.8" y="-325" name="retroflexhook"/>
+  <anchor x="601" y="736" name="top"/>
+  <outline>
+    <contour>
+      <point x="296.685" y="116"/>
+      <point x="260.685" y="-31" type="curve"/>
+      <point x="246.685" y="-89"/>
+      <point x="212.685" y="-119"/>
+      <point x="176.685" y="-119" type="curve" smooth="yes"/>
+      <point x="139.685" y="-119"/>
+      <point x="115.685" y="-92"/>
+      <point x="104.685" y="-65" type="curve"/>
+      <point x="69.685" y="-76" type="line"/>
+      <point x="30.685" y="-245" type="line"/>
+      <point x="10.685" y="-320"/>
+      <point x="36.685" y="-367"/>
+      <point x="93.685" y="-367" type="curve" smooth="yes"/>
+      <point x="141.685" y="-367"/>
+      <point x="188.685" y="-337"/>
+      <point x="188.685" y="-294" type="curve" smooth="yes"/>
+      <point x="188.685" y="-269"/>
+      <point x="172.685" y="-253"/>
+      <point x="148.685" y="-253" type="curve" smooth="yes"/>
+      <point x="123.685" y="-253"/>
+      <point x="106.685" y="-271"/>
+      <point x="106.685" y="-294" type="curve" smooth="yes"/>
+      <point x="106.685" y="-308"/>
+      <point x="102.685" y="-325"/>
+      <point x="85.685" y="-325" type="curve" smooth="yes"/>
+      <point x="67.685" y="-325"/>
+      <point x="74.685" y="-286"/>
+      <point x="85.685" y="-245" type="curve"/>
+      <point x="104.685" y="-175" type="line"/>
+      <point x="110.685" y="-183"/>
+      <point x="125.685" y="-188"/>
+      <point x="140.685" y="-188" type="curve" smooth="yes"/>
+      <point x="211.685" y="-188"/>
+      <point x="271.685" y="-105"/>
+      <point x="307.685" y="-36" type="curve"/>
+      <point x="375.685" y="94"/>
+      <point x="415.685" y="284"/>
+      <point x="446.685" y="410" type="curve"/>
+      <point x="464.685" y="485" type="line"/>
+      <point x="490.685" y="582"/>
+      <point x="516.685" y="659"/>
+      <point x="552.685" y="659" type="curve" smooth="yes"/>
+      <point x="574.685" y="659"/>
+      <point x="592.685" y="632"/>
+      <point x="622.685" y="632" type="curve" smooth="yes"/>
+      <point x="649.685" y="632"/>
+      <point x="667.685" y="654"/>
+      <point x="667.685" y="677" type="curve" smooth="yes"/>
+      <point x="667.685" y="701"/>
+      <point x="648.685" y="724"/>
+      <point x="610.685" y="724" type="curve" smooth="yes"/>
+      <point x="542.685" y="724"/>
+      <point x="442.685" y="650"/>
+      <point x="388.685" y="485" type="curve"/>
+      <point x="365.685" y="410" type="line"/>
+      <point x="330.685" y="291"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with rightward retroflex return fitted from its actual native j curve; original bowl/aperture preserved. Individual terminal transitions remain review findings.</string>
+          <key>donor</key>
+          <string>643</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

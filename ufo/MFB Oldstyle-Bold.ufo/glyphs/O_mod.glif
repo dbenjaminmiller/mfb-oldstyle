@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omod" format="2">
+  <advance width="447"/>
+  <unicode hex="1D3C"/>
+  <anchor x="224" y="322" name="dotbelow"/>
+  <anchor x="224" y="809" name="top"/>
+  <outline>
+    <contour>
+      <point x="130.275" y="317.1"/>
+      <point x="224.325" y="317.1" type="curve" smooth="yes"/>
+      <point x="329.375" y="317.1"/>
+      <point x="410.225" y="402.35"/>
+      <point x="410.225" y="526.1" type="curve" smooth="yes"/>
+      <point x="410.225" y="646.55"/>
+      <point x="329.925" y="733.45"/>
+      <point x="223.225" y="733.45" type="curve" smooth="yes"/>
+      <point x="115.975" y="733.45"/>
+      <point x="36.775" y="644.9"/>
+      <point x="36.775" y="526.1" type="curve" smooth="yes"/>
+      <point x="36.775" y="388.05"/>
+    </contour>
+    <contour>
+      <point x="285.375" y="341.3"/>
+      <point x="222.675" y="341.3" type="curve" smooth="yes"/>
+      <point x="166.025" y="341.3"/>
+      <point x="130.275" y="400.15"/>
+      <point x="130.275" y="525" type="curve" smooth="yes"/>
+      <point x="130.275" y="690.55"/>
+      <point x="190.775" y="709.25"/>
+      <point x="224.875" y="709.25" type="curve" smooth="yes"/>
+      <point x="286.475" y="709.25"/>
+      <point x="316.725" y="647.1"/>
+      <point x="316.725" y="521.7" type="curve" smooth="yes"/>
+      <point x="316.725" y="402.35"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+004F body, 0.55 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>O</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cPalatalhook" format="2">
+  <advance width="582"/>
+  <unicode hex="A794"/>
+  <anchor x="358" y="-194" name="attachcedilla"/>
+  <anchor x="314" y="-184" name="bottom"/>
+  <anchor x="294" y="238" name="center"/>
+  <anchor x="314" y="-184" name="commaaccentbelow"/>
+  <anchor x="295" y="-186" name="dotbelow"/>
+  <anchor x="399" y="-177" name="ogonek"/>
+  <anchor x="372.536" y="-177.718" name="palatalhook"/>
+  <anchor x="372.601" y="-177.718" name="retroflexhook"/>
+  <anchor x="294" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="41" y="370.247"/>
+      <point x="41" y="222.744" type="curve" smooth="yes"/>
+      <point x="41" y="82.878"/>
+      <point x="161.264" y="-14.232"/>
+      <point x="304.106" y="-14.232" type="curve" smooth="yes"/>
+      <point x="356.702" y="-14.232"/>
+      <point x="391.066" y="2.216"/>
+      <point x="419.658" y="25.366" type="curve"/>
+      <point x="419.658" y="-29.087" type="line" smooth="yes"/>
+      <point x="419.658" y="-90.043"/>
+      <point x="416.013" y="-117.188"/>
+      <point x="413.707" y="-117.188" type="curve" smooth="yes"/>
+      <point x="399.501" y="-117.188"/>
+      <point x="397.766" y="-64.382"/>
+      <point x="350.707" y="-64.382" type="curve" smooth="yes"/>
+      <point x="314.404" y="-64.382"/>
+      <point x="282.929" y="-90.951"/>
+      <point x="282.929" y="-131.138" type="curve" smooth="yes"/>
+      <point x="282.929" y="-168.187"/>
+      <point x="322.108" y="-191"/>
+      <point x="366.707" y="-191" type="curve" smooth="yes"/>
+      <point x="419.472" y="-191"/>
+      <point x="543.372" y="-156.36"/>
+      <point x="543.372" y="22.305" type="curve" smooth="yes"/>
+      <point x="543.372" y="137.068" type="line"/>
+      <point x="485.834" y="159.977" type="line"/>
+      <point x="424.281" y="91.042"/>
+      <point x="370.801" y="52.959"/>
+      <point x="326.498" y="52.959" type="curve" smooth="yes"/>
+      <point x="245.728" y="52.959"/>
+      <point x="190.65" y="133.537"/>
+      <point x="190.65" y="253.256" type="curve" smooth="yes"/>
+      <point x="190.65" y="365.815"/>
+      <point x="230.883" y="440.476"/>
+      <point x="300.687" y="440.476" type="curve" smooth="yes"/>
+      <point x="392.018" y="440.476"/>
+      <point x="356.488" y="324.946"/>
+      <point x="437.599" y="324.946" type="curve" smooth="yes"/>
+      <point x="475.789" y="324.946"/>
+      <point x="503.543" y="357.622"/>
+      <point x="503.543" y="393.615" type="curve" smooth="yes"/>
+      <point x="503.543" y="447.06"/>
+      <point x="417.872" y="489.893"/>
+      <point x="323.132" y="489.893" type="curve" smooth="yes"/>
+      <point x="167.932" y="489.893"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native c bowl with its lower mouth redrawn into a continuous palatal hook.</string>
+          <key>donor</key>
+          <string>c</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>cPalatalhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

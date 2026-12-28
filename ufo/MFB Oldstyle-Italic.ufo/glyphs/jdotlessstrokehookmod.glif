@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jdotlessstrokehookmod" format="2">
+  <advance width="474"/>
+  <unicode hex="10798"/>
+  <anchor x="91" y="209" name="dotbelow"/>
+  <anchor x="449" y="848" name="top"/>
+  <outline>
+    <contour>
+      <point x="48.35" y="195.4"/>
+      <point x="67.95" y="195.4" type="curve" smooth="yes"/>
+      <point x="117.65" y="195.4"/>
+      <point x="159.65" y="253.5"/>
+      <point x="184.85" y="301.8" type="curve"/>
+      <point x="212.158" y="354.11"/>
+      <point x="232.916" y="420.156"/>
+      <point x="249.676" y="483.45" type="curve"/>
+      <point x="326.75" y="483.45" type="line"/>
+      <point x="334.815" y="513.55" type="line"/>
+      <point x="257.424" y="513.55" type="line"/>
+      <point x="266.569" y="550.018"/>
+      <point x="274.473" y="584.62"/>
+      <point x="281.656" y="614" type="curve"/>
+      <point x="294.425" y="666.5" type="line"/>
+      <point x="311.099" y="735.06"/>
+      <point x="331.189" y="788.3"/>
+      <point x="356.35" y="788.3" type="curve" smooth="yes"/>
+      <point x="371.75" y="788.3"/>
+      <point x="384.35" y="769.4"/>
+      <point x="405.35" y="769.4" type="curve" smooth="yes"/>
+      <point x="424.25" y="769.4"/>
+      <point x="436.85" y="784.8"/>
+      <point x="436.85" y="800.9" type="curve" smooth="yes"/>
+      <point x="436.85" y="817.7"/>
+      <point x="423.55" y="833.8"/>
+      <point x="396.95" y="833.8" type="curve" smooth="yes"/>
+      <point x="348.861" y="833.8"/>
+      <point x="276.439" y="782.683"/>
+      <point x="241.069" y="666.5" type="curve"/>
+      <point x="225.087" y="614" type="line"/>
+      <point x="216.381" y="584.448"/>
+      <point x="207.821" y="550.103"/>
+      <point x="199.3" y="513.55" type="curve"/>
+      <point x="122.694" y="513.55" type="line"/>
+      <point x="114.628" y="483.45" type="line"/>
+      <point x="192.391" y="483.45" type="line"/>
+      <point x="179.026" y="424.448"/>
+      <point x="165.685" y="361.725"/>
+      <point x="151.95" y="305.3" type="curve"/>
+      <point x="146.35" y="282.2"/>
+      <point x="131.65" y="257.7"/>
+      <point x="103.65" y="259.1" type="curve"/>
+      <point x="76.35" y="260.5" type="line"/>
+      <point x="63.05" y="261.2"/>
+      <point x="37.15" y="252.8"/>
+      <point x="37.15" y="223.4" type="curve" smooth="yes"/>
+      <point x="37.15" y="204.5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+0284, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>jdotlessstrokehook</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Regenerated from the corrected live hooked-barred-j parent at.70 with5-unit optical compensation.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

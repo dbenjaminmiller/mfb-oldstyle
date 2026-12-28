@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fita-cy" format="2">
+  <advance width="600"/>
+  <unicode hex="0473"/>
+  <anchor x="300" y="0" name="bottom"/>
+  <anchor x="300" y="238" name="center"/>
+  <anchor x="300" y="-8" name="dotbelow"/>
+  <anchor x="300" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="39.77" y="378.476"/>
+      <point x="39.77" y="238.475" type="curve" smooth="yes"/>
+      <point x="39.77" y="98.282"/>
+      <point x="155.781" y="-13.295"/>
+      <point x="299.807" y="-13.295" type="curve" smooth="yes"/>
+      <point x="443.823" y="-13.295"/>
+      <point x="559.843" y="98.291"/>
+      <point x="559.843" y="238.475" type="curve" smooth="yes"/>
+      <point x="559.843" y="378.459"/>
+      <point x="443.805" y="488.978"/>
+      <point x="299.807" y="488.978" type="curve" smooth="yes"/>
+      <point x="155.791" y="488.978"/>
+    </contour>
+    <contour>
+      <point x="179.937" y="100.09"/>
+      <point x="175.921" y="222.703" type="curve"/>
+      <point x="423.694" y="222.703" type="line"/>
+      <point x="419.717" y="100.882"/>
+      <point x="370.314" y="30.014"/>
+      <point x="299.807" y="30.014" type="curve" smooth="yes"/>
+      <point x="230.196" y="30.014"/>
+    </contour>
+    <contour>
+      <point x="230.399" y="445.984"/>
+      <point x="299.807" y="445.984" type="curve" smooth="yes"/>
+      <point x="369.295" y="445.984"/>
+      <point x="418.029" y="381.244"/>
+      <point x="423.348" y="265.421" type="curve"/>
+      <point x="176.279" y="265.421" type="line"/>
+      <point x="181.684" y="380.499"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB historical Cyrillic; visual reference only to Unicode, Noto, Old Standard, Monomakh.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>fita-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

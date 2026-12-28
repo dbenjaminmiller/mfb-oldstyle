@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dze-cy" format="2">
+  <advance width="557"/>
+  <unicode hex="0405"/>
+  <anchor x="239" y="0" name="attachcedilla"/>
+  <anchor x="218.561" y="-4" name="bottom"/>
+  <anchor x="316.228" y="360.5" name="center"/>
+  <anchor x="238" y="0" name="commaaccentbelow"/>
+  <anchor x="161" y="0" name="dotbelow"/>
+  <anchor x="534" y="741" name="top"/>
+  <outline>
+    <component base="S" identifier="AA8A9FC1"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=S</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=S</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>S</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0405</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>S</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>AA8A9FC1</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

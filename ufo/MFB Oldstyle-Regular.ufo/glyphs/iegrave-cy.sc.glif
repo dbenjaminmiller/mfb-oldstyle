@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iegrave-cy.sc" format="2">
+  <advance width="514"/>
+  <anchor x="226" y="-17" name="attachcedilla"/>
+  <anchor x="240" y="0" name="dotbelow"/>
+  <anchor x="305" y="0" name="ogonek"/>
+  <anchor x="234" y="726" name="top"/>
+  <anchor x="233.2" y="-8" name="palatalhook"/>
+  <anchor x="233.2" y="-8" name="retroflexhook"/>
+  <anchor x="240" y="0" name="bottom"/>
+  <anchor x="257" y="250.5" name="center"/>
+  <outline>
+    <component base="ie-cy.sc" identifier="C04FABCE"/>
+    <component base="gravecomb.sc" xOffset="103" identifier="7EE2A4C1"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked Cyrillic small capital and native small-cap accent.</string>
+          <key>uppercase</key>
+          <string>0400</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked Cyrillic small capital and native small-cap accent.</string>
+          <key>donor</key>
+          <string>ie-cy.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>7EE2A4C1</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>C04FABCE</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -2,15 +2,17 @@
 <glyph name="Ocircumflexdotbelow" format="2">
   <advance width="768"/>
   <unicode hex="1ED8"/>
+  <anchor x="207" y="-190" name="dotbelow"/>
+  <anchor x="678" y="963" name="top"/>
   <outline>
     <component base="O"/>
-    <component base="dotbelowcomb" xOffset="267"/>
+    <component base="dotbelowcomb" xOffset="233" yOffset="-9"/>
     <component base="circumflexcomb" xOffset="261" yOffset="247"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:39:41 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

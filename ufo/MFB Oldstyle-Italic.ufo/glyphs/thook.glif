@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thook" format="2">
+  <advance width="502"/>
+  <unicode hex="01AD"/>
+  <anchor x="118.186" y="-17" name="attachcedilla"/>
+  <anchor x="167.129" y="0" name="bottom"/>
+  <anchor x="231.705" y="241" name="center"/>
+  <anchor x="167.129" y="0" name="commaaccentbelow"/>
+  <anchor x="74" y="0" name="dotbelow"/>
+  <anchor x="131.672" y="0" name="ogonek"/>
+  <anchor x="112.4" y="0" name="palatalhook"/>
+  <anchor x="112.4" y="0" name="retroflexhook"/>
+  <anchor x="446" y="736" name="top"/>
+  <outline>
+    <contour>
+      <point x="65" y="-14"/>
+      <point x="107" y="-14" type="curve" smooth="yes"/>
+      <point x="182" y="-14"/>
+      <point x="238" y="80"/>
+      <point x="271" y="133" type="curve"/>
+      <point x="242" y="154" type="line"/>
+      <point x="217" y="114"/>
+      <point x="174" y="48"/>
+      <point x="148" y="48" type="curve" smooth="yes"/>
+      <point x="138" y="48"/>
+      <point x="137" y="57"/>
+      <point x="137" y="62" type="curve" smooth="yes"/>
+      <point x="137" y="74"/>
+      <point x="142" y="98"/>
+      <point x="147" y="117" type="curve"/>
+      <point x="229" y="425" type="line"/>
+      <point x="326" y="425" type="line"/>
+      <point x="337" y="468" type="line"/>
+      <point x="241" y="468" type="line"/>
+      <point x="254.867" y="520" type="line"/>
+      <point x="278.403" y="600.48"/>
+      <point x="303.826" y="659"/>
+      <point x="340.942" y="659" type="curve" smooth="yes"/>
+      <point x="366.839" y="659"/>
+      <point x="389.309" y="632"/>
+      <point x="424.624" y="632" type="curve" smooth="yes"/>
+      <point x="456.407" y="632"/>
+      <point x="476.552" y="654"/>
+      <point x="475.46" y="677" type="curve"/>
+      <point x="474.321" y="701"/>
+      <point x="450.863" y="724"/>
+      <point x="406.131" y="724" type="curve" smooth="yes"/>
+      <point x="331.19" y="724"/>
+      <point x="227.992" y="661.287"/>
+      <point x="168.578" y="520" type="curve"/>
+      <point x="155" y="468" type="line"/>
+      <point x="89" y="468" type="line"/>
+      <point x="77" y="425" type="line"/>
+      <point x="143" y="425" type="line"/>
+      <point x="61" y="117" type="line"/>
+      <point x="55" y="95"/>
+      <point x="49" y="72"/>
+      <point x="49" y="51" type="curve" smooth="yes"/>
+      <point x="49" y="16"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native t retained below520; its own measured ascender continues into the native outward upper f arch. Crossbars/bowls remain native.</string>
+          <key>donor</key>
+          <string>('t', 'f')</string>
+          <key>status</key>
+          <string>initial upper-hook source candidate; five-cycle review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

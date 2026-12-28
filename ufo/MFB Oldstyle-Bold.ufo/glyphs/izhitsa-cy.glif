@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="izhitsa-cy" format="2">
+  <advance width="644"/>
+  <unicode hex="0475"/>
+  <anchor x="309" y="0" name="bottom"/>
+  <anchor x="309" y="238" name="center"/>
+  <anchor x="309" y="-8" name="dotbelow"/>
+  <anchor x="303" y="567" name="top"/>
+  <outline>
+    <contour>
+      <point x="247.088" y="-13.295" type="line"/>
+      <point x="294.477" y="-13.295" type="line"/>
+      <point x="426.649" y="295.035" type="line" smooth="yes"/>
+      <point x="474.261" y="406.104"/>
+      <point x="466.17" y="419.932"/>
+      <point x="493.251" y="419.932" type="curve" smooth="yes"/>
+      <point x="510.177" y="419.932"/>
+      <point x="516.948" y="368.026"/>
+      <point x="564.34" y="368.026" type="curve" smooth="yes"/>
+      <point x="598.192" y="368.026"/>
+      <point x="625.274" y="392.851"/>
+      <point x="625.274" y="427.831" type="curve" smooth="yes"/>
+      <point x="625.274" y="465.068"/>
+      <point x="593.679" y="489.893"/>
+      <point x="549.671" y="489.893" type="curve" smooth="yes"/>
+      <point x="468.426" y="489.893"/>
+      <point x="417.514" y="400.405"/>
+      <point x="375.522" y="295.182" type="curve" smooth="yes"/>
+      <point x="312.707" y="137.782" type="line"/>
+      <point x="211.363" y="391.007" type="line"/>
+      <point x="205.36" y="406.007"/>
+      <point x="197.502" y="410.094"/>
+      <point x="197.502" y="417.094" type="curve" smooth="yes"/>
+      <point x="197.502" y="425.905"/>
+      <point x="224.593" y="428.887"/>
+      <point x="266.67" y="428.887" type="curve"/>
+      <point x="266.67" y="476" type="line"/>
+      <point x="0" y="476" type="line"/>
+      <point x="0" y="435.435" type="line"/>
+      <point x="28.289" y="435.435" type="line" smooth="yes"/>
+      <point x="45.858" y="435.435"/>
+      <point x="62.785" y="418.917"/>
+      <point x="86.433" y="371.612" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sha-cy.sc" format="2">
+  <advance width="824"/>
+  <anchor x="412.5" y="0" name="bottom"/>
+  <anchor x="412.5" y="250" name="center"/>
+  <anchor x="412.5" y="0" name="dotbelow"/>
+  <anchor x="412.5" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="80" y="41.696" type="curve" smooth="yes"/>
+      <point x="40" y="41.696" type="line"/>
+      <point x="40" y="0" type="line"/>
+      <point x="783.846" y="0" type="line"/>
+      <point x="783.846" y="41.689" type="line"/>
+      <point x="744.846" y="41.689" type="line" smooth="yes"/>
+      <point x="722.704" y="41.689"/>
+      <point x="707.717" y="44.554"/>
+      <point x="707.717" y="99" type="curve" smooth="yes"/>
+      <point x="707.717" y="401" type="line" smooth="yes"/>
+      <point x="707.717" y="456.395"/>
+      <point x="722.777" y="459.31"/>
+      <point x="744.846" y="459.31" type="curve" smooth="yes"/>
+      <point x="783.846" y="459.31" type="line"/>
+      <point x="783.846" y="501" type="line"/>
+      <point x="540.123" y="501" type="line"/>
+      <point x="540.123" y="459.303" type="line"/>
+      <point x="554.447" y="459.303" type="line" smooth="yes"/>
+      <point x="568.827" y="459.303"/>
+      <point x="578.964" y="456.387"/>
+      <point x="578.964" y="401" type="curve" smooth="yes"/>
+      <point x="578.964" y="99" type="line" smooth="yes"/>
+      <point x="578.964" y="53.7"/>
+      <point x="572.589" y="41.7"/>
+      <point x="551.244" y="41.7" type="curve" smooth="yes"/>
+      <point x="504.015" y="41.7" type="line" smooth="yes"/>
+      <point x="482.67" y="41.7"/>
+      <point x="476.295" y="53.7"/>
+      <point x="476.295" y="99" type="curve" smooth="yes"/>
+      <point x="476.295" y="401" type="line" smooth="yes"/>
+      <point x="476.295" y="456.395"/>
+      <point x="486.561" y="459.31"/>
+      <point x="501.499" y="459.31" type="curve" smooth="yes"/>
+      <point x="515.143" y="459.31" type="line"/>
+      <point x="515.143" y="501" type="line"/>
+      <point x="308.7" y="501" type="line"/>
+      <point x="308.7" y="459.303" type="line"/>
+      <point x="323.023" y="459.303" type="line" smooth="yes"/>
+      <point x="337.405" y="459.303"/>
+      <point x="347.542" y="456.387"/>
+      <point x="347.542" y="401" type="curve" smooth="yes"/>
+      <point x="347.542" y="99" type="line" smooth="yes"/>
+      <point x="347.542" y="53.7"/>
+      <point x="341.165" y="41.7"/>
+      <point x="319.821" y="41.7" type="curve" smooth="yes"/>
+      <point x="272.592" y="41.7" type="line" smooth="yes"/>
+      <point x="251.247" y="41.7"/>
+      <point x="244.871" y="53.7"/>
+      <point x="244.871" y="99" type="curve" smooth="yes"/>
+      <point x="244.871" y="401" type="line" smooth="yes"/>
+      <point x="244.871" y="456.395"/>
+      <point x="255.137" y="459.31"/>
+      <point x="270.075" y="459.31" type="curve" smooth="yes"/>
+      <point x="283.719" y="459.31" type="line"/>
+      <point x="283.719" y="501" type="line"/>
+      <point x="40" y="501" type="line"/>
+      <point x="40" y="459.303" type="line"/>
+      <point x="80" y="459.303" type="line" smooth="yes"/>
+      <point x="101.249" y="459.303"/>
+      <point x="116.118" y="456.387"/>
+      <point x="116.118" y="401" type="curve" smooth="yes"/>
+      <point x="116.118" y="99" type="line" smooth="yes"/>
+      <point x="116.118" y="44.561"/>
+      <point x="101.321" y="41.696"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Native 501-unit Cyrillic small-cap anatomy; 83-unit stems and family serifs.</string>
+          <key>uppercase</key>
+          <string>0428</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native 501-unit Cyrillic small-cap anatomy; 83-unit stems and family serifs.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>sha-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

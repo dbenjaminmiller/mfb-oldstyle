@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravemacroncomb" format="2">
+  <advance width="0"/>
+  <unicode hex="1DC5"/>
+  <anchor x="9" y="558" name="_top"/>
+  <anchor x="9" y="724" name="top"/>
+  <outline>
+    <contour>
+      <point x="-27.112" y="590.695" type="line"/>
+      <point x="-122.052" y="692.349" type="line"/>
+      <point x="-170" y="692.349" type="line"/>
+      <point x="-47.209" y="518.305" type="line"/>
+      <point x="187.875" y="518.305" type="line"/>
+      <point x="187.875" y="590.695" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>gravemacroncomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.initial</key>
+        <dict>
+          <key>donor</key>
+          <string>circumflexcomb</string>
+          <key>status</key>
+          <string>initial review drawing; native export and refinement pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

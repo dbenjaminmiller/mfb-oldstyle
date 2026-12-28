@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cstretched" format="2">
+  <advance width="512"/>
+  <unicode hex="0297"/>
+  <anchor x="272.107" y="-240" name="attachcedilla"/>
+  <anchor x="272" y="-230" name="bottom"/>
+  <anchor x="289" y="238" name="center"/>
+  <anchor x="272" y="-230" name="commaaccentbelow"/>
+  <anchor x="272" y="-232" name="dotbelow"/>
+  <anchor x="331.107" y="-223" name="ogonek"/>
+  <anchor x="274.559" y="-226.718" name="palatalhook"/>
+  <anchor x="274.623" y="-226.718" name="retroflexhook"/>
+  <anchor x="255.995" y="558.107" name="top"/>
+  <outline>
+    <contour>
+      <point x="41" y="365"/>
+      <point x="41" y="215" type="curve" smooth="yes"/>
+      <point x="41" y="-8" type="line" smooth="yes"/>
+      <point x="41" y="-143"/>
+      <point x="137" y="-237"/>
+      <point x="269" y="-237" type="curve" smooth="yes"/>
+      <point x="384" y="-237"/>
+      <point x="456" y="-165"/>
+      <point x="489" y="-98" type="curve"/>
+      <point x="453" y="-73" type="line"/>
+      <point x="425" y="-118"/>
+      <point x="378" y="-160"/>
+      <point x="318" y="-160" type="curve" smooth="yes"/>
+      <point x="223" y="-160"/>
+      <point x="186" y="-53"/>
+      <point x="186" y="52" type="curve" smooth="yes"/>
+      <point x="186" y="275" type="line" smooth="yes"/>
+      <point x="186" y="388"/>
+      <point x="229" y="445"/>
+      <point x="281" y="445" type="curve" smooth="yes"/>
+      <point x="361" y="445"/>
+      <point x="306" y="308"/>
+      <point x="402" y="308" type="curve" smooth="yes"/>
+      <point x="445" y="308"/>
+      <point x="474" y="335"/>
+      <point x="474" y="375" type="curve" smooth="yes"/>
+      <point x="474" y="443"/>
+      <point x="388" y="490"/>
+      <point x="301" y="490" type="curve" smooth="yes"/>
+      <point x="159" y="490"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Independent tall open C with native94-unit round stress, full upper terminal and a broad, smooth lower return.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.ipa.stretched-c</key>
+        <dict>
+          <key>change</key>
+          <string>Native x-height c head; complete descending cup, native stress and continuous terminal.</string>
+          <key>named_TIPA_variants</key>
+          <string>preserved independently</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>cstretched</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

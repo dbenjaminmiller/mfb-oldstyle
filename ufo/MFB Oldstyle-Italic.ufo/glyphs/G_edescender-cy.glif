@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gedescender-cy" format="2">
+  <advance width="635"/>
+  <unicode hex="04F6"/>
+  <anchor x="228.192" y="-131" name="bottom"/>
+  <anchor x="359.889" y="360.5" name="center"/>
+  <anchor x="168" y="-131" name="dotbelow"/>
+  <anchor x="576" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="64" y="43"/>
+      <point x="-5" y="40" type="curve"/>
+      <point x="-16" y="0" type="line"/>
+      <point x="128.792" y="0" type="line" smooth="yes"/>
+      <point x="199.39" y="0"/>
+      <point x="216.886" y="-44.95"/>
+      <point x="190.078" y="-145" type="curve"/>
+      <point x="230.078" y="-145" type="line"/>
+      <point x="242.122" y="-100.05"/>
+      <point x="266.956" y="-44.95"/>
+      <point x="279" y="0" type="curve"/>
+      <point x="290" y="40" type="line"/>
+      <point x="218" y="40"/>
+      <point x="194" y="53"/>
+      <point x="194" y="74" type="curve" smooth="yes"/>
+      <point x="194" y="83"/>
+      <point x="198" y="103"/>
+      <point x="201" y="114" type="curve"/>
+      <point x="328" y="584" type="line"/>
+      <point x="348" y="659"/>
+      <point x="356.215" y="688"/>
+      <point x="435.215" y="688" type="curve" smooth="yes"/>
+      <point x="568.215" y="688"/>
+      <point x="620.929" y="634.2"/>
+      <point x="666.215" y="528" type="curve"/>
+      <point x="702.216" y="538" type="line"/>
+      <point x="671" y="721" type="line"/>
+      <point x="162" y="721" type="line"/>
+      <point x="151" y="681" type="line"/>
+      <point x="227" y="681"/>
+      <point x="239" y="668"/>
+      <point x="239" y="639" type="curve" smooth="yes"/>
+      <point x="239" y="630"/>
+      <point x="238" y="626"/>
+      <point x="231" y="600" type="curve"/>
+      <point x="101" y="114" type="line"/>
+      <point x="85" y="53"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>Ge-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04F6</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>Ge-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

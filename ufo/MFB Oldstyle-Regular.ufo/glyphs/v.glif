@@ -2,8 +2,14 @@
 <glyph name="v" format="2">
   <advance width="468"/>
   <unicode hex="0076"/>
-  <anchor x="234" y="0" name="dotbelow"/>
+  <anchor x="234" y="-1" name="dotbelow"/>
   <anchor x="241" y="558" name="top"/>
+  <anchor x="233.5" y="234" name="center"/>
+  <anchor x="232.1" y="-8" name="palatalhook"/>
+  <anchor x="232.1" y="-8" name="retroflexhook"/>
+  <anchor x="234" y="0" name="commaaccentbelow"/>
+  <anchor x="234" y="-25" name="attachcedilla"/>
+  <anchor x="239.7" y="-8" name="ogonek"/>
   <outline>
     <contour>
       <point x="216" y="-22" type="line"/>

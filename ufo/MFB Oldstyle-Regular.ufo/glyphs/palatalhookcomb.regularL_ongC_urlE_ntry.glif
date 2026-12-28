@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="palatalhookcomb.regularLongCurlEntry" format="2">
+  <advance width="0"/>
+  <anchor x="0" y="0" name="_palatalhook"/>
+  <anchor x="-3.976" y="-174" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="18" y="-25"/>
+      <point x="20" y="-3" type="curve"/>
+      <point x="20" y="0" type="line"/>
+      <point x="-21" y="4" type="line"/>
+      <point x="-21" y="1" type="line"/>
+      <point x="-23" y="-21"/>
+      <point x="-28" y="-45"/>
+      <point x="-30" y="-68" type="curve"/>
+      <point x="-33" y="-105"/>
+      <point x="-42" y="-123"/>
+      <point x="-50" y="-123" type="curve" smooth="yes"/>
+      <point x="-65" y="-123"/>
+      <point x="-69" y="-76"/>
+      <point x="-113" y="-76" type="curve" smooth="yes"/>
+      <point x="-142" y="-76"/>
+      <point x="-167" y="-97"/>
+      <point x="-167" y="-129" type="curve" smooth="yes"/>
+      <point x="-167" y="-165"/>
+      <point x="-134" y="-188"/>
+      <point x="-97" y="-188" type="curve" smooth="yes"/>
+      <point x="-62" y="-188"/>
+      <point x="-8" y="-166"/>
+      <point x="12" y="-68" type="curve"/>
+      <point x="17" y="-44"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Full native-j ball and return with centred 49-unit entry; 48-unit overlap on dedicated lower-ink attachment anchor; precomposed forms supply individually drawn joins</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.regularCurlEntry</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native lower hook, measured curved continuation into current diagonal base.</string>
+          <key>donor</key>
+          <string>palatalhookcomb</string>
+          <key>status</key>
+          <string>Source candidate; contextual and native review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

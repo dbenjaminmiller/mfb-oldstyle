@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hastroke-cy" format="2">
+  <advance width="632"/>
+  <unicode hex="04FE"/>
+  <anchor x="316" y="813" name="top"/>
+  <anchor x="316" y="0" name="bottom"/>
+  <anchor x="316" y="0" name="dotbelow"/>
+  <anchor x="316" y="360.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="58" y="42"/>
+      <point x="1" y="42" type="curve" smooth="yes"/>
+      <point x="-8" y="42" type="line"/>
+      <point x="-8" y="0" type="line"/>
+      <point x="249" y="0" type="line"/>
+      <point x="249" y="42" type="line"/>
+      <point x="222" y="42" type="line" smooth="yes"/>
+      <point x="180" y="42"/>
+      <point x="171" y="59"/>
+      <point x="171" y="77" type="curve" smooth="yes"/>
+      <point x="171" y="97"/>
+      <point x="181" y="118"/>
+      <point x="187" y="128" type="curve"/>
+      <point x="297" y="310" type="line"/>
+      <point x="411" y="112" type="line"/>
+      <point x="418" y="100"/>
+      <point x="432" y="74"/>
+      <point x="432" y="62" type="curve" smooth="yes"/>
+      <point x="432" y="46"/>
+      <point x="406" y="42"/>
+      <point x="383" y="42" type="curve" smooth="yes"/>
+      <point x="354" y="42" type="line"/>
+      <point x="354" y="0" type="line"/>
+      <point x="640" y="0" type="line"/>
+      <point x="640" y="42" type="line"/>
+      <point x="574" y="42"/>
+      <point x="554" y="66"/>
+      <point x="524" y="117" type="curve"/>
+      <point x="394.106" y="339" type="line"/>
+      <point x="510.4" y="339" type="line"/>
+      <point x="510.4" y="382" type="line"/>
+      <point x="368.947" y="382" type="line"/>
+      <point x="359" y="399" type="line"/>
+      <point x="488" y="594" type="line"/>
+      <point x="539" y="671"/>
+      <point x="565" y="679"/>
+      <point x="611" y="679" type="curve" smooth="yes"/>
+      <point x="617" y="679" type="line"/>
+      <point x="617" y="721" type="line"/>
+      <point x="376" y="721" type="line"/>
+      <point x="376" y="679" type="line"/>
+      <point x="384" y="679" type="line" smooth="yes"/>
+      <point x="438" y="679"/>
+      <point x="448" y="662"/>
+      <point x="448" y="650" type="curve" smooth="yes"/>
+      <point x="448" y="637"/>
+      <point x="437" y="614"/>
+      <point x="434" y="609" type="curve"/>
+      <point x="333" y="438" type="line"/>
+      <point x="232" y="609" type="line"/>
+      <point x="224" y="623"/>
+      <point x="212" y="644"/>
+      <point x="212" y="656" type="curve" smooth="yes"/>
+      <point x="212" y="673"/>
+      <point x="235" y="679"/>
+      <point x="259" y="679" type="curve" smooth="yes"/>
+      <point x="283" y="679" type="line"/>
+      <point x="283" y="721" type="line"/>
+      <point x="0" y="721" type="line"/>
+      <point x="0" y="679" type="line"/>
+      <point x="67" y="679"/>
+      <point x="88" y="654"/>
+      <point x="116" y="608" type="curve"/>
+      <point x="251.953" y="382" type="line"/>
+      <point x="121.6" y="382" type="line"/>
+      <point x="121.6" y="339" type="line"/>
+      <point x="261.759" y="339" type="line"/>
+      <point x="128" y="128" type="line"/>
+      <point x="96" y="78"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>Ha-cy</string>
+          <key>recipe</key>
+          <string>Native ha with a fine horizontal cross-stroke at the diagonal junction.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native ha with a fine horizontal cross-stroke at the diagonal junction.</string>
+          <key>donor</key>
+          <string>Ha-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

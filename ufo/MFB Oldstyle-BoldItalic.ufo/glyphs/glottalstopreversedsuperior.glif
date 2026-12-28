@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glottalstopreversedsuperior" format="2">
+  <advance width="314"/>
+  <unicode hex="02E4"/>
+  <anchor x="-52" y="0" name="dotbelow"/>
+  <anchor x="323" y="683" name="top"/>
+  <outline>
+    <contour>
+      <point x="58.966" y="604.561"/>
+      <point x="58.966" y="556.706" type="curve" smooth="yes"/>
+      <point x="58.966" y="504.5"/>
+      <point x="98.903" y="480.137"/>
+      <point x="136.844" y="480.137" type="curve"/>
+      <point x="106.891" y="382.686" type="line"/>
+      <point x="105.892" y="379.206"/>
+      <point x="103.895" y="371.375"/>
+      <point x="100.9" y="363.544" type="curve"/>
+      <point x="97.905" y="356.583"/>
+      <point x="84.925" y="350.493"/>
+      <point x="43.989" y="350.493" type="curve"/>
+      <point x="37" y="327" type="line"/>
+      <point x="201.742" y="327" type="line"/>
+      <point x="208.731" y="351.363" type="line"/>
+      <point x="172.787" y="354.843"/>
+      <point x="165.798" y="357.453"/>
+      <point x="173.786" y="382.686" type="curve"/>
+      <point x="174.784" y="385.297" type="line"/>
+      <point x="195.751" y="455.775" type="line"/>
+      <point x="214.722" y="515.811" type="line"/>
+      <point x="179.776" y="515.811"/>
+      <point x="138.841" y="521.032"/>
+      <point x="138.841" y="561.926" type="curve" smooth="yes"/>
+      <point x="138.841" y="609.782"/>
+      <point x="166.797" y="651.547"/>
+      <point x="189.761" y="651.547" type="curve" smooth="yes"/>
+      <point x="213.723" y="651.547"/>
+      <point x="195.751" y="615.873"/>
+      <point x="224.706" y="615.873" type="curve" smooth="yes"/>
+      <point x="244.675" y="615.873"/>
+      <point x="265.642" y="628.054"/>
+      <point x="273.629" y="642.846" type="curve"/>
+      <point x="285.611" y="665.468"/>
+      <point x="264.643" y="682"/>
+      <point x="226.703" y="682" type="curve" smooth="yes"/>
+      <point x="149.823" y="682"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+0295, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>glottalstopreversed</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native question-derived head with smoothly aligned neck, native I-derived serif foot/entry in full forms, projected43-unit bars, and optically rebalanced shortened-staff modifiers.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>glottalstopreversedsuperior</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

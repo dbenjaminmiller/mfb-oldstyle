@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ramshorn" format="2">
+  <advance width="537"/>
+  <unicode hex="0264"/>
+  <anchor x="269" y="558" name="top"/>
+  <anchor x="269" y="0" name="dotbelow"/>
+  <anchor x="269" y="0" name="bottom"/>
+  <anchor x="269" y="234" name="center"/>
+  <anchor x="270" y="-25" name="palatalhook"/>
+  <anchor x="270" y="-25" name="retroflexhook"/>
+  <anchor x="269" y="0" name="commaaccentbelow"/>
+  <anchor x="269" y="-17" name="attachcedilla"/>
+  <anchor x="298.2" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="97" y="414" type="curve" smooth="yes"/>
+      <point x="122" y="414"/>
+      <point x="137.76" y="400"/>
+      <point x="158.432" y="366" type="curve" smooth="yes"/>
+      <point x="235.713" y="238.893" type="line"/>
+      <point x="202.3" y="185"/>
+      <point x="165" y="141"/>
+      <point x="165" y="94" type="curve" smooth="yes"/>
+      <point x="165" y="28"/>
+      <point x="207" y="-14"/>
+      <point x="269" y="-14" type="curve" smooth="yes"/>
+      <point x="331" y="-14"/>
+      <point x="373" y="28"/>
+      <point x="373" y="94" type="curve" smooth="yes"/>
+      <point x="373" y="145"/>
+      <point x="337.616" y="193"/>
+      <point x="302.287" y="251.107" type="curve"/>
+      <point x="373.52" y="366" type="line" smooth="yes"/>
+      <point x="394.6" y="400"/>
+      <point x="416" y="414"/>
+      <point x="441" y="414" type="curve" smooth="yes"/>
+      <point x="462" y="414"/>
+      <point x="478" y="390"/>
+      <point x="488" y="345" type="curve"/>
+      <point x="514" y="345" type="line"/>
+      <point x="514" y="430"/>
+      <point x="484" y="482"/>
+      <point x="430" y="482" type="curve" smooth="yes"/>
+      <point x="391" y="482"/>
+      <point x="374.04" y="462"/>
+      <point x="344.28" y="414" type="curve" smooth="yes"/>
+      <point x="273.075" y="299.153" type="line"/>
+      <point x="203.248" y="414" type="line" smooth="yes"/>
+      <point x="174.064" y="462"/>
+      <point x="150" y="482"/>
+      <point x="108" y="482" type="curve" smooth="yes"/>
+      <point x="54" y="482"/>
+      <point x="24" y="430"/>
+      <point x="24" y="345" type="curve"/>
+      <point x="50" y="345" type="line"/>
+      <point x="60" y="390"/>
+      <point x="76" y="414"/>
+    </contour>
+    <contour>
+      <point x="315" y="85" type="curve" smooth="yes"/>
+      <point x="315" y="46"/>
+      <point x="297" y="23"/>
+      <point x="265" y="23" type="curve" smooth="yes"/>
+      <point x="234" y="23"/>
+      <point x="215" y="46"/>
+      <point x="215" y="85" type="curve" smooth="yes"/>
+      <point x="215" y="114"/>
+      <point x="240.84" y="152"/>
+      <point x="264.925" y="190.847" type="curve"/>
+      <point x="288.544" y="152"/>
+      <point x="315" y="114"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Paired rounded Latin pen terminals and a symmetric baseline loop centered on the same axis; no Greek gamma outlines.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

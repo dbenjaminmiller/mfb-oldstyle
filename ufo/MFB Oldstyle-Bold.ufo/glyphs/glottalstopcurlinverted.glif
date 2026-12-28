@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glottalstopcurlinverted" format="2">
+  <advance width="540"/>
+  <unicode hex="1DF0E"/>
+  <anchor x="248" y="-17" name="attachcedilla"/>
+  <anchor x="248" y="-19" name="bottom"/>
+  <anchor x="248" y="238" name="center"/>
+  <anchor x="248" y="-19" name="commaaccentbelow"/>
+  <anchor x="292" y="-21" name="dotbelow"/>
+  <anchor x="476" y="0" name="ogonek"/>
+  <anchor x="472.646" y="-27.718" name="palatalhook"/>
+  <anchor x="472.71" y="-27.718" name="retroflexhook"/>
+  <anchor x="292" y="803" name="top"/>
+  <outline>
+    <contour>
+      <point x="365" y="263"/>
+      <point x="365" y="149" type="curve" smooth="yes"/>
+      <point x="365" y="144"/>
+      <point x="365" y="141"/>
+      <point x="364" y="134" type="curve"/>
+      <point x="304" y="170"/>
+      <point x="243" y="196"/>
+      <point x="206" y="196" type="curve" smooth="yes"/>
+      <point x="143" y="196"/>
+      <point x="82" y="150"/>
+      <point x="82" y="88" type="curve" smooth="yes"/>
+      <point x="82" y="32"/>
+      <point x="147" y="-14"/>
+      <point x="228" y="-14" type="curve" smooth="yes"/>
+      <point x="297" y="-14"/>
+      <point x="363" y="1"/>
+      <point x="413" y="32" type="curve"/>
+      <point x="433" y="13"/>
+      <point x="451" y="-6"/>
+      <point x="465" y="-26" type="curve"/>
+      <point x="514" y="6" type="line"/>
+      <point x="501" y="26"/>
+      <point x="480" y="47"/>
+      <point x="456" y="68" type="curve"/>
+      <point x="481" y="96"/>
+      <point x="496" y="131"/>
+      <point x="496" y="173" type="curve" smooth="yes"/>
+      <point x="496" y="307"/>
+      <point x="307" y="348"/>
+      <point x="307" y="440" type="curve" smooth="yes"/>
+      <point x="307" y="630" type="line" smooth="yes"/>
+      <point x="307" y="671"/>
+      <point x="312" y="678"/>
+      <point x="374" y="678" type="curve"/>
+      <point x="374" y="727" type="line"/>
+      <point x="99" y="727" type="line"/>
+      <point x="99" y="685" type="line"/>
+      <point x="139" y="685" type="line" smooth="yes"/>
+      <point x="170" y="685"/>
+      <point x="172" y="668"/>
+      <point x="172" y="630" type="curve" smooth="yes"/>
+      <point x="172" y="447" type="line" smooth="yes"/>
+      <point x="172" y="336"/>
+    </contour>
+    <contour>
+      <point x="295" y="119"/>
+      <point x="344" y="87" type="curve"/>
+      <point x="323" y="60"/>
+      <point x="287" y="41"/>
+      <point x="228" y="41" type="curve" smooth="yes"/>
+      <point x="177" y="41"/>
+      <point x="147" y="63"/>
+      <point x="147" y="102" type="curve" smooth="yes"/>
+      <point x="147" y="113"/>
+      <point x="176" y="141"/>
+      <point x="206" y="141" type="curve" smooth="yes"/>
+      <point x="244" y="141"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Corrected native inverted-question stem and a tangent-continuous curved neck leading into the left-hand counter and crossed exit.</string>
+          <key>donor</key>
+          <string>glottalstopinverted</string>
+        </dict>
+        <key>com.mfb.release22.curlReturns</key>
+        <string>Native inverted-glottal upper shaft with a broad continuous question curve and baseline loop; right return preserves native83-unit stress.</string>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>glottalstopcurlinverted</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

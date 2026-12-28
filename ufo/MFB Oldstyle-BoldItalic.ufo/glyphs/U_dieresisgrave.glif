@@ -2,15 +2,17 @@
 <glyph name="Udieresisgrave" format="2">
   <advance width="794"/>
   <unicode hex="01DB"/>
+  <anchor x="318" y="-9" name="dotbelow"/>
+  <anchor x="750" y="1170" name="top"/>
   <outline>
     <component base="U"/>
     <component base="dieresiscomb" xOffset="295" yOffset="247"/>
-    <component base="gravecomb" xOffset="307" yOffset="445"/>
+    <component base="gravecomb" xOffset="326" yOffset="447"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

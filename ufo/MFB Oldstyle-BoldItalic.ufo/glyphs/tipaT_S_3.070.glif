@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.070" format="2">
+  <advance width="146"/>
+  <outline>
+    <contour>
+      <point x="49" y="742" type="line"/>
+      <point x="49" y="-21.337" type="line"/>
+      <point x="96.956" y="-21.337" type="line"/>
+      <point x="96.956" y="742" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.070</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>TS3:70</string>
+          <key>legacy_name</key>
+          <string>pipe.var</string>
+          <key>native_donor</key>
+          <string>native click stroke; TIPA cap-height alternative</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

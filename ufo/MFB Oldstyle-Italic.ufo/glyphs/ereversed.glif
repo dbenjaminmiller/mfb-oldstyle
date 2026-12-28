@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ereversed" format="2">
+  <advance width="386"/>
+  <unicode hex="0258"/>
+  <anchor x="98.012" y="-17" name="attachcedilla"/>
+  <anchor x="98.012" y="0" name="bottom"/>
+  <anchor x="162.587" y="241" name="center"/>
+  <anchor x="98.012" y="0" name="commaaccentbelow"/>
+  <anchor x="46" y="0" name="dotbelow"/>
+  <anchor x="143.215" y="0" name="ogonek"/>
+  <anchor x="107.9" y="-13" name="palatalhook"/>
+  <anchor x="107.9" y="-13" name="retroflexhook"/>
+  <anchor x="353" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="54.605" y="35"/>
+      <point x="108.605" y="35" type="curve" smooth="yes"/>
+      <point x="167" y="35"/>
+      <point x="223" y="132"/>
+      <point x="259.357" y="226" type="curve"/>
+      <point x="181.408" y="240"/>
+      <point x="81.067" y="260"/>
+      <point x="77" y="313" type="curve"/>
+      <point x="77" y="399"/>
+      <point x="151" y="482"/>
+      <point x="224.153" y="482" type="curve" smooth="yes"/>
+      <point x="345.153" y="482"/>
+      <point x="395.834" y="306"/>
+      <point x="310.09" y="146" type="curve" smooth="yes"/>
+      <point x="269.361" y="70"/>
+      <point x="191.345" y="-14"/>
+      <point x="104.345" y="-14" type="curve" smooth="yes"/>
+      <point x="9.345" y="-14"/>
+      <point x="-18.6" y="85"/>
+      <point x="-31.413" y="132" type="curve"/>
+      <point x="8.985" y="157" type="line"/>
+      <point x="27.19" y="107"/>
+    </contour>
+    <contour>
+      <point x="203.322" y="277"/>
+      <point x="268.403" y="262" type="curve"/>
+      <point x="284" y="325"/>
+      <point x="276" y="446"/>
+      <point x="222" y="446" type="curve" smooth="yes"/>
+      <point x="174" y="446"/>
+      <point x="126" y="363"/>
+      <point x="126" y="326" type="curve"/>
+      <point x="130.785" y="300"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic e reflected within its slanted coordinate system; forward italic inclination retained.</string>
+          <key>donor</key>
+          <string>e</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

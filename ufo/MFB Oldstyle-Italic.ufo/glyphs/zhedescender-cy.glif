@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zhedescender-cy" format="2">
+  <advance width="863"/>
+  <unicode hex="0497"/>
+  <anchor x="351.058" y="-128" name="bottom"/>
+  <anchor x="448.055" y="234" name="center"/>
+  <anchor x="291" y="-128" name="dotbelow"/>
+  <anchor x="633" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="112.132" y="-14"/>
+      <point x="156.132" y="-14" type="curve" smooth="yes"/>
+      <point x="237.132" y="-14"/>
+      <point x="302.783" y="78"/>
+      <point x="340.401" y="196" type="curve"/>
+      <point x="343.898" y="206.968"/>
+      <point x="346.825" y="218.359"/>
+      <point x="349.173" y="230" type="curve"/>
+      <point x="403.983" y="230" type="line"/>
+      <point x="342.355" y="0" type="line"/>
+      <point x="428.355" y="0" type="line"/>
+      <point x="489.983" y="230" type="line"/>
+      <point x="544.793" y="230" type="line"/>
+      <point x="540.903" y="218.359"/>
+      <point x="537.726" y="206.968"/>
+      <point x="535.345" y="196" type="curve"/>
+      <point x="509.727" y="78"/>
+      <point x="526.076" y="-14"/>
+      <point x="607.076" y="-14" type="curve" smooth="yes"/>
+      <point x="640.076" y="-14"/>
+      <point x="671.076" y="7"/>
+      <point x="695.076" y="35" type="curve"/>
+      <point x="669.076" y="-39"/>
+      <point x="641.076" y="-97"/>
+      <point x="587.076" y="-120" type="curve"/>
+      <point x="581.076" y="-142" type="line"/>
+      <point x="699.076" y="-111"/>
+      <point x="735.076" y="27"/>
+      <point x="767.766" y="108" type="curve"/>
+      <point x="743.053" y="124" type="line"/>
+      <point x="711.603" y="85"/>
+      <point x="660.258" y="24"/>
+      <point x="634.258" y="24" type="curve" smooth="yes"/>
+      <point x="596.258" y="24"/>
+      <point x="590.942" y="90"/>
+      <point x="628.455" y="230" type="curve" smooth="yes"/>
+      <point x="655.25" y="330"/>
+      <point x="727.064" y="445"/>
+      <point x="774.064" y="445" type="curve" smooth="yes"/>
+      <point x="790.064" y="445"/>
+      <point x="785.055" y="425.962"/>
+      <point x="775.346" y="405" type="curve"/>
+      <point x="766.065" y="384.963"/>
+      <point x="766.164" y="367"/>
+      <point x="792.164" y="367" type="curve" smooth="yes"/>
+      <point x="816.164" y="367"/>
+      <point x="844.327" y="390"/>
+      <point x="852.634" y="421" type="curve"/>
+      <point x="863.352" y="461"/>
+      <point x="833.711" y="481"/>
+      <point x="785.711" y="481" type="curve" smooth="yes"/>
+      <point x="698.186" y="481"/>
+      <point x="603.47" y="369.26"/>
+      <point x="557.87" y="264" type="curve"/>
+      <point x="499.094" y="264" type="line"/>
+      <point x="555.631" y="475" type="line"/>
+      <point x="469.631" y="475" type="line"/>
+      <point x="413.094" y="264" type="line"/>
+      <point x="354.318" y="264" type="line"/>
+      <point x="365.126" y="369.26"/>
+      <point x="330.292" y="481"/>
+      <point x="242.767" y="481" type="curve" smooth="yes"/>
+      <point x="194.767" y="481"/>
+      <point x="154.408" y="461"/>
+      <point x="143.69" y="421" type="curve"/>
+      <point x="135.383" y="390"/>
+      <point x="151.22" y="367"/>
+      <point x="175.22" y="367" type="curve" smooth="yes"/>
+      <point x="201.22" y="367"/>
+      <point x="210.948" y="385.007"/>
+      <point x="212.402" y="405" type="curve"/>
+      <point x="213.929" y="426.007"/>
+      <point x="219.12" y="445"/>
+      <point x="235.12" y="445" type="curve" smooth="yes"/>
+      <point x="282.12" y="445"/>
+      <point x="292.306" y="330"/>
+      <point x="265.511" y="230" type="curve" smooth="yes"/>
+      <point x="227.998" y="90"/>
+      <point x="187.314" y="24"/>
+      <point x="149.314" y="24" type="curve" smooth="yes"/>
+      <point x="123.314" y="24"/>
+      <point x="104.659" y="85"/>
+      <point x="94.109" y="124" type="curve"/>
+      <point x="60.822" y="108" type="line"/>
+      <point x="73.438" y="17"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>zhe-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0497</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>zhe-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

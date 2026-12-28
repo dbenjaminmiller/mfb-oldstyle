@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zretroflexhookmod" format="2">
+  <advance width="406"/>
+  <unicode hex="1DBC"/>
+  <anchor x="202.997" y="730.6" name="top"/>
+  <anchor x="204.041" y="209.4" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="233.7" y="626.6" type="line"/>
+      <point x="37" y="348" type="line"/>
+      <point x="37" y="327" type="line"/>
+      <point x="229.5" y="327" type="line" smooth="yes"/>
+      <point x="238.6" y="327"/>
+      <point x="244.2" y="320.7"/>
+      <point x="244.2" y="310.2" type="curve" smooth="yes"/>
+      <point x="244.2" y="229.7"/>
+      <point x="284.1" y="195.4"/>
+      <point x="319.8" y="195.4" type="curve" smooth="yes"/>
+      <point x="345.7" y="195.4"/>
+      <point x="368.8" y="211.5"/>
+      <point x="368.8" y="236.7" type="curve" smooth="yes"/>
+      <point x="368.8" y="259.1"/>
+      <point x="351.3" y="273.8"/>
+      <point x="331" y="273.8" type="curve" smooth="yes"/>
+      <point x="300.2" y="273.8"/>
+      <point x="297.4" y="240.9"/>
+      <point x="286.9" y="240.9" type="curve" smooth="yes"/>
+      <point x="279.2" y="240.9"/>
+      <point x="271.5" y="261.2"/>
+      <point x="271.5" y="307.4" type="curve" smooth="yes"/>
+      <point x="271.5" y="341.7"/>
+      <point x="296.7" y="395.6"/>
+      <point x="311.4" y="434.8" type="curve"/>
+      <point x="289" y="446" type="line"/>
+      <point x="268" y="413.1"/>
+      <point x="242.8" y="388.6"/>
+      <point x="229.5" y="377.4" type="curve"/>
+      <point x="208.5" y="359.9"/>
+      <point x="193.8" y="355"/>
+      <point x="154.6" y="355" type="curve" smooth="yes"/>
+      <point x="111.2" y="355" type="line"/>
+      <point x="303.7" y="631.5" type="line"/>
+      <point x="296.7" y="654.6" type="line"/>
+      <point x="90.9" y="654.6" type="line"/>
+      <point x="49.6" y="552.4" type="line"/>
+      <point x="70.6" y="541.2" type="line"/>
+      <point x="114.7" y="603.5"/>
+      <point x="136.4" y="626.6"/>
+      <point x="203.6" y="626.6" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0290 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

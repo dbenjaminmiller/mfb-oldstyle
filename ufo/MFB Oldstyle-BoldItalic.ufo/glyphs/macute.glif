@@ -2,6 +2,8 @@
 <glyph name="macute" format="2">
   <advance width="974"/>
   <unicode hex="1E3F"/>
+  <anchor x="359" y="-5" name="dotbelow"/>
+  <anchor x="764" y="726" name="top"/>
   <outline>
     <component base="m"/>
     <component base="acutecomb" xOffset="397"/>

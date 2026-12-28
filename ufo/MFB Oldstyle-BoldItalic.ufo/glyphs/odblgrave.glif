@@ -2,6 +2,8 @@
 <glyph name="odblgrave" format="2">
   <advance width="561"/>
   <unicode hex="020D"/>
+  <anchor x="162" y="-5" name="dotbelow"/>
+  <anchor x="541" y="727" name="top"/>
   <outline>
     <component base="o"/>
     <component base="dblgravecomb" xOffset="26"/>

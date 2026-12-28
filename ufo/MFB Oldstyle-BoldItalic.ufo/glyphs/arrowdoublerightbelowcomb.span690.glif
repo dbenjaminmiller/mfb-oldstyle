@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arrowdoublerightbelowcomb.span690" format="2">
+  <advance width="0"/>
+  <anchor x="0" y="0" name="_dotbelow"/>
+  <anchor x="-242.885" y="-908" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="168.648" y="-746.05" type="line"/>
+      <point x="132.26" y="-777.587" type="line"/>
+      <point x="239.724" y="-808.695" type="line"/>
+      <point x="-321.885" y="-808.695" type="line"/>
+      <point x="-321.885" y="-863.305" type="line"/>
+      <point x="239.097" y="-863.305" type="line"/>
+      <point x="131.624" y="-894.416" type="line"/>
+      <point x="173.008" y="-930.281" type="line"/>
+      <point x="401.116" y="-839.038" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Below-spanning mark lowered by an additional 690 units for the actual native anchor/ink depths of both letters.</string>
+          <key>donor</key>
+          <string>arrowdoublerightbelowcomb</string>
+        </dict>
+        <key>com.mfb.release22.heavySupport</key>
+        <string>Fresh profile measured from heavy source and current attachment anchors.</string>
+        <key>com.mfb.release22.heavySupportPending</key>
+        <integer>0</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

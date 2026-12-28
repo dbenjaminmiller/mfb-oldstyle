@@ -2,10 +2,11 @@
 <glyph name="aringacute" format="2">
   <advance width="511"/>
   <unicode hex="01FB"/>
+  <anchor x="580" y="890" name="top"/>
   <outline>
     <component base="a"/>
     <component base="ringcomb" xOffset="135"/>
-    <component base="acutecomb" xOffset="234" yOffset="198"/>
+    <component base="acutecomb" xOffset="251" yOffset="201"/>
   </outline>
   <lib>
     <dict>

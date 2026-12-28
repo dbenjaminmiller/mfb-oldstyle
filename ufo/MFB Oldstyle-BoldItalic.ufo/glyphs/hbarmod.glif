@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbarmod" format="2">
+  <advance width="498"/>
+  <unicode hex="10795"/>
+  <anchor x="146" y="326" name="dotbelow"/>
+  <anchor x="480" y="854" name="top"/>
+  <outline>
+    <contour>
+      <point x="328.45" y="712.7" type="line"/>
+      <point x="335.45" y="740.7" type="line"/>
+      <point x="100.25" y="740.7" type="line"/>
+      <point x="92.55" y="712.7" type="line"/>
+    </contour>
+    <contour>
+      <point x="293.45" y="317.2"/>
+      <point x="321.45" y="317.2" type="curve" smooth="yes"/>
+      <point x="360.65" y="317.2"/>
+      <point x="412.45" y="360.6"/>
+      <point x="460.75" y="436.9" type="curve"/>
+      <point x="435.55" y="450.9" type="line"/>
+      <point x="409.65" y="415.2"/>
+      <point x="371.85" y="369"/>
+      <point x="352.95" y="369" type="curve" smooth="yes"/>
+      <point x="349.45" y="369"/>
+      <point x="347.35" y="371.1"/>
+      <point x="347.35" y="372.5" type="curve" smooth="yes"/>
+      <point x="347.35" y="382.3"/>
+      <point x="362.05" y="415.2"/>
+      <point x="373.95" y="449.5" type="curve"/>
+      <point x="397.05" y="514.6"/>
+      <point x="425.05" y="593"/>
+      <point x="425.05" y="618.9" type="curve" smooth="yes"/>
+      <point x="425.05" y="647.6"/>
+      <point x="395.65" y="670"/>
+      <point x="352.25" y="670" type="curve" smooth="yes"/>
+      <point x="302.55" y="670"/>
+      <point x="260.55" y="622.4"/>
+      <point x="231.85" y="583.2" type="curve"/>
+      <point x="210.15" y="553.8"/>
+      <point x="191.25" y="521.6"/>
+      <point x="174.45" y="494.3" type="curve"/>
+      <point x="264.75" y="841.5" type="line"/>
+      <point x="122.65" y="824.7" type="line"/>
+      <point x="114.25" y="791.1" type="line"/>
+      <point x="141.55" y="789.7"/>
+      <point x="163.95" y="786.2"/>
+      <point x="163.95" y="770.8" type="curve" smooth="yes"/>
+      <point x="163.95" y="761.7"/>
+      <point x="158.35" y="740.7"/>
+      <point x="153.45" y="723.9" type="curve"/>
+      <point x="37.25" y="327" type="line"/>
+      <point x="126.85" y="327" type="line"/>
+      <point x="169.55" y="404.7"/>
+      <point x="196.85" y="475.4"/>
+      <point x="241.65" y="541.2" type="curve"/>
+      <point x="262.65" y="572"/>
+      <point x="299.75" y="621"/>
+      <point x="329.85" y="621" type="curve" smooth="yes"/>
+      <point x="337.55" y="621"/>
+      <point x="341.05" y="616.8"/>
+      <point x="341.05" y="610.5" type="curve" smooth="yes"/>
+      <point x="341.05" y="589.5"/>
+      <point x="307.45" y="519.5"/>
+      <point x="292.05" y="474" type="curve"/>
+      <point x="269.65" y="408.2"/>
+      <point x="259.85" y="379.5"/>
+      <point x="259.85" y="357.8" type="curve" smooth="yes"/>
+      <point x="259.85" y="331.9"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+0127, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>hbar</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>hbar</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -2,6 +2,8 @@
 <glyph name="wring" format="2">
   <advance width="690"/>
   <unicode hex="1E98"/>
+  <anchor x="349" y="785" name="top"/>
+  <anchor x="347" y="-1" name="dotbelow"/>
   <outline>
     <component base="w"/>
     <component base="ringcomb" xOffset="261"/>

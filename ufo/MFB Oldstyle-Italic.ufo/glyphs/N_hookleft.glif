@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Nhookleft" format="2">
+  <advance width="734"/>
+  <unicode hex="019D"/>
+  <anchor x="311" y="0" name="attachcedilla"/>
+  <anchor x="304.969" y="-178" name="bottom"/>
+  <anchor x="381.892" y="241" name="center"/>
+  <anchor x="323" y="0" name="commaaccentbelow"/>
+  <anchor x="305" y="0" name="dotbelow"/>
+  <anchor x="545.15" y="-4" name="ogonek"/>
+  <anchor x="538" y="-4" name="palatalhook"/>
+  <anchor x="538" y="-4" name="retroflexhook"/>
+  <anchor x="531" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="235" y="662"/>
+      <point x="243" y="645" type="curve"/>
+      <point x="118.061" y="180" type="line"/>
+      <point x="118.06" y="180" type="line"/>
+      <point x="49.814" y="-74" type="line"/>
+      <point x="45.784" y="-89"/>
+      <point x="34.721" y="-120"/>
+      <point x="20.721" y="-120" type="curve" smooth="yes"/>
+      <point x="8.721" y="-120"/>
+      <point x="-9.228" y="-95"/>
+      <point x="-43.228" y="-95" type="curve" smooth="yes"/>
+      <point x="-74.228" y="-95"/>
+      <point x="-87.269" y="-115"/>
+      <point x="-87.317" y="-139" type="curve"/>
+      <point x="-87.382" y="-171"/>
+      <point x="-63.424" y="-192"/>
+      <point x="-24.424" y="-192" type="curve" smooth="yes"/>
+      <point x="58.086" y="-192"/>
+      <point x="113.895" y="-15"/>
+      <point x="125.661" y="29" type="curve"/>
+      <point x="166.018" y="180" type="line"/>
+      <point x="278" y="599" type="line"/>
+      <point x="523" y="-18" type="line"/>
+      <point x="555" y="-18" type="line"/>
+      <point x="712" y="571" type="line"/>
+      <point x="736" y="662"/>
+      <point x="764" y="677"/>
+      <point x="829" y="681" type="curve"/>
+      <point x="839" y="721" type="line"/>
+      <point x="605" y="721" type="line"/>
+      <point x="595" y="681" type="line"/>
+      <point x="647" y="675"/>
+      <point x="660" y="664"/>
+      <point x="668" y="654" type="curve"/>
+      <point x="673" y="648"/>
+      <point x="675" y="643"/>
+      <point x="675" y="631" type="curve" smooth="yes"/>
+      <point x="675" y="616"/>
+      <point x="672" y="598"/>
+      <point x="665" y="571" type="curve"/>
+      <point x="556" y="159" type="line"/>
+      <point x="330" y="721" type="line"/>
+      <point x="162" y="721" type="line"/>
+      <point x="151" y="681" type="line"/>
+      <point x="222" y="680"/>
+    </contour>
+  </outline>
+</glyph>

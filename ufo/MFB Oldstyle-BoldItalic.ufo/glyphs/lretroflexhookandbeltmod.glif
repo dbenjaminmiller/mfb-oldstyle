@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lretroflexhookandbeltmod" format="2">
+  <advance width="333"/>
+  <unicode hex="1079D"/>
+  <anchor x="18" y="169" name="dotbelow"/>
+  <anchor x="394" y="854" name="top"/>
+  <outline>
+    <contour>
+      <point x="148.319" y="290.6"/>
+      <point x="158.119" y="327" type="curve"/>
+      <point x="203.619" y="497.8" type="line"/>
+      <point x="233.719" y="497.8"/>
+      <point x="267.319" y="511.1"/>
+      <point x="292.519" y="524.4" type="curve"/>
+      <point x="279.219" y="545.4" type="line"/>
+      <point x="250.519" y="528.6"/>
+      <point x="230.919" y="527.9"/>
+      <point x="212.019" y="527.9" type="curve"/>
+      <point x="296.019" y="841.5" type="line"/>
+      <point x="152.519" y="826.8" type="line"/>
+      <point x="144.119" y="796" type="line"/>
+      <point x="178.419" y="793.2"/>
+      <point x="195.919" y="789.7"/>
+      <point x="195.919" y="772.9" type="curve" smooth="yes"/>
+      <point x="195.919" y="770.1" type="line" smooth="yes"/>
+      <point x="195.919" y="763.8"/>
+      <point x="195.219" y="761.7"/>
+      <point x="185.419" y="724.6" type="curve"/>
+      <point x="160.919" y="632.9" type="line"/>
+      <point x="158.119" y="633.6"/>
+      <point x="153.919" y="633.6"/>
+      <point x="146.219" y="633.6" type="curve" smooth="yes"/>
+      <point x="96.519" y="633.6"/>
+      <point x="50.319" y="602.8"/>
+      <point x="39.119" y="561.5" type="curve"/>
+      <point x="28.619" y="521.6"/>
+      <point x="58.019" y="490.1"/>
+      <point x="107.719" y="490.1" type="curve" smooth="yes"/>
+      <point x="114.019" y="490.1"/>
+      <point x="118.219" y="490.1"/>
+      <point x="122.419" y="490.8" type="curve"/>
+      <point x="78.319" y="327" type="line"/>
+      <point x="69.919" y="295.5"/>
+      <point x="63.619" y="271"/>
+      <point x="63.619" y="249.3" type="curve" smooth="yes"/>
+      <point x="63.619" y="201"/>
+      <point x="94.419" y="168.8"/>
+      <point x="153.219" y="168.8" type="curve" smooth="yes"/>
+      <point x="205.019" y="168.8"/>
+      <point x="245.619" y="198.2"/>
+      <point x="245.619" y="230.4" type="curve" smooth="yes"/>
+      <point x="245.619" y="247.2"/>
+      <point x="233.719" y="259.8"/>
+      <point x="216.219" y="259.8" type="curve" smooth="yes"/>
+      <point x="186.819" y="259.8"/>
+      <point x="179.819" y="210.8"/>
+      <point x="159.519" y="210.8" type="curve" smooth="yes"/>
+      <point x="148.319" y="210.8"/>
+      <point x="135.019" y="220.6"/>
+      <point x="135.019" y="235.3" type="curve" smooth="yes"/>
+      <point x="135.019" y="253.5"/>
+    </contour>
+    <contour>
+      <point x="71.319" y="540.5"/>
+      <point x="76.919" y="561.5" type="curve"/>
+      <point x="83.219" y="584.6"/>
+      <point x="113.319" y="600"/>
+      <point x="150.419" y="600" type="curve"/>
+      <point x="130.119" y="523" type="line"/>
+      <point x="93.719" y="523"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+A78E, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>lretroflexhookandbelt</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>lretroflexhookandbelt</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

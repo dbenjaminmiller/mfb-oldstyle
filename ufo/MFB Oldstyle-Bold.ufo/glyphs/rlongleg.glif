@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rlongleg" format="2">
+  <advance width="469"/>
+  <unicode hex="027C"/>
+  <anchor x="245" y="-187" name="attachcedilla"/>
+  <anchor x="245" y="-177" name="bottom"/>
+  <anchor x="254" y="238" name="center"/>
+  <anchor x="245" y="-177" name="commaaccentbelow"/>
+  <anchor x="245" y="-179" name="dotbelow"/>
+  <anchor x="289" y="-170" name="ogonek"/>
+  <anchor x="189.39" y="-170.718" name="palatalhook"/>
+  <anchor x="189.454" y="-170.718" name="retroflexhook"/>
+  <anchor x="238" y="573" name="top"/>
+  <outline>
+    <contour>
+      <point x="111.314" y="400.018"/>
+      <point x="111.314" y="342.644" type="curve" smooth="yes"/>
+      <point x="111.314" y="-84.494" type="line" smooth="yes"/>
+      <point x="111.314" y="-122.885"/>
+      <point x="108.886" y="-140.833"/>
+      <point x="73" y="-140.833" type="curve" smooth="yes"/>
+      <point x="26" y="-140.833" type="line"/>
+      <point x="26" y="-184" type="line"/>
+      <point x="352" y="-184" type="line"/>
+      <point x="352" y="-140.669" type="line"/>
+      <point x="277" y="-140.669" type="line" smooth="yes"/>
+      <point x="239.734" y="-140.669"/>
+      <point x="236.031" y="-128.42"/>
+      <point x="236.031" y="-84.5" type="curve" smooth="yes"/>
+      <point x="236.031" y="304.142" type="line"/>
+      <point x="277.07" y="359.378"/>
+      <point x="301.107" y="390.878"/>
+      <point x="332.173" y="390.878" type="curve" smooth="yes"/>
+      <point x="358.682" y="390.878"/>
+      <point x="373.399" y="364.784"/>
+      <point x="408.484" y="364.784" type="curve" smooth="yes"/>
+      <point x="438.499" y="364.784"/>
+      <point x="470.78" y="389.144"/>
+      <point x="470.78" y="440.402" type="curve" smooth="yes"/>
+      <point x="470.78" y="471.101"/>
+      <point x="449.021" y="489.893"/>
+      <point x="395.017" y="489.893" type="curve" smooth="yes"/>
+      <point x="323.856" y="489.893"/>
+      <point x="281.93" y="460.397"/>
+      <point x="231.788" y="394.767" type="curve"/>
+      <point x="231.788" y="497.831" type="line"/>
+      <point x="29.844" y="457.692" type="line"/>
+      <point x="29.844" y="412.903" type="line"/>
+      <point x="100.743" y="402.709"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native r shoulder, extended83-unit stem and native serif foot.</string>
+          <key>donor</key>
+          <string>r</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>rlongleg</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

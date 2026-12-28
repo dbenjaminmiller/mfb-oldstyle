@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="midDottedLeftStemToneBarmod" format="2">
+  <advance width="390"/>
+  <unicode hex="A70F"/>
+  <anchor x="191.5" y="0" name="dotbelow"/>
+  <anchor x="191.5" y="797" name="top"/>
+  <outline>
+    <contour>
+      <point x="88" y="0" type="line"/>
+      <point x="146" y="0" type="line"/>
+      <point x="146" y="721" type="line"/>
+      <point x="88" y="721" type="line"/>
+    </contour>
+    <contour>
+      <point x="260.519" y="403" type="curve" smooth="yes"/>
+      <point x="237.704" y="403"/>
+      <point x="218" y="385.37"/>
+      <point x="218" y="361.519" type="curve" smooth="yes"/>
+      <point x="218" y="337.667"/>
+      <point x="237.704" y="319"/>
+      <point x="260.519" y="319" type="curve" smooth="yes"/>
+      <point x="281.259" y="319"/>
+      <point x="302" y="337.667"/>
+      <point x="302" y="361.519" type="curve" smooth="yes"/>
+      <point x="302" y="385.37"/>
+      <point x="281.259" y="403"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>midDottedLeftStemToneBarmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

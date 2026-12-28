@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowleftarrowheadmod" format="2">
+  <advance width="311"/>
+  <unicode hex="02F1"/>
+  <anchor x="159" y="-307" name="dotbelow"/>
+  <anchor x="159" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="243.606" y="-324.646" type="line"/>
+      <point x="243.606" y="-285.954" type="line"/>
+      <point x="139.373" y="-195.531" type="line"/>
+      <point x="243.606" y="-102.872" type="line"/>
+      <point x="243.606" y="-65.438" type="line"/>
+      <point x="67.5" y="-175.188" type="line"/>
+      <point x="67.5" y="-212.402" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>lowleftarrowheadmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

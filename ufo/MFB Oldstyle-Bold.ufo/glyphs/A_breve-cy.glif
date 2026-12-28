@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abreve-cy" format="2">
+  <advance width="686"/>
+  <unicode hex="04D0"/>
+  <anchor x="290" y="0" name="dotbelow"/>
+  <anchor x="528" y="0" name="ogonek"/>
+  <anchor x="354" y="1033" name="top"/>
+  <outline>
+    <component base="A-cy" identifier="9F69AE74"/>
+    <component base="brevecomb" xOffset="210" yOffset="272" identifier="6BE6D6A9"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>A-cy</string>
+          <key>recipe</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+          <key>donor</key>
+          <string>A-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Abreve-cy</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>6BE6D6A9</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>9F69AE74</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

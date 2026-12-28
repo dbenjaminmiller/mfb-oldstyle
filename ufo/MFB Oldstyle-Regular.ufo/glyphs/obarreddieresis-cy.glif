@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="obarreddieresis-cy" format="2">
+  <advance width="522"/>
+  <unicode hex="04EB"/>
+  <anchor x="261" y="726" name="top"/>
+  <anchor x="261" y="0" name="bottom"/>
+  <anchor x="261" y="0" name="dotbelow"/>
+  <anchor x="261" y="234" name="center"/>
+  <outline>
+    <component base="obarred-cy" identifier="2600988C"/>
+    <component base="dieresiscomb" xOffset="123" identifier="19CC5B61"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>obarred-cy</string>
+          <key>recipe</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+          <key>donor</key>
+          <string>obarred-cy</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>19CC5B61</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>2600988C</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

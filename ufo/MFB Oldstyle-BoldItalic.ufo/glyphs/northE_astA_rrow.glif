@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="northEastArrow" format="2">
+  <advance width="894"/>
+  <unicode hex="2197"/>
+  <anchor x="450" y="-98" name="dotbelow"/>
+  <anchor x="435" y="693" name="top"/>
+  <outline>
+    <contour>
+      <point x="45" y="-79.03" type="line"/>
+      <point x="87.43" y="-122.328" type="line"/>
+      <point x="777.286" y="572.7" type="line"/>
+      <point x="790.563" y="355.292" type="line"/>
+      <point x="838.952" y="358.804" type="line"/>
+      <point x="849.36" y="684.107" type="line"/>
+      <point x="506.239" y="673.057" type="line"/>
+      <point x="503.3" y="626.794" type="line"/>
+      <point x="733.807" y="613.418" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>northEastArrow</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

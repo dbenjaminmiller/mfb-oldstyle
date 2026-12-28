@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dblverticalbar" format="2">
+  <advance width="336"/>
+  <unicode hex="2016"/>
+  <outline>
+    <contour>
+      <point x="68.5" y="-181" type="line"/>
+      <point x="125.5" y="-181" type="line"/>
+      <point x="125.5" y="721" type="line"/>
+      <point x="68.5" y="721" type="line"/>
+    </contour>
+    <contour>
+      <point x="210.5" y="721" type="line"/>
+      <point x="210.5" y="-181" type="line"/>
+      <point x="267.5" y="-181" type="line"/>
+      <point x="267.5" y="721" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Two native vertical bars, matching baseline and extent</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

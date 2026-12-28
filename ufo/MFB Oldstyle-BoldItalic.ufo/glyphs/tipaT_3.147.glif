@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaT3.147" format="2">
+  <advance width="296"/>
+  <outline>
+    <contour>
+      <point x="204.103" y="753" type="line"/>
+      <point x="204.103" y="-212" type="line"/>
+      <point x="252.252" y="-212" type="line"/>
+      <point x="252.252" y="753" type="line"/>
+    </contour>
+    <contour>
+      <point x="44" y="753" type="line"/>
+      <point x="44" y="-212" type="line"/>
+      <point x="91.986" y="-212" type="line"/>
+      <point x="91.986" y="753" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaT3.147</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>T3:147</string>
+          <key>legacy_name</key>
+          <string>uni2551</string>
+          <key>native_donor</key>
+          <string>native bar weight</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

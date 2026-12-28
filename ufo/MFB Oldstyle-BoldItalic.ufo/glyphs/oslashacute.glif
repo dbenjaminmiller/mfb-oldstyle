@@ -2,14 +2,16 @@
 <glyph name="oslashacute" format="2">
   <advance width="561"/>
   <unicode hex="01FF"/>
+  <anchor x="158" y="-17" name="dotbelow"/>
+  <anchor x="591" y="726" name="top"/>
   <outline>
     <component base="oslash"/>
-    <component base="acutecomb" xOffset="224"/>
+    <component base="acutecomb" xOffset="288" yOffset="7"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

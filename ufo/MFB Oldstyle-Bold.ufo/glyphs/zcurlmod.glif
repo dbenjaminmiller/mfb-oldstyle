@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zcurlmod" format="2">
+  <advance width="421"/>
+  <unicode hex="1DBD"/>
+  <anchor x="211" y="226" name="dotbelow"/>
+  <anchor x="210" y="736" name="top"/>
+  <outline>
+    <contour>
+      <point x="157" y="630"/>
+      <point x="229" y="630" type="curve" smooth="yes"/>
+      <point x="245" y="630" type="line"/>
+      <point x="37" y="363" type="line"/>
+      <point x="37" y="327" type="line"/>
+      <point x="195" y="327" type="line"/>
+      <point x="178" y="290"/>
+      <point x="166" y="253"/>
+      <point x="163" y="226" type="curve"/>
+      <point x="202" y="221" type="line"/>
+      <point x="205" y="253"/>
+      <point x="217" y="290"/>
+      <point x="234" y="327" type="curve"/>
+      <point x="270" y="327" type="line" smooth="yes"/>
+      <point x="350" y="327"/>
+      <point x="386" y="354"/>
+      <point x="386" y="401" type="curve" smooth="yes"/>
+      <point x="386" y="450"/>
+      <point x="354" y="471"/>
+      <point x="325" y="471" type="curve" smooth="yes"/>
+      <point x="286" y="471"/>
+      <point x="242" y="417"/>
+      <point x="209" y="356" type="curve"/>
+      <point x="142" y="356" type="line"/>
+      <point x="357" y="637" type="line"/>
+      <point x="350" y="660" type="line"/>
+      <point x="100" y="660" type="line"/>
+      <point x="52" y="554" type="line"/>
+      <point x="80" y="541" type="line"/>
+      <point x="130" y="606"/>
+    </contour>
+    <contour>
+      <point x="299" y="431"/>
+      <point x="320" y="431" type="curve" smooth="yes"/>
+      <point x="334" y="431"/>
+      <point x="345" y="418"/>
+      <point x="345" y="399" type="curve" smooth="yes"/>
+      <point x="345" y="373"/>
+      <point x="324" y="356"/>
+      <point x="275" y="356" type="curve" smooth="yes"/>
+      <point x="248" y="356" type="line"/>
+      <point x="271" y="398"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0291 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>zcurl</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

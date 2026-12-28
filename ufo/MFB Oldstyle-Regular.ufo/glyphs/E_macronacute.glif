@@ -2,10 +2,11 @@
 <glyph name="Emacronacute" format="2">
   <advance width="670"/>
   <unicode hex="1E16"/>
+  <anchor x="308" y="1170" name="top"/>
   <outline>
     <component base="E"/>
     <component base="macroncomb" xOffset="188" yOffset="255"/>
-    <component base="acutecomb" xOffset="238" yOffset="423"/>
+    <component base="acutecomb" xOffset="238" yOffset="393"/>
   </outline>
   <lib>
     <dict>

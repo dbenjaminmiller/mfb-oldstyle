@@ -2,15 +2,17 @@
 <glyph name="Omacrongrave" format="2">
   <advance width="768"/>
   <unicode hex="1E50"/>
+  <anchor x="288" y="-9" name="dotbelow"/>
+  <anchor x="724" y="1160" name="top"/>
   <outline>
     <component base="O"/>
     <component base="macroncomb" xOffset="291" yOffset="247"/>
-    <component base="gravecomb" xOffset="281" yOffset="435"/>
+    <component base="gravecomb" xOffset="284" yOffset="416"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

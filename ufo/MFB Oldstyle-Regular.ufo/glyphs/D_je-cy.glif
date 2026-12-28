@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dje-cy" format="2">
+  <advance width="784"/>
+  <unicode hex="0402"/>
+  <anchor x="359" y="813" name="top"/>
+  <anchor x="359" y="-179" name="bottom"/>
+  <anchor x="359" y="-179" name="dotbelow"/>
+  <anchor x="359" y="360" name="center"/>
+  <outline>
+    <contour>
+      <point x="199" y="42" type="curve" smooth="yes"/>
+      <point x="170" y="42" type="line"/>
+      <point x="170" y="0" type="line"/>
+      <point x="471" y="0" type="line"/>
+      <point x="471" y="42" type="line"/>
+      <point x="442" y="42" type="line" smooth="yes"/>
+      <point x="388" y="42"/>
+      <point x="371" y="53"/>
+      <point x="371" y="131" type="curve" smooth="yes"/>
+      <point x="371" y="327.361" type="line"/>
+      <point x="431.112" y="383.204"/>
+      <point x="495.945" y="422"/>
+      <point x="555" y="422" type="curve" smooth="yes"/>
+      <point x="615" y="422"/>
+      <point x="625" y="381"/>
+      <point x="625" y="292" type="curve" smooth="yes"/>
+      <point x="625" y="-43"/>
+      <point x="590" y="-151"/>
+      <point x="531" y="-163" type="curve"/>
+      <point x="531" y="-193" type="line"/>
+      <point x="723" y="-177"/>
+      <point x="726" y="62"/>
+      <point x="726" y="292" type="curve" smooth="yes"/>
+      <point x="726" y="406"/>
+      <point x="673" y="466"/>
+      <point x="573" y="466" type="curve" smooth="yes"/>
+      <point x="495.413" y="466"/>
+      <point x="433.657" y="424.341"/>
+      <point x="371" y="371.444" type="curve"/>
+      <point x="371" y="615" type="line" smooth="yes"/>
+      <point x="371" y="664"/>
+      <point x="371" y="679"/>
+      <point x="411" y="679" type="curve" smooth="yes"/>
+      <point x="469" y="679"/>
+      <point x="533" y="647"/>
+      <point x="611" y="526" type="curve"/>
+      <point x="649" y="542" type="line"/>
+      <point x="595" y="721" type="line"/>
+      <point x="46" y="721" type="line"/>
+      <point x="-8" y="542" type="line"/>
+      <point x="30" y="526" type="line"/>
+      <point x="108" y="647"/>
+      <point x="172" y="679"/>
+      <point x="230" y="679" type="curve" smooth="yes"/>
+      <point x="270" y="679"/>
+      <point x="270" y="664"/>
+      <point x="270" y="615" type="curve" smooth="yes"/>
+      <point x="270" y="131" type="line" smooth="yes"/>
+      <point x="270" y="53"/>
+      <point x="253" y="42"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

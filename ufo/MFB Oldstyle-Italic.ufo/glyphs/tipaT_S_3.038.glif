@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.038" format="2">
+  <advance width="465"/>
+  <anchor x="18.034" y="-243" name="attachcedilla"/>
+  <anchor x="239.116" y="234" name="center"/>
+  <anchor x="111.448" y="-226" name="commaaccentbelow"/>
+  <anchor x="111.448" y="-226" name="dotbelow"/>
+  <anchor x="19.051" y="-226" name="ogonek"/>
+  <anchor x="123" y="-236" name="palatalhook"/>
+  <anchor x="123" y="-236" name="retroflexhook"/>
+  <anchor x="285.639" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="24" y="66"/>
+      <point x="24" y="42" type="curve" smooth="yes"/>
+      <point x="24" y="-32"/>
+      <point x="58" y="-91"/>
+      <point x="109" y="-112" type="curve"/>
+      <point x="119" y="-116"/>
+      <point x="129" y="-118"/>
+      <point x="142" y="-119" type="curve"/>
+      <point x="127" y="-158"/>
+      <point x="113" y="-197"/>
+      <point x="103" y="-231" type="curve"/>
+      <point x="142" y="-243" type="line"/>
+      <point x="154" y="-204"/>
+      <point x="169" y="-159"/>
+      <point x="184" y="-117" type="curve"/>
+      <point x="265" y="-105"/>
+      <point x="362" y="-48"/>
+      <point x="362" y="28" type="curve" smooth="yes"/>
+      <point x="362" y="67"/>
+      <point x="341" y="94"/>
+      <point x="299" y="94" type="curve" smooth="yes"/>
+      <point x="248" y="94"/>
+      <point x="200" y="17"/>
+      <point x="162" y="-71" type="curve"/>
+      <point x="147" y="-69"/>
+      <point x="137" y="-64"/>
+      <point x="130" y="-56" type="curve"/>
+      <point x="118" y="-42"/>
+      <point x="112" y="-21"/>
+      <point x="112" y="5" type="curve" smooth="yes"/>
+      <point x="112" y="33"/>
+      <point x="119" y="73"/>
+      <point x="130" y="115" type="curve"/>
+      <point x="159" y="222" type="line"/>
+      <point x="167" y="252"/>
+      <point x="177" y="282"/>
+      <point x="189" y="312" type="curve"/>
+      <point x="217" y="381"/>
+      <point x="253" y="442"/>
+      <point x="304" y="442" type="curve" smooth="yes"/>
+      <point x="315" y="442"/>
+      <point x="323" y="439"/>
+      <point x="323" y="425" type="curve" smooth="yes"/>
+      <point x="323" y="417"/>
+      <point x="320" y="409"/>
+      <point x="320" y="398" type="curve" smooth="yes"/>
+      <point x="320" y="375"/>
+      <point x="334" y="348"/>
+      <point x="367" y="348" type="curve" smooth="yes"/>
+      <point x="393" y="348"/>
+      <point x="415" y="369"/>
+      <point x="415" y="400" type="curve" smooth="yes"/>
+      <point x="415" y="439"/>
+      <point x="381" y="482"/>
+      <point x="316" y="482" type="curve" smooth="yes"/>
+      <point x="252" y="482"/>
+      <point x="199" y="440"/>
+      <point x="157" y="392" type="curve"/>
+      <point x="114" y="343"/>
+      <point x="79" y="282"/>
+      <point x="63" y="222" type="curve"/>
+      <point x="34" y="115" type="line"/>
+      <point x="27" y="90"/>
+    </contour>
+    <contour>
+      <point x="262" y="54"/>
+      <point x="292" y="54" type="curve" smooth="yes"/>
+      <point x="312" y="54"/>
+      <point x="320" y="42"/>
+      <point x="320" y="20" type="curve" smooth="yes"/>
+      <point x="320" y="-22"/>
+      <point x="257" y="-59"/>
+      <point x="203" y="-69" type="curve"/>
+      <point x="231" y="0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.texRefinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact stretched native c upper body; taller open continuous lower loop and aligned crossing exit.</string>
+          <key>status</key>
+          <string>body proposal; source context and native gates open</string>
+        </dict>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>TS3</string>
+          <key>legacy_name</key>
+          <string>stretchcvarcurl</string>
+          <key>native_donor</key>
+          <string>native c; legacy x-height/descender proportions</string>
+          <key>slot</key>
+          <integer>38</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

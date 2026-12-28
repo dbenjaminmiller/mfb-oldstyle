@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hadescender-cy.sc" format="2">
+  <advance width="540"/>
+  <anchor x="284" y="-66" name="bottom"/>
+  <anchor x="284" y="250" name="center"/>
+  <anchor x="284" y="-66" name="dotbelow"/>
+  <anchor x="284" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="75.692" y="435.417"/>
+      <point x="99.447" y="400.417" type="curve" smooth="yes"/>
+      <point x="218.436" y="225.101" type="line"/>
+      <point x="134.293" y="99.689" type="line" smooth="yes"/>
+      <point x="114.165" y="69.689"/>
+      <point x="45" y="44.51"/>
+      <point x="0" y="44.51" type="curve"/>
+      <point x="0" y="0" type="line"/>
+      <point x="245.7" y="0" type="line"/>
+      <point x="245.7" y="41.719" type="line"/>
+      <point x="218" y="41.719" type="line" smooth="yes"/>
+      <point x="191.096" y="41.719"/>
+      <point x="179.882" y="47.799"/>
+      <point x="179.882" y="56" type="curve" smooth="yes"/>
+      <point x="179.882" y="71"/>
+      <point x="182.577" y="70.61"/>
+      <point x="196.186" y="90.61" type="curve" smooth="yes"/>
+      <point x="253.024" y="174.141" type="line"/>
+      <point x="318.349" y="77.893" type="line"/>
+      <point x="326.494" y="65.893"/>
+      <point x="341.313" y="61"/>
+      <point x="341.313" y="55" type="curve" smooth="yes"/>
+      <point x="341.313" y="46.931"/>
+      <point x="325.492" y="44.504"/>
+      <point x="290.3" y="44.504" type="curve"/>
+      <point x="290.3" y="0" type="line"/>
+      <point x="415" y="0" type="line" smooth="yes"/>
+      <point x="464.187" y="0"/>
+      <point x="484.22" y="-30.715"/>
+      <point x="507" y="-80" type="curve"/>
+      <point x="539.964" y="-80" type="line"/>
+      <point x="507.047" y="67.246" type="line"/>
+      <point x="497.975" y="67.246" type="line" smooth="yes"/>
+      <point x="467.975" y="67.246"/>
+      <point x="454.532" y="84.59"/>
+      <point x="438.311" y="109.59" type="curve" smooth="yes"/>
+      <point x="326.43" y="282.021" type="line"/>
+      <point x="409.239" y="403.72" type="line"/>
+      <point x="425.57" y="427.72"/>
+      <point x="490" y="456.471"/>
+      <point x="530" y="456.471" type="curve"/>
+      <point x="530" y="501" type="line"/>
+      <point x="298.5" y="501" type="line"/>
+      <point x="298.5" y="459.271" type="line"/>
+      <point x="319" y="459.271" type="line" smooth="yes"/>
+      <point x="347.385" y="459.271"/>
+      <point x="355.953" y="447.612"/>
+      <point x="355.953" y="439" type="curve" smooth="yes"/>
+      <point x="355.953" y="427"/>
+      <point x="353.501" y="426.409"/>
+      <point x="342.766" y="410.409" type="curve" smooth="yes"/>
+      <point x="292.112" y="334.912" type="line"/>
+      <point x="233.995" y="424.483" type="line" smooth="yes"/>
+      <point x="230.102" y="430.483"/>
+      <point x="209.692" y="440"/>
+      <point x="209.692" y="446" type="curve" smooth="yes"/>
+      <point x="209.692" y="456.01"/>
+      <point x="223.122" y="456.537"/>
+      <point x="243.376" y="456.537" type="curve" smooth="yes"/>
+      <point x="249.864" y="456.537"/>
+      <point x="256.579" y="456.501"/>
+      <point x="263.5" y="456.501" type="curve"/>
+      <point x="263.5" y="501" type="line"/>
+      <point x="0" y="501" type="line"/>
+      <point x="0" y="459.301" type="line"/>
+      <point x="40" y="459.301" type="line" smooth="yes"/>
+      <point x="80" y="459.301"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>uppercase</key>
+          <string>04B2</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>hadescender-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

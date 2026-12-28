@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="minusmod" format="2">
+  <advance width="280"/>
+  <unicode hex="02D7"/>
+  <anchor x="140" y="234" name="top"/>
+  <anchor x="140" y="129" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="234" y="115" type="line"/>
+      <point x="234" y="158" type="line"/>
+      <point x="46" y="158" type="line"/>
+      <point x="46" y="115" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

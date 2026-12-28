@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pstroke" format="2">
+  <advance width="627"/>
+  <unicode hex="1D7D"/>
+  <anchor x="205.407" y="-190" name="attachcedilla"/>
+  <anchor x="205.407" y="-173" name="bottom"/>
+  <anchor x="316.338" y="241" name="center"/>
+  <anchor x="205.407" y="-173" name="commaaccentbelow"/>
+  <anchor x="205.407" y="-173" name="dotbelow"/>
+  <anchor x="223.211" y="-173" name="ogonek"/>
+  <anchor x="138.8" y="-173" name="palatalhook"/>
+  <anchor x="138.8" y="-173" name="retroflexhook"/>
+  <anchor x="566" y="643" name="top"/>
+  <outline>
+    <contour>
+      <point x="93" y="-144"/>
+      <point x="29" y="-149" type="curve"/>
+      <point x="20" y="-187" type="line"/>
+      <point x="250" y="-187" type="line"/>
+      <point x="261" y="-149" type="line"/>
+      <point x="214" y="-143"/>
+      <point x="193" y="-139"/>
+      <point x="193" y="-117" type="curve" smooth="yes"/>
+      <point x="193" y="-106"/>
+      <point x="198" y="-86"/>
+      <point x="202" y="-71" type="curve"/>
+      <point x="217" y="-15" type="line"/>
+      <point x="368" y="-15"/>
+      <point x="438" y="60"/>
+      <point x="480" y="122" type="curve"/>
+      <point x="503.763" y="156.972"/>
+      <point x="519.888" y="189.533"/>
+      <point x="530.446" y="219.5" type="curve"/>
+      <point x="602.494" y="219.5" type="line"/>
+      <point x="602.494" y="262.5" type="line"/>
+      <point x="542.371" y="262.5" type="line"/>
+      <point x="546.392" y="282.454"/>
+      <point x="548" y="300.977"/>
+      <point x="548" y="318" type="curve" smooth="yes"/>
+      <point x="548" y="429"/>
+      <point x="481" y="482"/>
+      <point x="399" y="482" type="curve" smooth="yes"/>
+      <point x="377" y="482"/>
+      <point x="362" y="478"/>
+      <point x="348" y="474" type="curve"/>
+      <point x="390" y="631" type="line"/>
+      <point x="304" y="631" type="line"/>
+      <point x="254" y="445" type="line"/>
+      <point x="199" y="416"/>
+      <point x="158" y="386"/>
+      <point x="116" y="347" type="curve"/>
+      <point x="141" y="320" type="line"/>
+      <point x="173" y="346"/>
+      <point x="207" y="369"/>
+      <point x="239" y="387" type="curve"/>
+      <point x="205.471" y="262.5" type="line"/>
+      <point x="134.411" y="262.5" type="line"/>
+      <point x="134.411" y="219.5" type="line"/>
+      <point x="193.89" y="219.5" type="line"/>
+      <point x="110" y="-92" type="line"/>
+      <point x="97" y="-142"/>
+    </contour>
+    <contour>
+      <point x="298" y="27"/>
+      <point x="228" y="25" type="curve"/>
+      <point x="279.899" y="219.5" type="line"/>
+      <point x="442.657" y="219.5" type="line"/>
+      <point x="428.389" y="168.462"/>
+      <point x="403.12" y="119.843"/>
+      <point x="369" y="82" type="curve"/>
+      <point x="332" y="42"/>
+    </contour>
+    <contour>
+      <point x="454.629" y="279.76"/>
+      <point x="451.968" y="262.5" type="curve"/>
+      <point x="291.373" y="262.5" type="line"/>
+      <point x="335" y="426" type="line"/>
+      <point x="347" y="428"/>
+      <point x="357" y="430"/>
+      <point x="371" y="430" type="curve" smooth="yes"/>
+      <point x="413" y="430"/>
+      <point x="456" y="410"/>
+      <point x="456" y="314" type="curve" smooth="yes"/>
+      <point x="456" y="297.03"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with native-weight diagnostic cross-stroke; projection measured from its local ink, clear of the entering head, and bearings retained.</string>
+          <key>donor</key>
+          <string>p</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

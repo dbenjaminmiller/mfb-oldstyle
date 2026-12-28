@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aie-cy" format="2">
+  <advance width="770"/>
+  <unicode hex="04D5"/>
+  <anchor x="388" y="558" name="top"/>
+  <anchor x="386" y="234" name="center"/>
+  <anchor x="524.2" y="-5" name="palatalhook"/>
+  <anchor x="524.2" y="-5" name="retroflexhook"/>
+  <anchor x="388" y="0" name="dotbelow"/>
+  <anchor x="388" y="0" name="commaaccentbelow"/>
+  <anchor x="493.2" y="-17" name="attachcedilla"/>
+  <anchor x="585.2" y="0" name="ogonek"/>
+  <anchor x="388" y="0" name="bottom"/>
+  <outline>
+    <component base="ae" identifier="009017EF"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=ae</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=ae</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>ae</string>
+          <key>recipe</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+          <key>donor</key>
+          <string>ae</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>009017EF</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

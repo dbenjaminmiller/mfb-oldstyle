@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF1D" format="2">
+  <advance width="412"/>
+  <unicode hex="1DF1D"/>
+  <anchor x="236.556" y="-195" name="attachcedilla"/>
+  <anchor x="114" y="-193" name="bottom"/>
+  <anchor x="230.723" y="241" name="center"/>
+  <anchor x="114" y="-193" name="commaaccentbelow"/>
+  <anchor x="56" y="-201" name="dotbelow"/>
+  <anchor x="262.74" y="-178" name="ogonek"/>
+  <anchor x="247.3" y="-178" name="palatalhook"/>
+  <anchor x="247.3" y="-178" name="retroflexhook"/>
+  <anchor x="417" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="179" y="-12"/>
+      <point x="192" y="-8" type="curve"/>
+      <point x="167" y="-100" type="line"/>
+      <point x="147" y="-175"/>
+      <point x="173" y="-222"/>
+      <point x="230" y="-222" type="curve" smooth="yes"/>
+      <point x="278" y="-222"/>
+      <point x="325" y="-192"/>
+      <point x="325" y="-149" type="curve" smooth="yes"/>
+      <point x="325" y="-124"/>
+      <point x="309" y="-108"/>
+      <point x="285" y="-108" type="curve" smooth="yes"/>
+      <point x="260" y="-108"/>
+      <point x="243" y="-126"/>
+      <point x="243" y="-149" type="curve" smooth="yes"/>
+      <point x="243" y="-163"/>
+      <point x="239" y="-180"/>
+      <point x="222" y="-180" type="curve" smooth="yes"/>
+      <point x="204" y="-180"/>
+      <point x="211" y="-141"/>
+      <point x="222" y="-100" type="curve"/>
+      <point x="248" y="-3" type="line"/>
+      <point x="255" y="23"/>
+      <point x="257" y="27"/>
+      <point x="272" y="40" type="curve"/>
+      <point x="301" y="66"/>
+      <point x="326" y="96"/>
+      <point x="346" y="121" type="curve"/>
+      <point x="319" y="143" type="line"/>
+      <point x="279" y="101"/>
+      <point x="224" y="34"/>
+      <point x="169" y="34" type="curve" smooth="yes"/>
+      <point x="130" y="34"/>
+      <point x="112" y="67"/>
+      <point x="112" y="112" type="curve" smooth="yes"/>
+      <point x="112" y="159"/>
+      <point x="131" y="240"/>
+      <point x="160" y="312" type="curve"/>
+      <point x="188" y="381"/>
+      <point x="224" y="442"/>
+      <point x="275" y="442" type="curve" smooth="yes"/>
+      <point x="286" y="442"/>
+      <point x="294" y="439"/>
+      <point x="294" y="425" type="curve" smooth="yes"/>
+      <point x="294" y="417"/>
+      <point x="291" y="409"/>
+      <point x="291" y="398" type="curve" smooth="yes"/>
+      <point x="291" y="375"/>
+      <point x="305" y="348"/>
+      <point x="338" y="348" type="curve" smooth="yes"/>
+      <point x="364" y="348"/>
+      <point x="386" y="369"/>
+      <point x="386" y="400" type="curve" smooth="yes"/>
+      <point x="386" y="439"/>
+      <point x="352" y="482"/>
+      <point x="287" y="482" type="curve" smooth="yes"/>
+      <point x="223" y="482"/>
+      <point x="170" y="440"/>
+      <point x="128" y="392" type="curve"/>
+      <point x="67" y="322"/>
+      <point x="24" y="232"/>
+      <point x="24" y="149" type="curve" smooth="yes"/>
+      <point x="24" y="55"/>
+      <point x="79" y="-14"/>
+      <point x="153" y="-14" type="curve" smooth="yes"/>
+      <point x="166" y="-14"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with rightward retroflex return fitted from its actual native j curve; original bowl/aperture preserved. Individual terminal transitions remain review findings.</string>
+          <key>donor</key>
+          <string>c</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Reuse bounded post-native03 source correction from cycle2-joins-04; current references/curves/context must be reviewed afresh.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

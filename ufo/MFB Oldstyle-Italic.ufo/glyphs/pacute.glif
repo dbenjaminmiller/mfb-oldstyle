@@ -2,9 +2,10 @@
 <glyph name="pacute" format="2">
   <advance width="501"/>
   <unicode hex="1E55"/>
+  <anchor x="497" y="692" name="top"/>
   <outline>
     <component base="p"/>
-    <component base="acutecomb" xOffset="233"/>
+    <component base="acutecomb" xOffset="329" yOffset="137"/>
   </outline>
   <lib>
     <dict>

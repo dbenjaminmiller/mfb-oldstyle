@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uSideways" format="2">
+  <advance width="572"/>
+  <unicode hex="1D1D"/>
+  <anchor x="286" y="558" name="top"/>
+  <anchor x="286" y="0" name="bottom"/>
+  <anchor x="286" y="0" name="dotbelow"/>
+  <anchor x="286" y="234" name="center"/>
+  <anchor x="96.2" y="0" name="palatalhook"/>
+  <anchor x="96.2" y="0" name="retroflexhook"/>
+  <anchor x="286" y="0" name="commaaccentbelow"/>
+  <anchor x="101.993" y="-12" name="attachcedilla"/>
+  <anchor x="102.018" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="538" y="139"/>
+      <point x="538" y="180" type="curve" smooth="yes"/>
+      <point x="538" y="250"/>
+      <point x="492" y="299"/>
+      <point x="456" y="333" type="curve"/>
+      <point x="533" y="333" type="line"/>
+      <point x="524" y="477" type="line"/>
+      <point x="488" y="477" type="line"/>
+      <point x="487" y="429"/>
+      <point x="482" y="416"/>
+      <point x="415" y="416" type="curve" smooth="yes"/>
+      <point x="34" y="416" type="line"/>
+      <point x="82" y="264" type="line"/>
+      <point x="112" y="264" type="line"/>
+      <point x="121" y="323"/>
+      <point x="125" y="333"/>
+      <point x="187" y="333" type="curve" smooth="yes"/>
+      <point x="408" y="333" type="line"/>
+      <point x="446" y="296"/>
+      <point x="473" y="254"/>
+      <point x="473" y="213" type="curve" smooth="yes"/>
+      <point x="473" y="192"/>
+      <point x="466" y="170"/>
+      <point x="446" y="158" type="curve"/>
+      <point x="428" y="147"/>
+      <point x="397" y="142"/>
+      <point x="355" y="142" type="curve" smooth="yes"/>
+      <point x="34" y="142" type="line"/>
+      <point x="82" y="-9" type="line"/>
+      <point x="112" y="-9" type="line"/>
+      <point x="121" y="49"/>
+      <point x="125" y="59"/>
+      <point x="187" y="59" type="curve" smooth="yes"/>
+      <point x="356" y="59" type="line" smooth="yes"/>
+      <point x="426" y="59"/>
+      <point x="472" y="65"/>
+      <point x="500" y="88" type="curve"/>
+      <point x="522" y="106"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native donor rotated sideways; its original stem widths and characteristic stress are retained.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

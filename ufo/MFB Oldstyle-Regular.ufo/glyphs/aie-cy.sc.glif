@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aie-cy.sc" format="2">
+  <advance width="770"/>
+  <anchor x="481" y="558" name="top"/>
+  <anchor x="489.2" y="-8" name="palatalhook"/>
+  <anchor x="489.2" y="-8" name="retroflexhook"/>
+  <anchor x="367" y="0" name="bottom"/>
+  <anchor x="367" y="0" name="dotbelow"/>
+  <anchor x="385" y="250.5" name="center"/>
+  <outline>
+    <component base="ae.sc" identifier="67D7F394"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked native Latin small-cap donor, independently encoded as Cyrillic.</string>
+          <key>uppercase</key>
+          <string>04D4</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native Latin small-cap donor, independently encoded as Cyrillic.</string>
+          <key>donor</key>
+          <string>ae.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>67D7F394</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

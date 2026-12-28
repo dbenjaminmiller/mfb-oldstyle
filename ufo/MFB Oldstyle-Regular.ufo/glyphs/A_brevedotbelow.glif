@@ -2,6 +2,8 @@
 <glyph name="Abrevedotbelow" format="2">
   <advance width="643"/>
   <unicode hex="1EB6"/>
+  <anchor x="322" y="1003" name="top"/>
+  <anchor x="321" y="-173" name="dotbelow"/>
   <outline>
     <component base="A"/>
     <component base="dotbelowcomb" xOffset="243"/>

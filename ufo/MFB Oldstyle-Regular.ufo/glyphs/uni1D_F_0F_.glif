@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF0F" format="2">
+  <advance width="488"/>
+  <unicode hex="1DF0F"/>
+  <anchor x="243" y="558" name="top"/>
+  <anchor x="224.38" y="-322" name="bottom"/>
+  <anchor x="238" y="-322" name="dotbelow"/>
+  <anchor x="268.5" y="234" name="center"/>
+  <anchor x="224.38" y="-322" name="commaaccentbelow"/>
+  <anchor x="244" y="-332" name="palatalhook"/>
+  <anchor x="244" y="-332" name="retroflexhook"/>
+  <anchor x="209.508" y="-339" name="attachcedilla"/>
+  <anchor x="204.317" y="-322" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="41" y="364"/>
+      <point x="41" y="219" type="curve" smooth="yes"/>
+      <point x="41" y="16" type="line" smooth="yes"/>
+      <point x="41" y="-65"/>
+      <point x="73" y="-133"/>
+      <point x="124" y="-174" type="curve"/>
+      <point x="160" y="-203"/>
+      <point x="201" y="-217"/>
+      <point x="240" y="-220" type="curve"/>
+      <point x="232" y="-259"/>
+      <point x="227" y="-298"/>
+      <point x="223" y="-331" type="curve"/>
+      <point x="264" y="-335" type="line"/>
+      <point x="268" y="-299"/>
+      <point x="273" y="-258"/>
+      <point x="280" y="-219" type="curve"/>
+      <point x="366" y="-210"/>
+      <point x="439" y="-149"/>
+      <point x="439" y="-77" type="curve" smooth="yes"/>
+      <point x="439" y="-27"/>
+      <point x="406" y="0"/>
+      <point x="364" y="0" type="curve" smooth="yes"/>
+      <point x="312" y="0"/>
+      <point x="277" y="-74"/>
+      <point x="254" y="-161" type="curve"/>
+      <point x="234" y="-156"/>
+      <point x="218" y="-148"/>
+      <point x="201" y="-135" type="curve"/>
+      <point x="159" y="-101"/>
+      <point x="134" y="-37"/>
+      <point x="134" y="46" type="curve" smooth="yes"/>
+      <point x="134" y="249" type="line" smooth="yes"/>
+      <point x="134" y="363"/>
+      <point x="181" y="442"/>
+      <point x="252" y="442" type="curve" smooth="yes"/>
+      <point x="335" y="442"/>
+      <point x="308" y="336"/>
+      <point x="374" y="336" type="curve" smooth="yes"/>
+      <point x="405" y="336"/>
+      <point x="427" y="360"/>
+      <point x="427" y="387" type="curve" smooth="yes"/>
+      <point x="427" y="436"/>
+      <point x="352" y="482"/>
+      <point x="272" y="482" type="curve" smooth="yes"/>
+      <point x="145" y="482"/>
+    </contour>
+    <contour>
+      <point x="328" y="-42"/>
+      <point x="361" y="-42" type="curve" smooth="yes"/>
+      <point x="381" y="-42"/>
+      <point x="393" y="-54"/>
+      <point x="393" y="-85" type="curve" smooth="yes"/>
+      <point x="393" y="-126"/>
+      <point x="346" y="-162"/>
+      <point x="291" y="-164" type="curve"/>
+      <point x="306" y="-96"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native stretched-c upper hook; its own full-weight stem turns continuously into the approved open curl.</string>
+          <key>donor</key>
+          <string>cstretched</string>
+        </dict>
+        <key>com.mfb.ipa.stretched-c</key>
+        <dict>
+          <key>change</key>
+          <string>Native x-height c head; complete descending cup, native stress and continuous terminal.</string>
+          <key>named_TIPA_variants</key>
+          <string>preserved independently</string>
+        </dict>
+        <key>com.mfb.release22.curlReturns</key>
+        <string>Live reviewed c-curl broad eye propagated into the descending stretched c; native c head and stroke contrast retained.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lhookretroflex" format="2">
+  <advance width="377"/>
+  <unicode hex="026D"/>
+  <anchor x="104.278" y="-246" name="attachcedilla"/>
+  <anchor x="80.851" y="-229" name="bottom"/>
+  <anchor x="206.787" y="241" name="center"/>
+  <anchor x="80.851" y="-229" name="commaaccentbelow"/>
+  <anchor x="29" y="-229" name="dotbelow"/>
+  <anchor x="152.955" y="-229" name="ogonek"/>
+  <anchor x="122.6" y="-243" name="palatalhook"/>
+  <anchor x="122.6" y="-243" name="retroflexhook"/>
+  <anchor x="464" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="219" y="560" type="curve"/>
+      <point x="125" y="208" type="line"/>
+      <point x="116" y="175" type="line"/>
+      <point x="69" y="0" type="line"/>
+      <point x="58" y="-41"/>
+      <point x="49" y="-78"/>
+      <point x="49" y="-111" type="curve" smooth="yes"/>
+      <point x="49" y="-171"/>
+      <point x="80" y="-218"/>
+      <point x="145" y="-218" type="curve" smooth="yes"/>
+      <point x="205" y="-218"/>
+      <point x="260" y="-181"/>
+      <point x="260" y="-137" type="curve" smooth="yes"/>
+      <point x="260" y="-117"/>
+      <point x="247" y="-103"/>
+      <point x="227" y="-103" type="curve" smooth="yes"/>
+      <point x="193" y="-103"/>
+      <point x="180" y="-170"/>
+      <point x="149" y="-170" type="curve" smooth="yes"/>
+      <point x="133" y="-170"/>
+      <point x="123" y="-157"/>
+      <point x="123" y="-135" type="curve" smooth="yes"/>
+      <point x="123" y="-103"/>
+      <point x="142" y="-49"/>
+      <point x="155" y="0" type="curve"/>
+      <point x="202" y="175" type="line"/>
+      <point x="204" y="181" type="line"/>
+      <point x="351" y="729" type="line"/>
+      <point x="185" y="699" type="line"/>
+      <point x="177" y="670" type="line"/>
+      <point x="215" y="667"/>
+      <point x="236" y="661"/>
+      <point x="236" y="634" type="curve" smooth="yes"/>
+      <point x="236" y="631" type="line" smooth="yes"/>
+      <point x="236" y="626"/>
+      <point x="236" y="624"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with full native j return; selected stem measured at175, directional hook transformed in slanted coordinates. Optical join review pending.</string>
+          <key>donor</key>
+          <string>l</string>
+          <key>status</key>
+          <string>baseline hook draft; measured joints require visual review</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Retained native upper body with a deeper, more open rightward retroflex return; terminal dimensions kept independent of stem width, and both stem tangents fitted at the measured splice. Modifier regenerated from the same live family.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

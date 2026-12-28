@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clicklateral" format="2">
+  <advance width="505"/>
+  <unicode hex="01C1"/>
+  <anchor x="238" y="0" name="attachcedilla"/>
+  <anchor x="158" y="0" name="bottom"/>
+  <anchor x="222" y="241" name="center"/>
+  <anchor x="158" y="0" name="commaaccentbelow"/>
+  <anchor x="97" y="-1" name="dotbelow"/>
+  <anchor x="249" y="0" name="ogonek"/>
+  <anchor x="237" y="-21" name="palatalhook"/>
+  <anchor x="237" y="-21" name="retroflexhook"/>
+  <anchor x="475" y="735" name="top"/>
+  <outline>
+    <contour>
+      <point x="40" y="-10.082" type="line"/>
+      <point x="110.237" y="-10.082" type="line"/>
+      <point x="310.396" y="736.923" type="line"/>
+      <point x="240.159" y="736.923" type="line"/>
+    </contour>
+    <contour>
+      <point x="400.159" y="736.923" type="line"/>
+      <point x="200" y="-10.082" type="line"/>
+      <point x="270.237" y="-10.082" type="line"/>
+      <point x="470.396" y="736.923" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Two dental-click rules with an open internal channel.</string>
+          <key>donor</key>
+          <string>native43-unit rule</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>clicklateral</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native63-unit full-size bar weight at15degrees; clear diagnostic crossbar projection, without capital serifs.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

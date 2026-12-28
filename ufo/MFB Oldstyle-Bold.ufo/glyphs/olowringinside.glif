@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="olowringinside" format="2">
+  <advance width="628"/>
+  <unicode hex="2C7A"/>
+  <anchor x="314" y="-17" name="attachcedilla"/>
+  <anchor x="314" y="-7" name="bottom"/>
+  <anchor x="314" y="238" name="center"/>
+  <anchor x="314" y="-7" name="commaaccentbelow"/>
+  <anchor x="314" y="-9" name="dotbelow"/>
+  <anchor x="376" y="0" name="ogonek"/>
+  <anchor x="314.416" y="-9.718" name="palatalhook"/>
+  <anchor x="314.481" y="-9.718" name="retroflexhook"/>
+  <anchor x="314" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="41" y="392.963"/>
+      <point x="41" y="241.051" type="curve" smooth="yes"/>
+      <point x="41" y="109.42"/>
+      <point x="142.737" y="-14.232"/>
+      <point x="314.168" y="-14.232" type="curve" smooth="yes"/>
+      <point x="483.139" y="-14.232"/>
+      <point x="587.332" y="107.341"/>
+      <point x="587.332" y="240.034" type="curve" smooth="yes"/>
+      <point x="587.332" y="387.876"/>
+      <point x="458.156" y="489.893"/>
+      <point x="316.478" y="489.893" type="curve" smooth="yes"/>
+      <point x="177.512" y="489.893"/>
+    </contour>
+    <contour>
+      <point x="226.934" y="148.713"/>
+      <point x="226.934" y="92.556" type="curve" smooth="yes"/>
+      <point x="226.934" y="77.388"/>
+      <point x="227.865" y="68.249"/>
+      <point x="229.19" y="65.375" type="curve"/>
+      <point x="204.625" y="87.062"/>
+      <point x="192.126" y="153.205"/>
+      <point x="192.126" y="238" type="curve" smooth="yes"/>
+      <point x="192.126" y="349.286"/>
+      <point x="231.28" y="443.498"/>
+      <point x="314.168" y="443.498" type="curve" smooth="yes"/>
+      <point x="395.993" y="443.498"/>
+      <point x="436.2" y="350.247"/>
+      <point x="436.2" y="239.017" type="curve" smooth="yes"/>
+      <point x="436.2" y="154.396"/>
+      <point x="423.729" y="87.867"/>
+      <point x="399.283" y="65.863" type="curve"/>
+      <point x="400.524" y="68.586"/>
+      <point x="401.402" y="77.556"/>
+      <point x="401.402" y="92.556" type="curve" smooth="yes"/>
+      <point x="401.402" y="148.713"/>
+      <point x="362.457" y="194.148"/>
+      <point x="314.168" y="194.148" type="curve" smooth="yes"/>
+      <point x="265.88" y="194.148"/>
+    </contour>
+    <contour>
+      <point x="352.965" y="118.684"/>
+      <point x="352.965" y="92.556" type="curve" smooth="yes"/>
+      <point x="352.965" y="67.899"/>
+      <point x="334.639" y="46.448"/>
+      <point x="314.168" y="46.448" type="curve" smooth="yes"/>
+      <point x="293.697" y="46.448"/>
+      <point x="275.371" y="67.898"/>
+      <point x="275.371" y="92.556" type="curve" smooth="yes"/>
+      <point x="275.371" y="118.684"/>
+      <point x="292.578" y="139.619"/>
+      <point x="314.168" y="139.619" type="curve" smooth="yes"/>
+      <point x="335.759" y="139.619"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native o with a contrasted low internal ring joined to the bottom hairline.</string>
+          <key>donor</key>
+          <string>o</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>olowringinside</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

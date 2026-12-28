@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Schwa" format="2">
+  <advance width="648"/>
+  <unicode hex="018F"/>
+  <anchor x="320.04" y="813" name="top"/>
+  <anchor x="320.04" y="0" name="bottom"/>
+  <anchor x="320.04" y="0" name="dotbelow"/>
+  <anchor x="320.04" y="360.5" name="center"/>
+  <outline>
+    <component base="Schwa-cy" identifier="B4FF5331"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=Schwa-cy</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=Schwa-cy</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.latin-extension.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native capital schwa component already drawn at capital proportions.</string>
+          <key>donor</key>
+          <string>Schwa-cy</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>B4FF5331</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

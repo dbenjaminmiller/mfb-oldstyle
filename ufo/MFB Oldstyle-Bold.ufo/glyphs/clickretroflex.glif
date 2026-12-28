@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clickretroflex" format="2">
+  <advance width="312"/>
+  <unicode hex="01C3"/>
+  <anchor x="156.5" y="-17" name="attachcedilla"/>
+  <anchor x="156.5" y="238" name="center"/>
+  <anchor x="157" y="-7" name="commaaccentbelow"/>
+  <anchor x="157" y="-9" name="dotbelow"/>
+  <anchor x="176.911" y="0" name="ogonek"/>
+  <anchor x="157.834" y="-0.718" name="palatalhook"/>
+  <anchor x="157.898" y="-0.718" name="retroflexhook"/>
+  <anchor x="157" y="797" name="top"/>
+  <outline>
+    <component base="exclam" identifier="8AE8CF22"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Retroflex-click shape linked to the native exclamation mark.</string>
+          <key>donor</key>
+          <string>exclam</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>clickretroflex</string>
+          <key>method</key>
+          <string>exact heavy-native alias</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>8AE8CF22</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

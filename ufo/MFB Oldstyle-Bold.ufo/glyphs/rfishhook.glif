@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rfishhook" format="2">
+  <advance width="451"/>
+  <unicode hex="027E"/>
+  <anchor x="231" y="-3" name="attachcedilla"/>
+  <anchor x="231" y="0" name="bottom"/>
+  <anchor x="231" y="238" name="center"/>
+  <anchor x="231" y="0" name="commaaccentbelow"/>
+  <anchor x="231" y="0" name="dotbelow"/>
+  <anchor x="249" y="0" name="ogonek"/>
+  <anchor x="165.89" y="-0.718" name="palatalhook"/>
+  <anchor x="165.954" y="-0.718" name="retroflexhook"/>
+  <anchor x="235" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="103.487" y="455.484"/>
+      <point x="103.487" y="276.65" type="curve" smooth="yes"/>
+      <point x="103.487" y="99.675" type="line" smooth="yes"/>
+      <point x="103.487" y="60.948"/>
+      <point x="100.999" y="43.088"/>
+      <point x="56.083" y="43.088" type="curve" smooth="yes"/>
+      <point x="28" y="43.088" type="line"/>
+      <point x="28" y="0" type="line"/>
+      <point x="303" y="0" type="line"/>
+      <point x="303" y="49.8" type="line"/>
+      <point x="240.041" y="49.8"/>
+      <point x="233.34" y="58.463"/>
+      <point x="233.34" y="99.675" type="curve" smooth="yes"/>
+      <point x="233.34" y="327.504" type="line" smooth="yes"/>
+      <point x="233.34" y="388.825"/>
+      <point x="274.124" y="413.752"/>
+      <point x="285.017" y="413.752" type="curve" smooth="yes"/>
+      <point x="299.934" y="413.752"/>
+      <point x="301.492" y="357.786"/>
+      <point x="355.717" y="357.786" type="curve" smooth="yes"/>
+      <point x="391.244" y="357.786"/>
+      <point x="422.378" y="386.783"/>
+      <point x="422.378" y="430.231" type="curve" smooth="yes"/>
+      <point x="422.378" y="467.869"/>
+      <point x="383.254" y="489.893"/>
+      <point x="337.762" y="489.893" type="curve" smooth="yes"/>
+      <point x="282.637" y="489.893"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native l foot with an open native-j upper arch and full round terminal.</string>
+          <key>donor</key>
+          <string>r</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>rfishhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -2,14 +2,16 @@
 <glyph name="ohorndotbelow" format="2">
   <advance width="653"/>
   <unicode hex="1EE3"/>
+  <anchor x="191" y="-190" name="dotbelow"/>
+  <anchor x="577" y="597" name="top"/>
   <outline>
     <component base="ohorn"/>
-    <component base="dotbelowcomb" xOffset="140"/>
+    <component base="dotbelowcomb" xOffset="107" yOffset="-5"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:39:41 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

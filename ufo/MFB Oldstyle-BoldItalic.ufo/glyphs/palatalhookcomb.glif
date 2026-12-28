@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="palatalhookcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="0321"/>
+  <anchor x="14" y="0" name="_palatalhook"/>
+  <anchor x="-97" y="-202" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="-169.908" y="-227.759"/>
+      <point x="-138.333" y="-227.759" type="curve" smooth="yes"/>
+      <point x="-68.916" y="-227.759"/>
+      <point x="15.08" y="-62.331"/>
+      <point x="46.712" y="55.718" type="curve"/>
+      <point x="-14.736" y="55.718" type="line"/>
+      <point x="-47.887" y="-68" type="line" smooth="yes"/>
+      <point x="-55.766" y="-97.405"/>
+      <point x="-75.928" y="-144.211"/>
+      <point x="-84.946" y="-144.211" type="curve" smooth="yes"/>
+      <point x="-97.395" y="-144.211"/>
+      <point x="-93.642" y="-113.631"/>
+      <point x="-115.751" y="-113.631" type="curve" smooth="yes"/>
+      <point x="-143.511" y="-113.631"/>
+      <point x="-171.393" y="-140.066"/>
+      <point x="-179.145" y="-169" type="curve"/>
+      <point x="-189.197" y="-206.513"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>native directional below hook; final contextual routing pending</string>
+          <key>donor</key>
+          <string>jdotless</string>
+          <key>status</key>
+          <string>initial mark candidate</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>49-unit attachment staff retained; lower palatal/retroflex return deepened and opened with a native-weight round terminal. Incoming anchor and zero advance unchanged; generic helper/cap regeneration required.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>palatalhookcomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

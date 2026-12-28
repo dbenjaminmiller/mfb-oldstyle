@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cheabkhasian-cy" format="2">
+  <advance width="665"/>
+  <unicode hex="04BD"/>
+  <anchor x="323.855" y="558" name="top"/>
+  <anchor x="342.516" y="0" name="bottom"/>
+  <anchor x="342.516" y="0" name="dotbelow"/>
+  <anchor x="322.483" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="293" y="-14"/>
+      <point x="416" y="-14" type="curve" smooth="yes"/>
+      <point x="511" y="-14"/>
+      <point x="581" y="39"/>
+      <point x="625" y="101" type="curve"/>
+      <point x="598" y="122" type="line"/>
+      <point x="553" y="72"/>
+      <point x="500" y="43"/>
+      <point x="442" y="43" type="curve" smooth="yes"/>
+      <point x="398" y="43"/>
+      <point x="358" y="60"/>
+      <point x="329" y="93" type="curve"/>
+      <point x="299" y="127"/>
+      <point x="283" y="175"/>
+      <point x="283" y="257" type="curve"/>
+      <point x="619" y="257" type="line"/>
+      <point x="612" y="373"/>
+      <point x="545" y="482"/>
+      <point x="422" y="482" type="curve" smooth="yes"/>
+      <point x="316.653" y="482"/>
+      <point x="233.265" y="402.948"/>
+      <point x="203.143" y="301" type="curve"/>
+      <point x="145" y="301" type="line" smooth="yes"/>
+      <point x="106" y="301"/>
+      <point x="107" y="335"/>
+      <point x="143" y="374" type="curve"/>
+      <point x="111" y="405" type="line"/>
+      <point x="62" y="400"/>
+      <point x="40" y="353"/>
+      <point x="40" y="299" type="curve" smooth="yes"/>
+      <point x="40" y="269"/>
+      <point x="80" y="257"/>
+      <point x="145" y="257" type="curve" smooth="yes"/>
+      <point x="193.712" y="257" type="line"/>
+      <point x="191.923" y="243.858"/>
+      <point x="191" y="230.49"/>
+      <point x="191" y="217" type="curve" smooth="yes"/>
+      <point x="191" y="75"/>
+    </contour>
+    <contour>
+      <point x="518" y="410"/>
+      <point x="525" y="301" type="curve"/>
+      <point x="289" y="301" type="line"/>
+      <point x="306" y="401"/>
+      <point x="356" y="445"/>
+      <point x="416" y="445" type="curve" smooth="yes"/>
+      <point x="469" y="445"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>e</string>
+          <key>recipe</key>
+          <string>Abkhaz che: native e bowl with a continuous left-facing upper hook.</string>
+        </dict>
+        <key>com.mfb.cyrillic.regular.release22refinement</key>
+        <dict>
+          <key>recipe</key>
+          <string>Larger left-facing Abkhaz Che curl with a continuous bar; native e topology and O/o.sc optical stroke dimensions.</string>
+          <key>review</key>
+          <string>root-focus-01</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Abkhaz che: native e bowl with a continuous left-facing upper hook.</string>
+          <key>donor</key>
+          <string>e</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

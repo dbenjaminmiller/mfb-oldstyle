@@ -2,6 +2,7 @@
 <glyph name="j" format="2">
   <advance width="372"/>
   <unicode hex="006A"/>
+  <anchor x="8" y="-186" name="dotbelow"/>
   <outline>
     <component base="jdotless"/>
     <component base="dotaccentcomb" xOffset="89" yOffset="-64" identifier="725E7E1B"/>

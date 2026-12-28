@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wynn" format="2">
+  <advance width="642"/>
+  <unicode hex="01BF"/>
+  <anchor x="300.031" y="-187" name="attachcedilla"/>
+  <anchor x="314" y="238" name="center"/>
+  <anchor x="301" y="-177" name="commaaccentbelow"/>
+  <anchor x="316" y="-179" name="dotbelow"/>
+  <anchor x="288.031" y="-170" name="ogonek"/>
+  <anchor x="178.72" y="-170.718" name="palatalhook"/>
+  <anchor x="178.784" y="-170.718" name="retroflexhook"/>
+  <anchor x="314" y="573" name="top"/>
+  <outline>
+    <contour>
+      <point x="112.917" y="399.788"/>
+      <point x="112.917" y="342.59" type="curve" smooth="yes"/>
+      <point x="112.917" y="-83.545" type="line" smooth="yes"/>
+      <point x="112.917" y="-122.043"/>
+      <point x="110.863" y="-140.886"/>
+      <point x="75.629" y="-140.886" type="curve" smooth="yes"/>
+      <point x="36.629" y="-140.886" type="line"/>
+      <point x="36.629" y="-184" type="line"/>
+      <point x="320.031" y="-184" type="line"/>
+      <point x="320.031" y="-140.891" type="line"/>
+      <point x="280.889" y="-140.891" type="line" smooth="yes"/>
+      <point x="244.865" y="-140.891"/>
+      <point x="242.472" y="-128.927"/>
+      <point x="242.472" y="-83.359" type="curve" smooth="yes"/>
+      <point x="242.472" y="-73.97" type="line"/>
+      <point x="395.545" y="9.137"/>
+      <point x="600.675" y="177.892"/>
+      <point x="600.675" y="347.846" type="curve" smooth="yes"/>
+      <point x="600.675" y="440.166"/>
+      <point x="501.355" y="489.893"/>
+      <point x="364.944" y="489.893" type="curve" smooth="yes"/>
+      <point x="307.116" y="489.893"/>
+      <point x="262.716" y="469.779"/>
+      <point x="230.34" y="446.581" type="curve"/>
+      <point x="230.34" y="497.831" type="line"/>
+      <point x="34" y="458.044" type="line"/>
+      <point x="34" y="412.302" type="line"/>
+      <point x="102.536" y="402.448"/>
+    </contour>
+    <contour>
+      <point x="449.712" y="411.02"/>
+      <point x="449.712" y="347.846" type="curve" smooth="yes"/>
+      <point x="449.712" y="209.169"/>
+      <point x="350.951" y="85.957"/>
+      <point x="237.668" y="13.361" type="curve"/>
+      <point x="237.668" y="361.106" type="line"/>
+      <point x="263.051" y="400.983"/>
+      <point x="292.932" y="429.239"/>
+      <point x="337.201" y="429.239" type="curve" smooth="yes"/>
+      <point x="398.819" y="429.239"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>wynn</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.initial</key>
+        <dict>
+          <key>donor</key>
+          <string>p</string>
+          <key>status</key>
+          <string>initial review drawing; native export and refinement pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

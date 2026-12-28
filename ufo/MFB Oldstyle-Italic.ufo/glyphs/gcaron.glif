@@ -2,9 +2,10 @@
 <glyph name="gcaron" format="2">
   <advance width="482"/>
   <unicode hex="01E7"/>
+  <anchor x="452" y="686" name="top"/>
   <outline>
     <component base="g"/>
-    <component base="caroncomb" xOffset="87"/>
+    <component base="caroncomb" xOffset="147" yOffset="5"/>
   </outline>
   <lib>
     <dict>

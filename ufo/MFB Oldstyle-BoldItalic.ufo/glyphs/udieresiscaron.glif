@@ -2,15 +2,17 @@
 <glyph name="udieresiscaron" format="2">
   <advance width="701"/>
   <unicode hex="01DA"/>
+  <anchor x="202" y="-5" name="dotbelow"/>
+  <anchor x="641" y="914" name="top"/>
   <outline>
     <component base="u"/>
     <component base="dieresiscomb" xOffset="164"/>
-    <component base="caroncomb" xOffset="205" yOffset="198"/>
+    <component base="caroncomb" xOffset="224" yOffset="200"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zhedieresis-cy.loclBGR" format="2">
+  <advance width="811"/>
+  <anchor x="405.5" y="973" name="top"/>
+  <anchor x="405.5" y="0" name="bottom"/>
+  <anchor x="405.5" y="0" name="dotbelow"/>
+  <anchor x="405.5" y="234" name="center"/>
+  <outline>
+    <component base="zhe-cy.loclBGR" identifier="ACCA61B9"/>
+    <component base="dieresiscomb" xOffset="267.5" yOffset="247" identifier="1A6602F2"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>zhe-cy</string>
+          <key>recipe</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+          <key>donor</key>
+          <string>zhe-cy</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>1A6602F2</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>ACCA61B9</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

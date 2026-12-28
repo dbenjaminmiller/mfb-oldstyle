@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="neuter" format="2">
+  <advance width="560"/>
+  <unicode hex="26B2"/>
+  <outline>
+    <contour>
+      <point x="525" y="349.472"/>
+      <point x="525" y="476" type="curve" smooth="yes"/>
+      <point x="525" y="611.31"/>
+      <point x="415.31" y="721"/>
+      <point x="280" y="721" type="curve" smooth="yes"/>
+      <point x="144.69" y="721"/>
+      <point x="35" y="611.31"/>
+      <point x="35" y="476" type="curve" smooth="yes"/>
+      <point x="35" y="349.472"/>
+      <point x="130.913" y="245.347"/>
+      <point x="254" y="232.363" type="curve"/>
+      <point x="254" y="0" type="line"/>
+      <point x="306" y="0" type="line"/>
+      <point x="306" y="232.363" type="line"/>
+      <point x="429.087" y="245.347"/>
+    </contour>
+    <contour>
+      <point x="463" y="590.323"/>
+      <point x="463" y="476" type="curve" smooth="yes"/>
+      <point x="463" y="361.677"/>
+      <point x="381.068" y="269"/>
+      <point x="280" y="269" type="curve" smooth="yes"/>
+      <point x="178.932" y="269"/>
+      <point x="97" y="361.677"/>
+      <point x="97" y="476" type="curve" smooth="yes"/>
+      <point x="97" y="590.323"/>
+      <point x="178.932" y="683"/>
+      <point x="280" y="683" type="curve" smooth="yes"/>
+      <point x="381.068" y="683"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.initial</key>
+        <dict>
+          <key>donor</key>
+          <string>native geometric52-unit stroke; optical ring</string>
+          <key>status</key>
+          <string>initial review drawing; native export and refinement pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

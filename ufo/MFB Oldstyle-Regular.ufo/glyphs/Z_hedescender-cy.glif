@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zhedescender-cy" format="2">
+  <advance width="1087"/>
+  <unicode hex="0496"/>
+  <anchor x="543.71" y="813" name="top"/>
+  <anchor x="543.71" y="-86" name="bottom"/>
+  <anchor x="543.71" y="-86" name="dotbelow"/>
+  <anchor x="543.71" y="360.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="461.189" y="42"/>
+      <point x="407.189" y="42" type="curve" smooth="yes"/>
+      <point x="384.189" y="42" type="line"/>
+      <point x="384.189" y="0" type="line"/>
+      <point x="673.189" y="0" type="line"/>
+      <point x="673.189" y="42" type="line"/>
+      <point x="650.189" y="42" type="line" smooth="yes"/>
+      <point x="596.189" y="42"/>
+      <point x="579.189" y="53"/>
+      <point x="579.189" y="131" type="curve" smooth="yes"/>
+      <point x="579.189" y="292.493" type="line"/>
+      <point x="658.564" y="375" type="line"/>
+      <point x="808.455" y="128" type="line"/>
+      <point x="826.143" y="99"/>
+      <point x="839.177" y="76"/>
+      <point x="839.177" y="63" type="curve" smooth="yes"/>
+      <point x="839.177" y="42"/>
+      <point x="801.938" y="42"/>
+      <point x="785.18" y="42" type="curve" smooth="yes"/>
+      <point x="766.56" y="42" type="line"/>
+      <point x="766.56" y="0" type="line"/>
+      <point x="918.228" y="0" type="line" smooth="yes"/>
+      <point x="978.312" y="0"/>
+      <point x="993.38" y="-30"/>
+      <point x="1021.419" y="-100" type="curve"/>
+      <point x="1055.419" y="-100" type="line"/>
+      <point x="1025.377" y="42" type="line"/>
+      <point x="989.999" y="42"/>
+      <point x="963.001" y="48"/>
+      <point x="930.416" y="103" type="curve"/>
+      <point x="725.595" y="450" type="line"/>
+      <point x="863.384" y="602" type="line"/>
+      <point x="915.52" y="659"/>
+      <point x="945.311" y="679"/>
+      <point x="992.793" y="679" type="curve"/>
+      <point x="992.793" y="721" type="line"/>
+      <point x="760.974" y="721" type="line"/>
+      <point x="760.974" y="679" type="line"/>
+      <point x="785.18" y="679" type="line" smooth="yes"/>
+      <point x="818.696" y="679"/>
+      <point x="846.625" y="671"/>
+      <point x="846.625" y="653" type="curve" smooth="yes"/>
+      <point x="846.625" y="636"/>
+      <point x="831.729" y="615"/>
+      <point x="813.11" y="594" type="curve"/>
+      <point x="579.189" y="334.012" type="line"/>
+      <point x="579.189" y="599" type="line" smooth="yes"/>
+      <point x="579.189" y="662"/>
+      <point x="594.189" y="679"/>
+      <point x="649.189" y="679" type="curve" smooth="yes"/>
+      <point x="673.189" y="679" type="line"/>
+      <point x="673.189" y="721" type="line"/>
+      <point x="384.189" y="721" type="line"/>
+      <point x="384.189" y="679" type="line"/>
+      <point x="408.189" y="679" type="line" smooth="yes"/>
+      <point x="463.189" y="679"/>
+      <point x="478.189" y="662"/>
+      <point x="478.189" y="599" type="curve" smooth="yes"/>
+      <point x="478.189" y="334.012" type="line"/>
+      <point x="244.268" y="594" type="line"/>
+      <point x="225.648" y="615"/>
+      <point x="210.752" y="636"/>
+      <point x="210.752" y="653" type="curve" smooth="yes"/>
+      <point x="210.752" y="671"/>
+      <point x="238.682" y="679"/>
+      <point x="272.198" y="679" type="curve" smooth="yes"/>
+      <point x="296.404" y="679" type="line"/>
+      <point x="296.404" y="721" type="line"/>
+      <point x="64.585" y="721" type="line"/>
+      <point x="64.585" y="679" type="line"/>
+      <point x="112.066" y="679"/>
+      <point x="141.858" y="659"/>
+      <point x="193.994" y="602" type="curve"/>
+      <point x="331.782" y="450" type="line"/>
+      <point x="126.962" y="103" type="line"/>
+      <point x="94.377" y="48"/>
+      <point x="67.378" y="42"/>
+      <point x="32" y="42" type="curve"/>
+      <point x="32" y="0" type="line"/>
+      <point x="290.818" y="0" type="line"/>
+      <point x="290.818" y="42" type="line"/>
+      <point x="272.198" y="42" type="line" smooth="yes"/>
+      <point x="255.44" y="42"/>
+      <point x="218.2" y="42"/>
+      <point x="218.2" y="63" type="curve" smooth="yes"/>
+      <point x="218.2" y="76"/>
+      <point x="231.234" y="99"/>
+      <point x="248.923" y="128" type="curve"/>
+      <point x="398.814" y="375" type="line"/>
+      <point x="478.189" y="292.493" type="line"/>
+      <point x="478.189" y="131" type="line" smooth="yes"/>
+      <point x="478.189" y="53"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>Zhe-cy</string>
+          <key>recipe</key>
+          <string>Native Cyrillic base with a bracketed short right descender; native baseline serif retained.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Cyrillic base with a bracketed short right descender; native baseline serif retained.</string>
+          <key>donor</key>
+          <string>Zhe-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

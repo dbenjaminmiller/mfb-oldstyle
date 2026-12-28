@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dzeabkhasian-cy" format="2">
+  <advance width="690"/>
+  <unicode hex="04E0"/>
+  <anchor x="327.5" y="0" name="bottom"/>
+  <anchor x="424.096" y="360.5" name="center"/>
+  <anchor x="267" y="0" name="dotbelow"/>
+  <anchor x="641" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="651.785" y="721" type="line"/>
+      <point x="659.172" y="706" type="line"/>
+      <point x="484.837" y="477.111" type="line"/>
+      <point x="573.08" y="469.262"/>
+      <point x="671.592" y="372.834"/>
+      <point x="678.916" y="239.404" type="curve"/>
+      <point x="686.796" y="95.883"/>
+      <point x="541.519" y="-14"/>
+      <point x="360.488" y="-14" type="curve" smooth="yes"/>
+      <point x="199.722" y="-14"/>
+      <point x="97.711" y="72.337"/>
+      <point x="93.279" y="153.067" type="curve"/>
+      <point x="90.571" y="202.403"/>
+      <point x="124.282" y="228.192"/>
+      <point x="166.162" y="228.192" type="curve" smooth="yes"/>
+      <point x="209.393" y="228.192"/>
+      <point x="246.118" y="199.039"/>
+      <point x="248.15" y="162.037" type="curve"/>
+      <point x="249.626" y="135.127"/>
+      <point x="233.11" y="116.066"/>
+      <point x="234.279" y="94.762" type="curve"/>
+      <point x="235.942" y="64.488"/>
+      <point x="271.502" y="31.972"/>
+      <point x="340.402" y="31.972" type="curve" smooth="yes"/>
+      <point x="483.605" y="31.972"/>
+      <point x="552.731" y="175.493"/>
+      <point x="547.438" y="271.921" type="curve"/>
+      <point x="544.421" y="326.862"/>
+      <point x="515.676" y="382.925"/>
+      <point x="444.074" y="382.925" type="curve" smooth="yes"/>
+      <point x="407.598" y="382.925"/>
+      <point x="377.017" y="373.955"/>
+      <point x="346.314" y="367.228" type="curve"/>
+      <point x="305.227" y="401.987" type="line"/>
+      <point x="532.954" y="678" type="line"/>
+      <point x="479.509" y="678" type="line" smooth="yes"/>
+      <point x="355.972" y="678"/>
+      <point x="286.883" y="629"/>
+      <point x="205.721" y="533" type="curve"/>
+      <point x="177.372" y="550" type="line"/>
+      <point x="256.643" y="721" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>shared native Italic ezh recipe</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04E0</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -2,10 +2,12 @@
 <glyph name="Umacrondieresis" format="2">
   <advance width="751"/>
   <unicode hex="1E7A"/>
+  <anchor x="384" y="-16" name="dotbelow"/>
+  <anchor x="396" y="1177" name="top"/>
   <outline>
     <component base="U"/>
     <component base="macroncomb" xOffset="260" yOffset="255"/>
-    <component base="dieresiscomb" xOffset="245" yOffset="423"/>
+    <component base="dieresiscomb" xOffset="245" yOffset="428"/>
   </outline>
   <lib>
     <dict>

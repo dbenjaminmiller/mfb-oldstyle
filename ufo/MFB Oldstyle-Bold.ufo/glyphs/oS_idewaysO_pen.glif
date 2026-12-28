@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oSidewaysOpen" format="2">
+  <advance width="633"/>
+  <unicode hex="1D12"/>
+  <anchor x="178" y="31" name="attachcedilla"/>
+  <anchor x="320" y="0" name="bottom"/>
+  <anchor x="320" y="238" name="center"/>
+  <anchor x="320" y="0" name="commaaccentbelow"/>
+  <anchor x="320" y="0" name="dotbelow"/>
+  <anchor x="320" y="0" name="ogonek"/>
+  <anchor x="492.438" y="47.282" name="palatalhook"/>
+  <anchor x="492.502" y="47.282" name="retroflexhook"/>
+  <anchor x="320" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="468.127" y="442.436"/>
+      <point x="302.73" y="442.436" type="curve" smooth="yes"/>
+      <point x="142.779" y="442.436"/>
+      <point x="34" y="357.505"/>
+      <point x="34" y="230.88" type="curve" smooth="yes"/>
+      <point x="34" y="141.784"/>
+      <point x="113.576" y="76.444"/>
+      <point x="196.387" y="33.564" type="curve"/>
+      <point x="228.998" y="64.077" type="line"/>
+      <point x="160.18" y="103.904"/>
+      <point x="108.164" y="149.917"/>
+      <point x="108.164" y="204.436" type="curve" smooth="yes"/>
+      <point x="108.164" y="271.712"/>
+      <point x="200.205" y="319.413"/>
+      <point x="336.523" y="319.413" type="curve" smooth="yes"/>
+      <point x="465.761" y="319.413"/>
+      <point x="553.039" y="286.575"/>
+      <point x="553.039" y="227.829" type="curve" smooth="yes"/>
+      <point x="553.039" y="150.584"/>
+      <point x="428.566" y="180.291"/>
+      <point x="428.566" y="103.744" type="curve" smooth="yes"/>
+      <point x="428.566" y="70.14"/>
+      <point x="457.679" y="47.778"/>
+      <point x="491.969" y="47.778" type="curve" smooth="yes"/>
+      <point x="554.642" y="47.778"/>
+      <point x="599.375" y="120.428"/>
+      <point x="599.375" y="207.487" type="curve" smooth="yes"/>
+      <point x="599.375" y="338.946"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native donor rotated sideways; its original stem widths and characteristic stress are retained.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>oSidewaysOpen</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowtildemod" format="2">
+  <advance width="366"/>
+  <unicode hex="02F7"/>
+  <anchor x="183" y="-202" name="dotbelow"/>
+  <anchor x="183" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="94.622" y="-164.902"/>
+      <point x="111.726" y="-164.902" type="curve" smooth="yes"/>
+      <point x="139.039" y="-164.902"/>
+      <point x="214.586" y="-226.997"/>
+      <point x="249.726" y="-226.997" type="curve" smooth="yes"/>
+      <point x="283.208" y="-226.997"/>
+      <point x="308.893" y="-177.863"/>
+      <point x="329.28" y="-106.3" type="curve"/>
+      <point x="287.654" y="-91.791" type="line"/>
+      <point x="282.659" y="-113.024"/>
+      <point x="272.269" y="-144.077"/>
+      <point x="253.726" y="-144.077" type="curve" smooth="yes"/>
+      <point x="228.327" y="-144.077"/>
+      <point x="151.989" y="-86.477"/>
+      <point x="115.726" y="-86.477" type="curve" smooth="yes"/>
+      <point x="79.644" y="-86.477"/>
+      <point x="56.432" y="-131.816"/>
+      <point x="37" y="-199" type="curve"/>
+      <point x="78.532" y="-221.081" type="line"/>
+      <point x="84.128" y="-199.078"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>lowtildemod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

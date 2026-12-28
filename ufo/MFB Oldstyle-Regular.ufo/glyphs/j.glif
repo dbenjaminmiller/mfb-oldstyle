@@ -2,6 +2,13 @@
 <glyph name="j" format="2">
   <advance width="250"/>
   <unicode hex="006A"/>
+  <anchor x="81" y="234" name="center"/>
+  <anchor x="38.6" y="-174" name="palatalhook"/>
+  <anchor x="38.6" y="-174" name="retroflexhook"/>
+  <anchor x="141" y="-174" name="dotbelow"/>
+  <anchor x="141" y="-174" name="commaaccentbelow"/>
+  <anchor x="46.3" y="-191" name="attachcedilla"/>
+  <anchor x="65.4" y="-174" name="ogonek"/>
   <outline>
     <component base="jdotless"/>
     <component base="dotaccentcomb" xOffset="83" yOffset="64" identifier="DC0D6542"/>

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oslashmod" format="2">
+  <advance width="435"/>
+  <unicode hex="107A2"/>
+  <anchor x="107" y="318" name="dotbelow"/>
+  <anchor x="399" y="691" name="top"/>
+  <outline>
+    <contour>
+      <point x="370.1" y="663" type="line"/>
+      <point x="350.5" y="679.1" type="line"/>
+      <point x="62.8" y="324.9" type="line"/>
+      <point x="82.4" y="308.8" type="line"/>
+    </contour>
+    <contour>
+      <point x="95.7" y="317.2"/>
+      <point x="176.2" y="317.2" type="curve" smooth="yes"/>
+      <point x="245.5" y="317.2"/>
+      <point x="297.3" y="351.5"/>
+      <point x="331.6" y="387.2" type="curve"/>
+      <point x="377.1" y="434.1"/>
+      <point x="398.1" y="494.3"/>
+      <point x="398.1" y="550.3" type="curve" smooth="yes"/>
+      <point x="398.1" y="618.9"/>
+      <point x="340.7" y="670"/>
+      <point x="259.5" y="670" type="curve" smooth="yes"/>
+      <point x="221.7" y="670"/>
+      <point x="184.6" y="657.4"/>
+      <point x="148.9" y="635" type="curve"/>
+      <point x="88.7" y="597.2"/>
+      <point x="36.9" y="517.4"/>
+      <point x="36.9" y="434.1" type="curve" smooth="yes"/>
+      <point x="36.9" y="364.8"/>
+    </contour>
+    <contour>
+      <point x="218.9" y="348.7"/>
+      <point x="180.4" y="348.7" type="curve" smooth="yes"/>
+      <point x="134.9" y="348.7"/>
+      <point x="129.3" y="382.3"/>
+      <point x="129.3" y="406.8" type="curve" smooth="yes"/>
+      <point x="129.3" y="448.1"/>
+      <point x="153.8" y="527.2"/>
+      <point x="178.3" y="582.5" type="curve"/>
+      <point x="195.1" y="620.3"/>
+      <point x="221" y="637.8"/>
+      <point x="254.6" y="637.8" type="curve" smooth="yes"/>
+      <point x="286.8" y="637.8"/>
+      <point x="305.7" y="618.2"/>
+      <point x="305.7" y="581.1" type="curve" smooth="yes"/>
+      <point x="305.7" y="555.2"/>
+      <point x="279.1" y="465.6"/>
+      <point x="260.9" y="414.5" type="curve"/>
+      <point x="244.8" y="369"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+00F8, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>oslash</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>oslash</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.003" format="2">
+  <advance width="330"/>
+  <outline>
+    <contour>
+      <point x="109.094" y="-191"/>
+      <point x="155.09" y="-191" type="curve" smooth="yes"/>
+      <point x="237" y="-191"/>
+      <point x="299.526" y="-108"/>
+      <point x="299.526" y="-2.033" type="curve"/>
+      <point x="299.526" y="134.986" type="line"/>
+      <point x="219.373" y="134.986" type="line"/>
+      <point x="219.373" y="109.119" type="line"/>
+      <point x="170.772" y="51.975"/>
+      <point x="98.39" y="53.987"/>
+      <point x="52.457" y="94.705" type="curve"/>
+      <point x="30" y="57.907" type="line"/>
+      <point x="91.324" y="4.559"/>
+      <point x="154.116" y="-1.538"/>
+      <point x="222.178" y="45.205" type="curve"/>
+      <point x="222.178" y="-28.464" type="line" smooth="yes"/>
+      <point x="222.178" y="-92.019"/>
+      <point x="212.107" y="-120.113"/>
+      <point x="202.754" y="-120.113" type="curve" smooth="yes"/>
+      <point x="188.008" y="-120.113"/>
+      <point x="187.458" y="-63.716"/>
+      <point x="138.307" y="-63.716" type="curve" smooth="yes"/>
+      <point x="100.976" y="-63.716"/>
+      <point x="68.638" y="-90.534"/>
+      <point x="68.638" y="-131.138" type="curve" smooth="yes"/>
+      <point x="68.638" y="-168.184"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.003</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>TS3:3</string>
+          <key>legacy_name</key>
+          <string>palhookvar</string>
+          <key>native_donor</key>
+          <string>jdotless</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lmiddletilde" format="2">
+  <advance width="410"/>
+  <unicode hex="026B"/>
+  <anchor x="206.5" y="813" name="top"/>
+  <anchor x="207.95" y="0" name="bottom"/>
+  <anchor x="207.95" y="0" name="dotbelow"/>
+  <anchor x="207.95" y="234" name="center"/>
+  <anchor x="207.9" y="0" name="commaaccentbelow"/>
+  <anchor x="206" y="0" name="palatalhook"/>
+  <anchor x="206" y="0" name="retroflexhook"/>
+  <anchor x="207.95" y="-3" name="attachcedilla"/>
+  <anchor x="280.5" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="162.5" y="40"/>
+      <point x="108.5" y="40" type="curve" smooth="yes"/>
+      <point x="99.5" y="40" type="line"/>
+      <point x="99.5" y="0" type="line"/>
+      <point x="312.5" y="0" type="line"/>
+      <point x="312.5" y="40" type="line"/>
+      <point x="258.5" y="40"/>
+      <point x="250.5" y="53"/>
+      <point x="250.5" y="98" type="curve" smooth="yes"/>
+      <point x="250.5" y="298.977" type="line"/>
+      <point x="265.718" y="294.464"/>
+      <point x="279.491" y="291.5"/>
+      <point x="290.196" y="291.5" type="curve" smooth="yes"/>
+      <point x="331.192" y="291.5"/>
+      <point x="363.221" y="332.5"/>
+      <point x="385" y="391.5" type="curve"/>
+      <point x="340.16" y="403.5" type="line"/>
+      <point x="333.754" y="384.5"/>
+      <point x="319.662" y="356.5"/>
+      <point x="295.32" y="356.5" type="curve" smooth="yes"/>
+      <point x="285.252" y="356.5"/>
+      <point x="269.216" y="361.25"/>
+      <point x="250.5" y="367.88" type="curve"/>
+      <point x="250.5" y="729" type="line"/>
+      <point x="99.5" y="681" type="line"/>
+      <point x="99.5" y="651" type="line"/>
+      <point x="157.5" y="642"/>
+      <point x="167.5" y="638"/>
+      <point x="167.5" y="576" type="curve" smooth="yes"/>
+      <point x="167.5" y="398.144" type="line"/>
+      <point x="148.626" y="404.233"/>
+      <point x="131.367" y="408.5"/>
+      <point x="118.523" y="408.5" type="curve" smooth="yes"/>
+      <point x="77.527" y="408.5"/>
+      <point x="46.779" y="367.5"/>
+      <point x="25" y="308.5" type="curve"/>
+      <point x="69.84" y="297.5" type="line"/>
+      <point x="76.246" y="315.5"/>
+      <point x="89.057" y="343.5"/>
+      <point x="113.399" y="343.5" type="curve" smooth="yes"/>
+      <point x="125.096" y="343.5"/>
+      <point x="144.849" y="337.088"/>
+      <point x="167.5" y="328.767" type="curve"/>
+      <point x="167.5" y="98" type="line" smooth="yes"/>
+      <point x="167.5" y="59"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native l with a native tilde adapted to middle-stroke height and weight.</string>
+          <key>donor</key>
+          <string>l</string>
+        </dict>
+        <key>com.mfb.release22.middleTildeRefinement</key>
+        <dict>
+          <key>center</key>
+          <array>
+            <real>133.5</real>
+            <integer>350</integer>
+          </array>
+          <key>donor</key>
+          <string>l</string>
+          <key>height</key>
+          <integer>117</integer>
+          <key>native_body_preserved_up_to_translation</key>
+          <integer>1</integer>
+          <key>native_tilde</key>
+          <string>tildecomb</string>
+          <key>reason</key>
+          <string>Broader native wave with open end projection; p has90-unit vertical extent to clear its foot and bowl.</string>
+          <key>span</key>
+          <integer>360</integer>
+          <key>whole_body_translation</key>
+          <real>71.5</real>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

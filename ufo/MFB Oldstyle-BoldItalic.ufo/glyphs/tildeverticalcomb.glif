@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildeverticalcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="033E"/>
+  <anchor x="8" y="494" name="_top"/>
+  <anchor x="95" y="817" name="top"/>
+  <outline>
+    <contour>
+      <point x="44.299" y="752.342"/>
+      <point x="62.57" y="764.831" type="curve"/>
+      <point x="48.971" y="800.171" type="line"/>
+      <point x="35.409" y="792.19"/>
+      <point x="-53.5" y="739.164"/>
+      <point x="-53.5" y="704.427" type="curve" smooth="yes"/>
+      <point x="-53.5" y="673.77"/>
+      <point x="-4.726" y="616.33"/>
+      <point x="-4.726" y="593.641" type="curve"/>
+      <point x="-4.727" y="582.059"/>
+      <point x="-22.845" y="569.648"/>
+      <point x="-45.748" y="554.259" type="curve"/>
+      <point x="-32.04" y="518.638" type="line"/>
+      <point x="3.226" y="539.989"/>
+      <point x="70.343" y="581.321"/>
+      <point x="70.343" y="615.52" type="curve" smooth="yes"/>
+      <point x="70.343" y="632.331"/>
+      <point x="56.549" y="655.617"/>
+      <point x="43.624" y="677.438" type="curve"/>
+      <point x="32.229" y="696.675"/>
+      <point x="21.509" y="714.772"/>
+      <point x="21.509" y="726.29" type="curve"/>
+      <point x="21.508" y="736.554"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic above accent/sign; top anchors are provisional until native shaping review.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tildeverticalcomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

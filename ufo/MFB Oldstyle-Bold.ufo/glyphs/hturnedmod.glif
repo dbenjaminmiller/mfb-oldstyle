@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hturnedmod" format="2">
+  <advance width="475"/>
+  <unicode hex="1DA3"/>
+  <anchor x="238" y="145" name="dotbelow"/>
+  <anchor x="238" y="727" name="top"/>
+  <outline>
+    <contour>
+      <point x="391.15" y="626.6"/>
+      <point x="434.55" y="626.6" type="curve"/>
+      <point x="434.55" y="654.6" type="line"/>
+      <point x="253.25" y="654.6" type="line"/>
+      <point x="253.25" y="626.6" type="line"/>
+      <point x="293.15" y="626.6"/>
+      <point x="296.65" y="614.7"/>
+      <point x="296.65" y="582.5" type="curve" smooth="yes"/>
+      <point x="296.65" y="410.3" type="line"/>
+      <point x="272.85" y="389.3"/>
+      <point x="249.75" y="375.3"/>
+      <point x="221.75" y="375.3" type="curve" smooth="yes"/>
+      <point x="190.95" y="375.3"/>
+      <point x="170.65" y="392.1"/>
+      <point x="170.65" y="439.7" type="curve" smooth="yes"/>
+      <point x="170.65" y="582.5" type="line" smooth="yes"/>
+      <point x="170.65" y="614.7"/>
+      <point x="169.95" y="626.6"/>
+      <point x="214.05" y="626.6" type="curve"/>
+      <point x="214.05" y="654.6" type="line"/>
+      <point x="36.95" y="654.6" type="line"/>
+      <point x="36.95" y="626.6" type="line"/>
+      <point x="76.85" y="626.6"/>
+      <point x="79.65" y="614.7"/>
+      <point x="79.65" y="582.5" type="curve" smooth="yes"/>
+      <point x="79.65" y="432.7" type="line" smooth="yes"/>
+      <point x="79.65" y="352.2"/>
+      <point x="111.85" y="311.6"/>
+      <point x="176.95" y="311.6" type="curve" smooth="yes"/>
+      <point x="232.25" y="311.6"/>
+      <point x="272.85" y="339.6"/>
+      <point x="296.65" y="372.5" type="curve"/>
+      <point x="296.65" y="140.1" type="line"/>
+      <point x="438.05" y="180" type="line"/>
+      <point x="438.05" y="206.6" type="line"/>
+      <point x="396.75" y="209.4"/>
+      <point x="386.95" y="219.2"/>
+      <point x="386.95" y="262.6" type="curve" smooth="yes"/>
+      <point x="386.95" y="582.5" type="line" smooth="yes"/>
+      <point x="386.95" y="614.7"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native hturned reduced to 70 percent and optically strengthened; baseline 327 like native superior figures</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>hturned</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

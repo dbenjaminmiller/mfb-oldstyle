@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rsmallinverted" format="2">
+  <advance width="494"/>
+  <unicode hex="0281"/>
+  <anchor x="222.973" y="-2.944" name="attachcedilla"/>
+  <anchor x="222.973" y="0" name="bottom"/>
+  <anchor x="287.549" y="241" name="center"/>
+  <anchor x="222.973" y="0" name="commaaccentbelow"/>
+  <anchor x="163" y="0" name="dotbelow"/>
+  <anchor x="213.204" y="0" name="ogonek"/>
+  <anchor x="139.5" y="14" name="palatalhook"/>
+  <anchor x="139.5" y="14" name="retroflexhook"/>
+  <anchor x="470" y="494" name="top"/>
+  <outline>
+    <component base="Rsmall" yScale="-1" yxScale="-0.5359" xOffset="129.152" yOffset="482" identifier="66436C3F"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Vertically inverted native phonetic small-cap R within the same italic coordinate system.</string>
+          <key>donor</key>
+          <string>Rsmall</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>66436C3F</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

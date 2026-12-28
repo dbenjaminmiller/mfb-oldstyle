@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ezhcurl" format="2">
+  <advance width="536"/>
+  <unicode hex="0293"/>
+  <anchor x="334.006" y="-299.674" name="attachcedilla"/>
+  <anchor x="231.006" y="-282.674" name="bottom"/>
+  <anchor x="251" y="238" name="center"/>
+  <anchor x="231.006" y="-282.674" name="commaaccentbelow"/>
+  <anchor x="254" y="-287" name="dotbelow"/>
+  <anchor x="349.006" y="-282.674" name="ogonek"/>
+  <anchor x="161" y="-235" name="palatalhook"/>
+  <anchor x="161" y="-235" name="retroflexhook"/>
+  <anchor x="261" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="348" y="122"/>
+      <point x="348" y="42" type="curve" smooth="yes"/>
+      <point x="348" y="-39"/>
+      <point x="331" y="-94"/>
+      <point x="297" y="-125" type="curve"/>
+      <point x="250" y="-48"/>
+      <point x="194" y="26"/>
+      <point x="133" y="26" type="curve" smooth="yes"/>
+      <point x="70" y="26"/>
+      <point x="18" y="-20"/>
+      <point x="18" y="-112" type="curve" smooth="yes"/>
+      <point x="18" y="-168"/>
+      <point x="83" y="-214"/>
+      <point x="195" y="-214" type="curve" smooth="yes"/>
+      <point x="223" y="-214"/>
+      <point x="250" y="-212"/>
+      <point x="280" y="-206" type="curve"/>
+      <point x="297" y="-238"/>
+      <point x="314" y="-269"/>
+      <point x="330" y="-292" type="curve"/>
+      <point x="378" y="-262" type="line"/>
+      <point x="365" y="-243"/>
+      <point x="351" y="-218"/>
+      <point x="335" y="-190" type="curve"/>
+      <point x="425" y="-157"/>
+      <point x="497" y="-87"/>
+      <point x="497" y="41" type="curve" smooth="yes"/>
+      <point x="497" y="172"/>
+      <point x="413" y="260"/>
+      <point x="315" y="260" type="curve"/>
+      <point x="472" y="443" type="line"/>
+      <point x="461" y="476" type="line"/>
+      <point x="104" y="476" type="line"/>
+      <point x="36" y="324" type="line"/>
+      <point x="74" y="306" type="line"/>
+      <point x="146" y="397"/>
+      <point x="185" y="433"/>
+      <point x="288" y="433" type="curve" smooth="yes"/>
+      <point x="312" y="433" type="line"/>
+      <point x="124" y="193" type="line"/>
+      <point x="151" y="149" type="line"/>
+      <point x="180" y="165"/>
+      <point x="214" y="173"/>
+      <point x="277" y="173" type="curve" smooth="yes"/>
+      <point x="334" y="173"/>
+    </contour>
+    <contour>
+      <point x="214" y="-87"/>
+      <point x="250" y="-152" type="curve"/>
+      <point x="234" y="-157"/>
+      <point x="216" y="-159"/>
+      <point x="195" y="-159" type="curve" smooth="yes"/>
+      <point x="113" y="-159"/>
+      <point x="83" y="-137"/>
+      <point x="83" y="-98" type="curve" smooth="yes"/>
+      <point x="83" y="-57"/>
+      <point x="103" y="-29"/>
+      <point x="133" y="-29" type="curve" smooth="yes"/>
+      <point x="176" y="-29"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native-derived ezh with a continuous curved lower stroke and open crossed counter.</string>
+          <key>donor</key>
+          <string>ezh</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ezhcurl</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oBottomhalfmod" format="2">
+  <advance width="427"/>
+  <unicode hex="1D55"/>
+  <anchor x="108" y="326" name="dotbelow"/>
+  <anchor x="350" y="510" name="top"/>
+  <outline>
+    <contour>
+      <point x="37.109" y="456.935"/>
+      <point x="37.108" y="433.32" type="curve"/>
+      <point x="37.109" y="364.745"/>
+      <point x="96.893" y="317.043"/>
+      <point x="177.159" y="317.043" type="curve" smooth="yes"/>
+      <point x="242.958" y="317.043"/>
+      <point x="294.903" y="352.552"/>
+      <point x="329.48" y="389.061" type="curve"/>
+      <point x="361.105" y="423.025"/>
+      <point x="380.846" y="460.881"/>
+      <point x="389.893" y="498.5" type="curve"/>
+      <point x="288.778" y="498.5" type="line"/>
+      <point x="282.375" y="474.605"/>
+      <point x="271.303" y="441.183"/>
+      <point x="261.216" y="413.637" type="curve"/>
+      <point x="244.595" y="368.425"/>
+      <point x="219.121" y="348.969"/>
+      <point x="181.702" y="348.969" type="curve" smooth="yes"/>
+      <point x="133.861" y="348.969"/>
+      <point x="127.356" y="382.695"/>
+      <point x="127.356" y="406.652" type="curve" smooth="yes"/>
+      <point x="127.356" y="433.35"/>
+      <point x="139.553" y="466.559"/>
+      <point x="143.981" y="498.5" type="curve"/>
+      <point x="46.723" y="498.5" type="line"/>
+      <point x="40.563" y="478.707"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+1D17, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>oBottomhalf</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>oBottomhalf</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

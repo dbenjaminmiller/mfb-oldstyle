@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tpalatalhook" format="2">
+  <advance width="387"/>
+  <unicode hex="01AB"/>
+  <anchor x="228" y="-17" name="attachcedilla"/>
+  <anchor x="324" y="741" name="caroncombalt"/>
+  <anchor x="212" y="238" name="center"/>
+  <anchor x="223" y="0" name="commaaccentbelow"/>
+  <anchor x="214" y="-186" name="dotbelow"/>
+  <anchor x="273" y="-177" name="ogonek"/>
+  <anchor x="247.801" y="-177.718" name="palatalhook"/>
+  <anchor x="247.865" y="-177.718" name="retroflexhook"/>
+  <anchor x="204" y="699" name="top"/>
+  <outline>
+    <contour>
+      <point x="307.772" y="54.125"/>
+      <point x="276.761" y="54.125" type="curve" smooth="yes"/>
+      <point x="254.359" y="54.125"/>
+      <point x="234.107" y="63.857"/>
+      <point x="234.107" y="150.53" type="curve" smooth="yes"/>
+      <point x="234.107" y="431.248" type="line"/>
+      <point x="377" y="431.248" type="line"/>
+      <point x="377" y="476" type="line"/>
+      <point x="224.916" y="476" type="line"/>
+      <point x="224.916" y="636.759" type="line"/>
+      <point x="166.187" y="636.759" type="line"/>
+      <point x="150.292" y="525.829"/>
+      <point x="82.784" y="480.392"/>
+      <point x="34" y="466.028" type="curve"/>
+      <point x="34" y="429.849" type="line"/>
+      <point x="101.645" y="429.849" type="line"/>
+      <point x="101.645" y="130.188" type="line" smooth="yes"/>
+      <point x="101.645" y="74.059"/>
+      <point x="109.712" y="-14.232"/>
+      <point x="244.768" y="-14.232" type="curve" smooth="yes"/>
+      <point x="268.368" y="-14.232"/>
+      <point x="290.556" y="-8.15"/>
+      <point x="310.52" y="0" type="curve"/>
+      <point x="310.52" y="-28.712" type="line" smooth="yes"/>
+      <point x="310.52" y="-90.843"/>
+      <point x="303.048" y="-118.045"/>
+      <point x="295.043" y="-118.045" type="curve" smooth="yes"/>
+      <point x="280.86" y="-118.045"/>
+      <point x="279.428" y="-64.55"/>
+      <point x="232.043" y="-64.55" type="curve" smooth="yes"/>
+      <point x="195.707" y="-64.55"/>
+      <point x="164.265" y="-91.019"/>
+      <point x="164.265" y="-131.138" type="curve" smooth="yes"/>
+      <point x="164.265" y="-168.187"/>
+      <point x="203.445" y="-191"/>
+      <point x="248.043" y="-191" type="curve" smooth="yes"/>
+      <point x="297.764" y="-191"/>
+      <point x="379.293" y="-158.093"/>
+      <point x="379.293" y="22.361" type="curve" smooth="yes"/>
+      <point x="379.293" y="88.099" type="line"/>
+      <point x="336.8" y="61.12"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native t bowl and head; its rising exit becomes a continuous palatal descender with a full native-j terminal.</string>
+          <key>donor</key>
+          <string>t</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tpalatalhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

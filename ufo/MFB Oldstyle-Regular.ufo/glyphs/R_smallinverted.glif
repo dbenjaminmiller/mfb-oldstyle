@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rsmallinverted" format="2">
+  <advance width="483"/>
+  <unicode hex="0281"/>
+  <anchor x="258" y="558" name="top"/>
+  <anchor x="258" y="0" name="dotbelow"/>
+  <anchor x="260.445" y="234" name="center"/>
+  <anchor x="154.5" y="0" name="palatalhook"/>
+  <anchor x="154.5" y="0" name="retroflexhook"/>
+  <anchor x="241.5" y="0" name="commaaccentbelow"/>
+  <anchor x="241.5" y="-3" name="attachcedilla"/>
+  <anchor x="271.5" y="0" name="ogonek"/>
+  <outline>
+    <component base="Rsmall" yScale="-1" yOffset="468" identifier="B06D31D3"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Vertically inverted native phonetic small-cap R, retaining its left stem.</string>
+          <key>donor</key>
+          <string>Rsmall</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>B06D31D3</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

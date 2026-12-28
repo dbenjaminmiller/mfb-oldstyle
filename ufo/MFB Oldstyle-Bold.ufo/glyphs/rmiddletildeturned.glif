@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rmiddletildeturned" format="2">
+  <advance width="565"/>
+  <unicode hex="AB68"/>
+  <anchor x="281" y="-25" name="attachcedilla"/>
+  <anchor x="242" y="-15" name="bottom"/>
+  <anchor x="242" y="238" name="center"/>
+  <anchor x="242" y="-15" name="commaaccentbelow"/>
+  <anchor x="277" y="-17" name="dotbelow"/>
+  <anchor x="317" y="-8" name="ogonek"/>
+  <anchor x="301.566" y="-8.718" name="palatalhook"/>
+  <anchor x="301.63" y="-8.718" name="retroflexhook"/>
+  <anchor x="277" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="407.006" y="266.393"/>
+      <point x="386.228" y="279.835" type="curve"/>
+      <point x="386.228" y="376.325" type="line" smooth="yes"/>
+      <point x="386.228" y="414.979"/>
+      <point x="389.757" y="432.852"/>
+      <point x="435.186" y="432.852" type="curve" smooth="yes"/>
+      <point x="468.008" y="432.852" type="line"/>
+      <point x="468.008" y="476" type="line"/>
+      <point x="142.008" y="476" type="line"/>
+      <point x="142.008" y="432.683" type="line"/>
+      <point x="206.252" y="432.683" type="line" smooth="yes"/>
+      <point x="251.936" y="432.683"/>
+      <point x="256.273" y="420.702"/>
+      <point x="256.273" y="376.325" type="curve" smooth="yes"/>
+      <point x="256.273" y="306.314" type="line"/>
+      <point x="246.69" y="309.314"/>
+      <point x="236.116" y="311.453"/>
+      <point x="224.233" y="311.453" type="curve" smooth="yes"/>
+      <point x="205.786" y="311.453"/>
+      <point x="163.786" y="257.707"/>
+      <point x="103.425" y="179.766" type="curve"/>
+      <point x="163.59" y="166.39" type="line"/>
+      <point x="172.861" y="187.772"/>
+      <point x="188.824" y="219.893"/>
+      <point x="218.483" y="219.893" type="curve" smooth="yes"/>
+      <point x="227.661" y="219.893"/>
+      <point x="240.251" y="209.634"/>
+      <point x="256.28" y="202.225" type="curve"/>
+      <point x="256.28" y="162.862" type="line"/>
+      <point x="218.319" y="113.284"/>
+      <point x="196.022" y="85.029"/>
+      <point x="163.607" y="85.029" type="curve" smooth="yes"/>
+      <point x="136.695" y="85.029"/>
+      <point x="121.676" y="110.031"/>
+      <point x="87.296" y="110.031" type="curve" smooth="yes"/>
+      <point x="57.084" y="110.031"/>
+      <point x="25" y="86.202"/>
+      <point x="25" y="35.598" type="curve" smooth="yes"/>
+      <point x="25" y="4.735"/>
+      <point x="46.787" y="-14.232"/>
+      <point x="100.763" y="-14.232" type="curve" smooth="yes"/>
+      <point x="171.694" y="-14.232"/>
+      <point x="213.685" y="15.387"/>
+      <point x="263.992" y="81.233" type="curve"/>
+      <point x="263.992" y="-22.365" type="line"/>
+      <point x="465.936" y="18.367" type="line"/>
+      <point x="465.936" y="63.097" type="line"/>
+      <point x="396.918" y="73.021"/>
+      <point x="387.285" y="75.583"/>
+      <point x="387.285" y="133.239" type="curve" smooth="yes"/>
+      <point x="387.285" y="169.374" type="line"/>
+      <point x="396.335" y="166.557"/>
+      <point x="406.155" y="164.563"/>
+      <point x="416.889" y="164.563" type="curve" smooth="yes"/>
+      <point x="436.873" y="164.563"/>
+      <point x="479.477" y="218.747"/>
+      <point x="539.282" y="297.286" type="curve"/>
+      <point x="479.092" y="311.885" type="line"/>
+      <point x="469.58" y="288.885"/>
+      <point x="452.205" y="256.326"/>
+      <point x="422.639" y="256.326" type="curve" smooth="yes"/>
+      <point x="422.568" y="256.326"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native turned r with the family middle-tilde stroke.</string>
+          <key>donor</key>
+          <string>rturned</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>rmiddletildeturned</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.middleTildeRefinement</key>
+        <dict>
+          <key>center</key>
+          <array>
+            <real>256.5</real>
+            <integer>234</integer>
+          </array>
+          <key>donor</key>
+          <string>rturned</string>
+          <key>height</key>
+          <integer>117</integer>
+          <key>native_body_preserved_up_to_translation</key>
+          <integer>1</integer>
+          <key>native_tilde</key>
+          <string>tildecomb</string>
+          <key>reason</key>
+          <string>Broader native wave with open end projection; p has90-unit vertical extent to clear its foot and bowl.</string>
+          <key>span</key>
+          <integer>360</integer>
+          <key>whole_body_translation</key>
+          <integer>27</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

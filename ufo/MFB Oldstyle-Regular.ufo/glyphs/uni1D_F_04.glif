@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF04" format="2">
+  <advance width="501"/>
+  <unicode hex="1DF04"/>
+  <anchor x="261" y="558" name="top"/>
+  <anchor x="261" y="0" name="dotbelow"/>
+  <anchor x="288.955" y="234" name="center"/>
+  <anchor x="273" y="0" name="commaaccentbelow"/>
+  <anchor x="264.9" y="-11" name="palatalhook"/>
+  <anchor x="264.9" y="-11" name="retroflexhook"/>
+  <anchor x="273" y="-3" name="attachcedilla"/>
+  <anchor x="415.126" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="123.57" y="37.36"/>
+      <point x="92.53" y="37.36" type="curve" smooth="yes"/>
+      <point x="83.8" y="37.36" type="line"/>
+      <point x="83.8" y="0" type="line"/>
+      <point x="445.61" y="0" type="line"/>
+      <point x="494.11" y="127.958" type="line"/>
+      <point x="459.19" y="143.836" type="line"/>
+      <point x="427.18" y="97.136"/>
+      <point x="392.26" y="66.314"/>
+      <point x="371.89" y="54.172" type="curve" smooth="yes"/>
+      <point x="351.52" y="42.03"/>
+      <point x="327.27" y="37.36"/>
+      <point x="284.59" y="37.36" type="curve" smooth="yes"/>
+      <point x="230.27" y="37.36"/>
+      <point x="230.27" y="44.832"/>
+      <point x="230.27" y="86.862" type="curve" smooth="yes"/>
+      <point x="230.27" y="154.523" type="line"/>
+      <point x="286.988" y="165.816"/>
+      <point x="339.663" y="203.361"/>
+      <point x="382" y="254" type="curve"/>
+      <point x="356" y="278" type="line"/>
+      <point x="319.037" y="237.822"/>
+      <point x="276.262" y="205.393"/>
+      <point x="230.27" y="194.202" type="curve"/>
+      <point x="230.27" y="374.534" type="line" smooth="yes"/>
+      <point x="230.27" y="426.838"/>
+      <point x="256.46" y="430.574"/>
+      <point x="288.47" y="430.574" type="curve" smooth="yes"/>
+      <point x="296.23" y="430.574" type="line"/>
+      <point x="296.23" y="467.934" type="line"/>
+      <point x="83.8" y="467.934" type="line"/>
+      <point x="83.8" y="430.574" type="line"/>
+      <point x="92.53" y="430.574" type="line" smooth="yes"/>
+      <point x="123.57" y="430.574"/>
+      <point x="149.76" y="426.838"/>
+      <point x="149.76" y="374.534" type="curve" smooth="yes"/>
+      <point x="149.76" y="347.649" type="line"/>
+      <point x="72.306" y="338.184"/>
+      <point x="25" y="301.005"/>
+      <point x="25" y="252" type="curve" smooth="yes"/>
+      <point x="25" y="201.46"/>
+      <point x="73.958" y="164.4"/>
+      <point x="149.76" y="153.971" type="curve"/>
+      <point x="149.76" y="92.466" type="line" smooth="yes"/>
+      <point x="149.76" y="40.162"/>
+    </contour>
+    <contour>
+      <point x="107.756" y="299.751"/>
+      <point x="149.76" y="307.565" type="curve"/>
+      <point x="149.76" y="194.152" type="line"/>
+      <point x="107.555" y="202.563"/>
+      <point x="83" y="223.284"/>
+      <point x="83" y="252" type="curve" smooth="yes"/>
+      <point x="83" y="279.197"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; l.sc with native IPA belt fitted to its stem at mid-height</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.beltEyes</key>
+        <string>Native phonetic L body with a broader single left belt eye; native upright weight and rising exit retained. Whole new form shifted45 for positive optical sidebearing.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

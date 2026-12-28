@@ -2,10 +2,11 @@
 <glyph name="udieresismacron" format="2">
   <advance width="632"/>
   <unicode hex="01D6"/>
+  <anchor x="312" y="-9" name="dotbelow"/>
   <outline>
     <component base="u"/>
     <component base="dieresiscomb" xOffset="164"/>
-    <component base="macroncomb" xOffset="179" yOffset="168"/>
+    <component base="macroncomb" xOffset="179" yOffset="202"/>
   </outline>
   <lib>
     <dict>

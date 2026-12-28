@@ -2,6 +2,8 @@
 <glyph name="cacute" format="2">
   <advance width="484"/>
   <unicode hex="0107"/>
+  <anchor x="151" y="-5" name="dotbelow"/>
+  <anchor x="522" y="726" name="top"/>
   <outline>
     <component base="c"/>
     <component base="acutecomb" xOffset="201"/>

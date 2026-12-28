@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ssmall" format="2">
+  <advance width="452"/>
+  <unicode hex="A731"/>
+  <anchor x="188.337" y="-19.812" name="attachcedilla"/>
+  <anchor x="151" y="-10" name="bottom"/>
+  <anchor x="218.64" y="241" name="center"/>
+  <anchor x="151" y="-10" name="commaaccentbelow"/>
+  <anchor x="151" y="-10" name="dotbelow"/>
+  <anchor x="255.968" y="-2.812" name="ogonek"/>
+  <anchor x="230.873" y="-24.718" name="palatalhook"/>
+  <anchor x="231.279" y="-24.718" name="retroflexhook"/>
+  <anchor x="436" y="511" name="top"/>
+  <outline>
+    <component base="s.sc" xScale="0.97" yScale="0.934" yxScale="-0.0096" xOffset="-1.921" identifier="243F366C"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native optical Italic small capital fitted to lowercase height, retaining its15-degree slant.</string>
+          <key>donor</key>
+          <string>s.sc</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Ssmall</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>243F366C</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

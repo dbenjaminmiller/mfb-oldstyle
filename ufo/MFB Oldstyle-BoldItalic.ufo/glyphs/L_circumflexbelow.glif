@@ -2,6 +2,7 @@
 <glyph name="Lcircumflexbelow" format="2">
   <advance width="675"/>
   <unicode hex="1E3C"/>
+  <anchor x="163" y="-240" name="dotbelow"/>
   <outline>
     <component base="L"/>
     <component base="circumflexbelowcomb" xOffset="143"/>

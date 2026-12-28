@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="southEastArrow" format="2">
+  <advance width="880"/>
+  <unicode hex="2198"/>
+  <anchor x="440" y="-96" name="dotbelow"/>
+  <anchor x="423.923" y="692" name="top"/>
+  <outline>
+    <contour>
+      <point x="514.834" y="-98.428" type="line"/>
+      <point x="835" y="-110" type="line"/>
+      <point x="823.428" y="210.166" type="line"/>
+      <point x="780.225" y="213.252" type="line"/>
+      <point x="767.11" y="-5.079" type="line"/>
+      <point x="82.031" y="680" type="line"/>
+      <point x="45" y="642.969" type="line"/>
+      <point x="730.079" y="-42.11" type="line"/>
+      <point x="511.749" y="-55.225" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

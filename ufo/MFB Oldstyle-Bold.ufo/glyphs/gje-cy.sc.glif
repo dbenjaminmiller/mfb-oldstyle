@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gje-cy.sc" format="2">
+  <advance width="506"/>
+  <anchor x="478" y="0" name="adscript"/>
+  <anchor x="253" y="0" name="bottom"/>
+  <anchor x="253" y="0" name="dotbelow"/>
+  <anchor x="254" y="726" name="top"/>
+  <outline>
+    <component base="ge-cy.sc" identifier="A27BF3ED"/>
+    <component base="acutecomb.sc" xOffset="176" identifier="15F801ED"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked Cyrillic small capital and native small-cap accent.</string>
+          <key>uppercase</key>
+          <string>0403</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked Cyrillic small capital and native small-cap accent.</string>
+          <key>donor</key>
+          <string>ge-cy.sc</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>gje-cy.sc</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>15F801ED</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>A27BF3ED</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

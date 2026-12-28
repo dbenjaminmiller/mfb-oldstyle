@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tccurl" format="2">
+  <advance width="728"/>
+  <unicode hex="02A8"/>
+  <anchor x="354" y="706" name="top"/>
+  <anchor x="336" y="-119" name="bottom"/>
+  <anchor x="354" y="-119" name="dotbelow"/>
+  <anchor x="359.5" y="234" name="center"/>
+  <anchor x="336" y="-119" name="commaaccentbelow"/>
+  <anchor x="484" y="-129" name="palatalhook"/>
+  <anchor x="484" y="-129" name="retroflexhook"/>
+  <anchor x="423.628" y="-136" name="attachcedilla"/>
+  <anchor x="423.1" y="-119" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="286" y="40"/>
+      <point x="322" y="76" type="curve"/>
+      <point x="355" y="27"/>
+      <point x="441" y="-14"/>
+      <point x="480" y="-17" type="curve"/>
+      <point x="472" y="-56"/>
+      <point x="467" y="-95"/>
+      <point x="463" y="-128" type="curve"/>
+      <point x="504" y="-132" type="line"/>
+      <point x="508" y="-96"/>
+      <point x="513" y="-55"/>
+      <point x="520" y="-16" type="curve"/>
+      <point x="606" y="-7"/>
+      <point x="679" y="54"/>
+      <point x="679" y="126" type="curve" smooth="yes"/>
+      <point x="679" y="176"/>
+      <point x="646" y="203"/>
+      <point x="604" y="203" type="curve" smooth="yes"/>
+      <point x="552" y="203"/>
+      <point x="517" y="129"/>
+      <point x="494" y="42" type="curve"/>
+      <point x="474" y="47"/>
+      <point x="458" y="55"/>
+      <point x="441" y="68" type="curve"/>
+      <point x="399" y="102"/>
+      <point x="374" y="166"/>
+      <point x="374" y="249" type="curve" smooth="yes"/>
+      <point x="374" y="363"/>
+      <point x="421" y="442"/>
+      <point x="492" y="442" type="curve" smooth="yes"/>
+      <point x="575" y="442"/>
+      <point x="548" y="336"/>
+      <point x="614" y="336" type="curve" smooth="yes"/>
+      <point x="645" y="336"/>
+      <point x="667" y="360"/>
+      <point x="667" y="387" type="curve" smooth="yes"/>
+      <point x="667" y="436"/>
+      <point x="592" y="482"/>
+      <point x="512" y="482" type="curve" smooth="yes"/>
+      <point x="385" y="482"/>
+      <point x="281" y="364"/>
+      <point x="281" y="219" type="curve" smooth="yes"/>
+      <point x="281" y="180"/>
+      <point x="289" y="144"/>
+      <point x="302" y="113" type="curve"/>
+      <point x="274" y="81"/>
+      <point x="268" y="43"/>
+      <point x="238" y="43" type="curve" smooth="yes"/>
+      <point x="210" y="43"/>
+      <point x="183" y="54"/>
+      <point x="183" y="148" type="curve" smooth="yes"/>
+      <point x="183" y="425" type="line"/>
+      <point x="315" y="425" type="line"/>
+      <point x="315" y="468" type="line"/>
+      <point x="183" y="468" type="line"/>
+      <point x="183" y="630" type="line"/>
+      <point x="142" y="630" type="line"/>
+      <point x="128" y="512"/>
+      <point x="76" y="472"/>
+      <point x="34" y="458" type="curve"/>
+      <point x="34" y="425" type="line"/>
+      <point x="99" y="425" type="line"/>
+      <point x="99" y="128" type="line" smooth="yes"/>
+      <point x="99" y="74"/>
+      <point x="99" y="-14"/>
+      <point x="206" y="-14" type="curve" smooth="yes"/>
+      <point x="259" y="-14"/>
+    </contour>
+    <contour>
+      <point x="568" y="161"/>
+      <point x="601" y="161" type="curve" smooth="yes"/>
+      <point x="621" y="161"/>
+      <point x="633" y="149"/>
+      <point x="633" y="118" type="curve" smooth="yes"/>
+      <point x="633" y="77"/>
+      <point x="586" y="41"/>
+      <point x="531" y="39" type="curve"/>
+      <point x="546" y="107"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native t/ccurl digraph, with optical internal joining and exposed-side kerning classes.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.ccurlRefinement</key>
+        <string>Native c body; broader lower eye, continuous rising lower return. Live t-c digraph and optically compensated modifiers.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

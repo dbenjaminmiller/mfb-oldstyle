@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF08" format="2">
+  <advance width="466"/>
+  <unicode hex="1DF08"/>
+  <anchor x="217.5" y="813" name="top"/>
+  <anchor x="217.5" y="-174" name="dotbelow"/>
+  <anchor x="217.5" y="-174" name="bottom"/>
+  <anchor x="217.5" y="234" name="center"/>
+  <anchor x="361.4" y="-174" name="palatalhook"/>
+  <anchor x="361.4" y="-174" name="retroflexhook"/>
+  <anchor x="217.5" y="-174" name="commaaccentbelow"/>
+  <anchor x="353.716" y="-191" name="attachcedilla"/>
+  <anchor x="386.263" y="-174" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="160" y="21"/>
+      <point x="215" y="99" type="curve"/>
+      <point x="215" y="22" type="line" smooth="yes"/>
+      <point x="215" y="-154"/>
+      <point x="322" y="-188"/>
+      <point x="367" y="-188" type="curve" smooth="yes"/>
+      <point x="404" y="-188"/>
+      <point x="437" y="-165"/>
+      <point x="437" y="-129" type="curve" smooth="yes"/>
+      <point x="437" y="-97"/>
+      <point x="412" y="-76"/>
+      <point x="383" y="-76" type="curve" smooth="yes"/>
+      <point x="339" y="-76"/>
+      <point x="335" y="-123"/>
+      <point x="320" y="-123" type="curve" smooth="yes"/>
+      <point x="309" y="-123"/>
+      <point x="298" y="-94"/>
+      <point x="298" y="-28" type="curve" smooth="yes"/>
+      <point x="298" y="729" type="line"/>
+      <point x="147" y="681" type="line"/>
+      <point x="147" y="651" type="line"/>
+      <point x="205" y="642"/>
+      <point x="215" y="638"/>
+      <point x="215" y="576" type="curve" smooth="yes"/>
+      <point x="215" y="150" type="line"/>
+      <point x="172" y="98"/>
+      <point x="147" y="67"/>
+      <point x="116" y="67" type="curve" smooth="yes"/>
+      <point x="91" y="67"/>
+      <point x="77" y="87"/>
+      <point x="48" y="87" type="curve" smooth="yes"/>
+      <point x="23" y="87"/>
+      <point x="-2" y="71"/>
+      <point x="-2" y="35" type="curve" smooth="yes"/>
+      <point x="-2" y="5"/>
+      <point x="16" y="-14"/>
+      <point x="60" y="-14" type="curve" smooth="yes"/>
+      <point x="119" y="-14"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native long-legged turned r with continuous retroflex descent replacing its right foot.</string>
+          <key>donor</key>
+          <string>rlonglegturned</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

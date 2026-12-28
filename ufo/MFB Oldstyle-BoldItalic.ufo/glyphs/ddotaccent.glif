@@ -2,6 +2,8 @@
 <glyph name="ddotaccent" format="2">
   <advance width="644"/>
   <unicode hex="1E0B"/>
+  <anchor x="145" y="-5" name="dotbelow"/>
+  <anchor x="589" y="976" name="top"/>
   <outline>
     <component base="d"/>
     <component base="dotaccentcomb" xOffset="239" yOffset="183"/>

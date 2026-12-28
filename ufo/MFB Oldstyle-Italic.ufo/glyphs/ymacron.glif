@@ -2,6 +2,7 @@
 <glyph name="ymacron" format="2">
   <advance width="418"/>
   <unicode hex="0233"/>
+  <anchor x="10" y="-173" name="dotbelow"/>
   <outline>
     <component base="y"/>
     <component base="macroncomb" xOffset="65"/>

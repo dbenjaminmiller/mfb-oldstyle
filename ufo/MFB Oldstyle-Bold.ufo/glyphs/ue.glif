@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ue" format="2">
+  <advance width="1060"/>
+  <unicode hex="1D6B"/>
+  <anchor x="710" y="-17" name="attachcedilla"/>
+  <anchor x="531" y="-7" name="bottom"/>
+  <anchor x="531" y="238" name="center"/>
+  <anchor x="531" y="-7" name="commaaccentbelow"/>
+  <anchor x="531" y="-9" name="dotbelow"/>
+  <anchor x="840" y="0" name="ogonek"/>
+  <anchor x="722.109" y="-0.718" name="palatalhook"/>
+  <anchor x="722.173" y="-0.718" name="retroflexhook"/>
+  <anchor x="531" y="573" name="top"/>
+  <outline>
+    <contour>
+      <point x="400.49" y="29.312"/>
+      <point x="442.744" y="63.549" type="curve"/>
+      <point x="475" y="14"/>
+      <point x="630" y="-14.232"/>
+      <point x="773.082" y="-14.232" type="curve" smooth="yes"/>
+      <point x="848.07" y="-14.232"/>
+      <point x="941.199" y="40.557"/>
+      <point x="1025.332" y="105.722" type="curve"/>
+      <point x="981.483" y="136.631" type="line"/>
+      <point x="926.089" y="83.648"/>
+      <point x="865.186" y="53.004"/>
+      <point x="802.26" y="53.004" type="curve" smooth="yes"/>
+      <point x="767.184" y="53.004"/>
+      <point x="729.961" y="73.809"/>
+      <point x="695.239" y="114.481" type="curve"/>
+      <point x="664.258" y="150.205"/>
+      <point x="648.243" y="192.853"/>
+      <point x="648.243" y="260.376" type="curve"/>
+      <point x="1020.759" y="260.376" type="line"/>
+      <point x="1029.959" y="376.705"/>
+      <point x="951.446" y="489.893"/>
+      <point x="779.815" y="489.893" type="curve" smooth="yes"/>
+      <point x="638.179" y="489.893"/>
+      <point x="546.451" y="444.8"/>
+      <point x="541.232" y="419.84" type="curve"/>
+      <point x="541.232" y="497.831" type="line"/>
+      <point x="335.715" y="456.918" type="line"/>
+      <point x="335.715" y="412.845" type="line"/>
+      <point x="407.28" y="403.055"/>
+      <point x="416.781" y="400.575"/>
+      <point x="416.781" y="342.761" type="curve" smooth="yes"/>
+      <point x="416.781" y="107.364" type="line"/>
+      <point x="388.636" y="82.534"/>
+      <point x="349.085" y="64.6"/>
+      <point x="298.979" y="64.6" type="curve" smooth="yes"/>
+      <point x="279.297" y="64.6"/>
+      <point x="258.211" y="71.515"/>
+      <point x="249.338" y="88.817" type="curve"/>
+      <point x="240.458" y="107.699"/>
+      <point x="236.231" y="136.374"/>
+      <point x="236.231" y="171.889" type="curve" smooth="yes"/>
+      <point x="236.231" y="497.831" type="line"/>
+      <point x="26" y="457.633" type="line"/>
+      <point x="26" y="412.903" type="line"/>
+      <point x="95.296" y="402.939"/>
+      <point x="104.971" y="400.372"/>
+      <point x="104.971" y="342.761" type="curve" smooth="yes"/>
+      <point x="104.971" y="170.872" type="line" smooth="yes"/>
+      <point x="104.971" y="87.424"/>
+      <point x="111.36" y="37.095"/>
+      <point x="138.206" y="19.553" type="curve"/>
+      <point x="169.121" y="-0.018"/>
+      <point x="214.212" y="-14.232"/>
+      <point x="260.68" y="-14.232" type="curve" smooth="yes"/>
+      <point x="340.488" y="-14.232"/>
+    </contour>
+    <contour>
+      <point x="708.056" y="443.489"/>
+      <point x="773.082" y="443.489" type="curve" smooth="yes"/>
+      <point x="826.968" y="443.489"/>
+      <point x="871.753" y="411.798"/>
+      <point x="874.113" y="307.162" type="curve"/>
+      <point x="647.251" y="307.162" type="line"/>
+      <point x="658.71" y="402.588"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native u/e joined at their shared lower stroke as the UPA ue ligature.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.compoundJoins</key>
+        <string>Native u/e counters and upper structures retained; the obsolete u right foot is replaced by one rounded outer bowl junction.</string>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ue</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

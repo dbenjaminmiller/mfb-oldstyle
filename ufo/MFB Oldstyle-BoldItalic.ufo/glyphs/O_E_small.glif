@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="OEsmall" format="2">
+  <advance width="752"/>
+  <unicode hex="0276"/>
+  <anchor x="305.553" y="-3" name="attachcedilla"/>
+  <anchor x="305.553" y="0" name="bottom"/>
+  <anchor x="370.129" y="241" name="center"/>
+  <anchor x="305.553" y="0" name="commaaccentbelow"/>
+  <anchor x="305.553" y="0" name="dotbelow"/>
+  <anchor x="570.498" y="0" name="ogonek"/>
+  <anchor x="448.396" y="-15.718" name="palatalhook"/>
+  <anchor x="448.803" y="-15.718" name="retroflexhook"/>
+  <anchor x="585" y="494" name="top"/>
+  <outline>
+    <component base="oe.sc" xScale="0.97" yScale="0.934" yxScale="-0.0096" xOffset="0.97" identifier="393A031A"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native optical Italic small capital fitted to lowercase height, retaining its15-degree slant.</string>
+          <key>donor</key>
+          <string>oe.sc</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>OEsmall</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>393A031A</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

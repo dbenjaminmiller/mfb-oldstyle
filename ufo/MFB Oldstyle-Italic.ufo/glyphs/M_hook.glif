@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Mhook" format="2">
+  <advance width="1020"/>
+  <unicode hex="2C6E"/>
+  <anchor x="495.753" y="-195" name="attachcedilla"/>
+  <anchor x="390.432" y="-178" name="bottom"/>
+  <anchor x="502.703" y="241" name="center"/>
+  <anchor x="390.432" y="-178" name="commaaccentbelow"/>
+  <anchor x="301" y="-178" name="dotbelow"/>
+  <anchor x="548.344" y="-178" name="ogonek"/>
+  <anchor x="515" y="-178" name="palatalhook"/>
+  <anchor x="515" y="-178" name="retroflexhook"/>
+  <anchor x="720" y="733" name="top"/>
+  <outline>
+    <contour>
+      <point x="119" y="57"/>
+      <point x="35" y="40" type="curve"/>
+      <point x="24" y="0" type="line"/>
+      <point x="258" y="0" type="line"/>
+      <point x="269" y="40" type="line"/>
+      <point x="219" y="50"/>
+      <point x="207" y="51"/>
+      <point x="196" y="65" type="curve"/>
+      <point x="191" y="71"/>
+      <point x="188" y="77"/>
+      <point x="188" y="93" type="curve" smooth="yes"/>
+      <point x="188" y="106"/>
+      <point x="190" y="120"/>
+      <point x="198" y="150" type="curve"/>
+      <point x="325" y="629" type="line"/>
+      <point x="373" y="0" type="line"/>
+      <point x="402" y="0" type="line"/>
+      <point x="786" y="649" type="line"/>
+      <point x="657.073" y="170" type="line"/>
+      <point x="592.059" y="-74" type="line"/>
+      <point x="588.063" y="-89"/>
+      <point x="576.604" y="-120"/>
+      <point x="560.218" y="-120" type="curve" smooth="yes"/>
+      <point x="546.174" y="-120"/>
+      <point x="523.966" y="-95"/>
+      <point x="484.174" y="-95" type="curve" smooth="yes"/>
+      <point x="447.892" y="-95"/>
+      <point x="433.59" y="-115"/>
+      <point x="434.686" y="-139" type="curve"/>
+      <point x="436.147" y="-171"/>
+      <point x="465.194" y="-192"/>
+      <point x="510.839" y="-192" type="curve" smooth="yes"/>
+      <point x="641.92" y="-192"/>
+      <point x="707.573" y="-15"/>
+      <point x="719.609" y="29" type="curve"/>
+      <point x="758.132" y="170" type="line"/>
+      <point x="870" y="584" type="line"/>
+      <point x="893" y="670"/>
+      <point x="904" y="677"/>
+      <point x="983" y="681" type="curve"/>
+      <point x="994" y="721" type="line"/>
+      <point x="778" y="721" type="line"/>
+      <point x="454" y="175" type="line"/>
+      <point x="414" y="721" type="line"/>
+      <point x="202" y="721" type="line"/>
+      <point x="191" y="681" type="line"/>
+      <point x="267" y="681"/>
+      <point x="279" y="668"/>
+      <point x="279" y="639" type="curve" smooth="yes"/>
+      <point x="279" y="630"/>
+      <point x="278" y="626"/>
+      <point x="271" y="600" type="curve"/>
+      <point x="150" y="150" type="line"/>
+      <point x="134" y="90"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native capital with its final upright continued into a measured full native j return; original other stems remain exact.</string>
+          <key>donor</key>
+          <string>M + jdotless</string>
+          <key>status</key>
+          <string>initial anatomy draft; five complete visual cycles pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -2,10 +2,11 @@
 <glyph name="otildemacron" format="2">
   <advance width="569"/>
   <unicode hex="022D"/>
+  <anchor x="270" y="-9" name="dotbelow"/>
   <outline>
     <component base="o"/>
     <component base="tildecomb" xOffset="133"/>
-    <component base="macroncomb" xOffset="147" yOffset="168"/>
+    <component base="macroncomb" xOffset="147" yOffset="205"/>
   </outline>
   <lib>
     <dict>

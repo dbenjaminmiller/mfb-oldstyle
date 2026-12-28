@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chineseToneYangRumod" format="2">
+  <advance width="346"/>
+  <unicode hex="A707"/>
+  <anchor x="173" y="-151" name="dotbelow"/>
+  <anchor x="173" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="231.925" y="30.35"/>
+      <point x="231.925" y="0" type="curve" smooth="yes"/>
+      <point x="231.925" y="-29.977"/>
+      <point x="221.267" y="-45.997"/>
+      <point x="190" y="-45.997" type="curve" smooth="yes"/>
+      <point x="37" y="-45.997" type="line"/>
+      <point x="37" y="-88.126" type="line"/>
+      <point x="191" y="-88.126" type="line" smooth="yes"/>
+      <point x="255.58" y="-88.126"/>
+      <point x="281.001" y="-57.478"/>
+      <point x="281.001" y="0" type="curve" smooth="yes"/>
+      <point x="281.001" y="56.468"/>
+      <point x="255.584" y="88.171"/>
+      <point x="191" y="88.171" type="curve" smooth="yes"/>
+      <point x="37" y="88.171" type="line"/>
+      <point x="37" y="46.333" type="line"/>
+      <point x="190" y="46.333" type="line" smooth="yes"/>
+      <point x="221.441" y="46.333"/>
+    </contour>
+    <contour>
+      <point x="309" y="-165.86" type="line"/>
+      <point x="309" y="-126.055" type="line"/>
+      <point x="37" y="-126.055" type="line"/>
+      <point x="37" y="-165.86" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>chineseToneYangRumod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

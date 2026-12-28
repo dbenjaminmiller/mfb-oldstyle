@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zedieresis-cy.loclBGR" format="2">
+  <advance width="540"/>
+  <anchor x="277" y="-177" name="bottom"/>
+  <anchor x="261" y="238" name="center"/>
+  <anchor x="277" y="-177" name="dotbelow"/>
+  <anchor x="261" y="726" name="top"/>
+  <outline>
+    <component base="ze-cy.loclBGR" identifier="5E25566E"/>
+    <component base="dieresiscomb" xOffset="110" identifier="AC32FA7C"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>ze-cy</string>
+          <key>recipe</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+          <key>donor</key>
+          <string>ze-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>zedieresis-cy</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>5E25566E</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>AC32FA7C</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

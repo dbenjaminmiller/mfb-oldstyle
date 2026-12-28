@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravebelowcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="0316"/>
+  <anchor x="15" y="0" name="_dotbelow"/>
+  <anchor x="15" y="-201" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="-105.5" y="-57.988"/>
+      <point x="-105.5" y="-85" type="curve" smooth="yes"/>
+      <point x="-105.5" y="-108.068"/>
+      <point x="-80.202" y="-123.162"/>
+      <point x="-54.916" y="-137.778" type="curve"/>
+      <point x="83.124" y="-219.666" type="line"/>
+      <point x="130.069" y="-209.396" type="line"/>
+      <point x="4.455" y="-80.732" type="line"/>
+      <point x="-23.956" y="-50.942"/>
+      <point x="-38.354" y="-37.785"/>
+      <point x="-54.835" y="-37.785" type="curve" smooth="yes"/>
+      <point x="-84.267" y="-37.785"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB below mark; zero advance; explicit downward stack anchors</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>gravebelowcomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

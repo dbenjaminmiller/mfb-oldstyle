@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eshmod" format="2">
+  <advance width="479"/>
+  <unicode hex="1DB4"/>
+  <anchor x="93" y="207" name="dotbelow"/>
+  <anchor x="452" y="848" name="top"/>
+  <outline>
+    <contour>
+      <point x="59.87" y="192.9"/>
+      <point x="70.45" y="192.9" type="curve" smooth="yes"/>
+      <point x="93.654" y="192.9"/>
+      <point x="116.799" y="204.85"/>
+      <point x="139.886" y="228.751" type="curve" smooth="yes"/>
+      <point x="157.53" y="247.017"/>
+      <point x="174.091" y="270.981"/>
+      <point x="189.566" y="300.644" type="curve"/>
+      <point x="207.854" y="335.673"/>
+      <point x="225.226" y="380.99"/>
+      <point x="241.684" y="436.596" type="curve"/>
+      <point x="251.221" y="468.822"/>
+      <point x="263.239" y="515.452"/>
+      <point x="277.735" y="576.487" type="curve"/>
+      <point x="281.75" y="593.389"/>
+      <point x="284.699" y="605.696"/>
+      <point x="286.585" y="613.406" type="curve"/>
+      <point x="299.338" y="665.849" type="line"/>
+      <point x="299.354" y="665.909" type="line"/>
+      <point x="310.017" y="705.438"/>
+      <point x="319.452" y="734.157"/>
+      <point x="327.659" y="752.069" type="curve" smooth="yes"/>
+      <point x="337.962" y="774.556"/>
+      <point x="348.359" y="785.8"/>
+      <point x="358.85" y="785.8" type="curve" smooth="yes"/>
+      <point x="363.113" y="785.8"/>
+      <point x="369.549" y="783.139"/>
+      <point x="378.16" y="777.818" type="curve"/>
+      <point x="383.838" y="774.309"/>
+      <point x="388.285" y="771.863"/>
+      <point x="391.502" y="770.478" type="curve"/>
+      <point x="397.046" y="768.093"/>
+      <point x="402.496" y="766.9"/>
+      <point x="407.85" y="766.9" type="curve" smooth="yes"/>
+      <point x="417.707" y="766.9"/>
+      <point x="425.927" y="770.4"/>
+      <point x="432.509" y="777.4" type="curve"/>
+      <point x="438.736" y="784.023"/>
+      <point x="441.85" y="791.856"/>
+      <point x="441.85" y="800.9" type="curve" smooth="yes"/>
+      <point x="441.85" y="810.673"/>
+      <point x="438.256" y="818.869"/>
+      <point x="431.069" y="825.489" type="curve"/>
+      <point x="423.244" y="832.696"/>
+      <point x="412.704" y="836.3"/>
+      <point x="399.45" y="836.3" type="curve" smooth="yes"/>
+      <point x="386.621" y="836.3"/>
+      <point x="373.167" y="832.952"/>
+      <point x="359.087" y="826.255" type="curve"/>
+      <point x="344.254" y="819.201"/>
+      <point x="329.897" y="808.954"/>
+      <point x="316.016" y="795.515" type="curve"/>
+      <point x="283.991" y="764.508"/>
+      <point x="259.05" y="721.763"/>
+      <point x="241.193" y="667.279" type="curve"/>
+      <point x="225.195" y="614.728" type="line"/>
+      <point x="214.868" y="579.672"/>
+      <point x="199.652" y="516.84"/>
+      <point x="179.547" y="426.231" type="curve" smooth="yes"/>
+      <point x="167.404" y="371.504"/>
+      <point x="158.228" y="331.391"/>
+      <point x="152.021" y="305.891" type="curve"/>
+      <point x="148.875" y="292.912"/>
+      <point x="143.812" y="282.507"/>
+      <point x="136.834" y="274.676" type="curve"/>
+      <point x="128.526" y="265.353"/>
+      <point x="118.34" y="260.994"/>
+      <point x="106.275" y="261.597" type="curve"/>
+      <point x="78.978" y="262.997" type="line"/>
+      <point x="69.606" y="263.49"/>
+      <point x="60.89" y="260.92"/>
+      <point x="52.83" y="255.287" type="curve"/>
+      <point x="42.377" y="247.98"/>
+      <point x="37.15" y="237.351"/>
+      <point x="37.15" y="223.4" type="curve" smooth="yes"/>
+      <point x="37.15" y="213.331"/>
+      <point x="40.115" y="205.677"/>
+      <point x="46.045" y="200.439" type="curve" smooth="yes"/>
+      <point x="51.735" y="195.413"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+0283, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>esh</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

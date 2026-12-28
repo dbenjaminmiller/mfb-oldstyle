@@ -2,14 +2,15 @@
 <glyph name="utildebelow" format="2">
   <advance width="701"/>
   <unicode hex="1E75"/>
+  <anchor x="169" y="-180" name="dotbelow"/>
   <outline>
     <component base="u"/>
-    <component base="tildebelowcomb" xOffset="131"/>
+    <component base="tildebelowcomb" xOffset="98" yOffset="-5"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

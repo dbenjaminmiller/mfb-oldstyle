@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.038" format="2">
+  <advance width="537"/>
+  <anchor x="235.728" y="558" name="top"/>
+  <anchor x="285.55" y="-226" name="dotbelow"/>
+  <anchor x="218.7" y="234" name="center"/>
+  <anchor x="248" y="-236" name="palatalhook"/>
+  <anchor x="248" y="-236" name="retroflexhook"/>
+  <outline>
+    <contour>
+      <point x="45" y="364"/>
+      <point x="45" y="219" type="curve" smooth="yes"/>
+      <point x="45" y="112" type="line" smooth="yes"/>
+      <point x="45" y="31"/>
+      <point x="77" y="-37"/>
+      <point x="128" y="-78" type="curve"/>
+      <point x="164" y="-107"/>
+      <point x="205" y="-121"/>
+      <point x="244" y="-124" type="curve"/>
+      <point x="236" y="-163"/>
+      <point x="231" y="-202"/>
+      <point x="227" y="-235" type="curve"/>
+      <point x="268" y="-239" type="line"/>
+      <point x="272" y="-203"/>
+      <point x="277" y="-162"/>
+      <point x="284" y="-123" type="curve"/>
+      <point x="370" y="-114"/>
+      <point x="443" y="-53"/>
+      <point x="443" y="19" type="curve" smooth="yes"/>
+      <point x="443" y="69"/>
+      <point x="410" y="96"/>
+      <point x="368" y="96" type="curve" smooth="yes"/>
+      <point x="316" y="96"/>
+      <point x="281" y="22"/>
+      <point x="258" y="-65" type="curve"/>
+      <point x="238" y="-60"/>
+      <point x="222" y="-52"/>
+      <point x="205" y="-39" type="curve"/>
+      <point x="163" y="-5"/>
+      <point x="138" y="59"/>
+      <point x="138" y="142" type="curve" smooth="yes"/>
+      <point x="138" y="249" type="line" smooth="yes"/>
+      <point x="138" y="363"/>
+      <point x="185" y="442"/>
+      <point x="256" y="442" type="curve" smooth="yes"/>
+      <point x="339" y="442"/>
+      <point x="312" y="336"/>
+      <point x="378" y="336" type="curve" smooth="yes"/>
+      <point x="409" y="336"/>
+      <point x="431" y="360"/>
+      <point x="431" y="387" type="curve" smooth="yes"/>
+      <point x="431" y="436"/>
+      <point x="356" y="482"/>
+      <point x="276" y="482" type="curve" smooth="yes"/>
+      <point x="149" y="482"/>
+    </contour>
+    <contour>
+      <point x="332" y="54"/>
+      <point x="365" y="54" type="curve" smooth="yes"/>
+      <point x="385" y="54"/>
+      <point x="397" y="42"/>
+      <point x="397" y="11" type="curve" smooth="yes"/>
+      <point x="397" y="-30"/>
+      <point x="350" y="-66"/>
+      <point x="295" y="-68" type="curve"/>
+      <point x="310" y="0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.regularTexRefinement</key>
+        <string>Existing stretched native c head and bowl retained; taller open lower eye with continuous crossing and exit.</string>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>TS3</string>
+          <key>legacy_name</key>
+          <string>stretchcvarcurl</string>
+          <key>native_donor</key>
+          <string>native c; legacy x-height/descender proportions</string>
+          <key>slot</key>
+          <integer>38</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

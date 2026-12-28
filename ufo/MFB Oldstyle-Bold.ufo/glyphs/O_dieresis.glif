@@ -2,6 +2,8 @@
 <glyph name="Odieresis" format="2">
   <advance width="765"/>
   <unicode hex="00D6"/>
+  <anchor x="381" y="-13" name="dotbelow"/>
+  <anchor x="381" y="1009" name="top"/>
   <outline>
     <component base="O"/>
     <component base="dieresiscomb" xOffset="230" yOffset="255"/>

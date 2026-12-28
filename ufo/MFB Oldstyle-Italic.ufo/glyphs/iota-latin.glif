@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iota-latin" format="2">
+  <advance width="298"/>
+  <unicode hex="0269"/>
+  <anchor x="94.367" y="-17" name="attachcedilla"/>
+  <anchor x="94.3" y="0" name="bottom"/>
+  <anchor x="158.876" y="241" name="center"/>
+  <anchor x="94.3" y="0" name="commaaccentbelow"/>
+  <anchor x="35" y="0" name="dotbelow"/>
+  <anchor x="120.032" y="0" name="ogonek"/>
+  <anchor x="104.6" y="0" name="palatalhook"/>
+  <anchor x="104.6" y="0" name="retroflexhook"/>
+  <anchor x="342" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="47" y="83"/>
+      <point x="47" y="46" type="curve" smooth="yes"/>
+      <point x="47" y="8"/>
+      <point x="74" y="-14"/>
+      <point x="101" y="-14" type="curve" smooth="yes"/>
+      <point x="146" y="-14"/>
+      <point x="209" y="46"/>
+      <point x="267" y="149" type="curve"/>
+      <point x="237" y="170" type="line"/>
+      <point x="205" y="119"/>
+      <point x="159" y="54"/>
+      <point x="139" y="54" type="curve" smooth="yes"/>
+      <point x="133" y="54"/>
+      <point x="130" y="59"/>
+      <point x="130" y="63" type="curve" smooth="yes"/>
+      <point x="130" y="73"/>
+      <point x="150" y="132"/>
+      <point x="165" y="183" type="curve"/>
+      <point x="245" y="482" type="line"/>
+      <point x="85" y="453" type="line"/>
+      <point x="77" y="424" type="line"/>
+      <point x="116" y="421"/>
+      <point x="134" y="414"/>
+      <point x="134" y="391" type="curve" smooth="yes"/>
+      <point x="134" y="381"/>
+      <point x="127" y="355"/>
+      <point x="112" y="300" type="curve"/>
+      <point x="87" y="208" type="line"/>
+      <point x="70" y="145"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic iota supplies initial phonetic form; compare conventional Latin anatomy before accepting.</string>
+          <key>donor</key>
+          <string>iota</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

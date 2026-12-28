@@ -1,6 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ncommaaccent.sc.loclMAH" format="2">
   <advance width="574"/>
+  <anchor x="234" y="-203" name="attachcedilla"/>
+  <anchor x="338.24" y="241" name="center"/>
+  <anchor x="272.333" y="-186" name="ogonek"/>
+  <anchor x="228.9" y="-211" name="palatalhook"/>
+  <anchor x="228.9" y="-211" name="retroflexhook"/>
   <outline>
     <component base="n.sc"/>
     <component base="commaaccentcomb.sc.loclMAH" xOffset="162"/>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Schwa" format="2">
+  <advance width="706"/>
+  <unicode hex="018F"/>
+  <anchor x="307.368" y="-21" name="attachcedilla"/>
+  <anchor x="297.561" y="-4" name="bottom"/>
+  <anchor x="395.229" y="360.5" name="center"/>
+  <anchor x="297.561" y="-4" name="commaaccentbelow"/>
+  <anchor x="238" y="-4" name="dotbelow"/>
+  <anchor x="398.895" y="-4" name="ogonek"/>
+  <anchor x="338.2" y="-26" name="palatalhook"/>
+  <anchor x="338.2" y="-26" name="retroflexhook"/>
+  <anchor x="612" y="741" name="top"/>
+  <outline>
+    <component base="Schwa-cy" identifier="CD91E4ED"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=Schwa-cy</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=Schwa-cy</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.transliteration.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live Cyrillic capital Schwa drawing and anchors shared as a Latin encoded alias; no lowercase scaling.</string>
+          <key>donor</key>
+          <string>Schwa-cy</string>
+          <key>status</key>
+          <string>initial baseline; five review rounds pending</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>CD91E4ED</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

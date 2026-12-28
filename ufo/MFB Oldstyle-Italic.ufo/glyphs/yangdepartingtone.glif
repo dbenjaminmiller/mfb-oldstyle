@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yangdepartingtone" format="2">
+  <advance width="279"/>
+  <unicode hex="02EB"/>
+  <anchor x="79.211" y="0" name="dotbelow"/>
+  <anchor x="211.578" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="261.158" y="238" type="line"/>
+      <point x="99.158" y="238" type="line"/>
+      <point x="130.508" y="355" type="line"/>
+      <point x="87.508" y="355" type="line"/>
+      <point x="17.842" y="95" type="line"/>
+      <point x="60.842" y="95" type="line"/>
+      <point x="87.637" y="195" type="line"/>
+      <point x="249.637" y="195" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native15-degree geometric axis; horizontal levels, stroke area and original advance retained. Individual reading and pair clearance required.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

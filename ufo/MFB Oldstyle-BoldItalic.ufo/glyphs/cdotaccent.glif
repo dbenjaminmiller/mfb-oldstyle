@@ -2,6 +2,8 @@
 <glyph name="cdotaccent" format="2">
   <advance width="484"/>
   <unicode hex="010B"/>
+  <anchor x="151" y="-5" name="dotbelow"/>
+  <anchor x="510" y="729" name="top"/>
   <outline>
     <component base="c"/>
     <component base="dotaccentcomb" xOffset="160" yOffset="-64"/>

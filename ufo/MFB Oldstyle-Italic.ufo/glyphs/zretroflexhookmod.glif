@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zretroflexhookmod" format="2">
+  <advance width="364"/>
+  <unicode hex="1DBC"/>
+  <anchor x="125.107" y="182.8" name="dotbelow"/>
+  <anchor x="406" y="676" name="top"/>
+  <outline>
+    <contour>
+      <point x="45.498" y="390"/>
+      <point x="37.098" y="317.2" type="curve"/>
+      <point x="61.598" y="317.2" type="line"/>
+      <point x="74.898" y="347.3"/>
+      <point x="84.698" y="353.6"/>
+      <point x="99.398" y="353.6" type="curve" smooth="yes"/>
+      <point x="134.398" y="353.6"/>
+      <point x="179.898" y="317.2"/>
+      <point x="209.998" y="317.2" type="curve" smooth="yes"/>
+      <point x="220.498" y="317.2"/>
+      <point x="228.898" y="321.4"/>
+      <point x="239.398" y="327" type="curve"/>
+      <point x="212.798" y="227.6" type="line"/>
+      <point x="201.598" y="186.3"/>
+      <point x="221.898" y="168.8"/>
+      <point x="256.198" y="168.8" type="curve" smooth="yes"/>
+      <point x="291.898" y="168.8"/>
+      <point x="326.198" y="186.3"/>
+      <point x="326.198" y="216.4" type="curve" smooth="yes"/>
+      <point x="326.198" y="235.3"/>
+      <point x="313.598" y="248.6"/>
+      <point x="296.798" y="248.6" type="curve" smooth="yes"/>
+      <point x="278.598" y="248.6"/>
+      <point x="266.698" y="236.7"/>
+      <point x="266.698" y="221.3" type="curve" smooth="yes"/>
+      <point x="266.698" y="211.5"/>
+      <point x="272.298" y="207.3"/>
+      <point x="272.298" y="201.7" type="curve" smooth="yes"/>
+      <point x="272.298" y="195.4"/>
+      <point x="265.998" y="192.6"/>
+      <point x="258.998" y="192.6" type="curve" smooth="yes"/>
+      <point x="243.598" y="192.6"/>
+      <point x="240.098" y="210.1"/>
+      <point x="246.398" y="233.9" type="curve"/>
+      <point x="287.698" y="392.1" type="line"/>
+      <point x="267.398" y="400.5" type="line"/>
+      <point x="254.098" y="370.4"/>
+      <point x="237.998" y="358.5"/>
+      <point x="219.798" y="358.5" type="curve" smooth="yes"/>
+      <point x="195.998" y="358.5"/>
+      <point x="170.098" y="406.8"/>
+      <point x="146.998" y="406.8" type="curve" smooth="yes"/>
+      <point x="131.598" y="406.8"/>
+      <point x="116.198" y="401.2"/>
+      <point x="103.598" y="396.3" type="curve"/>
+      <point x="133.698" y="427.8"/>
+      <point x="167.298" y="450.2"/>
+      <point x="188.298" y="464.2" type="curve"/>
+      <point x="240.098" y="498.5"/>
+      <point x="317.798" y="576.9"/>
+      <point x="326.898" y="659.5" type="curve"/>
+      <point x="304.498" y="664.4" type="line"/>
+      <point x="296.798" y="649"/>
+      <point x="288.398" y="637.1"/>
+      <point x="275.798" y="637.1" type="curve" smooth="yes"/>
+      <point x="256.898" y="637.1"/>
+      <point x="230.998" y="661.6"/>
+      <point x="197.398" y="661.6" type="curve" smooth="yes"/>
+      <point x="157.498" y="661.6"/>
+      <point x="118.998" y="626.6"/>
+      <point x="88.198" y="563.6" type="curve"/>
+      <point x="111.998" y="551" type="line"/>
+      <point x="131.598" y="587.4"/>
+      <point x="149.098" y="604.9"/>
+      <point x="167.298" y="604.9" type="curve" smooth="yes"/>
+      <point x="184.098" y="604.9"/>
+      <point x="216.998" y="588.8"/>
+      <point x="240.798" y="588.8" type="curve" smooth="yes"/>
+      <point x="253.398" y="588.8"/>
+      <point x="260.398" y="593"/>
+      <point x="273.698" y="597.9" type="curve"/>
+      <point x="240.798" y="555.2"/>
+      <point x="202.998" y="532.1"/>
+      <point x="177.798" y="513.9" type="curve"/>
+      <point x="115.498" y="469.1"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+0290, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>zretroflexhook</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Live repaired U+0290 body at.70 with5-unit optical compensation,baseline327; obsolete first-draft topology removed.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gammamod" format="2">
+  <advance width="360"/>
+  <unicode hex="1D5E"/>
+  <anchor x="17" y="207" name="dotbelow"/>
+  <anchor x="329" y="676" name="top"/>
+  <outline>
+    <contour>
+      <point x="64.85" y="624.5"/>
+      <point x="36.85" y="553.1" type="curve"/>
+      <point x="62.75" y="541.9" type="line"/>
+      <point x="75.35" y="570.6"/>
+      <point x="88.65" y="608.4"/>
+      <point x="102.65" y="608.4" type="curve" smooth="yes"/>
+      <point x="109.65" y="608.4"/>
+      <point x="114.55" y="590.2"/>
+      <point x="118.05" y="568.5" type="curve" smooth="yes"/>
+      <point x="128.55" y="503.4"/>
+      <point x="146.75" y="436.2"/>
+      <point x="146.75" y="380.2" type="curve" smooth="yes"/>
+      <point x="146.75" y="330.5"/>
+      <point x="101.25" y="258.4"/>
+      <point x="71.85" y="192.6" type="curve"/>
+      <point x="132.05" y="203.1" type="line"/>
+      <point x="157.95" y="254.2"/>
+      <point x="181.935" y="304.6"/>
+      <point x="205.55" y="344.5" type="curve"/>
+      <point x="246.15" y="413.1"/>
+      <point x="323.15" y="544"/>
+      <point x="323.15" y="619.6" type="curve" smooth="yes"/>
+      <point x="323.15" y="648.3"/>
+      <point x="312.65" y="664.4"/>
+      <point x="294.45" y="664.4" type="curve" smooth="yes"/>
+      <point x="277.65" y="664.4"/>
+      <point x="267.85" y="651.1"/>
+      <point x="267.85" y="633.6" type="curve" smooth="yes"/>
+      <point x="267.85" y="612.6"/>
+      <point x="284.65" y="588.8"/>
+      <point x="284.65" y="566.4" type="curve" smooth="yes"/>
+      <point x="284.65" y="546.1"/>
+      <point x="242.65" y="457.9"/>
+      <point x="188.05" y="393.5" type="curve"/>
+      <point x="188.05" y="467"/>
+      <point x="174.05" y="574.1"/>
+      <point x="157.25" y="624.5" type="curve" smooth="yes"/>
+      <point x="148.15" y="651.8"/>
+      <point x="135.55" y="664.4"/>
+      <point x="119.45" y="664.4" type="curve" smooth="yes"/>
+      <point x="90.75" y="664.4"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+03B3, uniform0.70 reduction,0-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>gamma</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

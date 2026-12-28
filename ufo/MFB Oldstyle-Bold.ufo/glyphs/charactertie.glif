@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="charactertie" format="2">
+  <advance width="764"/>
+  <unicode hex="2040"/>
+  <outline>
+    <contour>
+      <point x="516.767" y="712.529"/>
+      <point x="382.016" y="712.529" type="curve" smooth="yes"/>
+      <point x="247.265" y="712.529"/>
+      <point x="116.906" y="668.775"/>
+      <point x="52" y="575.802" type="curve"/>
+      <point x="91.955" y="552.821" type="line"/>
+      <point x="166.749" y="617.292"/>
+      <point x="269.476" y="649.769"/>
+      <point x="382.016" y="649.769" type="curve" smooth="yes"/>
+      <point x="494.556" y="649.769"/>
+      <point x="597.283" y="617.292"/>
+      <point x="672.077" y="552.821" type="curve"/>
+      <point x="712.032" y="575.802" type="line"/>
+      <point x="647.126" y="668.775"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Authored hairline tie with flowing curvature and oblique terminals</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>charactertie</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

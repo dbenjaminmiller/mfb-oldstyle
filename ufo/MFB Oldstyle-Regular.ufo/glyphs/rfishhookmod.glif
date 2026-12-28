@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rfishhookmod" format="2">
+  <advance width="310"/>
+  <unicode hex="107A9"/>
+  <anchor x="155" y="742.9" name="top"/>
+  <anchor x="155" y="338.5" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="62.659" y="357.5"/>
+      <point x="45.8" y="357.5" type="curve" smooth="yes"/>
+      <point x="39.5" y="357.5" type="line" smooth="yes"/>
+      <point x="38.81" y="357.5"/>
+      <point x="38.22" y="357.256"/>
+      <point x="37.732" y="356.768" type="curve" smooth="yes"/>
+      <point x="37.244" y="356.28"/>
+      <point x="37" y="355.69"/>
+      <point x="37" y="355" type="curve" smooth="yes"/>
+      <point x="37" y="327" type="line" smooth="yes"/>
+      <point x="37" y="326.31"/>
+      <point x="37.244" y="325.72"/>
+      <point x="37.732" y="325.232" type="curve" smooth="yes"/>
+      <point x="38.22" y="324.744"/>
+      <point x="38.81" y="324.5"/>
+      <point x="39.5" y="324.5" type="curve" smooth="yes"/>
+      <point x="188.6" y="324.5" type="line" smooth="yes"/>
+      <point x="189.29" y="324.5"/>
+      <point x="189.88" y="324.744"/>
+      <point x="190.368" y="325.232" type="curve" smooth="yes"/>
+      <point x="190.856" y="325.72"/>
+      <point x="191.1" y="326.31"/>
+      <point x="191.1" y="327" type="curve" smooth="yes"/>
+      <point x="191.1" y="355" type="line" smooth="yes"/>
+      <point x="191.1" y="355.69"/>
+      <point x="190.856" y="356.28"/>
+      <point x="190.368" y="356.768" type="curve" smooth="yes"/>
+      <point x="189.88" y="357.256"/>
+      <point x="189.29" y="357.5"/>
+      <point x="188.6" y="357.5" type="curve" smooth="yes"/>
+      <point x="170.959" y="357.5"/>
+      <point x="159.594" y="360.081"/>
+      <point x="154.505" y="365.243" type="curve"/>
+      <point x="149.968" y="369.844"/>
+      <point x="147.7" y="379.963"/>
+      <point x="147.7" y="395.6" type="curve" smooth="yes"/>
+      <point x="147.7" y="552.4" type="line" smooth="yes"/>
+      <point x="147.7" y="571.709"/>
+      <point x="153.753" y="588.006"/>
+      <point x="165.86" y="601.291" type="curve"/>
+      <point x="170.189" y="606.041"/>
+      <point x="174.85" y="609.896"/>
+      <point x="179.845" y="612.856" type="curve"/>
+      <point x="183.832" y="615.219"/>
+      <point x="186.751" y="616.4"/>
+      <point x="188.6" y="616.4" type="curve" smooth="yes"/>
+      <point x="190.262" y="616.4"/>
+      <point x="192.978" y="613.416"/>
+      <point x="196.748" y="607.448" type="curve"/>
+      <point x="201.318" y="600.214"/>
+      <point x="205.454" y="595.019"/>
+      <point x="209.157" y="591.863" type="curve"/>
+      <point x="215.7" y="586.288"/>
+      <point x="223.547" y="583.5"/>
+      <point x="232.7" y="583.5" type="curve" smooth="yes"/>
+      <point x="243.81" y="583.5"/>
+      <point x="253.217" y="587.108"/>
+      <point x="260.922" y="594.325" type="curve"/>
+      <point x="268.974" y="601.868"/>
+      <point x="273" y="611.46"/>
+      <point x="273" y="623.1" type="curve" smooth="yes"/>
+      <point x="273" y="636.122"/>
+      <point x="267.757" y="646.807"/>
+      <point x="257.27" y="655.156" type="curve"/>
+      <point x="247.435" y="662.985"/>
+      <point x="235.512" y="666.9"/>
+      <point x="221.5" y="666.9" type="curve" smooth="yes"/>
+      <point x="211.143" y="666.9"/>
+      <point x="199.477" y="664.985"/>
+      <point x="186.503" y="661.154" type="curve" smooth="yes"/>
+      <point x="169.688" y="656.189"/>
+      <point x="154.529" y="648.847"/>
+      <point x="141.027" y="639.129" type="curve"/>
+      <point x="103.409" y="612.053"/>
+      <point x="84.6" y="571.477"/>
+      <point x="84.6" y="517.4" type="curve" smooth="yes"/>
+      <point x="84.6" y="395.6" type="line" smooth="yes"/>
+      <point x="84.6" y="381.037"/>
+      <point x="82.634" y="371.391"/>
+      <point x="78.702" y="366.66" type="curve"/>
+      <point x="73.626" y="360.553"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+027E body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

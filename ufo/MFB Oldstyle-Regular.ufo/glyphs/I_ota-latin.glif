@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iota-latin" format="2">
+  <advance width="440"/>
+  <unicode hex="0196"/>
+  <anchor x="231" y="797" name="top"/>
+  <anchor x="231" y="0" name="bottom"/>
+  <anchor x="231" y="0" name="dotbelow"/>
+  <anchor x="231" y="234" name="center"/>
+  <anchor x="268.6" y="-6" name="palatalhook"/>
+  <anchor x="268.6" y="-6" name="retroflexhook"/>
+  <anchor x="231" y="0" name="commaaccentbelow"/>
+  <anchor x="247.124" y="-17" name="attachcedilla"/>
+  <anchor x="308.764" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="50" y="721" type="line"/>
+      <point x="50" y="681" type="line"/>
+      <point x="119" y="681"/>
+      <point x="138" y="671"/>
+      <point x="138" y="622" type="curve" smooth="yes"/>
+      <point x="138" y="150" type="line" smooth="yes"/>
+      <point x="138" y="48"/>
+      <point x="179" y="-14"/>
+      <point x="267" y="-14" type="curve" smooth="yes"/>
+      <point x="327" y="-14"/>
+      <point x="378" y="17"/>
+      <point x="412" y="76" type="curve"/>
+      <point x="380" y="99" type="line"/>
+      <point x="356" y="65"/>
+      <point x="328" y="42"/>
+      <point x="293" y="42" type="curve" smooth="yes"/>
+      <point x="254" y="42"/>
+      <point x="236" y="70"/>
+      <point x="236" y="157" type="curve" smooth="yes"/>
+      <point x="236" y="721" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Independent capital iota: native capital stem weight, bracketed head, and open lower turn.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

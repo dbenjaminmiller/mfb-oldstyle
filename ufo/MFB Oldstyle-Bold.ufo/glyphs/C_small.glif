@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Csmall" format="2">
+  <advance width="520"/>
+  <unicode hex="1D04"/>
+  <anchor x="265" y="-16" name="attachcedilla"/>
+  <anchor x="265" y="234" name="center"/>
+  <anchor x="265" y="0" name="commaaccentbelow"/>
+  <anchor x="265" y="-8" name="dotbelow"/>
+  <anchor x="321" y="0" name="ogonek"/>
+  <anchor x="265.481" y="-9.718" name="palatalhook"/>
+  <anchor x="265.546" y="-9.718" name="retroflexhook"/>
+  <anchor x="265" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="39.77" y="339.774"/>
+      <point x="39.77" y="211.114" type="curve" smooth="yes"/>
+      <point x="39.77" y="81.409"/>
+      <point x="133.515" y="-13.078"/>
+      <point x="270.611" y="-13.078" type="curve" smooth="yes"/>
+      <point x="366.902" y="-13.078"/>
+      <point x="440.164" y="48.919"/>
+      <point x="471.862" y="141.95" type="curve"/>
+      <point x="429.12" y="158.637" type="line"/>
+      <point x="411.343" y="100.917"/>
+      <point x="373.045" y="46.235"/>
+      <point x="298.741" y="46.235" type="curve" smooth="yes"/>
+      <point x="234.762" y="46.235"/>
+      <point x="172.585" y="106.676"/>
+      <point x="172.585" y="243.808" type="curve" smooth="yes"/>
+      <point x="172.585" y="371.81"/>
+      <point x="217.635" y="442.949"/>
+      <point x="280.311" y="442.949" type="curve" smooth="yes"/>
+      <point x="349.522" y="442.949"/>
+      <point x="412.093" y="363.202"/>
+      <point x="429.085" y="321.129" type="curve"/>
+      <point x="474.575" y="338.889" type="line"/>
+      <point x="420.646" y="474.049" type="line"/>
+      <point x="409.075" y="472.541"/>
+      <point x="381.48" y="462.675"/>
+      <point x="372.461" y="462.675" type="curve" smooth="yes"/>
+      <point x="356.845" y="462.675"/>
+      <point x="333.1" y="481.078"/>
+      <point x="282.251" y="481.078" type="curve" smooth="yes"/>
+      <point x="138.241" y="481.078"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; c.sc</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Csmall</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

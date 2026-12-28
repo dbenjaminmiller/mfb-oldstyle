@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tsretroflexhook" format="2">
+  <advance width="695"/>
+  <unicode hex="AB67"/>
+  <anchor x="346.5" y="706" name="top"/>
+  <anchor x="346.5" y="-174" name="dotbelow"/>
+  <anchor x="346.5" y="-174" name="bottom"/>
+  <anchor x="346.5" y="234" name="center"/>
+  <anchor x="346.5" y="-174" name="commaaccentbelow"/>
+  <anchor x="397.5" y="-174" name="palatalhook"/>
+  <anchor x="397.5" y="-174" name="retroflexhook"/>
+  <anchor x="387.847" y="-191" name="attachcedilla"/>
+  <anchor x="416.263" y="-174" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="99" y="-14"/>
+      <point x="206" y="-14" type="curve" smooth="yes"/>
+      <point x="239.205" y="-14"/>
+      <point x="267.026" y="-5.386"/>
+      <point x="291" y="9.607" type="curve"/>
+      <point x="296.235" y="-156.871"/>
+      <point x="353.942" y="-188"/>
+      <point x="397" y="-188" type="curve" smooth="yes"/>
+      <point x="434" y="-188"/>
+      <point x="467" y="-165"/>
+      <point x="467" y="-129" type="curve" smooth="yes"/>
+      <point x="467" y="-97"/>
+      <point x="442" y="-76"/>
+      <point x="413" y="-76" type="curve" smooth="yes"/>
+      <point x="369" y="-76"/>
+      <point x="365" y="-123"/>
+      <point x="350" y="-123" type="curve" smooth="yes"/>
+      <point x="339" y="-123"/>
+      <point x="328" y="-94"/>
+      <point x="328" y="-28" type="curve" smooth="yes"/>
+      <point x="328" y="-3"/>
+      <point x="366" y="5"/>
+      <point x="407" y="5" type="curve" smooth="yes"/>
+      <point x="442" y="5"/>
+      <point x="475" y="-14"/>
+      <point x="518" y="-14" type="curve" smooth="yes"/>
+      <point x="598" y="-14"/>
+      <point x="659" y="50"/>
+      <point x="659" y="136" type="curve" smooth="yes"/>
+      <point x="659" y="324"/>
+      <point x="365" y="255"/>
+      <point x="365" y="373" type="curve" smooth="yes"/>
+      <point x="365" y="411"/>
+      <point x="396" y="440"/>
+      <point x="443" y="440" type="curve" smooth="yes"/>
+      <point x="517" y="440"/>
+      <point x="580" y="366"/>
+      <point x="610" y="321" type="curve"/>
+      <point x="642" y="342" type="line"/>
+      <point x="583" y="486" type="line"/>
+      <point x="566" y="475"/>
+      <point x="551" y="463"/>
+      <point x="535" y="463" type="curve" smooth="yes"/>
+      <point x="515" y="463"/>
+      <point x="488" y="482"/>
+      <point x="443" y="482" type="curve" smooth="yes"/>
+      <point x="408" y="482"/>
+      <point x="350" y="468"/>
+      <point x="315" y="468" type="curve" smooth="yes"/>
+      <point x="183" y="468" type="line"/>
+      <point x="183" y="630" type="line"/>
+      <point x="142" y="630" type="line"/>
+      <point x="128" y="512"/>
+      <point x="76" y="472"/>
+      <point x="34" y="458" type="curve"/>
+      <point x="34" y="425" type="line"/>
+      <point x="99" y="425" type="line"/>
+      <point x="99" y="128" type="line" smooth="yes"/>
+      <point x="99" y="74"/>
+    </contour>
+    <contour>
+      <point x="183" y="148" type="curve" smooth="yes"/>
+      <point x="183" y="425" type="line"/>
+      <point x="329.875" y="425" type="line"/>
+      <point x="315.27" y="403.373"/>
+      <point x="307" y="376.71"/>
+      <point x="307" y="347" type="curve" smooth="yes"/>
+      <point x="307" y="226"/>
+      <point x="447" y="204"/>
+      <point x="513" y="186" type="curve"/>
+      <point x="542" y="178"/>
+      <point x="594" y="160"/>
+      <point x="594" y="108" type="curve" smooth="yes"/>
+      <point x="594" y="70"/>
+      <point x="567" y="28"/>
+      <point x="511" y="28" type="curve" smooth="yes"/>
+      <point x="436" y="28"/>
+      <point x="366" y="88"/>
+      <point x="324" y="138" type="curve"/>
+      <point x="320" y="95"/>
+      <point x="282" y="43"/>
+      <point x="238" y="43" type="curve" smooth="yes"/>
+      <point x="210" y="43"/>
+      <point x="183" y="54"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native t and retroflex s joined as a phonetic ts digraph.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.retroflexCompoundJoins</key>
+        <string>Native t/s and the full retroflex return retained; t bar meets the s shoulder as one shared head, and the redundant lower s beak/vertical ledge becomes a continuous curved inner junction.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

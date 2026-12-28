@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="imacron-cy.loclBGR" format="2">
+  <advance width="537"/>
+  <anchor x="269" y="734" name="top"/>
+  <anchor x="269" y="0" name="bottom"/>
+  <anchor x="269" y="0" name="dotbelow"/>
+  <anchor x="269" y="234" name="center"/>
+  <outline>
+    <component base="ii-cy.loclBGR" identifier="8CC53941"/>
+    <component base="macroncomb" xOffset="149" yOffset="8" identifier="E879AB0D"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>ii-cy</string>
+          <key>recipe</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+          <key>donor</key>
+          <string>ii-cy</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>8CC53941</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>E879AB0D</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

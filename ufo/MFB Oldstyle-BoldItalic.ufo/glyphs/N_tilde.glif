@@ -2,6 +2,8 @@
 <glyph name="Ntilde" format="2">
   <advance width="819"/>
   <unicode hex="00D1"/>
+  <anchor x="308" y="-9" name="dotbelow"/>
+  <anchor x="678" y="932" name="top"/>
   <outline>
     <component base="N"/>
     <component base="tildecomb" xOffset="287" yOffset="247"/>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzeabkhasian-cy" format="2">
+  <advance width="545"/>
+  <unicode hex="04E1"/>
+  <anchor x="270" y="-196" name="attachcedilla"/>
+  <anchor x="270" y="-179" name="bottom"/>
+  <anchor x="252" y="238" name="center"/>
+  <anchor x="270" y="-179" name="commaaccentbelow"/>
+  <anchor x="270" y="-188" name="dotbelow"/>
+  <anchor x="326" y="-179" name="ogonek"/>
+  <anchor x="250" y="-204" name="palatalhook"/>
+  <anchor x="250" y="-204" name="retroflexhook"/>
+  <anchor x="267" y="558" name="top"/>
+  <outline>
+    <component base="ezh" identifier="6E825518"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>ezh</string>
+          <key>recipe</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+          <key>donor</key>
+          <string>ezh</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>dzeabkhasian-cy</string>
+          <key>method</key>
+          <string>exact heavy-native alias</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>6E825518</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

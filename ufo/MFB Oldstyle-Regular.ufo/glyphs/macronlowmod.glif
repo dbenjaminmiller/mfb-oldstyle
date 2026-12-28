@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macronlowmod" format="2">
+  <advance width="315"/>
+  <unicode hex="02CD"/>
+  <anchor x="157" y="-37" name="top"/>
+  <anchor x="157" y="-144" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="37" y="-160" type="line"/>
+      <point x="278" y="-160" type="line"/>
+      <point x="278" y="-103" type="line"/>
+      <point x="37" y="-103" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

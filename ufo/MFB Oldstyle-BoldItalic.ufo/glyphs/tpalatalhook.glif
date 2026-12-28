@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tpalatalhook" format="2">
+  <advance width="418"/>
+  <unicode hex="01AB"/>
+  <anchor x="119" y="-198" name="attachcedilla"/>
+  <anchor x="117" y="-188" name="bottom"/>
+  <anchor x="214" y="245" name="center"/>
+  <anchor x="117" y="-188" name="commaaccentbelow"/>
+  <anchor x="13" y="-188" name="dotbelow"/>
+  <anchor x="146" y="-181" name="ogonek"/>
+  <anchor x="124.621" y="-181.718" name="palatalhook"/>
+  <anchor x="125.028" y="-181.718" name="retroflexhook"/>
+  <anchor x="419" y="667" name="top"/>
+  <outline>
+    <contour>
+      <point x="63.623" y="-14"/>
+      <point x="127.623" y="-14" type="curve" smooth="yes"/>
+      <point x="162.623" y="-14"/>
+      <point x="183.397" y="20"/>
+      <point x="203.397" y="33" type="curve"/>
+      <point x="174.459" y="-75" type="line"/>
+      <point x="170.44" y="-90"/>
+      <point x="164.555" y="-114"/>
+      <point x="159.555" y="-114" type="curve" smooth="yes"/>
+      <point x="150.555" y="-114"/>
+      <point x="139.555" y="-85"/>
+      <point x="110.555" y="-85" type="curve" smooth="yes"/>
+      <point x="79.555" y="-85"/>
+      <point x="59.555" y="-112"/>
+      <point x="52.555" y="-144" type="curve"/>
+      <point x="47.555" y="-174"/>
+      <point x="72.555" y="-195"/>
+      <point x="117.555" y="-195" type="curve" smooth="yes"/>
+      <point x="226.555" y="-195"/>
+      <point x="280.268" y="-16"/>
+      <point x="292.326" y="29" type="curve" smooth="yes"/>
+      <point x="326.623" y="157" type="line"/>
+      <point x="290.623" y="177" type="line"/>
+      <point x="253.623" y="126"/>
+      <point x="199.623" y="60"/>
+      <point x="172.623" y="60" type="curve" smooth="yes"/>
+      <point x="167.623" y="60"/>
+      <point x="164.623" y="63"/>
+      <point x="164.623" y="65" type="curve" smooth="yes"/>
+      <point x="164.623" y="77"/>
+      <point x="179.623" y="100"/>
+      <point x="184.623" y="118" type="curve"/>
+      <point x="271.623" y="431" type="line"/>
+      <point x="379.623" y="431" type="line"/>
+      <point x="391.623" y="476" type="line"/>
+      <point x="284.623" y="476" type="line"/>
+      <point x="333.623" y="655" type="line"/>
+      <point x="204.623" y="655" type="line"/>
+      <point x="154.623" y="476" type="line"/>
+      <point x="78.623" y="476" type="line"/>
+      <point x="64.623" y="431" type="line"/>
+      <point x="141.623" y="431" type="line"/>
+      <point x="53.623" y="120" type="line"/>
+      <point x="46.623" y="95"/>
+      <point x="38.623" y="66"/>
+      <point x="38.623" y="48" type="curve" smooth="yes"/>
+      <point x="38.623" y="15"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with measured leftward native-j return; joined at its own lower ink. Baseline terminal overlap requires optical review.</string>
+          <key>donor</key>
+          <string>t</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native t above the foot, with a low continuous landing into the full native j-derived palatal return. The former high second knob is removed.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tpalatalhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

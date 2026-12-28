@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arrowdoublerightbelowcomb.span80" format="2">
+  <advance width="0"/>
+  <anchor x="0" y="0" name="_dotbelow"/>
+  <anchor x="-79.849" y="-298" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="303.564" y="-286" type="line"/>
+      <point x="333.564" y="-312" type="line"/>
+      <point x="548.564" y="-226" type="line"/>
+      <point x="333.564" y="-140" type="line"/>
+      <point x="303.564" y="-166" type="line"/>
+      <point x="436.564" y="-204.5" type="line"/>
+      <point x="-151.436" y="-204.5" type="line"/>
+      <point x="-151.436" y="-247.5" type="line"/>
+      <point x="436.564" y="-247.5" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Below-spanning mark lowered by an additional 80 units for the actual native anchor/ink depths of both letters.</string>
+          <key>donor</key>
+          <string>arrowdoublerightbelowcomb</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

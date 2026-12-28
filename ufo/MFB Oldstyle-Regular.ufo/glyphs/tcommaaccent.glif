@@ -2,6 +2,7 @@
 <glyph name="tcommaaccent" format="2">
   <advance width="335"/>
   <unicode hex="021B"/>
+  <anchor x="192" y="-223" name="dotbelow"/>
   <outline>
     <component base="t"/>
     <component base="commaaccentcomb" xOffset="128"/>

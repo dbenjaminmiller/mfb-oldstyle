@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF1A.dotless" format="2">
+  <advance width="441"/>
+  <anchor x="315" y="-198" name="attachcedilla"/>
+  <anchor x="141" y="-181" name="bottom"/>
+  <anchor x="227" y="245" name="center"/>
+  <anchor x="141" y="-181" name="commaaccentbelow"/>
+  <anchor x="141" y="-181" name="dotbelow"/>
+  <anchor x="341" y="-181" name="ogonek"/>
+  <anchor x="327.813" y="-181.718" name="palatalhook"/>
+  <anchor x="328.22" y="-181.718" name="retroflexhook"/>
+  <anchor x="447" y="502" name="top"/>
+  <outline>
+    <contour>
+      <point x="115" y="-14"/>
+      <point x="156" y="-14" type="curve" smooth="yes"/>
+      <point x="212" y="-14"/>
+      <point x="246" y="25"/>
+      <point x="270" y="45" type="curve"/>
+      <point x="265.713" y="29" type="line"/>
+      <point x="242.937" y="-56"/>
+      <point x="227.713" y="-195"/>
+      <point x="320.713" y="-195" type="curve" smooth="yes"/>
+      <point x="377.713" y="-195"/>
+      <point x="412.713" y="-155"/>
+      <point x="412.713" y="-116" type="curve" smooth="yes"/>
+      <point x="412.713" y="-88"/>
+      <point x="392.713" y="-73"/>
+      <point x="370.713" y="-73" type="curve" smooth="yes"/>
+      <point x="343.713" y="-73"/>
+      <point x="356.713" y="-115"/>
+      <point x="336.713" y="-115" type="curve" smooth="yes"/>
+      <point x="311.713" y="-115"/>
+      <point x="326.296" y="-36"/>
+      <point x="343.713" y="29" type="curve" smooth="yes"/>
+      <point x="364.613" y="107" type="line"/>
+      <point x="369" y="122"/>
+      <point x="355" y="130"/>
+      <point x="342" y="130" type="curve" smooth="yes"/>
+      <point x="308" y="130"/>
+      <point x="244" y="60"/>
+      <point x="208" y="60" type="curve" smooth="yes"/>
+      <point x="203" y="60"/>
+      <point x="200" y="63"/>
+      <point x="200" y="65" type="curve" smooth="yes"/>
+      <point x="200" y="75"/>
+      <point x="222" y="134"/>
+      <point x="238" y="185" type="curve"/>
+      <point x="241.828" y="196.995"/>
+      <point x="246.014" y="209.397"/>
+      <point x="250.405" y="222" type="curve"/>
+      <point x="332" y="222" type="line"/>
+      <point x="344.326" y="268" type="line"/>
+      <point x="266.871" y="268" type="line"/>
+      <point x="293.126" y="340.056"/>
+      <point x="320" y="410.65"/>
+      <point x="320" y="443" type="curve" smooth="yes"/>
+      <point x="320" y="475"/>
+      <point x="276" y="490"/>
+      <point x="240" y="490" type="curve" smooth="yes"/>
+      <point x="167" y="490"/>
+      <point x="87" y="394"/>
+      <point x="34" y="324" type="curve"/>
+      <point x="79" y="300" type="line"/>
+      <point x="111" y="341"/>
+      <point x="174" y="423"/>
+      <point x="193" y="423" type="curve" smooth="yes"/>
+      <point x="196" y="423"/>
+      <point x="200" y="420"/>
+      <point x="200" y="418" type="curve" smooth="yes"/>
+      <point x="200" y="407.272"/>
+      <point x="167.114" y="333.121"/>
+      <point x="141.844" y="268" type="curve"/>
+      <point x="84.326" y="268" type="line"/>
+      <point x="72" y="222" type="line"/>
+      <point x="124.958" y="222" type="line"/>
+      <point x="123.916" y="218.914"/>
+      <point x="122.928" y="215.91"/>
+      <point x="122" y="213" type="curve"/>
+      <point x="105" y="159"/>
+      <point x="73" y="68"/>
+      <point x="73" y="44" type="curve" smooth="yes"/>
+      <point x="73" y="7"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native uni1DF1A body; only separate dot removed; top follows Italic axis.</string>
+          <key>donor</key>
+          <string>uni1DF1A</string>
+          <key>status</key>
+          <string>source helper; native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>uni1DF1A.dotless</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.heavySupport</key>
+        <string>Exact current heavy parent; separate dot only removed.</string>
+        <key>com.mfb.release22.heavySupportPending</key>
+        <integer>0</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

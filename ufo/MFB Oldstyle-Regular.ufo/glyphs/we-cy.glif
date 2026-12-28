@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="we-cy" format="2">
+  <advance width="690"/>
+  <unicode hex="051D"/>
+  <anchor x="347" y="-1" name="dotbelow"/>
+  <anchor x="347" y="558" name="top"/>
+  <anchor x="344" y="234" name="center"/>
+  <anchor x="466.3" y="-8" name="palatalhook"/>
+  <anchor x="466.3" y="-8" name="retroflexhook"/>
+  <anchor x="347" y="0" name="commaaccentbelow"/>
+  <anchor x="459.9" y="-25" name="attachcedilla"/>
+  <anchor x="474" y="-8" name="ogonek"/>
+  <anchor x="347" y="0" name="bottom"/>
+  <outline>
+    <component base="w" identifier="A4154752"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=w</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=w</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>w</string>
+          <key>recipe</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+          <key>donor</key>
+          <string>w</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>A4154752</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

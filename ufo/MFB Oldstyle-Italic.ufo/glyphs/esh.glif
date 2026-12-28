@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="esh" format="2">
+  <advance width="615"/>
+  <unicode hex="0283"/>
+  <anchor x="75.829" y="-191" name="attachcedilla"/>
+  <anchor x="187.066" y="-174" name="bottom"/>
+  <anchor x="298.265" y="241" name="center"/>
+  <anchor x="187.066" y="-174" name="commaaccentbelow"/>
+  <anchor x="127" y="-174" name="dotbelow"/>
+  <anchor x="89.757" y="-174" name="ogonek"/>
+  <anchor x="71.8" y="-174" name="palatalhook"/>
+  <anchor x="71.8" y="-174" name="retroflexhook"/>
+  <anchor x="546" y="736" name="top"/>
+  <outline>
+    <contour>
+      <point x="36" y="-188"/>
+      <point x="64" y="-188" type="curve" smooth="yes"/>
+      <point x="135" y="-188"/>
+      <point x="195" y="-105"/>
+      <point x="231" y="-36" type="curve"/>
+      <point x="299.204" y="94.644"/>
+      <point x="338.801" y="285.269"/>
+      <point x="369.294" y="410" type="curve"/>
+      <point x="387.535" y="485" type="line"/>
+      <point x="413.952" y="582.943"/>
+      <point x="440.055" y="659"/>
+      <point x="476" y="659" type="curve" smooth="yes"/>
+      <point x="498" y="659"/>
+      <point x="516" y="632"/>
+      <point x="546" y="632" type="curve" smooth="yes"/>
+      <point x="573" y="632"/>
+      <point x="591" y="654"/>
+      <point x="591" y="677" type="curve" smooth="yes"/>
+      <point x="591" y="701"/>
+      <point x="572" y="724"/>
+      <point x="534" y="724" type="curve" smooth="yes"/>
+      <point x="465.302" y="724"/>
+      <point x="365.71" y="650.976"/>
+      <point x="311.313" y="485" type="curve"/>
+      <point x="288.481" y="410" type="line"/>
+      <point x="253.141" y="290.04"/>
+      <point x="219.491" y="114.799"/>
+      <point x="184" y="-31" type="curve"/>
+      <point x="176" y="-64"/>
+      <point x="155" y="-99"/>
+      <point x="115" y="-97" type="curve"/>
+      <point x="76" y="-95" type="line"/>
+      <point x="57" y="-94"/>
+      <point x="20" y="-106"/>
+      <point x="20" y="-148" type="curve" smooth="yes"/>
+      <point x="20" y="-175"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic f head and descender; crossbar replaced by a measured uninterrupted stem.</string>
+          <key>donor</key>
+          <string>f</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.071" format="2">
+  <advance width="310"/>
+  <outline>
+    <contour>
+      <point x="49" y="742" type="line"/>
+      <point x="49" y="-21" type="line"/>
+      <point x="91" y="-21" type="line"/>
+      <point x="91" y="742" type="line"/>
+    </contour>
+    <contour>
+      <point x="219" y="742" type="line"/>
+      <point x="219" y="-21" type="line"/>
+      <point x="261" y="-21" type="line"/>
+      <point x="261" y="742" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>TS3:71</string>
+          <key>legacy_name</key>
+          <string>uni01C1.var</string>
+          <key>native_donor</key>
+          <string>native click stroke; TIPA cap-height alternative</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

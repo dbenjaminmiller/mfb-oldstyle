@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF16" format="2">
+  <advance width="434"/>
+  <unicode hex="1DF16"/>
+  <anchor x="98" y="-198" name="attachcedilla"/>
+  <anchor x="139" y="-188" name="bottom"/>
+  <anchor x="240" y="245" name="center"/>
+  <anchor x="139" y="-188" name="commaaccentbelow"/>
+  <anchor x="51" y="-188" name="dotbelow"/>
+  <anchor x="109" y="-181" name="ogonek"/>
+  <anchor x="84.797" y="-181.718" name="palatalhook"/>
+  <anchor x="85.203" y="-181.718" name="retroflexhook"/>
+  <anchor x="412" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="194.554" y="188"/>
+      <point x="205.554" y="235" type="curve"/>
+      <point x="228.554" y="335"/>
+      <point x="252.554" y="414"/>
+      <point x="279.554" y="414" type="curve" smooth="yes"/>
+      <point x="298.554" y="414"/>
+      <point x="316.554" y="385"/>
+      <point x="348.554" y="385" type="curve" smooth="yes"/>
+      <point x="383.554" y="385"/>
+      <point x="408.554" y="416"/>
+      <point x="408.554" y="445" type="curve" smooth="yes"/>
+      <point x="408.554" y="468"/>
+      <point x="388.554" y="490"/>
+      <point x="338.554" y="490" type="curve" smooth="yes"/>
+      <point x="139.554" y="490"/>
+      <point x="84.554" y="218"/>
+      <point x="41.554" y="65" type="curve"/>
+      <point x="23.226" y="0" type="line"/>
+      <point x="195.168" y="0" type="line"/>
+      <point x="175.072" y="-75" type="line"/>
+      <point x="171.053" y="-90"/>
+      <point x="165.168" y="-114"/>
+      <point x="160.168" y="-114" type="curve" smooth="yes"/>
+      <point x="151.168" y="-114"/>
+      <point x="140.168" y="-85"/>
+      <point x="111.168" y="-85" type="curve" smooth="yes"/>
+      <point x="80.168" y="-85"/>
+      <point x="60.168" y="-112"/>
+      <point x="53.168" y="-144" type="curve"/>
+      <point x="48.168" y="-174"/>
+      <point x="73.168" y="-195"/>
+      <point x="118.168" y="-195" type="curve" smooth="yes"/>
+      <point x="227.168" y="-195"/>
+      <point x="280.881" y="-16"/>
+      <point x="292.939" y="29" type="curve"/>
+      <point x="297.226" y="45" type="line"/>
+      <point x="159.915" y="45" type="line"/>
+      <point x="165.554" y="65" type="line"/>
+      <point x="182.554" y="127"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with measured leftward native-j return; joined at its own lower ink. Baseline terminal overlap requires optical review.</string>
+          <key>donor</key>
+          <string>638</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>uni1DF16</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native fishhook-r head and stem;43-unit horizontal platform leads into69-unit native j-derived palatal return, replacing the raised cursive-foot bump.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

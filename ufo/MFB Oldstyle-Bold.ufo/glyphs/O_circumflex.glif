@@ -2,6 +2,8 @@
 <glyph name="Ocircumflex" format="2">
   <advance width="765"/>
   <unicode hex="00D4"/>
+  <anchor x="381" y="-13" name="dotbelow"/>
+  <anchor x="381" y="1027" name="top"/>
   <outline>
     <component base="O"/>
     <component base="circumflexcomb" xOffset="233" yOffset="255"/>

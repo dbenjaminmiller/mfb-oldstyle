@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glottalstopcurlinverted" format="2">
+  <advance width="628"/>
+  <unicode hex="1DF0E"/>
+  <anchor x="388" y="-7" name="attachcedilla"/>
+  <anchor x="206" y="-35" name="bottom"/>
+  <anchor x="281" y="245" name="center"/>
+  <anchor x="206" y="-35" name="commaaccentbelow"/>
+  <anchor x="157" y="-35" name="dotbelow"/>
+  <anchor x="396" y="0" name="ogonek"/>
+  <anchor x="370.506" y="-3.718" name="palatalhook"/>
+  <anchor x="370.56" y="-3.718" name="retroflexhook"/>
+  <anchor x="549" y="753" name="top"/>
+  <outline>
+    <contour>
+      <point x="385" y="301"/>
+      <point x="385" y="212" type="curve" smooth="yes"/>
+      <point x="385" y="167"/>
+      <point x="365" y="130"/>
+      <point x="335" y="102" type="curve"/>
+      <point x="277" y="159"/>
+      <point x="211" y="207"/>
+      <point x="165" y="207" type="curve" smooth="yes"/>
+      <point x="102" y="207"/>
+      <point x="24" y="161"/>
+      <point x="24" y="88" type="curve" smooth="yes"/>
+      <point x="24" y="32"/>
+      <point x="89" y="-14"/>
+      <point x="165" y="-14" type="curve" smooth="yes"/>
+      <point x="219" y="-14"/>
+      <point x="283" y="-5"/>
+      <point x="342" y="17" type="curve"/>
+      <point x="358" y="-3"/>
+      <point x="373" y="-23"/>
+      <point x="386" y="-42" type="curve"/>
+      <point x="431" y="-10" type="line"/>
+      <point x="421" y="5"/>
+      <point x="407" y="23"/>
+      <point x="392" y="41" type="curve"/>
+      <point x="461" y="79"/>
+      <point x="513" y="140"/>
+      <point x="513" y="230" type="curve" smooth="yes"/>
+      <point x="513" y="311"/>
+      <point x="400" y="345"/>
+      <point x="426" y="442" type="curve"/>
+      <point x="444" y="508" type="line"/>
+      <point x="475" y="622" type="line"/>
+      <point x="489" y="675"/>
+      <point x="509" y="692"/>
+      <point x="589" y="692" type="curve"/>
+      <point x="602" y="741" type="line"/>
+      <point x="302" y="741" type="line"/>
+      <point x="290" y="694" type="line"/>
+      <point x="356" y="690"/>
+      <point x="369" y="684"/>
+      <point x="354" y="628" type="curve"/>
+      <point x="353" y="622" type="line"/>
+      <point x="322" y="508" type="line"/>
+      <point x="314" y="478" type="line"/>
+      <point x="279" y="347"/>
+    </contour>
+    <contour>
+      <point x="252" y="118"/>
+      <point x="294" y="73" type="curve"/>
+      <point x="255" y="52"/>
+      <point x="209" y="41"/>
+      <point x="165" y="41" type="curve" smooth="yes"/>
+      <point x="119" y="41"/>
+      <point x="89" y="63"/>
+      <point x="89" y="102" type="curve" smooth="yes"/>
+      <point x="89" y="124"/>
+      <point x="135" y="152"/>
+      <point x="165" y="152" type="curve" smooth="yes"/>
+      <point x="207" y="152"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native inverted-glottal upper stem, a new smooth S-shaped neck and low crossed curl. Stem trajectory and counter openness require enlarged review.</string>
+          <key>donor</key>
+          <string>662</string>
+          <key>status</key>
+          <string>complete-scope initial drawing; all refinement and native review remain pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Bounded delegated inverted-glottal dependency refresh: new native serif entry;01BE preserves reviewed43-unit diagnostic bar,1DF0E preserves complete reviewed lower crossed curl.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>glottalstopcurlinverted</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.problematic-repair</key>
+        <dict>
+          <key>construction</key>
+          <string>Native inclined inverted-glottal stem and a full projecting lower question bowl; one crossed curl replaces the former terminal without reducing the body to a narrow wavy shaft.</string>
+          <key>status</key>
+          <string>isolated source proposal; five-cycle review incomplete</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

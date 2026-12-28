@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zretroflexhook" format="2">
+  <advance width="464"/>
+  <unicode hex="0290"/>
+  <anchor x="333.115" y="-229" name="attachcedilla"/>
+  <anchor x="149.108" y="-212" name="bottom"/>
+  <anchor x="261.278" y="241" name="center"/>
+  <anchor x="149.108" y="-212" name="commaaccentbelow"/>
+  <anchor x="149.108" y="-212" name="dotbelow"/>
+  <anchor x="368.519" y="-212" name="ogonek"/>
+  <anchor x="346.011" y="-222" name="palatalhook"/>
+  <anchor x="346.011" y="-222" name="retroflexhook"/>
+  <anchor x="485" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="36" y="90"/>
+      <point x="24" y="-14" type="curve"/>
+      <point x="59" y="-14" type="line"/>
+      <point x="78" y="29"/>
+      <point x="92" y="38"/>
+      <point x="113" y="38" type="curve" smooth="yes"/>
+      <point x="163" y="38"/>
+      <point x="228" y="-14"/>
+      <point x="271" y="-14" type="curve" smooth="yes"/>
+      <point x="286" y="-14"/>
+      <point x="298" y="-8"/>
+      <point x="313" y="0" type="curve"/>
+      <point x="275" y="-142" type="line"/>
+      <point x="259" y="-201"/>
+      <point x="288" y="-226"/>
+      <point x="337" y="-226" type="curve" smooth="yes"/>
+      <point x="388" y="-226"/>
+      <point x="437" y="-201"/>
+      <point x="437" y="-158" type="curve"/>
+      <point x="437" y="-131"/>
+      <point x="419" y="-112"/>
+      <point x="395" y="-112" type="curve"/>
+      <point x="369" y="-112"/>
+      <point x="352" y="-129"/>
+      <point x="352" y="-151" type="curve"/>
+      <point x="352" y="-165"/>
+      <point x="360" y="-171"/>
+      <point x="360" y="-179" type="curve"/>
+      <point x="360" y="-188"/>
+      <point x="351" y="-192"/>
+      <point x="341" y="-192" type="curve"/>
+      <point x="319" y="-192"/>
+      <point x="314" y="-167"/>
+      <point x="323" y="-133" type="curve"/>
+      <point x="382" y="93" type="line"/>
+      <point x="353" y="105" type="line"/>
+      <point x="334" y="62"/>
+      <point x="311" y="45"/>
+      <point x="285" y="45" type="curve" smooth="yes"/>
+      <point x="251" y="45"/>
+      <point x="214" y="114"/>
+      <point x="181" y="114" type="curve" smooth="yes"/>
+      <point x="159" y="114"/>
+      <point x="137" y="106"/>
+      <point x="119" y="99" type="curve"/>
+      <point x="162" y="144"/>
+      <point x="210" y="176"/>
+      <point x="240" y="196" type="curve"/>
+      <point x="314" y="245"/>
+      <point x="425" y="357"/>
+      <point x="438" y="475" type="curve"/>
+      <point x="406" y="482" type="line"/>
+      <point x="395" y="460"/>
+      <point x="383" y="443"/>
+      <point x="365" y="443" type="curve" smooth="yes"/>
+      <point x="338" y="443"/>
+      <point x="301" y="478"/>
+      <point x="253" y="478" type="curve" smooth="yes"/>
+      <point x="196" y="478"/>
+      <point x="141" y="428"/>
+      <point x="97" y="338" type="curve"/>
+      <point x="131" y="320" type="line"/>
+      <point x="159" y="372"/>
+      <point x="184" y="397"/>
+      <point x="210" y="397" type="curve" smooth="yes"/>
+      <point x="234" y="397"/>
+      <point x="281" y="374"/>
+      <point x="315" y="374" type="curve" smooth="yes"/>
+      <point x="333" y="374"/>
+      <point x="343" y="380"/>
+      <point x="362" y="387" type="curve"/>
+      <point x="315" y="326"/>
+      <point x="261" y="293"/>
+      <point x="225" y="267" type="curve"/>
+      <point x="136" y="203"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with rightward retroflex return fitted from its actual native j curve; original bowl/aperture preserved. Individual terminal transitions remain review findings.</string>
+          <key>donor</key>
+          <string>z</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+        <key>com.mfb.release22.problematic-repair</key>
+        <dict>
+          <key>construction</key>
+          <string>Native z head and diagonal retained. One lower wave continues into a descending retroflex return; the obsolete z ball is removed completely.</string>
+          <key>status</key>
+          <string>isolated source proposal; five-cycle review incomplete</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

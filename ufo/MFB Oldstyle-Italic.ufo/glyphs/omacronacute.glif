@@ -2,10 +2,11 @@
 <glyph name="omacronacute" format="2">
   <advance width="445"/>
   <unicode hex="1E53"/>
+  <anchor x="543" y="857" name="top"/>
   <outline>
     <component base="o"/>
     <component base="macroncomb" xOffset="93"/>
-    <component base="acutecomb" xOffset="197" yOffset="165"/>
+    <component base="acutecomb" xOffset="203" yOffset="145"/>
   </outline>
   <lib>
     <dict>

@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ADF" format="2">
+  <advance width="0"/>
+  <unicode hex="1ADF"/>
+  <anchor x="0" y="494" name="_top"/>
+  <anchor x="59.485" y="716" name="top"/>
+  <outline>
+    <contour>
+      <point x="92.789" y="672"/>
+      <point x="76.789" y="657" type="curve"/>
+      <point x="-61.211" y="525" type="line"/>
+      <point x="-40.211" y="518" type="line"/>
+      <point x="72.789" y="587" type="line"/>
+      <point x="123.789" y="618"/>
+      <point x="159.789" y="640"/>
+      <point x="159.789" y="667" type="curve" smooth="yes"/>
+      <point x="159.789" y="680"/>
+      <point x="151.789" y="692"/>
+      <point x="135.789" y="692" type="curve" smooth="yes"/>
+      <point x="114.789" y="692"/>
+    </contour>
+    <contour>
+      <point x="-142.403" y="550"/>
+      <point x="-123.125" y="550" type="curve" smooth="yes"/>
+      <point x="-103.134" y="550"/>
+      <point x="-85.809" y="565.699"/>
+      <point x="-85.531" y="588.874" type="curve"/>
+      <point x="-85.26" y="611.301"/>
+      <point x="-102.207" y="627"/>
+      <point x="-122.199" y="627" type="curve" smooth="yes"/>
+      <point x="-141.476" y="627"/>
+      <point x="-159.514" y="611.301"/>
+      <point x="-159.785" y="588.874" type="curve"/>
+      <point x="-160.063" y="565.699"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.initial</key>
+        <dict>
+          <key>donor</key>
+          <string>acutecomb</string>
+          <key>status</key>
+          <string>initial review drawing; native export and refinement pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

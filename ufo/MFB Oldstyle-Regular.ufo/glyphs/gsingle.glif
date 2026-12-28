@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gsingle" format="2">
+  <advance width="544"/>
+  <unicode hex="0261"/>
+  <anchor x="259" y="560" name="top"/>
+  <anchor x="251.5" y="-226" name="bottom"/>
+  <anchor x="251.5" y="-226" name="dotbelow"/>
+  <anchor x="251.5" y="234" name="center"/>
+  <anchor x="227.4" y="-244" name="palatalhook"/>
+  <anchor x="227.4" y="-244" name="retroflexhook"/>
+  <anchor x="251.5" y="-226" name="commaaccentbelow"/>
+  <anchor x="251.5" y="-243" name="attachcedilla"/>
+  <anchor x="291.7" y="-226" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="129" y="-14"/>
+      <point x="242" y="-14" type="curve" smooth="yes"/>
+      <point x="296" y="-14"/>
+      <point x="338" y="8"/>
+      <point x="379" y="40" type="curve"/>
+      <point x="379" y="-57" type="line" smooth="yes"/>
+      <point x="379" y="-154"/>
+      <point x="330" y="-196"/>
+      <point x="257" y="-196" type="curve" smooth="yes"/>
+      <point x="213" y="-196"/>
+      <point x="180" y="-184"/>
+      <point x="159" y="-156" type="curve"/>
+      <point x="145" y="-137"/>
+      <point x="138" y="-108"/>
+      <point x="112" y="-108" type="curve" smooth="yes"/>
+      <point x="83" y="-108"/>
+      <point x="63" y="-130"/>
+      <point x="63" y="-157" type="curve" smooth="yes"/>
+      <point x="63" y="-204"/>
+      <point x="148" y="-240"/>
+      <point x="233" y="-240" type="curve" smooth="yes"/>
+      <point x="360" y="-240"/>
+      <point x="462" y="-145"/>
+      <point x="462" y="20" type="curve" smooth="yes"/>
+      <point x="462" y="477" type="line"/>
+      <point x="437" y="484" type="line"/>
+      <point x="391" y="421" type="line"/>
+      <point x="365" y="444"/>
+      <point x="321" y="482"/>
+      <point x="248" y="482" type="curve" smooth="yes"/>
+      <point x="140" y="482"/>
+      <point x="41" y="368"/>
+      <point x="41" y="230" type="curve" smooth="yes"/>
+      <point x="41" y="100"/>
+    </contour>
+    <contour>
+      <point x="299" y="40"/>
+      <point x="266" y="40" type="curve" smooth="yes"/>
+      <point x="210" y="40"/>
+      <point x="135" y="85"/>
+      <point x="135" y="232" type="curve" smooth="yes"/>
+      <point x="135" y="350"/>
+      <point x="187" y="429"/>
+      <point x="264" y="429" type="curve" smooth="yes"/>
+      <point x="313" y="429"/>
+      <point x="358" y="400"/>
+      <point x="379" y="378" type="curve"/>
+      <point x="379" y="92" type="line"/>
+      <point x="342" y="56"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native-weight single-storey g with a broader bowl and an independently drawn open descender; no narrow pasted-on j terminal.</string>
+          <key>donor</key>
+          <string>q</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

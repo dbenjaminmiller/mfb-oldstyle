@@ -2,10 +2,11 @@
 <glyph name="Abreveacute" format="2">
   <advance width="689"/>
   <unicode hex="1EAE"/>
+  <anchor x="739" y="1094" name="top"/>
   <outline>
     <component base="A"/>
     <component base="brevecomb" xOffset="210" yOffset="247"/>
-    <component base="acutecomb" xOffset="345" yOffset="402"/>
+    <component base="acutecomb" xOffset="362" yOffset="431"/>
   </outline>
   <lib>
     <dict>

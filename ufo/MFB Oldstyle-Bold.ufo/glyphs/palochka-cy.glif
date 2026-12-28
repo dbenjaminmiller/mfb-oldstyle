@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="palochka-cy" format="2">
+  <advance width="325"/>
+  <unicode hex="04CF"/>
+  <anchor x="168" y="-3" name="attachcedilla"/>
+  <anchor x="168" y="0" name="bottom"/>
+  <anchor x="326" y="741" name="caroncombalt"/>
+  <anchor x="165" y="238" name="center"/>
+  <anchor x="164" y="0" name="commaaccentbelow"/>
+  <anchor x="168" y="0" name="dotbelow"/>
+  <anchor x="322" y="297" name="ldot"/>
+  <anchor x="249" y="0" name="ogonek"/>
+  <anchor x="165" y="0" name="palatalhook"/>
+  <anchor x="165" y="0" name="retroflexhook"/>
+  <anchor x="166" y="819" name="top"/>
+  <outline>
+    <contour>
+      <point x="106.678" y="689.159"/>
+      <point x="106.678" y="635.858" type="curve" smooth="yes"/>
+      <point x="106.678" y="99.758" type="line" smooth="yes"/>
+      <point x="106.678" y="61.341"/>
+      <point x="103.125" y="43.088"/>
+      <point x="56.083" y="43.088" type="curve" smooth="yes"/>
+      <point x="28" y="43.088" type="line"/>
+      <point x="28" y="0" type="line"/>
+      <point x="303" y="0" type="line"/>
+      <point x="303" y="49.8" type="line"/>
+      <point x="238.495" y="49.8"/>
+      <point x="231.048" y="58.809"/>
+      <point x="231.048" y="99.758" type="curve" smooth="yes"/>
+      <point x="231.048" y="635.858" type="line" smooth="yes"/>
+      <point x="231.048" y="689.173"/>
+      <point x="248.248" y="692.787"/>
+      <point x="270.367" y="692.787" type="curve" smooth="yes"/>
+      <point x="309.367" y="692.787" type="line"/>
+      <point x="309.367" y="735" type="line"/>
+      <point x="28.367" y="735" type="line"/>
+      <point x="28.367" y="692.774" type="line"/>
+      <point x="68.367" y="692.774" type="line" smooth="yes"/>
+      <point x="89.637" y="692.774"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>l</string>
+          <key>recipe</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+          <key>donor</key>
+          <string>l</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>palochka-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

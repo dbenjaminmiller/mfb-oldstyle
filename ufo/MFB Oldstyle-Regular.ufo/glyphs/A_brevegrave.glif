@@ -2,10 +2,11 @@
 <glyph name="Abrevegrave" format="2">
   <advance width="643"/>
   <unicode hex="1EB0"/>
+  <anchor x="322" y="1187" name="top"/>
   <outline>
     <component base="A"/>
     <component base="brevecomb" xOffset="189" yOffset="272"/>
-    <component base="gravecomb" xOffset="191" yOffset="440"/>
+    <component base="gravecomb" xOffset="191" yOffset="449"/>
   </outline>
   <lib>
     <dict>

@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tetse-cy" format="2">
+  <advance width="1089"/>
+  <unicode hex="04B4"/>
+  <anchor x="428" y="-131" name="bottom"/>
+  <anchor x="560" y="360" name="center"/>
+  <anchor x="364" y="-136" name="dotbelow"/>
+  <anchor x="780" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="379.606" y="55.371"/>
+      <point x="379.606" y="80.869" type="curve" smooth="yes"/>
+      <point x="379.606" y="87.495"/>
+      <point x="382.09" y="101.574"/>
+      <point x="385.403" y="113.997" type="curve" smooth="yes"/>
+      <point x="519.642" y="614.982" type="line" smooth="yes"/>
+      <point x="533.823" y="667.906"/>
+      <point x="538.536" y="675.203"/>
+      <point x="555.345" y="675.203" type="curve" smooth="yes"/>
+      <point x="637.598" y="675.203"/>
+      <point x="688.281" y="599.033"/>
+      <point x="718.719" y="518.717" type="curve"/>
+      <point x="766.181" y="527.464" type="line"/>
+      <point x="728.022" y="721" type="line"/>
+      <point x="176.958" y="721" type="line"/>
+      <point x="78" y="557.54" type="line"/>
+      <point x="119.405" y="520.912" type="line"/>
+      <point x="206.384" y="595.148"/>
+      <point x="314.414" y="675.045"/>
+      <point x="363.772" y="675.045" type="curve" smooth="yes"/>
+      <point x="379.247" y="675.045"/>
+      <point x="373.071" y="661.934"/>
+      <point x="373.071" y="645.871" type="curve"/>
+      <point x="373.071" y="638.759"/>
+      <point x="372.281" y="635.599"/>
+      <point x="366.75" y="615.054" type="curve"/>
+      <point x="232.472" y="113.921" type="line" smooth="yes"/>
+      <point x="216.221" y="53.273"/>
+      <point x="204.506" y="46.059"/>
+      <point x="114.948" y="43.77" type="curve"/>
+      <point x="104.024" y="0" type="line"/>
+      <point x="812.551" y="0" type="line" smooth="yes"/>
+      <point x="877.235" y="0"/>
+      <point x="895.369" y="-46.663"/>
+      <point x="869.019" y="-145" type="curve"/>
+      <point x="916.42" y="-145" type="line"/>
+      <point x="931.311" y="-97.507"/>
+      <point x="979.953" y="-44.632"/>
+      <point x="991.912" y="0" type="curve" smooth="yes"/>
+      <point x="1008.81" y="63.063" type="line"/>
+      <point x="923.989" y="63.063"/>
+      <point x="911.883" y="66.158"/>
+      <point x="911.883" y="78.644" type="curve" smooth="yes"/>
+      <point x="911.883" y="85.713"/>
+      <point x="914.534" y="100.733"/>
+      <point x="918.068" y="113.987" type="curve" smooth="yes"/>
+      <point x="1044.001" y="583.977" type="line" smooth="yes"/>
+      <point x="1066.909" y="669.471"/>
+      <point x="1073.452" y="673.512"/>
+      <point x="1160.118" y="678.036" type="curve"/>
+      <point x="1171.63" y="721" type="line"/>
+      <point x="828.423" y="721" type="line"/>
+      <point x="816.285" y="675.699" type="line"/>
+      <point x="898.475" y="675.699"/>
+      <point x="903.185" y="664.724"/>
+      <point x="903.185" y="634.164" type="curve" smooth="yes"/>
+      <point x="903.185" y="626.282"/>
+      <point x="902.309" y="622.779"/>
+      <point x="896.179" y="600.01" type="curve" smooth="yes"/>
+      <point x="765.932" y="113.921" type="line" smooth="yes"/>
+      <point x="749.794" y="53.694"/>
+      <point x="736.848" y="45.887"/>
+      <point x="684.433" y="42.335" type="curve"/>
+      <point x="450" y="42.335" type="line" smooth="yes"/>
+      <point x="382.52" y="42.335"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>Te-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04B4</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>Te-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Tetse-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

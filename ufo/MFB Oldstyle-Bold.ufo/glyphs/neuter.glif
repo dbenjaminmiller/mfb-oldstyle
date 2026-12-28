@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="neuter" format="2">
+  <advance width="575"/>
+  <unicode hex="26B2"/>
+  <outline>
+    <contour>
+      <point x="258.663" y="227.432" type="curve"/>
+      <point x="258.663" y="0" type="line"/>
+      <point x="316.602" y="0" type="line"/>
+      <point x="316.602" y="227.432" type="line"/>
+      <point x="442.039" y="241.787"/>
+      <point x="540.266" y="351.705"/>
+      <point x="540.266" y="483.747" type="curve" smooth="yes"/>
+      <point x="540.266" y="615.561"/>
+      <point x="427.94" y="721"/>
+      <point x="287.633" y="721" type="curve" smooth="yes"/>
+      <point x="147.326" y="721"/>
+      <point x="35" y="615.561"/>
+      <point x="35" y="483.747" type="curve" smooth="yes"/>
+      <point x="35" y="351.705"/>
+      <point x="133.227" y="241.787"/>
+    </contour>
+    <contour>
+      <point x="189.428" y="675.486"/>
+      <point x="287.633" y="675.486" type="curve" smooth="yes"/>
+      <point x="385.838" y="675.486"/>
+      <point x="464.698" y="590.062"/>
+      <point x="464.698" y="483.747" type="curve" smooth="yes"/>
+      <point x="464.698" y="376.721"/>
+      <point x="387.823" y="293.761"/>
+      <point x="287.633" y="293.761" type="curve" smooth="yes"/>
+      <point x="187.443" y="293.761"/>
+      <point x="110.568" y="376.721"/>
+      <point x="110.568" y="483.747" type="curve" smooth="yes"/>
+      <point x="110.568" y="590.062"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>neuter</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.initial</key>
+        <dict>
+          <key>donor</key>
+          <string>native geometric52-unit stroke; optical ring</string>
+          <key>status</key>
+          <string>initial review drawing; native export and refinement pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

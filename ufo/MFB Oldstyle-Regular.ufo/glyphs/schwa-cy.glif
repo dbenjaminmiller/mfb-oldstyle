@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwa-cy" format="2">
+  <advance width="510"/>
+  <unicode hex="04D9"/>
+  <anchor x="244" y="-17" name="attachcedilla"/>
+  <anchor x="270" y="0" name="dotbelow"/>
+  <anchor x="329" y="0" name="ogonek"/>
+  <anchor x="270" y="558" name="top"/>
+  <anchor x="258" y="234" name="center"/>
+  <anchor x="245.5" y="-25" name="palatalhook"/>
+  <anchor x="245.5" y="-25" name="retroflexhook"/>
+  <anchor x="270" y="0" name="commaaccentbelow"/>
+  <anchor x="270" y="0" name="bottom"/>
+  <outline>
+    <component base="schwa" identifier="DD48CF03"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=schwa</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=schwa</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>schwa</string>
+          <key>recipe</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+          <key>donor</key>
+          <string>schwa</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>DD48CF03</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

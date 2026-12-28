@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tmiddletilde" format="2">
+  <advance width="445"/>
+  <unicode hex="1D75"/>
+  <anchor x="222" y="706" name="top"/>
+  <anchor x="244" y="0" name="bottom"/>
+  <anchor x="222" y="0" name="dotbelow"/>
+  <anchor x="244" y="234" name="center"/>
+  <anchor x="244" y="0" name="commaaccentbelow"/>
+  <anchor x="273.4" y="-5" name="palatalhook"/>
+  <anchor x="273.4" y="-5" name="retroflexhook"/>
+  <anchor x="250.493" y="-17" name="attachcedilla"/>
+  <anchor x="313.286" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="163" y="-14"/>
+      <point x="270" y="-14" type="curve" smooth="yes"/>
+      <point x="334" y="-14"/>
+      <point x="378" y="18"/>
+      <point x="413" y="66" type="curve"/>
+      <point x="384" y="88" type="line"/>
+      <point x="355" y="61"/>
+      <point x="338" y="43"/>
+      <point x="302" y="43" type="curve" smooth="yes"/>
+      <point x="274" y="43"/>
+      <point x="247" y="54"/>
+      <point x="247" y="148" type="curve" smooth="yes"/>
+      <point x="247" y="184.034" type="line"/>
+      <point x="263.603" y="178.932"/>
+      <point x="278.676" y="175.5"/>
+      <point x="290.196" y="175.5" type="curve" smooth="yes"/>
+      <point x="331.192" y="175.5"/>
+      <point x="363.221" y="216.5"/>
+      <point x="385" y="275.5" type="curve"/>
+      <point x="340.16" y="287.5" type="line"/>
+      <point x="333.754" y="268.5"/>
+      <point x="319.662" y="240.5"/>
+      <point x="295.32" y="240.5" type="curve" smooth="yes"/>
+      <point x="284.63" y="240.5"/>
+      <point x="267.211" y="245.856"/>
+      <point x="247" y="253.13" type="curve"/>
+      <point x="247" y="425" type="line"/>
+      <point x="379" y="425" type="line"/>
+      <point x="379" y="468" type="line"/>
+      <point x="247" y="468" type="line"/>
+      <point x="247" y="630" type="line"/>
+      <point x="206" y="630" type="line"/>
+      <point x="192" y="512"/>
+      <point x="140" y="472"/>
+      <point x="98" y="458" type="curve"/>
+      <point x="98" y="425" type="line"/>
+      <point x="163" y="425" type="line"/>
+      <point x="163" y="283.57" type="line"/>
+      <point x="145.891" y="288.889"/>
+      <point x="130.339" y="292.5"/>
+      <point x="118.523" y="292.5" type="curve" smooth="yes"/>
+      <point x="77.527" y="292.5"/>
+      <point x="46.779" y="251.5"/>
+      <point x="25" y="192.5" type="curve"/>
+      <point x="69.84" y="181.5" type="line"/>
+      <point x="76.246" y="199.5"/>
+      <point x="89.057" y="227.5"/>
+      <point x="113.399" y="227.5" type="curve" smooth="yes"/>
+      <point x="124.314" y="227.5"/>
+      <point x="142.245" y="221.916"/>
+      <point x="163" y="214.408" type="curve"/>
+      <point x="163" y="128" type="line" smooth="yes"/>
+      <point x="163" y="74"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native letter crossed by a full-weight native tilde, independently fitted to its stem or body.</string>
+          <key>donor</key>
+          <string>t</string>
+        </dict>
+        <key>com.mfb.release22.middleTildeRefinement</key>
+        <dict>
+          <key>center</key>
+          <array>
+            <integer>141</integer>
+            <integer>234</integer>
+          </array>
+          <key>donor</key>
+          <string>t</string>
+          <key>height</key>
+          <integer>117</integer>
+          <key>native_body_preserved_up_to_translation</key>
+          <integer>1</integer>
+          <key>native_tilde</key>
+          <string>tildecomb</string>
+          <key>reason</key>
+          <string>Broader native wave with open end projection; p has90-unit vertical extent to clear its foot and bowl.</string>
+          <key>span</key>
+          <integer>360</integer>
+          <key>whole_body_translation</key>
+          <integer>64</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

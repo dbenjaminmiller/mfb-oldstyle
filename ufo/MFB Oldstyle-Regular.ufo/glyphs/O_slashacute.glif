@@ -2,6 +2,8 @@
 <glyph name="Oslashacute" format="2">
   <advance width="707"/>
   <unicode hex="01FE"/>
+  <anchor x="354" y="1002" name="top"/>
+  <anchor x="354" y="-18" name="dotbelow"/>
   <outline>
     <component base="Oslash"/>
     <component base="acutecomb" xOffset="284" yOffset="255"/>

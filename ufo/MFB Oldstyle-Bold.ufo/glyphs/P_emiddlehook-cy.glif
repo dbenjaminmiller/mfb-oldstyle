@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pemiddlehook-cy" format="2">
+  <advance width="1044"/>
+  <unicode hex="04A6"/>
+  <anchor x="524" y="-176" name="bottom"/>
+  <anchor x="524" y="360" name="center"/>
+  <anchor x="524" y="-185" name="dotbelow"/>
+  <anchor x="524" y="813" name="top"/>
+  <outline>
+    <contour>
+      <point x="129.984" y="661.801"/>
+      <point x="129.984" y="599" type="curve" smooth="yes"/>
+      <point x="129.984" y="131" type="line" smooth="yes"/>
+      <point x="129.984" y="53.392"/>
+      <point x="122.059" y="43.666"/>
+      <point x="86" y="43.666" type="curve" smooth="yes"/>
+      <point x="32" y="43.666" type="line"/>
+      <point x="32" y="0" type="line"/>
+      <point x="371.15" y="0" type="line"/>
+      <point x="371.15" y="43.641" type="line"/>
+      <point x="331.058" y="43.641" type="line" smooth="yes"/>
+      <point x="293.4" y="43.641"/>
+      <point x="285.017" y="53.297"/>
+      <point x="285.017" y="131" type="curve" smooth="yes"/>
+      <point x="285.017" y="599" type="line" smooth="yes"/>
+      <point x="285.017" y="661.368"/>
+      <point x="291.823" y="676.552"/>
+      <point x="330.011" y="676.552" type="curve" smooth="yes"/>
+      <point x="481.795" y="676.552" type="line" smooth="yes"/>
+      <point x="519.983" y="676.552"/>
+      <point x="526.79" y="661.368"/>
+      <point x="526.79" y="599" type="curve" smooth="yes"/>
+      <point x="526.79" y="131" type="line" smooth="yes"/>
+      <point x="526.79" y="53.294"/>
+      <point x="518.407" y="43.637"/>
+      <point x="480.749" y="43.637" type="curve" smooth="yes"/>
+      <point x="441.703" y="43.637" type="line"/>
+      <point x="441.703" y="0" type="line"/>
+      <point x="772.267" y="0" type="line"/>
+      <point x="772.267" y="43.666" type="line"/>
+      <point x="728.675" y="43.666" type="line" smooth="yes"/>
+      <point x="690.371" y="43.666"/>
+      <point x="681.834" y="53.28"/>
+      <point x="681.834" y="131" type="curve" smooth="yes"/>
+      <point x="681.834" y="357.674" type="line"/>
+      <point x="769.318" y="405.58"/>
+      <point x="857.716" y="351.15"/>
+      <point x="857.716" y="258.92" type="curve" smooth="yes"/>
+      <point x="857.716" y="-27.338"/>
+      <point x="750.177" y="-144.5"/>
+      <point x="601.491" y="-144.5" type="curve"/>
+      <point x="591.348" y="-190" type="line"/>
+      <point x="843.079" y="-190"/>
+      <point x="1012.553" y="-68.262"/>
+      <point x="1012.553" y="256.92" type="curve" smooth="yes"/>
+      <point x="1012.553" y="395.92"/>
+      <point x="871.364" y="448.409"/>
+      <point x="681.795" y="425.687" type="curve"/>
+      <point x="681.795" y="599" type="line" smooth="yes"/>
+      <point x="681.795" y="661.909"/>
+      <point x="688.896" y="677.328"/>
+      <point x="727.61" y="677.328" type="curve" smooth="yes"/>
+      <point x="786.198" y="677.328" type="line"/>
+      <point x="786.198" y="721" type="line"/>
+      <point x="32" y="721" type="line"/>
+      <point x="32" y="677.328" type="line"/>
+      <point x="87" y="677.328" type="line" smooth="yes"/>
+      <point x="123.439" y="677.328"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>Pe-cy</string>
+          <key>recipe</key>
+          <string>Pe with a continuous open middle hook at its right upright.</string>
+        </dict>
+        <key>com.mfb.cyrillic.regular.release22refinement</key>
+        <dict>
+          <key>recipe</key>
+          <string>Broad open middle hook with native side weight and a full cut left return.</string>
+          <key>review</key>
+          <string>root-focus-01</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Pe with a continuous open middle hook at its right upright.</string>
+          <key>donor</key>
+          <string>Pe-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Pemiddlehook-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

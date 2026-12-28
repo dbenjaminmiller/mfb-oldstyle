@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="blank" format="2">
+  <advance width="221"/>
+  <unicode hex="2423"/>
+  <outline>
+    <contour>
+      <point x="152.688" y="84.657" type="line"/>
+      <point x="152.687" y="-62.46" type="line"/>
+      <point x="68.351" y="-62.46" type="line"/>
+      <point x="68.351" y="84.657" type="line"/>
+      <point x="14" y="84.657" type="line"/>
+      <point x="14" y="-116.363" type="line"/>
+      <point x="206.763" y="-116.363" type="line"/>
+      <point x="206.763" y="84.657" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>blank</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex-shared</key>
+        <dict>
+          <key>construction</key>
+          <string>Open-box visible-space sign using the exact native word-space advance and native50-unit underscore rule weight.</string>
+          <key>status</key>
+          <string>source refinement candidate; native review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedmod" format="2">
+  <advance width="321"/>
+  <unicode hex="02BB"/>
+  <anchor x="163" y="469" name="dotbelow"/>
+  <anchor x="163" y="813" name="top"/>
+  <outline>
+    <contour>
+      <point x="61.5" y="575.839"/>
+      <point x="61.5" y="544.92" type="curve" smooth="yes"/>
+      <point x="61.5" y="491.068"/>
+      <point x="113.176" y="463.795"/>
+      <point x="159.719" y="463.795" type="curve" smooth="yes"/>
+      <point x="197.918" y="463.795"/>
+      <point x="237.775" y="485.547"/>
+      <point x="237.775" y="528.648" type="curve" smooth="yes"/>
+      <point x="237.775" y="589.905"/>
+      <point x="174.203" y="586.042"/>
+      <point x="174.203" y="610.958" type="curve" smooth="yes"/>
+      <point x="174.203" y="625.004"/>
+      <point x="225.449" y="680.964"/>
+      <point x="259.683" y="718.157" type="curve"/>
+      <point x="225.346" y="741" type="line"/>
+      <point x="159.412" y="674.79"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>commaturnedmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

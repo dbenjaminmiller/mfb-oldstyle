@@ -2,7 +2,14 @@
 <glyph name="thorn" format="2">
   <advance width="501"/>
   <unicode hex="00FE"/>
-  <anchor x="419" y="494" name="top"/>
+  <anchor x="86.031" y="-190" name="attachcedilla"/>
+  <anchor x="196.962" y="241" name="center"/>
+  <anchor x="86.031" y="-173" name="commaaccentbelow"/>
+  <anchor x="86.031" y="-173" name="dotbelow"/>
+  <anchor x="144.211" y="-173" name="ogonek"/>
+  <anchor x="59.8" y="-173" name="palatalhook"/>
+  <anchor x="59.8" y="-173" name="retroflexhook"/>
+  <anchor x="541" y="729" name="top"/>
   <outline>
     <contour>
       <point x="-59" y="-187" type="line"/>

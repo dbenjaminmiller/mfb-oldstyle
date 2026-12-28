@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="EReversedmod" format="2">
+  <advance width="476"/>
+  <unicode hex="1D32"/>
+  <anchor x="190.079" y="341" name="bottom"/>
+  <anchor x="163.284" y="241" name="center"/>
+  <anchor x="113" y="341" name="dotbelow"/>
+  <anchor x="406" y="738" name="top"/>
+  <outline>
+    <contour>
+      <point x="303.974" y="350.65"/>
+      <point x="341.04" y="349" type="curve"/>
+      <point x="335.3" y="327" type="line"/>
+      <point x="24" y="327" type="line"/>
+      <point x="28.535" y="422.7" type="line"/>
+      <point x="51.48" y="433.7" type="line"/>
+      <point x="73.922" y="377.05"/>
+      <point x="103.224" y="350.65"/>
+      <point x="184.624" y="350.65" type="curve" smooth="yes"/>
+      <point x="222.024" y="350.65"/>
+      <point x="235.422" y="356.15"/>
+      <point x="241.611" y="367.7" type="curve"/>
+      <point x="243.969" y="372.1"/>
+      <point x="247.33" y="381.45"/>
+      <point x="249.551" y="389.7" type="curve"/>
+      <point x="285.129" y="522.8" type="line"/>
+      <point x="253.995" y="521.15"/>
+      <point x="224.334" y="522.25"/>
+      <point x="197.813" y="503.55" type="curve"/>
+      <point x="185.397" y="494.75"/>
+      <point x="179.581" y="485.95"/>
+      <point x="173.981" y="475.5" type="curve"/>
+      <point x="168.086" y="464.5"/>
+      <point x="163.88" y="454.6"/>
+      <point x="160.56" y="446.35" type="curve"/>
+      <point x="140.209" y="446.35" type="line"/>
+      <point x="182.412" y="603.1" type="line"/>
+      <point x="202.762" y="603.1" type="line"/>
+      <point x="201.592" y="547.55"/>
+      <point x="217.974" y="544.25"/>
+      <point x="290.574" y="544.25" type="curve"/>
+      <point x="318.231" y="648.2" type="line"/>
+      <point x="329.376" y="690.55"/>
+      <point x="331.931" y="700.45"/>
+      <point x="289.581" y="700.45" type="curve" smooth="yes"/>
+      <point x="215.881" y="700.45"/>
+      <point x="170.521" y="670.2"/>
+      <point x="119.97" y="617.95" type="curve"/>
+      <point x="101.977" y="622.35" type="line"/>
+      <point x="172.161" y="723.55" type="line"/>
+      <point x="449.911" y="723.55" type="line"/>
+      <point x="444.171" y="701.55" type="line"/>
+      <point x="402.371" y="701.55"/>
+      <point x="391.939" y="694.4"/>
+      <point x="383.391" y="678.45" type="curve"/>
+      <point x="380.739" y="673.5"/>
+      <point x="380.11" y="671.3"/>
+      <point x="376.296" y="657" type="curve"/>
+      <point x="304.551" y="389.7" type="line"/>
+      <point x="295.372" y="356.15"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic capital reverse form reduced to modifier scale with5-unit optical compensation; no upright donor.</string>
+          <key>donor</key>
+          <string>E</string>
+          <key>status</key>
+          <string>initial independent vowel; full anatomy/curvature/stress review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

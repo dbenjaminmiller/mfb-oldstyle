@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fourthtonechinese" format="2">
+  <advance width="285"/>
+  <unicode hex="02CB"/>
+  <anchor x="143" y="757" name="top"/>
+  <anchor x="143" y="542" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="57" y="622"/>
+      <point x="77" y="610" type="curve"/>
+      <point x="216" y="526" type="line"/>
+      <point x="248" y="533" type="line"/>
+      <point x="127" y="655" type="line"/>
+      <point x="102" y="680"/>
+      <point x="89" y="691"/>
+      <point x="73" y="691" type="curve" smooth="yes"/>
+      <point x="53" y="691"/>
+      <point x="37" y="675"/>
+      <point x="37" y="656" type="curve" smooth="yes"/>
+      <point x="37" y="634"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

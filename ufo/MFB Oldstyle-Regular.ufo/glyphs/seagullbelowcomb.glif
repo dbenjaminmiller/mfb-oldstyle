@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seagullbelowcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="033C"/>
+  <anchor x="0" y="0" name="_dotbelow"/>
+  <anchor x="0" y="-141" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="-150" y="-121.744" type="curve"/>
+      <point x="-127" y="-150" type="line"/>
+      <point x="-93" y="-107.616"/>
+      <point x="-59" y="-89.635"/>
+      <point x="0" y="-144.863" type="curve"/>
+      <point x="59" y="-89.635"/>
+      <point x="93" y="-107.616"/>
+      <point x="127" y="-150" type="curve"/>
+      <point x="150" y="-121.744" type="line"/>
+      <point x="112" y="-60.094"/>
+      <point x="71" y="-33.123"/>
+      <point x="0" y="-90.919" type="curve"/>
+      <point x="-71" y="-33.123"/>
+      <point x="-112" y="-60.094"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB below mark; zero advance; explicit downward stack anchors</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

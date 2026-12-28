@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pismall" format="2">
+  <advance width="628"/>
+  <unicode hex="1D28"/>
+  <anchor x="264" y="-3" name="attachcedilla"/>
+  <anchor x="314" y="234" name="center"/>
+  <anchor x="314" y="0" name="commaaccentbelow"/>
+  <anchor x="314" y="0" name="dotbelow"/>
+  <anchor x="525" y="0" name="ogonek"/>
+  <anchor x="451" y="0" name="palatalhook"/>
+  <anchor x="451" y="0" name="retroflexhook"/>
+  <anchor x="314" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="114.45" y="426.22"/>
+      <point x="114.45" y="374.587" type="curve" smooth="yes"/>
+      <point x="114.45" y="92.479" type="line" smooth="yes"/>
+      <point x="114.45" y="41.733"/>
+      <point x="99.521" y="39.062"/>
+      <point x="78.53" y="39.062" type="curve" smooth="yes"/>
+      <point x="38.8" y="39.062" type="line"/>
+      <point x="38.8" y="0" type="line"/>
+      <point x="296.281" y="0" type="line"/>
+      <point x="296.281" y="39.055" type="line"/>
+      <point x="276.659" y="39.055" type="line" smooth="yes"/>
+      <point x="253.626" y="39.055"/>
+      <point x="237.57" y="41.726"/>
+      <point x="237.57" y="92.479" type="curve" smooth="yes"/>
+      <point x="237.57" y="374.587" type="line" smooth="yes"/>
+      <point x="237.57" y="425.412"/>
+      <point x="253.553" y="428.087"/>
+      <point x="276.659" y="428.087" type="curve" smooth="yes"/>
+      <point x="350.641" y="428.087" type="line" smooth="yes"/>
+      <point x="373.747" y="428.087"/>
+      <point x="389.73" y="425.412"/>
+      <point x="389.73" y="374.587" type="curve" smooth="yes"/>
+      <point x="389.73" y="92.479" type="line" smooth="yes"/>
+      <point x="389.73" y="41.726"/>
+      <point x="373.674" y="39.055"/>
+      <point x="350.641" y="39.055" type="curve" smooth="yes"/>
+      <point x="331.018" y="39.055" type="line"/>
+      <point x="331.018" y="0" type="line"/>
+      <point x="588.5" y="0" type="line"/>
+      <point x="588.5" y="39.062" type="line"/>
+      <point x="548.77" y="39.062" type="line" smooth="yes"/>
+      <point x="527.778" y="39.062"/>
+      <point x="512.849" y="41.733"/>
+      <point x="512.849" y="92.479" type="curve" smooth="yes"/>
+      <point x="512.849" y="374.587" type="line" smooth="yes"/>
+      <point x="512.849" y="426.22"/>
+      <point x="527.839" y="428.937"/>
+      <point x="548.77" y="428.937" type="curve" smooth="yes"/>
+      <point x="588.5" y="428.937" type="line"/>
+      <point x="588.5" y="468" type="line"/>
+      <point x="38.8" y="468" type="line"/>
+      <point x="38.8" y="428.937" type="line"/>
+      <point x="78.53" y="428.937" type="line" smooth="yes"/>
+      <point x="99.461" y="428.937"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; pi.sc</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Pismall</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

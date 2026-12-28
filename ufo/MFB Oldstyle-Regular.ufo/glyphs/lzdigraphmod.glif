@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lzdigraphmod" format="2">
+  <advance width="527"/>
+  <unicode hex="1079A"/>
+  <anchor x="263" y="913.3" name="top"/>
+  <anchor x="263.7" y="341" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="81.1" y="355"/>
+      <point x="43.3" y="355" type="curve" smooth="yes"/>
+      <point x="37" y="355" type="line"/>
+      <point x="37" y="327" type="line"/>
+      <point x="186.1" y="327" type="line"/>
+      <point x="186.1" y="355" type="line"/>
+      <point x="148.3" y="355"/>
+      <point x="142.7" y="364.1"/>
+      <point x="142.7" y="395.6" type="curve" smooth="yes"/>
+      <point x="142.7" y="626.6" type="line"/>
+      <point x="382.1" y="626.6" type="line"/>
+      <point x="412.2" y="626.6" type="line"/>
+      <point x="215.5" y="348" type="line"/>
+      <point x="215.5" y="327" type="line"/>
+      <point x="450" y="327" type="line"/>
+      <point x="489.9" y="434.8" type="line"/>
+      <point x="467.5" y="446" type="line"/>
+      <point x="446.5" y="413.1"/>
+      <point x="421.3" y="388.6"/>
+      <point x="408" y="377.4" type="curve"/>
+      <point x="387" y="359.9"/>
+      <point x="372.3" y="355"/>
+      <point x="333.1" y="355" type="curve" smooth="yes"/>
+      <point x="289.7" y="355" type="line"/>
+      <point x="482.2" y="631.5" type="line"/>
+      <point x="475.2" y="654.6" type="line"/>
+      <point x="142.7" y="654.6" type="line"/>
+      <point x="142.7" y="837.3" type="line"/>
+      <point x="37" y="803.7" type="line"/>
+      <point x="37" y="782.7" type="line"/>
+      <point x="77.6" y="776.4"/>
+      <point x="84.6" y="773.6"/>
+      <point x="84.6" y="730.2" type="curve" smooth="yes"/>
+      <point x="84.6" y="395.6" type="line" smooth="yes"/>
+      <point x="84.6" y="368.3"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+02AB body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.compoundJoins</key>
+        <string>Regenerated from its live corrected compound parent with native modifier compensation.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

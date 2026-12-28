@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowleftarrowheadmod" format="2">
+  <advance width="435"/>
+  <unicode hex="02F1"/>
+  <anchor x="197" y="-307" name="dotbelow"/>
+  <anchor x="414" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="44.359" y="-211.984" type="line"/>
+      <point x="36.894" y="-239.845" type="line"/>
+      <point x="346.999" y="-321" type="line"/>
+      <point x="354.868" y="-291.635" type="line"/>
+      <point x="104.69" y="-226.003" type="line"/>
+      <point x="390.429" y="-160.247" type="line"/>
+      <point x="398.519" y="-130.053" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>lowleftarrowheadmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native less/greater balanced geometric arms replace the uneven accent-derived chevron; open proportions and native italic axis.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

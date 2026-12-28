@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aemod" format="2">
+  <advance width="639"/>
+  <unicode hex="10783"/>
+  <anchor x="224" y="326" name="dotbelow"/>
+  <anchor x="512" y="683" name="top"/>
+  <outline>
+    <contour>
+      <point x="81.15" y="317.2"/>
+      <point x="142.75" y="317.2" type="curve" smooth="yes"/>
+      <point x="205.05" y="317.2"/>
+      <point x="270.15" y="386.5"/>
+      <point x="288.35" y="406.8" type="curve"/>
+      <point x="298.85" y="349.4"/>
+      <point x="338.05" y="317.2"/>
+      <point x="394.75" y="317.2" type="curve" smooth="yes"/>
+      <point x="481.55" y="317.2"/>
+      <point x="552.95" y="392.1"/>
+      <point x="595.65" y="428.5" type="curve"/>
+      <point x="566.25" y="446.7" type="line"/>
+      <point x="531.95" y="413.8"/>
+      <point x="473.15" y="357.8"/>
+      <point x="425.55" y="357.8" type="curve" smooth="yes"/>
+      <point x="388.45" y="357.8"/>
+      <point x="384.25" y="390.7"/>
+      <point x="384.25" y="429.2" type="curve"/>
+      <point x="513.75" y="512.5"/>
+      <point x="601.95" y="578.3"/>
+      <point x="601.95" y="616.8" type="curve" smooth="yes"/>
+      <point x="601.95" y="652.5"/>
+      <point x="566.95" y="670.7"/>
+      <point x="524.25" y="670.7" type="curve" smooth="yes"/>
+      <point x="495.55" y="670.7"/>
+      <point x="474.55" y="663"/>
+      <point x="456.35" y="650.4" type="curve"/>
+      <point x="464.05" y="667.9" type="line"/>
+      <point x="381.45" y="667.9" type="line"/>
+      <point x="361.15" y="646.2" type="line"/>
+      <point x="352.75" y="662.3"/>
+      <point x="333.85" y="670.7"/>
+      <point x="298.85" y="670.7" type="curve" smooth="yes"/>
+      <point x="234.45" y="670.7"/>
+      <point x="179.85" y="642"/>
+      <point x="141.35" y="609.1" type="curve"/>
+      <point x="83.25" y="560.1"/>
+      <point x="37.05" y="483.1"/>
+      <point x="37.05" y="409.6" type="curve" smooth="yes"/>
+      <point x="37.05" y="355.7"/>
+    </contour>
+    <contour>
+      <point x="205.05" y="353.6"/>
+      <point x="158.15" y="353.6" type="curve" smooth="yes"/>
+      <point x="132.95" y="353.6"/>
+      <point x="128.75" y="371.8"/>
+      <point x="128.75" y="392.8" type="curve" smooth="yes"/>
+      <point x="128.75" y="432.7"/>
+      <point x="159.55" y="495.7"/>
+      <point x="192.45" y="552.4" type="curve"/>
+      <point x="214.85" y="590.9"/>
+      <point x="247.05" y="637.8"/>
+      <point x="295.35" y="637.8" type="curve" smooth="yes"/>
+      <point x="320.55" y="637.8"/>
+      <point x="335.25" y="625.9"/>
+      <point x="335.25" y="604.9" type="curve" smooth="yes"/>
+      <point x="335.25" y="579.7"/>
+      <point x="306.55" y="520.9"/>
+      <point x="286.25" y="486.6" type="curve"/>
+      <point x="258.95" y="439.7"/>
+    </contour>
+    <contour>
+      <point x="405.25" y="482.4"/>
+      <point x="384.25" y="471.2" type="curve"/>
+      <point x="402.45" y="556.6"/>
+      <point x="450.05" y="638.5"/>
+      <point x="510.25" y="638.5" type="curve" smooth="yes"/>
+      <point x="529.85" y="638.5"/>
+      <point x="536.15" y="630.8"/>
+      <point x="536.15" y="616.1" type="curve" smooth="yes"/>
+      <point x="536.15" y="569.2"/>
+      <point x="495.55" y="532.8"/>
+      <point x="454.25" y="507.6" type="curve"/>
+      <point x="429.05" y="492.2"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+00E6, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>ae</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>ae</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

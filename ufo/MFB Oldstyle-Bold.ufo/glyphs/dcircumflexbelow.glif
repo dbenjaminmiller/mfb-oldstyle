@@ -2,9 +2,10 @@
 <glyph name="dcircumflexbelow" format="2">
   <advance width="566"/>
   <unicode hex="1E13"/>
+  <anchor x="290" y="-226" name="dotbelow"/>
   <outline>
     <component base="d"/>
-    <component base="circumflexbelowcomb" xOffset="101"/>
+    <component base="circumflexbelowcomb" xOffset="101" yOffset="-9"/>
   </outline>
   <lib>
     <dict>

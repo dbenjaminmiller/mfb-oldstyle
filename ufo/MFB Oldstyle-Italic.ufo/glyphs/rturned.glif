@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rturned" format="2">
+  <advance width="402"/>
+  <unicode hex="0279"/>
+  <anchor x="6.695" y="-10" name="attachcedilla"/>
+  <anchor x="96.362" y="0" name="bottom"/>
+  <anchor x="160.938" y="241" name="center"/>
+  <anchor x="96.362" y="0" name="commaaccentbelow"/>
+  <anchor x="96.362" y="0" name="dotbelow"/>
+  <anchor x="206.168" y="0" name="ogonek"/>
+  <anchor x="198.4" y="0" name="palatalhook"/>
+  <anchor x="198.4" y="0" name="retroflexhook"/>
+  <anchor x="374" y="494" name="top"/>
+  <outline>
+    <component base="r" xScale="-1" yScale="-1" xOffset="402" yOffset="482" identifier="9C518AD5"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic letter turned180 degrees about its lowercase body; slant and pen stress turn with the letter.</string>
+          <key>donor</key>
+          <string>r</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>9C518AD5</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

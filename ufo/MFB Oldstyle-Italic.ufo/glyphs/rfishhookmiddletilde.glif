@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rfishhookmiddletilde" format="2">
+  <advance width="444"/>
+  <unicode hex="1D73"/>
+  <anchor x="119.375" y="-3" name="attachcedilla"/>
+  <anchor x="156.628" y="0" name="bottom"/>
+  <anchor x="221.204" y="241" name="center"/>
+  <anchor x="156.628" y="0" name="commaaccentbelow"/>
+  <anchor x="76" y="0" name="dotbelow"/>
+  <anchor x="118.951" y="0" name="ogonek"/>
+  <anchor x="113.765" y="0" name="palatalhook"/>
+  <anchor x="113.765" y="0" name="retroflexhook"/>
+  <anchor x="384" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="227" y="251"/>
+      <point x="216" y="256" type="curve"/>
+      <point x="228" y="301" type="line"/>
+      <point x="247" y="372"/>
+      <point x="275" y="418"/>
+      <point x="306" y="418" type="curve" smooth="yes"/>
+      <point x="328" y="418"/>
+      <point x="340" y="394"/>
+      <point x="368" y="394" type="curve" smooth="yes"/>
+      <point x="394" y="394"/>
+      <point x="415" y="416"/>
+      <point x="415" y="442" type="curve" smooth="yes"/>
+      <point x="415" y="465"/>
+      <point x="394" y="482"/>
+      <point x="357" y="482" type="curve" smooth="yes"/>
+      <point x="250" y="482"/>
+      <point x="173" y="371"/>
+      <point x="145" y="291" type="curve"/>
+      <point x="137" y="294"/>
+      <point x="128" y="297"/>
+      <point x="121" y="297" type="curve" smooth="yes"/>
+      <point x="81" y="297"/>
+      <point x="44" y="235"/>
+      <point x="24" y="203" type="curve"/>
+      <point x="54" y="192" type="line"/>
+      <point x="71" y="216"/>
+      <point x="85" y="235"/>
+      <point x="101" y="235" type="curve" smooth="yes"/>
+      <point x="107" y="235"/>
+      <point x="116" y="231"/>
+      <point x="127" y="226" type="curve"/>
+      <point x="66" y="0" type="line"/>
+      <point x="151" y="0" type="line"/>
+      <point x="202" y="190" type="line"/>
+      <point x="210" y="187"/>
+      <point x="217" y="186"/>
+      <point x="223" y="186" type="curve" smooth="yes"/>
+      <point x="267" y="186"/>
+      <point x="311" y="267"/>
+      <point x="319" y="280" type="curve"/>
+      <point x="289" y="291" type="line"/>
+      <point x="275" y="272"/>
+      <point x="262" y="248"/>
+      <point x="243" y="248" type="curve" smooth="yes"/>
+      <point x="236" y="248"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native fishhook r crossed by the same native middle tilde used throughout the phonetic family.</string>
+          <key>donor</key>
+          <string>638</string>
+          <key>status</key>
+          <string>complete-scope initial drawing; all refinement and native review remain pending</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Narrow cropped-esh bearings; all relative contours and anchor positions preserved.</string>
+          <key>status</key>
+          <string>source proposal; native spacing review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

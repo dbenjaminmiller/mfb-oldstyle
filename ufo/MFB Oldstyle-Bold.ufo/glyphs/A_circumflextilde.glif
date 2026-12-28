@@ -2,15 +2,16 @@
 <glyph name="Acircumflextilde" format="2">
   <advance width="686"/>
   <unicode hex="1EAA"/>
+  <anchor x="354" y="1180" name="top"/>
   <outline>
     <component base="A"/>
     <component base="circumflexcomb" xOffset="206" yOffset="255"/>
-    <component base="tildecomb" xOffset="204" yOffset="423"/>
+    <component base="tildecomb" xOffset="204" yOffset="475"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-06 00:43:28 +0000</string>
+      <string>2026-12-28 18:54:40 +0000</string>
     </dict>
   </lib>
 </glyph>

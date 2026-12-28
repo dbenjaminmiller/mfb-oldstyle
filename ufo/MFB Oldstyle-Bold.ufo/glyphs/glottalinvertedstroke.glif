@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glottalinvertedstroke" format="2">
+  <advance width="521"/>
+  <unicode hex="01BE"/>
+  <anchor x="253" y="-17" name="attachcedilla"/>
+  <anchor x="251" y="238" name="center"/>
+  <anchor x="253" y="-7" name="commaaccentbelow"/>
+  <anchor x="253" y="-9" name="dotbelow"/>
+  <anchor x="294" y="0" name="ogonek"/>
+  <anchor x="228.627" y="-21.718" name="palatalhook"/>
+  <anchor x="228.692" y="-21.718" name="retroflexhook"/>
+  <anchor x="251.161" y="816.552" name="top"/>
+  <outline>
+    <contour>
+      <point x="306.494" y="372.007"/>
+      <point x="306.494" y="436.333" type="curve"/>
+      <point x="367.839" y="436.333" type="line"/>
+      <point x="367.839" y="436.34" type="line"/>
+      <point x="306.49" y="436.34" type="line"/>
+      <point x="306.49" y="559.93" type="line"/>
+      <point x="386" y="559.93" type="line"/>
+      <point x="386" y="604.57" type="line"/>
+      <point x="306.49" y="604.57" type="line"/>
+      <point x="306.49" y="625" type="line" smooth="yes"/>
+      <point x="306.49" y="680"/>
+      <point x="322" y="691"/>
+      <point x="382" y="691" type="curve" smooth="yes"/>
+      <point x="401" y="691" type="line"/>
+      <point x="401" y="741" type="line"/>
+      <point x="83" y="741" type="line"/>
+      <point x="83" y="691" type="line"/>
+      <point x="102" y="691" type="line" smooth="yes"/>
+      <point x="159" y="691"/>
+      <point x="172.46" y="680"/>
+      <point x="172.46" y="625" type="curve" smooth="yes"/>
+      <point x="172.46" y="604.57" type="line"/>
+      <point x="94" y="604.57" type="line"/>
+      <point x="94" y="559.93" type="line"/>
+      <point x="172.46" y="559.93" type="line"/>
+      <point x="172.46" y="436.34" type="line"/>
+      <point x="117.839" y="436.34" type="line"/>
+      <point x="117.839" y="436.333" type="line"/>
+      <point x="172.459" y="436.333" type="line"/>
+      <point x="179.515" y="379.27"/>
+      <point x="211.067" y="338.422"/>
+      <point x="268.475" y="287.852" type="curve"/>
+      <point x="300.34" y="257.068"/>
+      <point x="319.486" y="215.899"/>
+      <point x="319.486" y="152.564" type="curve" smooth="yes"/>
+      <point x="319.486" y="85.154"/>
+      <point x="280.847" y="35.498"/>
+      <point x="221.517" y="35.498" type="curve" smooth="yes"/>
+      <point x="189.682" y="35.498"/>
+      <point x="176.045" y="43.16"/>
+      <point x="176.571" y="69.706" type="curve"/>
+      <point x="174.099" y="105.332"/>
+      <point x="151.031" y="133.817"/>
+      <point x="107.05" y="133.817" type="curve" smooth="yes"/>
+      <point x="75.85" y="133.817"/>
+      <point x="52" y="105.727"/>
+      <point x="52" y="72.214" type="curve" smooth="yes"/>
+      <point x="52" y="22.848"/>
+      <point x="122.086" y="-14.232"/>
+      <point x="232.739" y="-14.232" type="curve" smooth="yes"/>
+      <point x="361.612" y="-14.232"/>
+      <point x="464.9" y="55.318"/>
+      <point x="464.9" y="157.65" type="curve" smooth="yes"/>
+      <point x="464.9" y="234.003"/>
+      <point x="423.346" y="279.739"/>
+      <point x="369.969" y="314.364" type="curve"/>
+      <point x="326.233" y="341.666"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Vertically inverted native glottal stop with a clear 72-unit stem projection above its phonetic hairline bar.</string>
+          <key>donor</key>
+          <string>glottalstopinverted</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>glottalinvertedstroke</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

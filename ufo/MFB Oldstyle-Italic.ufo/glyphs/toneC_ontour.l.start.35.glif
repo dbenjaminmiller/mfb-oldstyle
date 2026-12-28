@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="toneContour.l.start.35" format="2">
+  <advance width="277"/>
+  <anchor x="4.106" y="-12" name="bottom"/>
+  <anchor x="4.106" y="-12" name="dotbelow"/>
+  <anchor x="205.067" y="738" name="top"/>
+  <outline>
+    <contour>
+      <point x="263.484" y="9.626"/>
+      <point x="266.665" y="21.5" type="curve"/>
+      <point x="268.063" y="26.717"/>
+      <point x="267.487" y="31.501"/>
+      <point x="265.394" y="35.224" type="curve"/>
+      <point x="82.89" y="367.555" type="line"/>
+      <point x="177.596" y="721" type="line"/>
+      <point x="133.596" y="721" type="line"/>
+      <point x="-59.596" y="0" type="line"/>
+      <point x="-15.596" y="0" type="line"/>
+      <point x="64.681" y="299.598" type="line"/>
+      <point x="224.795" y="8.036" type="line"/>
+      <point x="227.423" y="3.136"/>
+      <point x="232.627" y="0"/>
+      <point x="239.404" y="0" type="curve" smooth="yes"/>
+      <point x="251.278" y="0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.contour-tone</key>
+        <dict>
+          <key>construction</key>
+          <string>Native43-unit contour and44-unit staff; contextual continuous segment.</string>
+          <key>review</key>
+          <string>Source proposal; optical and native checks required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native15-degree geometric axis; horizontal levels, stroke area and original advance retained. Individual reading and pair clearance required.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

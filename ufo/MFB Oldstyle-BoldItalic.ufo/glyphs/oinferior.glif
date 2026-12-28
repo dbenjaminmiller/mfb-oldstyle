@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oinferior" format="2">
+  <advance width="435"/>
+  <unicode hex="2092"/>
+  <anchor x="109" y="-151" name="dotbelow"/>
+  <anchor x="397" y="205" name="top"/>
+  <outline>
+    <contour>
+      <point x="95.7" y="-159.8"/>
+      <point x="176.2" y="-159.8" type="curve" smooth="yes"/>
+      <point x="245.5" y="-159.8"/>
+      <point x="297.3" y="-125.5"/>
+      <point x="331.6" y="-89.8" type="curve"/>
+      <point x="377.1" y="-42.9"/>
+      <point x="398.1" y="17.3"/>
+      <point x="398.1" y="73.3" type="curve" smooth="yes"/>
+      <point x="398.1" y="141.9"/>
+      <point x="340.7" y="193"/>
+      <point x="259.5" y="193" type="curve" smooth="yes"/>
+      <point x="221.7" y="193"/>
+      <point x="184.6" y="180.4"/>
+      <point x="148.9" y="158" type="curve"/>
+      <point x="88.7" y="120.2"/>
+      <point x="36.9" y="40.4"/>
+      <point x="36.9" y="-42.9" type="curve" smooth="yes"/>
+      <point x="36.9" y="-112.2"/>
+    </contour>
+    <contour>
+      <point x="218.9" y="-128.3"/>
+      <point x="180.4" y="-128.3" type="curve" smooth="yes"/>
+      <point x="134.9" y="-128.3"/>
+      <point x="129.3" y="-94.7"/>
+      <point x="129.3" y="-70.2" type="curve" smooth="yes"/>
+      <point x="129.3" y="-28.9"/>
+      <point x="153.8" y="50.2"/>
+      <point x="178.3" y="105.5" type="curve"/>
+      <point x="195.1" y="143.3"/>
+      <point x="221" y="160.8"/>
+      <point x="254.6" y="160.8" type="curve" smooth="yes"/>
+      <point x="286.8" y="160.8"/>
+      <point x="305.7" y="141.2"/>
+      <point x="305.7" y="104.1" type="curve" smooth="yes"/>
+      <point x="305.7" y="78.2"/>
+      <point x="279.1" y="-11.4"/>
+      <point x="260.9" y="-62.5" type="curve"/>
+      <point x="244.8" y="-108"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+006F, uniform0.70 reduction,5-unit optical compensation; baseline-150.</string>
+          <key>donor</key>
+          <string>o</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>o</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uSidewaysmod" format="2">
+  <advance width="501"/>
+  <unicode hex="1D59"/>
+  <anchor x="250" y="326" name="dotbelow"/>
+  <anchor x="250" y="742" name="top"/>
+  <outline>
+    <contour>
+      <point x="411.009" y="356.579"/>
+      <point x="434.166" y="375.222" type="curve"/>
+      <point x="451.742" y="389.7"/>
+      <point x="463.963" y="417.633"/>
+      <point x="463.963" y="455.154" type="curve" smooth="yes"/>
+      <point x="463.963" y="499.232"/>
+      <point x="429.214" y="534.679"/>
+      <point x="402.665" y="558.341" type="curve"/>
+      <point x="451.361" y="558.341" type="line"/>
+      <point x="443.583" y="666.452" type="line"/>
+      <point x="413.809" y="666.452" type="line"/>
+      <point x="412.975" y="642.993"/>
+      <point x="410.031" y="639.259"/>
+      <point x="357.028" y="639.259" type="curve" smooth="yes"/>
+      <point x="37.2" y="639.259" type="line"/>
+      <point x="82.052" y="511.184" type="line"/>
+      <point x="119.28" y="511.184" type="line"/>
+      <point x="126.393" y="543.284"/>
+      <point x="128.333" y="546.998"/>
+      <point x="177.921" y="546.998" type="curve" smooth="yes"/>
+      <point x="339.683" y="546.998" type="line"/>
+      <point x="373.778" y="523.395"/>
+      <point x="396.526" y="502.851"/>
+      <point x="396.526" y="478.649" type="curve" smooth="yes"/>
+      <point x="396.526" y="466.011"/>
+      <point x="390.514" y="453.86"/>
+      <point x="374.911" y="451.685" type="curve"/>
+      <point x="341.669" y="447.264"/>
+      <point x="320.608" y="445.229"/>
+      <point x="309.895" y="445.229" type="curve" smooth="yes"/>
+      <point x="37.037" y="445.229" type="line"/>
+      <point x="81.936" y="320.596" type="line"/>
+      <point x="119.379" y="320.596" type="line"/>
+      <point x="125.637" y="349.003"/>
+      <point x="127.608" y="352.106"/>
+      <point x="177.921" y="352.106" type="curve" smooth="yes"/>
+      <point x="310.68" y="352.106" type="line" smooth="yes"/>
+      <point x="371.733" y="352.106"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+1D1D body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>uSideways</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

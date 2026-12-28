@@ -2,6 +2,8 @@
 <glyph name="Uinvertedbreve" format="2">
   <advance width="794"/>
   <unicode hex="0216"/>
+  <anchor x="318" y="-9" name="dotbelow"/>
+  <anchor x="697" y="944" name="top"/>
   <outline>
     <component base="U"/>
     <component base="breveinvertedcomb" xOffset="299" yOffset="247"/>

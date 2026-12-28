@@ -2,9 +2,10 @@
 <glyph name="tdieresis" format="2">
   <advance width="369"/>
   <unicode hex="1E97"/>
+  <anchor x="197" y="885" name="top"/>
   <outline>
     <component base="t"/>
-    <component base="dieresiscomb" xOffset="46" yOffset="131"/>
+    <component base="dieresiscomb" xOffset="46" yOffset="139"/>
   </outline>
   <lib>
     <dict>

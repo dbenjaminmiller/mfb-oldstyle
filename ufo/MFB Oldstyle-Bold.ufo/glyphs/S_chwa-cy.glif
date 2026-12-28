@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Schwa-cy" format="2">
+  <advance width="711"/>
+  <unicode hex="04D8"/>
+  <anchor x="349" y="0" name="bottom"/>
+  <anchor x="349" y="360" name="center"/>
+  <anchor x="349" y="-9" name="dotbelow"/>
+  <anchor x="349" y="813" name="top"/>
+  <outline>
+    <contour>
+      <point x="658.871" y="153.305"/>
+      <point x="658.871" y="361" type="curve" smooth="yes"/>
+      <point x="658.871" y="569.446"/>
+      <point x="515.098" y="735"/>
+      <point x="338.357" y="735" type="curve" smooth="yes"/>
+      <point x="210.702" y="735"/>
+      <point x="119.198" y="659.412"/>
+      <point x="61.843" y="561.023" type="curve"/>
+      <point x="102.888" y="522.299" type="line"/>
+      <point x="151.07" y="619.715"/>
+      <point x="239.389" y="690.5"/>
+      <point x="338.357" y="690.5" type="curve" smooth="yes"/>
+      <point x="426.439" y="690.5"/>
+      <point x="489.659" y="568.062"/>
+      <point x="489.659" y="361" type="curve" smooth="yes"/>
+      <point x="489.659" y="328.158" type="line"/>
+      <point x="44.45" y="328.158" type="line"/>
+      <point x="54.269" y="146.775"/>
+      <point x="149.81" y="-14"/>
+      <point x="330.389" y="-14" type="curve" smooth="yes"/>
+      <point x="521.506" y="-14"/>
+    </contour>
+    <contour>
+      <point x="409.443" y="30.5"/>
+      <point x="338.357" y="30.5" type="curve" smooth="yes"/>
+      <point x="280.908" y="30.5"/>
+      <point x="230.753" y="91.487"/>
+      <point x="224.001" y="271.974" type="curve"/>
+      <point x="485.048" y="271.974" type="line"/>
+      <point x="465.648" y="105.457"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string></string>
+          <key>recipe</key>
+          <string>Capital schwa: native e anatomy, independently drawn O-weight rounds and 50-unit crossbar; original lowercase donor untouched.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Capital schwa: native e anatomy, independently drawn O-weight rounds and 50-unit crossbar; original lowercase donor untouched.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Schwa-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

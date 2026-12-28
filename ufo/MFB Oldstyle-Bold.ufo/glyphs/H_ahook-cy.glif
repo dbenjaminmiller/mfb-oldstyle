@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hahook-cy" format="2">
+  <advance width="704"/>
+  <unicode hex="04FC"/>
+  <anchor x="344" y="-174" name="bottom"/>
+  <anchor x="344" y="360" name="center"/>
+  <anchor x="344" y="-183" name="dotbelow"/>
+  <anchor x="344" y="813" name="top"/>
+  <outline>
+    <contour>
+      <point x="100.864" y="628.312"/>
+      <point x="122.727" y="593.312" type="curve" smooth="yes"/>
+      <point x="286.252" y="331.528" type="line"/>
+      <point x="153.956" y="131.213" type="line" smooth="yes"/>
+      <point x="134.143" y="101.213"/>
+      <point x="77" y="43.593"/>
+      <point x="32" y="43.593" type="curve" smooth="yes"/>
+      <point x="-8" y="43.593" type="line"/>
+      <point x="-8" y="0" type="line"/>
+      <point x="315.432" y="0" type="line"/>
+      <point x="315.432" y="43.752" type="line"/>
+      <point x="253" y="43.752" type="line" smooth="yes"/>
+      <point x="219.96" y="43.752"/>
+      <point x="212.637" y="60.08"/>
+      <point x="212.637" y="77" type="curve" smooth="yes"/>
+      <point x="212.637" y="80.318"/>
+      <point x="212.371" y="83.606"/>
+      <point x="212.101" y="86.933" type="curve"/>
+      <point x="211.152" y="98.648"/>
+      <point x="210.165" y="110.834"/>
+      <point x="220.639" y="126.411" type="curve"/>
+      <point x="321.077" y="275.777" type="line"/>
+      <point x="387.775" y="169" type="line"/>
+      <point x="406.515" y="139"/>
+      <point x="470.669" y="52"/>
+      <point x="470.669" y="22" type="curve" smooth="yes"/>
+      <point x="470.669" y="-28" type="line" smooth="yes"/>
+      <point x="470.669" y="-89.109"/>
+      <point x="470.651" y="-116.171"/>
+      <point x="470.321" y="-116.171" type="curve" smooth="yes"/>
+      <point x="451.621" y="-116.171"/>
+      <point x="452.798" y="-54.597"/>
+      <point x="393.658" y="-54.597" type="curve" smooth="yes"/>
+      <point x="349.51" y="-54.597"/>
+      <point x="309.868" y="-85.083"/>
+      <point x="309.868" y="-129" type="curve" smooth="yes"/>
+      <point x="309.868" y="-165.297"/>
+      <point x="358.448" y="-188"/>
+      <point x="413.128" y="-188" type="curve" smooth="yes"/>
+      <point x="483.128" y="-188"/>
+      <point x="625.086" y="-110"/>
+      <point x="625.086" y="-10" type="curve" smooth="yes"/>
+      <point x="625.086" y="50"/>
+      <point x="586.613" y="134"/>
+      <point x="565.06" y="169" type="curve" smooth="yes"/>
+      <point x="414.109" y="414.129" type="line"/>
+      <point x="533.067" y="591.038" type="line" smooth="yes"/>
+      <point x="556.602" y="626.038"/>
+      <point x="611.592" y="677.376"/>
+      <point x="651.592" y="677.376" type="curve" smooth="yes"/>
+      <point x="688.592" y="677.376" type="line"/>
+      <point x="688.592" y="721" type="line"/>
+      <point x="398.092" y="721" type="line"/>
+      <point x="398.092" y="677.378" type="line"/>
+      <point x="424.592" y="677.378" type="line" smooth="yes"/>
+      <point x="471.823" y="677.378"/>
+      <point x="481.121" y="660.706"/>
+      <point x="481.121" y="650" type="curve" smooth="yes"/>
+      <point x="481.121" y="649.589"/>
+      <point x="481.121" y="649.18"/>
+      <point x="481.122" y="648.772" type="curve"/>
+      <point x="481.135" y="637.253"/>
+      <point x="481.146" y="626.627"/>
+      <point x="470.941" y="611.174" type="curve"/>
+      <point x="378.739" y="471.567" type="line"/>
+      <point x="285.91" y="622.311" type="line" smooth="yes"/>
+      <point x="276.057" y="638.311"/>
+      <point x="253.918" y="650"/>
+      <point x="253.918" y="656" type="curve" smooth="yes"/>
+      <point x="253.918" y="671.47"/>
+      <point x="271.971" y="677.231"/>
+      <point x="290.532" y="677.231" type="curve" smooth="yes"/>
+      <point x="340.925" y="677.231" type="line"/>
+      <point x="340.925" y="721" type="line"/>
+      <point x="0" y="721" type="line"/>
+      <point x="0" y="674.49" type="line"/>
+      <point x="40" y="674.49"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>Ha-cy</string>
+          <key>recipe</key>
+          <string>Ha lower-right diagonal curves continuously into a native leftward hook, replacing its former serif.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Ha lower-right diagonal curves continuously into a native leftward hook, replacing its former serif.</string>
+          <key>donor</key>
+          <string>Ha-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Hahook-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

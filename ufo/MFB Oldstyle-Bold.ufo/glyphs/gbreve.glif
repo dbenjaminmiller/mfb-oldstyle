@@ -2,9 +2,11 @@
 <glyph name="gbreve" format="2">
   <advance width="535"/>
   <unicode hex="011F"/>
+  <anchor x="272" y="-177" name="dotbelow"/>
+  <anchor x="245" y="778" name="top"/>
   <outline>
     <component base="g"/>
-    <component base="brevecomb" xOffset="101" yOffset="17"/>
+    <component base="brevecomb" xOffset="101" yOffset="85"/>
   </outline>
   <lib>
     <dict>

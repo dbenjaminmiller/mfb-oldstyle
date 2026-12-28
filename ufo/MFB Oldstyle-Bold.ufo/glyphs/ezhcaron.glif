@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ezhcaron" format="2">
+  <advance width="545"/>
+  <unicode hex="01EF"/>
+  <anchor x="270" y="-196" name="attachcedilla"/>
+  <anchor x="270" y="-186" name="bottom"/>
+  <anchor x="252" y="238" name="center"/>
+  <anchor x="270" y="-186" name="commaaccentbelow"/>
+  <anchor x="270" y="-188" name="dotbelow"/>
+  <anchor x="326" y="-179" name="ogonek"/>
+  <anchor x="259.401" y="-203.718" name="palatalhook"/>
+  <anchor x="259.465" y="-203.718" name="retroflexhook"/>
+  <anchor x="267" y="778" name="top"/>
+  <outline>
+    <component base="ezh" identifier="21CBFBEC"/>
+    <component base="caroncomb" xOffset="119" identifier="C3A8E79F"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>21CBFBEC</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>C3A8E79F</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -2,6 +2,8 @@
 <glyph name="Otilde" format="2">
   <advance width="768"/>
   <unicode hex="00D5"/>
+  <anchor x="288" y="-9" name="dotbelow"/>
+  <anchor x="666" y="932" name="top"/>
   <outline>
     <component base="O"/>
     <component base="tildecomb" xOffset="275" yOffset="247"/>

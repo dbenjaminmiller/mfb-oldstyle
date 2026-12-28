@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="raiseduparrowmod" format="2">
+  <advance width="333"/>
+  <unicode hex="A71B"/>
+  <anchor x="167" y="422" name="dotbelow"/>
+  <anchor x="167" y="832" name="top"/>
+  <outline>
+    <contour>
+      <point x="191.575" y="417.009" type="line"/>
+      <point x="191.575" y="637.277" type="line"/>
+      <point x="268.556" y="505.485" type="line"/>
+      <point x="296.348" y="538.458" type="line"/>
+      <point x="166.674" y="756" type="line"/>
+      <point x="37" y="538.458" type="line"/>
+      <point x="64.792" y="505.485" type="line"/>
+      <point x="141.773" y="637.277" type="line"/>
+      <point x="141.773" y="417.009" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>raiseduparrowmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

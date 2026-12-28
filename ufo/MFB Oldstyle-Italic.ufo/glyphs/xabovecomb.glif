@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="xabovecomb" format="2">
+  <advance width="0"/>
+  <unicode hex="033D"/>
+  <anchor x="23" y="494" name="_top"/>
+  <anchor x="86" y="730" name="top"/>
+  <outline>
+    <contour>
+      <point x="35.256" y="531" type="line"/>
+      <point x="81.517" y="567.485" type="line"/>
+      <point x="36.485" y="629" type="line"/>
+      <point x="114.483" y="690.515" type="line"/>
+      <point x="87.774" y="727" type="line"/>
+      <point x="9.776" y="665.485" type="line"/>
+      <point x="-35.256" y="727" type="line"/>
+      <point x="-81.517" y="690.515" type="line"/>
+      <point x="-36.485" y="629" type="line"/>
+      <point x="-114.483" y="567.485" type="line"/>
+      <point x="-87.774" y="531" type="line"/>
+      <point x="-9.776" y="592.515" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic above accent/sign; top anchors are provisional until native shaping review.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native15-degree geometric axis; horizontal levels, stroke area and original advance retained. Individual reading and pair clearance required.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

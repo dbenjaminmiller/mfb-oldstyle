@@ -1,6 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="jacute.sc" format="2">
   <advance width="266"/>
+  <anchor x="-16.128" y="-133" name="attachcedilla"/>
+  <anchor x="149.567" y="241" name="center"/>
+  <anchor x="53.909" y="-116" name="commaaccentbelow"/>
+  <anchor x="53.909" y="-116" name="dotbelow"/>
+  <anchor x="0.397" y="-116" name="ogonek"/>
+  <anchor x="-22" y="-116" name="palatalhook"/>
+  <anchor x="-22" y="-116" name="retroflexhook"/>
   <outline>
     <component base="j.sc"/>
     <component base="acutecomb.sc" xOffset="92" yOffset="24"/>

@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcrossedtailmod" format="2">
+  <advance width="354"/>
+  <unicode hex="1DA8"/>
+  <anchor x="177" y="176" name="dotbelow"/>
+  <anchor x="177" y="918" name="top"/>
+  <outline>
+    <contour>
+      <point x="179" y="607"/>
+      <point x="179" y="567" type="curve" smooth="yes"/>
+      <point x="179" y="327" type="line" smooth="yes"/>
+      <point x="179" y="324"/>
+      <point x="179" y="320"/>
+      <point x="179" y="317" type="curve"/>
+      <point x="159" y="329"/>
+      <point x="136" y="338"/>
+      <point x="118" y="338" type="curve" smooth="yes"/>
+      <point x="75" y="338"/>
+      <point x="42" y="309"/>
+      <point x="42" y="244" type="curve" smooth="yes"/>
+      <point x="42" y="205"/>
+      <point x="70" y="171"/>
+      <point x="115" y="171" type="curve" smooth="yes"/>
+      <point x="168" y="171"/>
+      <point x="211" y="187"/>
+      <point x="238" y="223" type="curve"/>
+      <point x="253" y="208"/>
+      <point x="264" y="194"/>
+      <point x="273" y="181" type="curve"/>
+      <point x="301" y="202" type="line"/>
+      <point x="291" y="217"/>
+      <point x="275" y="236"/>
+      <point x="255" y="256" type="curve"/>
+      <point x="262" y="275"/>
+      <point x="266" y="300"/>
+      <point x="266" y="327" type="curve" smooth="yes"/>
+      <point x="266" y="676" type="line"/>
+      <point x="123" y="648" type="line"/>
+      <point x="123" y="616" type="line"/>
+      <point x="172" y="609"/>
+    </contour>
+    <contour>
+      <point x="153" y="290"/>
+      <point x="175" y="275" type="curve"/>
+      <point x="168" y="238"/>
+      <point x="149" y="209"/>
+      <point x="115" y="209" type="curve" smooth="yes"/>
+      <point x="95" y="209"/>
+      <point x="82" y="226"/>
+      <point x="82" y="252" type="curve" smooth="yes"/>
+      <point x="82" y="281"/>
+      <point x="96" y="300"/>
+      <point x="118" y="300" type="curve" smooth="yes"/>
+      <point x="133" y="300"/>
+    </contour>
+    <contour>
+      <point x="249" y="842"/>
+      <point x="222" y="842" type="curve" smooth="yes"/>
+      <point x="196" y="842"/>
+      <point x="172" y="821"/>
+      <point x="172" y="792" type="curve" smooth="yes"/>
+      <point x="172" y="762"/>
+      <point x="196" y="741"/>
+      <point x="222" y="741" type="curve" smooth="yes"/>
+      <point x="249" y="741"/>
+      <point x="273" y="762"/>
+      <point x="273" y="792" type="curve" smooth="yes"/>
+      <point x="273" y="821"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+029D body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>jcrossedtail</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="e-cy.sc" format="2">
+  <advance width="502"/>
+  <anchor x="248" y="558" name="top"/>
+  <anchor x="248" y="0" name="bottom"/>
+  <anchor x="248" y="0" name="dotbelow"/>
+  <anchor x="248" y="250.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="129" y="-14"/>
+      <point x="254" y="-14" type="curve" smooth="yes"/>
+      <point x="351" y="-14"/>
+      <point x="425" y="49"/>
+      <point x="455" y="142" type="curve"/>
+      <point x="418" y="157" type="line"/>
+      <point x="397" y="99"/>
+      <point x="356" y="44"/>
+      <point x="283" y="44" type="curve" smooth="yes"/>
+      <point x="208.667" y="44"/>
+      <point x="139.514" y="100.117"/>
+      <point x="130.09" y="230" type="curve"/>
+      <point x="362" y="230" type="line"/>
+      <point x="362" y="270" type="line"/>
+      <point x="129.088" y="270" type="line"/>
+      <point x="131.683" y="402.472"/>
+      <point x="191.624" y="479"/>
+      <point x="264" y="479" type="curve" smooth="yes"/>
+      <point x="339" y="479"/>
+      <point x="401" y="396"/>
+      <point x="418" y="351" type="curve"/>
+      <point x="455" y="366" type="line"/>
+      <point x="410" y="507" type="line"/>
+      <point x="398" y="504"/>
+      <point x="369" y="492"/>
+      <point x="359" y="492" type="curve" smooth="yes"/>
+      <point x="343" y="492"/>
+      <point x="319" y="515"/>
+      <point x="266" y="515" type="curve" smooth="yes"/>
+      <point x="131" y="515"/>
+      <point x="41" y="365"/>
+      <point x="41" y="226" type="curve" smooth="yes"/>
+      <point x="41" y="89"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Native 501-unit Cyrillic small-cap anatomy; 83-unit stems and family serifs.</string>
+          <key>uppercase</key>
+          <string>0404</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native 501-unit Cyrillic small-cap anatomy; 83-unit stems and family serifs.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

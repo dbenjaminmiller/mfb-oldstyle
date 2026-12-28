@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="henghookmod" format="2">
+  <advance width="448"/>
+  <unicode hex="10797"/>
+  <anchor x="224" y="198" name="dotbelow"/>
+  <anchor x="224" y="920" name="top"/>
+  <outline>
+    <contour>
+      <point x="212.078" y="655.501"/>
+      <point x="178.99" y="625.408" type="curve"/>
+      <point x="178.99" y="709.9"/>
+      <point x="211.385" y="786.555"/>
+      <point x="223.719" y="786.555" type="curve" smooth="yes"/>
+      <point x="233.786" y="786.555"/>
+      <point x="242.976" y="761.473"/>
+      <point x="268.473" y="761.473" type="curve" smooth="yes"/>
+      <point x="293.371" y="761.473"/>
+      <point x="316.813" y="781.986"/>
+      <point x="316.813" y="807.462" type="curve" smooth="yes"/>
+      <point x="316.813" y="828.653"/>
+      <point x="293.175" y="843.6"/>
+      <point x="259.811" y="843.6" type="curve" smooth="yes"/>
+      <point x="206.777" y="843.6"/>
+      <point x="94.167" y="799.092"/>
+      <point x="94.167" y="662.978" type="curve"/>
+      <point x="95.694" y="396.782" type="line" smooth="yes"/>
+      <point x="95.849" y="369.736"/>
+      <point x="93.947" y="357.162"/>
+      <point x="61.979" y="357.162" type="curve" smooth="yes"/>
+      <point x="42.321" y="357.162" type="line"/>
+      <point x="42.321" y="327" type="line"/>
+      <point x="236.332" y="327" type="line"/>
+      <point x="236.332" y="361.86" type="line"/>
+      <point x="191.154" y="361.86"/>
+      <point x="186.37" y="367.832"/>
+      <point x="186.37" y="396.772" type="curve" smooth="yes"/>
+      <point x="186.37" y="565.398" type="line"/>
+      <point x="211.426" y="602.334"/>
+      <point x="238.35" y="623.708"/>
+      <point x="271.145" y="623.708" type="curve" smooth="yes"/>
+      <point x="297.261" y="623.708"/>
+      <point x="314.972" y="608.615"/>
+      <point x="314.972" y="556.9" type="curve" smooth="yes"/>
+      <point x="314.972" y="306.848" type="line" smooth="yes"/>
+      <point x="314.972" y="288.407"/>
+      <point x="316.446" y="274.245"/>
+      <point x="317.496" y="264.154" type="curve"/>
+      <point x="318.843" y="251.217"/>
+      <point x="319.493" y="244.968"/>
+      <point x="315.448" y="244.968" type="curve" smooth="yes"/>
+      <point x="305.204" y="244.968"/>
+      <point x="303.719" y="282.629"/>
+      <point x="269.988" y="282.629" type="curve" smooth="yes"/>
+      <point x="243.85" y="282.629"/>
+      <point x="221.063" y="263.681"/>
+      <point x="221.063" y="235.203" type="curve" smooth="yes"/>
+      <point x="221.063" y="209.259"/>
+      <point x="249.354" y="193.3"/>
+      <point x="281.538" y="193.3" type="curve" smooth="yes"/>
+      <point x="318.745" y="193.3"/>
+      <point x="405.679" y="217.393"/>
+      <point x="405.679" y="342.617" type="curve" smooth="yes"/>
+      <point x="405.679" y="561.237" type="line" smooth="yes"/>
+      <point x="405.679" y="641.189"/>
+      <point x="348.123" y="670.62"/>
+      <point x="289.121" y="670.62" type="curve" smooth="yes"/>
+      <point x="241.632" y="670.62"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0267 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>henghook</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

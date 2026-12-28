@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotverticalbarmod" format="2">
+  <advance width="274"/>
+  <unicode hex="A717"/>
+  <anchor x="138" y="560" name="dotbelow"/>
+  <anchor x="138" y="880" name="top"/>
+  <outline>
+    <contour>
+      <point x="236.986" y="555.387" type="line"/>
+      <point x="236.986" y="804" type="line"/>
+      <point x="184.704" y="804" type="line"/>
+      <point x="184.704" y="555.387" type="line"/>
+    </contour>
+    <contour>
+      <point x="37" y="708.511"/>
+      <point x="37" y="685.581" type="curve" smooth="yes"/>
+      <point x="37" y="661.958"/>
+      <point x="56.456" y="644.587"/>
+      <point x="77.3" y="644.587" type="curve" smooth="yes"/>
+      <point x="98.84" y="644.587"/>
+      <point x="117.6" y="661.958"/>
+      <point x="117.6" y="685.581" type="curve" smooth="yes"/>
+      <point x="117.6" y="708.511"/>
+      <point x="98.84" y="725.187"/>
+      <point x="77.3" y="725.187" type="curve" smooth="yes"/>
+      <point x="56.456" y="725.187"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>dotverticalbarmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

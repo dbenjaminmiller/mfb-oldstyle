@@ -2,6 +2,8 @@
 <glyph name="Uhorndotbelow" format="2">
   <advance width="878"/>
   <unicode hex="1EF0"/>
+  <anchor x="441" y="900" name="top"/>
+  <anchor x="456" y="-173" name="dotbelow"/>
   <outline>
     <component base="Uhorn"/>
     <component base="dotbelowcomb" xOffset="326"/>

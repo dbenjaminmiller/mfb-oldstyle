@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="toneContour.l.segment.11" format="2">
+  <advance width="277"/>
+  <anchor x="100.904" y="0" name="bottom"/>
+  <anchor x="100.904" y="0" name="dotbelow"/>
+  <anchor x="298.651" y="738" name="top"/>
+  <outline>
+    <contour>
+      <point x="444.47" y="721"/>
+      <point x="432.596" y="721" type="curve" smooth="yes"/>
+      <point x="155.596" y="721" type="line" smooth="yes"/>
+      <point x="143.722" y="721"/>
+      <point x="131.516" y="711.374"/>
+      <point x="128.335" y="699.5" type="curve"/>
+      <point x="125.153" y="687.626"/>
+      <point x="132.2" y="678"/>
+      <point x="144.074" y="678" type="curve" smooth="yes"/>
+      <point x="421.074" y="678" type="line" smooth="yes"/>
+      <point x="432.948" y="678"/>
+      <point x="445.153" y="687.626"/>
+      <point x="448.335" y="699.5" type="curve"/>
+      <point x="451.516" y="711.374"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.contour-tone</key>
+        <dict>
+          <key>construction</key>
+          <string>Native43-unit contour and44-unit staff; contextual continuous segment.</string>
+          <key>review</key>
+          <string>Source proposal; optical and native checks required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native15-degree geometric axis; horizontal levels, stroke area and original advance retained. Individual reading and pair clearance required.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -6,16 +6,26 @@
     <string>_notdef.glif</string>
     <key>A</key>
     <string>A_.glif</string>
+    <key>A-cy</key>
+    <string>A_-cy.glif</string>
+    <key>AAmod</key>
+    <string>A_A_mod.glif</string>
     <key>AE</key>
     <string>A_E_.glif</string>
+    <key>AEModifier</key>
+    <string>A_E_M_odifier.glif</string>
     <key>AEacute</key>
     <string>A_E_acute.glif</string>
     <key>AEmacron</key>
     <string>A_E_macron.glif</string>
+    <key>AEsmall</key>
+    <string>A_E_small.glif</string>
     <key>Aacute</key>
     <string>A_acute.glif</string>
     <key>Abreve</key>
     <string>A_breve.glif</string>
+    <key>Abreve-cy</key>
+    <string>A_breve-cy.glif</string>
     <key>Abreveacute</key>
     <string>A_breveacute.glif</string>
     <key>Abrevedotbelow</key>
@@ -44,6 +54,8 @@
     <string>A_dblgrave.glif</string>
     <key>Adieresis</key>
     <string>A_dieresis.glif</string>
+    <key>Adieresis-cy</key>
+    <string>A_dieresis-cy.glif</string>
     <key>Adieresismacron</key>
     <string>A_dieresismacron.glif</string>
     <key>Adotaccent</key>
@@ -56,10 +68,14 @@
     <string>A_grave.glif</string>
     <key>Ahookabove</key>
     <string>A_hookabove.glif</string>
+    <key>Aie-cy</key>
+    <string>A_ie-cy.glif</string>
     <key>Ainvertedbreve</key>
     <string>A_invertedbreve.glif</string>
     <key>Alpha</key>
     <string>A_lpha.glif</string>
+    <key>Alpha-latin</key>
+    <string>A_lpha-latin.glif</string>
     <key>Alpha.adscriptbase.allcaps</key>
     <string>A_lpha.adscriptbase.allcaps.glif</string>
     <key>Alpha.perispomenicomb.polytonic</key>
@@ -274,6 +290,8 @@
     <string>A_macron.glif</string>
     <key>Amacron_gravecomb</key>
     <string>A_macron_gravecomb.glif</string>
+    <key>Amod</key>
+    <string>A_mod.glif</string>
     <key>Aogonek</key>
     <string>A_ogonek.glif</string>
     <key>Aogonek_acutecomb</key>
@@ -288,22 +306,50 @@
     <string>A_ringacute.glif</string>
     <key>Aringbelow</key>
     <string>A_ringbelow.glif</string>
+    <key>Asmall</key>
+    <string>A_small.glif</string>
     <key>Atilde</key>
     <string>A_tilde.glif</string>
+    <key>Aturned</key>
+    <string>A_turned.glif</string>
     <key>B</key>
     <string>B_.glif</string>
+    <key>BBarredmod</key>
+    <string>B_B_arredmod.glif</string>
+    <key>BbarredSmall</key>
+    <string>B_barredS_mall.glif</string>
     <key>Bdotaccent</key>
     <string>B_dotaccent.glif</string>
     <key>Bdotbelow</key>
     <string>B_dotbelow.glif</string>
+    <key>Be-cy</key>
+    <string>B_e-cy.glif</string>
     <key>Beta</key>
     <string>B_eta.glif</string>
+    <key>Bhook</key>
+    <string>B_hook.glif</string>
     <key>Bmacronbelow</key>
     <string>B_macronbelow.glif</string>
+    <key>Bmod</key>
+    <string>B_mod.glif</string>
+    <key>Bsmall</key>
+    <string>B_small.glif</string>
+    <key>Bsmallmod</key>
+    <string>B_smallmod.glif</string>
     <key>Bstroke</key>
     <string>B_stroke.glif</string>
     <key>C</key>
     <string>C_.glif</string>
+    <key>CYRDELTA.tex</key>
+    <string>C_Y_R_D_E_L_T_A_.tex.glif</string>
+    <key>CYRMHK.tex</key>
+    <string>C_Y_R_M_H_K_.tex.glif</string>
+    <key>CYRRDSC.tex</key>
+    <string>C_Y_R_R_D_S_C_.tex.glif</string>
+    <key>CYRRHK.tex</key>
+    <string>C_Y_R_R_H_K_.tex.glif</string>
+    <key>CYRSACRS.tex</key>
+    <string>C_Y_R_S_A_C_R_S_.tex.glif</string>
     <key>C_dieresiscomb</key>
     <string>C__dieresiscomb.glif</string>
     <key>Cacute</key>
@@ -318,8 +364,32 @@
     <string>C_circumflex.glif</string>
     <key>Cdotaccent</key>
     <string>C_dotaccent.glif</string>
+    <key>Che-cy</key>
+    <string>C_he-cy.glif</string>
+    <key>Cheabkhasian-cy</key>
+    <string>C_heabkhasian-cy.glif</string>
+    <key>Chedescender-cy</key>
+    <string>C_hedescender-cy.glif</string>
+    <key>Chedescenderabkhasian-cy</key>
+    <string>C_hedescenderabkhasian-cy.glif</string>
+    <key>Chedieresis-cy</key>
+    <string>C_hedieresis-cy.glif</string>
+    <key>Chekhakassian-cy</key>
+    <string>C_hekhakassian-cy.glif</string>
+    <key>Cheverticalstroke-cy</key>
+    <string>C_heverticalstroke-cy.glif</string>
     <key>Chi</key>
     <string>C_hi.glif</string>
+    <key>Chi-latin</key>
+    <string>C_hi-latin.glif</string>
+    <key>Chook</key>
+    <string>C_hook.glif</string>
+    <key>Cmod</key>
+    <string>C_mod.glif</string>
+    <key>Csmall</key>
+    <string>C_small.glif</string>
+    <key>Cstroke</key>
+    <string>C_stroke.glif</string>
     <key>D</key>
     <string>D_.glif</string>
     <key>Dcaron</key>
@@ -334,14 +404,38 @@
     <string>D_dotaccent.glif</string>
     <key>Ddotbelow</key>
     <string>D_dotbelow.glif</string>
+    <key>De-cy</key>
+    <string>D_e-cy.glif</string>
     <key>Delta</key>
     <string>D_elta.glif</string>
+    <key>Dhook</key>
+    <string>D_hook.glif</string>
     <key>Digamma</key>
     <string>D_igamma.glif</string>
+    <key>Dje-cy</key>
+    <string>D_je-cy.glif</string>
     <key>Dmacronbelow</key>
     <string>D_macronbelow.glif</string>
+    <key>Dmod</key>
+    <string>D_mod.glif</string>
+    <key>Dsmall</key>
+    <string>D_small.glif</string>
+    <key>Dtail</key>
+    <string>D_tail.glif</string>
+    <key>Dze-cy</key>
+    <string>D_ze-cy.glif</string>
+    <key>Dzeabkhasian-cy</key>
+    <string>D_zeabkhasian-cy.glif</string>
+    <key>Dzhe-cy</key>
+    <string>D_zhe-cy.glif</string>
+    <key>Dzze-cy</key>
+    <string>D_zze-cy.glif</string>
     <key>E</key>
     <string>E_.glif</string>
+    <key>E-cy</key>
+    <string>E_-cy.glif</string>
+    <key>EReversedmod</key>
+    <string>E_R_eversedmod.glif</string>
     <key>Eacute</key>
     <string>E_acute.glif</string>
     <key>Ebreve</key>
@@ -374,6 +468,8 @@
     <string>E_dblgrave.glif</string>
     <key>Edieresis</key>
     <string>E_dieresis.glif</string>
+    <key>Edieresis-cy</key>
+    <string>E_dieresis-cy.glif</string>
     <key>Edotaccent</key>
     <string>E_dotaccent.glif</string>
     <key>Edotaccent_acutecomb</key>
@@ -382,24 +478,62 @@
     <string>E_dotaccent_tildecomb.glif</string>
     <key>Edotbelow</key>
     <string>E_dotbelow.glif</string>
+    <key>Ef-cy</key>
+    <string>E_f-cy.glif</string>
+    <key>Ef-cy.loclBGR</key>
+    <string>E_f-cy.loclB_G_R_.glif</string>
     <key>Egrave</key>
     <string>E_grave.glif</string>
     <key>Ehookabove</key>
     <string>E_hookabove.glif</string>
     <key>Einvertedbreve</key>
     <string>E_invertedbreve.glif</string>
+    <key>El-cy</key>
+    <string>E_l-cy.glif</string>
+    <key>El-cy.loclBGR</key>
+    <string>E_l-cy.loclB_G_R_.glif</string>
+    <key>Eldescender-cy</key>
+    <string>E_ldescender-cy.glif</string>
+    <key>Elhook-cy</key>
+    <string>E_lhook-cy.glif</string>
+    <key>Elsmall-cy</key>
+    <string>E_lsmall-cy.glif</string>
+    <key>Eltail-cy</key>
+    <string>E_ltail-cy.glif</string>
+    <key>Em-cy</key>
+    <string>E_m-cy.glif</string>
     <key>Emacron</key>
     <string>E_macron.glif</string>
     <key>Emacronacute</key>
     <string>E_macronacute.glif</string>
     <key>Emacrongrave</key>
     <string>E_macrongrave.glif</string>
+    <key>Emod</key>
+    <string>E_mod.glif</string>
+    <key>Emtail-cy</key>
+    <string>E_mtail-cy.glif</string>
+    <key>En-cy</key>
+    <string>E_n-cy.glif</string>
+    <key>EnGe-cy</key>
+    <string>E_nG_e-cy.glif</string>
+    <key>EnLeftHook-cy</key>
+    <string>E_nL_eftH_ook-cy.glif</string>
+    <key>Endescender-cy</key>
+    <string>E_ndescender-cy.glif</string>
+    <key>Eng</key>
+    <string>E_ng.glif</string>
+    <key>Enhook-cy</key>
+    <string>E_nhook-cy.glif</string>
+    <key>Entail-cy</key>
+    <string>E_ntail-cy.glif</string>
     <key>Eogonek</key>
     <string>E_ogonek.glif</string>
     <key>Eogonek_acutecomb</key>
     <string>E_ogonek_acutecomb.glif</string>
     <key>Eogonek_tildecomb</key>
     <string>E_ogonek_tildecomb.glif</string>
+    <key>Eopen</key>
+    <string>E_open.glif</string>
     <key>Epsilon</key>
     <string>E_psilon.glif</string>
     <key>Epsilon.commaabovecomb_perispomenicomb.polytonic</key>
@@ -502,6 +636,22 @@
     <string>E_psilonvaria.brevecomb.allcaps.glif</string>
     <key>Epsilonvaria.macroncomb.allcaps</key>
     <string>E_psilonvaria.macroncomb.allcaps.glif</string>
+    <key>Er-cy</key>
+    <string>E_r-cy.glif</string>
+    <key>Ereversed-cy</key>
+    <string>E_reversed-cy.glif</string>
+    <key>Ertick-cy</key>
+    <string>E_rtick-cy.glif</string>
+    <key>Es-cy</key>
+    <string>E_s-cy.glif</string>
+    <key>Esdescender-cy</key>
+    <string>E_sdescender-cy.glif</string>
+    <key>Esh</key>
+    <string>E_sh.glif</string>
+    <key>Esmall</key>
+    <string>E_small.glif</string>
+    <key>Esmallturned</key>
+    <string>E_smallturned.glif</string>
     <key>Eta</key>
     <string>E_ta.glif</string>
     <key>Eta.adscriptbase.allcaps</key>
@@ -680,20 +830,42 @@
     <string>E_tavaria.macroncomb.allcaps.glif</string>
     <key>Eth</key>
     <string>E_th.glif</string>
+    <key>EthSmall</key>
+    <string>E_thS_mall.glif</string>
     <key>Etilde</key>
     <string>E_tilde.glif</string>
     <key>Etildebelow</key>
     <string>E_tildebelow.glif</string>
+    <key>Eturned</key>
+    <string>E_turned.glif</string>
+    <key>Ezh</key>
+    <string>E_zh.glif</string>
+    <key>EzhSmall</key>
+    <string>E_zhS_mall.glif</string>
+    <key>Ezhcaron</key>
+    <string>E_zhcaron.glif</string>
     <key>F</key>
     <string>F_.glif</string>
     <key>Fdotaccent</key>
     <string>F_dotaccent.glif</string>
+    <key>Fhook</key>
+    <string>F_hook.glif</string>
+    <key>Fita-cy</key>
+    <string>F_ita-cy.glif</string>
+    <key>Fmod</key>
+    <string>F_mod.glif</string>
+    <key>Fsmall</key>
+    <string>F_small.glif</string>
     <key>G</key>
     <string>G_.glif</string>
     <key>Gacute</key>
     <string>G_acute.glif</string>
     <key>Gamma</key>
     <string>G_amma.glif</string>
+    <key>Gamma-latin</key>
+    <string>G_amma-latin.glif</string>
+    <key>Gammasmall</key>
+    <string>G_ammasmall.glif</string>
     <key>Gbreve</key>
     <string>G_breve.glif</string>
     <key>Gcaron</key>
@@ -704,14 +876,58 @@
     <string>G_commaaccent.glif</string>
     <key>Gdotaccent</key>
     <string>G_dotaccent.glif</string>
+    <key>Ge-cy</key>
+    <string>G_e-cy.glif</string>
+    <key>Gedescender-cy</key>
+    <string>G_edescender-cy.glif</string>
+    <key>Gemiddlehook-cy</key>
+    <string>G_emiddlehook-cy.glif</string>
     <key>Germandbls</key>
     <string>G_ermandbls.glif</string>
+    <key>Gestroke-cy</key>
+    <string>G_estroke-cy.glif</string>
+    <key>Gestrokehook-cy</key>
+    <string>G_estrokehook-cy.glif</string>
+    <key>Geupturn-cy</key>
+    <string>G_eupturn-cy.glif</string>
+    <key>Ghook</key>
+    <string>G_hook.glif</string>
+    <key>Gje-cy</key>
+    <string>G_je-cy.glif</string>
+    <key>Glottalstopsmall</key>
+    <string>G_lottalstopsmall.glif</string>
     <key>Gmacron</key>
     <string>G_macron.glif</string>
+    <key>Gmod</key>
+    <string>G_mod.glif</string>
+    <key>Gsmall</key>
+    <string>G_small.glif</string>
+    <key>Gsmallhook</key>
+    <string>G_smallhook.glif</string>
+    <key>Gsmallhookmod</key>
+    <string>G_smallhookmod.glif</string>
+    <key>Gsmallmod</key>
+    <string>G_smallmod.glif</string>
+    <key>Gstroke</key>
+    <string>G_stroke.glif</string>
     <key>H</key>
     <string>H_.glif</string>
+    <key>Ha-cy</key>
+    <string>H_a-cy.glif</string>
+    <key>Haabkhasian-cy</key>
+    <string>H_aabkhasian-cy.glif</string>
+    <key>Hadescender-cy</key>
+    <string>H_adescender-cy.glif</string>
+    <key>Hahook-cy</key>
+    <string>H_ahook-cy.glif</string>
+    <key>Hardsign-cy</key>
+    <string>H_ardsign-cy.glif</string>
+    <key>Hastroke-cy</key>
+    <string>H_astroke-cy.glif</string>
     <key>Hbar</key>
     <string>H_bar.glif</string>
+    <key>Hbarmod</key>
+    <string>H_barmod.glif</string>
     <key>Hbrevebelow</key>
     <string>H_brevebelow.glif</string>
     <key>Hcaron</key>
@@ -728,14 +944,28 @@
     <string>H_dotbelow.glif</string>
     <key>Heta</key>
     <string>H_eta.glif</string>
+    <key>Hhook</key>
+    <string>H_hook.glif</string>
+    <key>Hmod</key>
+    <string>H_mod.glif</string>
+    <key>Hsmall</key>
+    <string>H_small.glif</string>
+    <key>Hsmallmod</key>
+    <string>H_smallmod.glif</string>
+    <key>Hturned</key>
+    <string>H_turned.glif</string>
     <key>I</key>
     <string>I_.glif</string>
+    <key>I-cy</key>
+    <string>I_-cy.glif</string>
     <key>IJ</key>
     <string>I_J_.glif</string>
     <key>Iacute</key>
     <string>I_acute.glif</string>
     <key>Ibreve</key>
     <string>I_breve.glif</string>
+    <key>Icapitalsmall</key>
+    <string>I_capitalsmall.glif</string>
     <key>Icaron</key>
     <string>I_caron.glif</string>
     <key>Icircumflex</key>
@@ -744,22 +974,44 @@
     <string>I_dblgrave.glif</string>
     <key>Idieresis</key>
     <string>I_dieresis.glif</string>
+    <key>Idieresis-cy</key>
+    <string>I_dieresis-cy.glif</string>
     <key>Idieresisacute</key>
     <string>I_dieresisacute.glif</string>
     <key>Idotaccent</key>
     <string>I_dotaccent.glif</string>
     <key>Idotbelow</key>
     <string>I_dotbelow.glif</string>
+    <key>Ie-cy</key>
+    <string>I_e-cy.glif</string>
+    <key>Iebreve-cy</key>
+    <string>I_ebreve-cy.glif</string>
+    <key>Iegrave-cy</key>
+    <string>I_egrave-cy.glif</string>
     <key>Igrave</key>
     <string>I_grave.glif</string>
     <key>Ihookabove</key>
     <string>I_hookabove.glif</string>
+    <key>Ii-cy</key>
+    <string>I_i-cy.glif</string>
+    <key>Iigrave-cy</key>
+    <string>I_igrave-cy.glif</string>
     <key>Iinvertedbreve</key>
     <string>I_invertedbreve.glif</string>
+    <key>Iishort-cy</key>
+    <string>I_ishort-cy.glif</string>
+    <key>Iishorttail-cy</key>
+    <string>I_ishorttail-cy.glif</string>
     <key>Imacron</key>
     <string>I_macron.glif</string>
+    <key>Imacron-cy</key>
+    <string>I_macron-cy.glif</string>
     <key>Imacron_gravecomb</key>
     <string>I_macron_gravecomb.glif</string>
+    <key>Imod</key>
+    <string>I_mod.glif</string>
+    <key>Io-cy</key>
+    <string>I_o-cy.glif</string>
     <key>Iogonek</key>
     <string>I_ogonek.glif</string>
     <key>Iogonek_acutecomb</key>
@@ -768,6 +1020,8 @@
     <string>I_ogonek_tildecomb.glif</string>
     <key>Iota</key>
     <string>I_ota.glif</string>
+    <key>Iota-latin</key>
+    <string>I_ota-latin.glif</string>
     <key>Iota.adscript.allcaps</key>
     <string>I_ota.adscript.allcaps.glif</string>
     <key>Iota.perispomenicomb.polytonic</key>
@@ -880,8 +1134,20 @@
     <string>I_otavrachy.glif</string>
     <key>Iotavrachy.allcaps</key>
     <string>I_otavrachy.allcaps.glif</string>
+    <key>Ismallmod</key>
+    <string>I_smallmod.glif</string>
+    <key>Ismallstroke</key>
+    <string>I_smallstroke.glif</string>
+    <key>Istroke</key>
+    <string>I_stroke.glif</string>
+    <key>IstrokeSmallmod</key>
+    <string>I_strokeS_mallmod.glif</string>
     <key>Itilde</key>
     <string>I_tilde.glif</string>
+    <key>Izhitsa-cy</key>
+    <string>I_zhitsa-cy.glif</string>
+    <key>Izhitsadblgrave-cy</key>
+    <string>I_zhitsadblgrave-cy.glif</string>
     <key>J</key>
     <string>J_.glif</string>
     <key>J_acutecomb</key>
@@ -894,26 +1160,54 @@
     <string>J_acute.glif</string>
     <key>Jcircumflex</key>
     <string>J_circumflex.glif</string>
+    <key>Je-cy</key>
+    <string>J_e-cy.glif</string>
+    <key>Jmod</key>
+    <string>J_mod.glif</string>
+    <key>Jsmall</key>
+    <string>J_small.glif</string>
     <key>K</key>
     <string>K_.glif</string>
+    <key>Ka-cy</key>
+    <string>K_a-cy.glif</string>
+    <key>Kabashkir-cy</key>
+    <string>K_abashkir-cy.glif</string>
     <key>Kacute</key>
     <string>K_acute.glif</string>
+    <key>Kadescender-cy</key>
+    <string>K_adescender-cy.glif</string>
+    <key>Kahook-cy</key>
+    <string>K_ahook-cy.glif</string>
     <key>KaiSymbol</key>
     <string>K_aiS_ymbol.glif</string>
     <key>Kappa</key>
     <string>K_appa.glif</string>
+    <key>Kastroke-cy</key>
+    <string>K_astroke-cy.glif</string>
+    <key>Kaverticalstroke-cy</key>
+    <string>K_averticalstroke-cy.glif</string>
     <key>Kcaron</key>
     <string>K_caron.glif</string>
     <key>Kcommaaccent</key>
     <string>K_commaaccent.glif</string>
     <key>Kdotbelow</key>
     <string>K_dotbelow.glif</string>
+    <key>Khook</key>
+    <string>K_hook.glif</string>
+    <key>Kje-cy</key>
+    <string>K_je-cy.glif</string>
     <key>Kmacronbelow</key>
     <string>K_macronbelow.glif</string>
+    <key>Kmod</key>
+    <string>K_mod.glif</string>
     <key>Koppa</key>
     <string>K_oppa.glif</string>
     <key>KoppaArchaic</key>
     <string>K_oppaA_rchaic.glif</string>
+    <key>Ksmall</key>
+    <string>K_small.glif</string>
+    <key>Kturned</key>
+    <string>K_turned.glif</string>
     <key>L</key>
     <string>L_.glif</string>
     <key>L_tildecomb</key>
@@ -922,6 +1216,10 @@
     <string>L_acute.glif</string>
     <key>Lambda</key>
     <string>L_ambda.glif</string>
+    <key>Lamdasmall</key>
+    <string>L_amdasmall.glif</string>
+    <key>Lbar</key>
+    <string>L_bar.glif</string>
     <key>Lcaron</key>
     <string>L_caron.glif</string>
     <key>Lcircumflexbelow</key>
@@ -936,10 +1234,22 @@
     <string>L_dotbelow.glif</string>
     <key>Ldotbelowmacron</key>
     <string>L_dotbelowmacron.glif</string>
+    <key>Lje-cy</key>
+    <string>L_je-cy.glif</string>
     <key>Lmacronbelow</key>
     <string>L_macronbelow.glif</string>
+    <key>Lmod</key>
+    <string>L_mod.glif</string>
     <key>Lslash</key>
     <string>L_slash.glif</string>
+    <key>Lsmall</key>
+    <string>L_small.glif</string>
+    <key>Lsmallbeltmod</key>
+    <string>L_smallbeltmod.glif</string>
+    <key>Lsmallmod</key>
+    <string>L_smallmod.glif</string>
+    <key>LstrokeSmall</key>
+    <string>L_strokeS_mall.glif</string>
     <key>M</key>
     <string>M_.glif</string>
     <key>M_tildecomb</key>
@@ -950,10 +1260,22 @@
     <string>M_dotaccent.glif</string>
     <key>Mdotbelow</key>
     <string>M_dotbelow.glif</string>
+    <key>Mhook</key>
+    <string>M_hook.glif</string>
+    <key>Mmod</key>
+    <string>M_mod.glif</string>
+    <key>Msmall</key>
+    <string>M_small.glif</string>
+    <key>Mturned</key>
+    <string>M_turned.glif</string>
+    <key>Mturnedsmall</key>
+    <string>M_turnedsmall.glif</string>
     <key>Mu</key>
     <string>M_u.glif</string>
     <key>N</key>
     <string>N_.glif</string>
+    <key>NReversedmod</key>
+    <string>N_R_eversedmod.glif</string>
     <key>Nacute</key>
     <string>N_acute.glif</string>
     <key>Ncaron</key>
@@ -970,18 +1292,46 @@
     <string>N_dotbelow.glif</string>
     <key>Ngrave</key>
     <string>N_grave.glif</string>
+    <key>Nhookleft</key>
+    <string>N_hookleft.glif</string>
+    <key>Nje-cy</key>
+    <string>N_je-cy.glif</string>
     <key>Nmacronbelow</key>
     <string>N_macronbelow.glif</string>
+    <key>Nmod</key>
+    <string>N_mod.glif</string>
+    <key>NreversedSmall</key>
+    <string>N_reversedS_mall.glif</string>
+    <key>Nsmall</key>
+    <string>N_small.glif</string>
+    <key>Nsmallmodifier</key>
+    <string>N_smallmodifier.glif</string>
     <key>Ntilde</key>
     <string>N_tilde.glif</string>
     <key>Nu</key>
     <string>N_u.glif</string>
     <key>O</key>
     <string>O_.glif</string>
+    <key>O-cy</key>
+    <string>O_-cy.glif</string>
     <key>OE</key>
     <string>O_E_.glif</string>
+    <key>OEsmall</key>
+    <string>O_E_small.glif</string>
+    <key>OEsmallmod</key>
+    <string>O_E_smallmod.glif</string>
+    <key>OUmod</key>
+    <string>O_U_mod.glif</string>
+    <key>OUsmall</key>
+    <string>O_U_small.glif</string>
     <key>Oacute</key>
     <string>O_acute.glif</string>
+    <key>Obarred</key>
+    <string>O_barred.glif</string>
+    <key>Obarred-cy</key>
+    <string>O_barred-cy.glif</string>
+    <key>Obarreddieresis-cy</key>
+    <string>O_barreddieresis-cy.glif</string>
     <key>Obreve</key>
     <string>O_breve.glif</string>
     <key>Ocaron</key>
@@ -1002,6 +1352,8 @@
     <string>O_dblgrave.glif</string>
     <key>Odieresis</key>
     <string>O_dieresis.glif</string>
+    <key>Odieresis-cy</key>
+    <string>O_dieresis-cy.glif</string>
     <key>Odieresismacron</key>
     <string>O_dieresismacron.glif</string>
     <key>Odotaccent</key>
@@ -1196,6 +1548,8 @@
     <string>O_megapsilivariaprosgegrammeni.brevecomb.allcaps.glif</string>
     <key>Omegapsilivariaprosgegrammeni.macroncomb.allcaps</key>
     <string>O_megapsilivariaprosgegrammeni.macroncomb.allcaps.glif</string>
+    <key>Omegasmall</key>
+    <string>O_megasmall.glif</string>
     <key>Omegatonos</key>
     <string>O_megatonos.glif</string>
     <key>Omegatonos.allcaps</key>
@@ -1314,14 +1668,22 @@
     <string>O_micronvaria.brevecomb.allcaps.glif</string>
     <key>Omicronvaria.macroncomb.allcaps</key>
     <string>O_micronvaria.macroncomb.allcaps.glif</string>
+    <key>Omod</key>
+    <string>O_mod.glif</string>
     <key>Oogonek</key>
     <string>O_ogonek.glif</string>
     <key>Oogonekmacron</key>
     <string>O_ogonekmacron.glif</string>
+    <key>Oopen</key>
+    <string>O_open.glif</string>
+    <key>OopenSmall</key>
+    <string>O_openS_mall.glif</string>
     <key>Oslash</key>
     <string>O_slash.glif</string>
     <key>Oslashacute</key>
     <string>O_slashacute.glif</string>
+    <key>Osmall</key>
+    <string>O_small.glif</string>
     <key>Otilde</key>
     <string>O_tilde.glif</string>
     <key>Otildeacute</key>
@@ -1334,20 +1696,44 @@
     <string>P_.glif</string>
     <key>Pacute</key>
     <string>P_acute.glif</string>
+    <key>Palochka-cy</key>
+    <string>P_alochka-cy.glif</string>
     <key>Pamphyliandigamma</key>
     <string>P_amphyliandigamma.glif</string>
     <key>Pdotaccent</key>
     <string>P_dotaccent.glif</string>
+    <key>Pe-cy</key>
+    <string>P_e-cy.glif</string>
+    <key>Pedescender-cy</key>
+    <string>P_edescender-cy.glif</string>
+    <key>Pemiddlehook-cy</key>
+    <string>P_emiddlehook-cy.glif</string>
     <key>Phi</key>
     <string>P_hi.glif</string>
+    <key>Phook</key>
+    <string>P_hook.glif</string>
     <key>Pi</key>
     <string>P_i.glif</string>
+    <key>Pismall</key>
+    <string>P_ismall.glif</string>
+    <key>Pmod</key>
+    <string>P_mod.glif</string>
     <key>Psi</key>
     <string>P_si.glif</string>
+    <key>Psismall</key>
+    <string>P_sismall.glif</string>
+    <key>Psmall</key>
+    <string>P_small.glif</string>
     <key>Q</key>
     <string>Q_.glif</string>
     <key>Q_tildecomb</key>
     <string>Q__tildecomb.glif</string>
+    <key>Qa-cy</key>
+    <string>Q_a-cy.glif</string>
+    <key>Qmod</key>
+    <string>Q_mod.glif</string>
+    <key>Qsmall</key>
+    <string>Q_small.glif</string>
     <key>R</key>
     <string>R_.glif</string>
     <key>R_tildecomb</key>
@@ -1366,6 +1752,8 @@
     <string>R_dotbelow.glif</string>
     <key>Rdotbelowmacron</key>
     <string>R_dotbelowmacron.glif</string>
+    <key>Reversedze-cy</key>
+    <string>R_eversedze-cy.glif</string>
     <key>Rho</key>
     <string>R_ho.glif</string>
     <key>Rho.acutecomb.polytonic</key>
@@ -1460,10 +1848,30 @@
     <string>R_hodasia.brevecomb.allcaps.glif</string>
     <key>Rhodasia.macroncomb.allcaps</key>
     <string>R_hodasia.macroncomb.allcaps.glif</string>
+    <key>Rhosmall</key>
+    <string>R_hosmall.glif</string>
     <key>Rinvertedbreve</key>
     <string>R_invertedbreve.glif</string>
     <key>Rmacronbelow</key>
     <string>R_macronbelow.glif</string>
+    <key>Rmod</key>
+    <string>R_mod.glif</string>
+    <key>RreversedSmall</key>
+    <string>R_reversedS_mall.glif</string>
+    <key>Rsmall</key>
+    <string>R_small.glif</string>
+    <key>Rsmallinverted</key>
+    <string>R_smallinverted.glif</string>
+    <key>Rsmallinvertedmod</key>
+    <string>R_smallinvertedmod.glif</string>
+    <key>Rsmallmod</key>
+    <string>R_smallmod.glif</string>
+    <key>Rstroke</key>
+    <string>R_stroke.glif</string>
+    <key>Rtail</key>
+    <string>R_tail.glif</string>
+    <key>RturnedSmall</key>
+    <string>R_turnedS_mall.glif</string>
     <key>S</key>
     <string>S_.glif</string>
     <key>S_dieresiscomb</key>
@@ -1484,6 +1892,12 @@
     <string>S_carondotaccent.glif</string>
     <key>Scedilla</key>
     <string>S_cedilla.glif</string>
+    <key>Schwa</key>
+    <string>S_chwa.glif</string>
+    <key>Schwa-cy</key>
+    <string>S_chwa-cy.glif</string>
+    <key>Schwadieresis-cy</key>
+    <string>S_chwadieresis-cy.glif</string>
     <key>Scircumflex</key>
     <string>S_circumflex.glif</string>
     <key>Scommaaccent</key>
@@ -1494,16 +1908,32 @@
     <string>S_dotbelow.glif</string>
     <key>Sdotbelowdotaccent</key>
     <string>S_dotbelowdotaccent.glif</string>
+    <key>Semisoftsign-cy</key>
+    <string>S_emisoftsign-cy.glif</string>
+    <key>Sha-cy</key>
+    <string>S_ha-cy.glif</string>
+    <key>Shcha-cy</key>
+    <string>S_hcha-cy.glif</string>
+    <key>Shha-cy</key>
+    <string>S_hha-cy.glif</string>
+    <key>Shhadescender-cy</key>
+    <string>S_hhadescender-cy.glif</string>
     <key>Sho</key>
     <string>S_ho.glif</string>
     <key>Sigma</key>
     <string>S_igma.glif</string>
+    <key>Softsign-cy</key>
+    <string>S_oftsign-cy.glif</string>
+    <key>Ssmall</key>
+    <string>S_small.glif</string>
     <key>Stigma</key>
     <string>S_tigma.glif</string>
     <key>T</key>
     <string>T_.glif</string>
     <key>Tau</key>
     <string>T_au.glif</string>
+    <key>Tbar</key>
+    <string>T_bar.glif</string>
     <key>Tcaron</key>
     <string>T_caron.glif</string>
     <key>Tcedilla</key>
@@ -1516,16 +1946,40 @@
     <string>T_dotaccent.glif</string>
     <key>Tdotbelow</key>
     <string>T_dotbelow.glif</string>
+    <key>Te-cy</key>
+    <string>T_e-cy.glif</string>
+    <key>Tedescender-cy</key>
+    <string>T_edescender-cy.glif</string>
+    <key>Tetse-cy</key>
+    <string>T_etse-cy.glif</string>
     <key>Theta</key>
     <string>T_heta.glif</string>
+    <key>Thook</key>
+    <string>T_hook.glif</string>
     <key>Thorn</key>
     <string>T_horn.glif</string>
     <key>Tmacronbelow</key>
     <string>T_macronbelow.glif</string>
+    <key>Tmod</key>
+    <string>T_mod.glif</string>
+    <key>Tretroflexhook</key>
+    <string>T_retroflexhook.glif</string>
+    <key>Tse-cy</key>
+    <string>T_se-cy.glif</string>
+    <key>Tshe-cy</key>
+    <string>T_she-cy.glif</string>
+    <key>Tsmall</key>
+    <string>T_small.glif</string>
+    <key>Tturned</key>
+    <string>T_turned.glif</string>
     <key>U</key>
     <string>U_.glif</string>
+    <key>U-cy</key>
+    <string>U_-cy.glif</string>
     <key>Uacute</key>
     <string>U_acute.glif</string>
+    <key>Ubar</key>
+    <string>U_bar.glif</string>
     <key>Ubreve</key>
     <string>U_breve.glif</string>
     <key>Ucaron</key>
@@ -1538,6 +1992,8 @@
     <string>U_dblgrave.glif</string>
     <key>Udieresis</key>
     <string>U_dieresis.glif</string>
+    <key>Udieresis-cy</key>
+    <string>U_dieresis-cy.glif</string>
     <key>Udieresisacute</key>
     <string>U_dieresisacute.glif</string>
     <key>Udieresisbelow</key>
@@ -1568,10 +2024,14 @@
     <string>U_horntilde.glif</string>
     <key>Uhungarumlaut</key>
     <string>U_hungarumlaut.glif</string>
+    <key>Uhungarumlaut-cy</key>
+    <string>U_hungarumlaut-cy.glif</string>
     <key>Uinvertedbreve</key>
     <string>U_invertedbreve.glif</string>
     <key>Umacron</key>
     <string>U_macron.glif</string>
+    <key>Umacron-cy</key>
+    <string>U_macron-cy.glif</string>
     <key>Umacron_acutecomb</key>
     <string>U_macron_acutecomb.glif</string>
     <key>Umacron_gravecomb</key>
@@ -1580,6 +2040,8 @@
     <string>U_macron_tildecomb.glif</string>
     <key>Umacrondieresis</key>
     <string>U_macrondieresis.glif</string>
+    <key>Umod</key>
+    <string>U_mod.glif</string>
     <key>Uogonek</key>
     <string>U_ogonek.glif</string>
     <key>Uogonek_acutecomb</key>
@@ -1588,6 +2050,8 @@
     <string>U_ogonek_tildecomb.glif</string>
     <key>Upsilon</key>
     <string>U_psilon.glif</string>
+    <key>Upsilon-latin</key>
+    <string>U_psilon-latin.glif</string>
     <key>Upsilon.commaabovecomb.polytonic</key>
     <string>U_psilon.commaabovecomb.polytonic.glif</string>
     <key>Upsilon.commaabovecomb.polytonic.allcaps</key>
@@ -1698,6 +2162,18 @@
     <string>U_psilonvrachy.allcaps.glif</string>
     <key>Uring</key>
     <string>U_ring.glif</string>
+    <key>Ushort-cy</key>
+    <string>U_short-cy.glif</string>
+    <key>Usmall</key>
+    <string>U_small.glif</string>
+    <key>Usmallmod</key>
+    <string>U_smallmod.glif</string>
+    <key>Usmallstroke</key>
+    <string>U_smallstroke.glif</string>
+    <key>Ustraight-cy</key>
+    <string>U_straight-cy.glif</string>
+    <key>Ustraightstroke-cy</key>
+    <string>U_straightstroke-cy.glif</string>
     <key>Utilde</key>
     <string>U_tilde.glif</string>
     <key>Utildeacute</key>
@@ -1708,8 +2184,18 @@
     <string>V_.glif</string>
     <key>Vdotbelow</key>
     <string>V_dotbelow.glif</string>
+    <key>Ve-cy</key>
+    <string>V_e-cy.glif</string>
+    <key>Vhook</key>
+    <string>V_hook.glif</string>
+    <key>Vmod</key>
+    <string>V_mod.glif</string>
+    <key>Vsmall</key>
+    <string>V_small.glif</string>
     <key>Vtilde</key>
     <string>V_tilde.glif</string>
+    <key>Vturned</key>
+    <string>V_turned.glif</string>
     <key>W</key>
     <string>W_.glif</string>
     <key>W_ringcomb</key>
@@ -1724,8 +2210,16 @@
     <string>W_dotaccent.glif</string>
     <key>Wdotbelow</key>
     <string>W_dotbelow.glif</string>
+    <key>We-cy</key>
+    <string>W_e-cy.glif</string>
     <key>Wgrave</key>
     <string>W_grave.glif</string>
+    <key>Whook</key>
+    <string>W_hook.glif</string>
+    <key>Wmod</key>
+    <string>W_mod.glif</string>
+    <key>Wsmall</key>
+    <string>W_small.glif</string>
     <key>X</key>
     <string>X_.glif</string>
     <key>X_circumflexcomb</key>
@@ -1740,8 +2234,12 @@
     <string>Y_.glif</string>
     <key>Y_ringcomb</key>
     <string>Y__ringcomb.glif</string>
+    <key>Ya-cy</key>
+    <string>Y_a-cy.glif</string>
     <key>Yacute</key>
     <string>Y_acute.glif</string>
+    <key>Yat-cy</key>
+    <string>Y_at-cy.glif</string>
     <key>Ycircumflex</key>
     <string>Y_circumflex.glif</string>
     <key>Ydieresis</key>
@@ -1750,14 +2248,32 @@
     <string>Y_dotaccent.glif</string>
     <key>Ydotbelow</key>
     <string>Y_dotbelow.glif</string>
+    <key>Yeru-cy</key>
+    <string>Y_eru-cy.glif</string>
+    <key>YeruBackYer-cy</key>
+    <string>Y_eruB_ackY_er-cy.glif</string>
+    <key>Yerudieresis-cy</key>
+    <string>Y_erudieresis-cy.glif</string>
     <key>Ygrave</key>
     <string>Y_grave.glif</string>
+    <key>Yhook</key>
+    <string>Y_hook.glif</string>
     <key>Yhookabove</key>
     <string>Y_hookabove.glif</string>
+    <key>Yi-cy</key>
+    <string>Y_i-cy.glif</string>
     <key>Ymacron</key>
     <string>Y_macron.glif</string>
+    <key>Ysmall</key>
+    <string>Y_small.glif</string>
+    <key>Ysmallmod</key>
+    <string>Y_smallmod.glif</string>
     <key>Ytilde</key>
     <string>Y_tilde.glif</string>
+    <key>Yu-cy</key>
+    <string>Y_u-cy.glif</string>
+    <key>Yusbig-cy</key>
+    <string>Y_usbig-cy.glif</string>
     <key>Z</key>
     <string>Z_.glif</string>
     <key>Zacute</key>
@@ -1770,20 +2286,46 @@
     <string>Z_dotaccent.glif</string>
     <key>Zdotbelow</key>
     <string>Z_dotbelow.glif</string>
+    <key>Ze-cy</key>
+    <string>Z_e-cy.glif</string>
+    <key>Zedescender-cy</key>
+    <string>Z_edescender-cy.glif</string>
+    <key>Zedieresis-cy</key>
+    <string>Z_edieresis-cy.glif</string>
     <key>Zeta</key>
     <string>Z_eta.glif</string>
+    <key>Zhe-cy</key>
+    <string>Z_he-cy.glif</string>
+    <key>Zhebreve-cy</key>
+    <string>Z_hebreve-cy.glif</string>
+    <key>Zhedescender-cy</key>
+    <string>Z_hedescender-cy.glif</string>
+    <key>Zhedieresis-cy</key>
+    <string>Z_hedieresis-cy.glif</string>
     <key>Zmacronbelow</key>
     <string>Z_macronbelow.glif</string>
+    <key>Zsmall</key>
+    <string>Z_small.glif</string>
     <key>a</key>
     <string>a.glif</string>
+    <key>a-cy</key>
+    <string>a-cy.glif</string>
+    <key>a-cy.sc</key>
+    <string>a-cy.sc.glif</string>
     <key>a.sc</key>
     <string>a.sc.glif</string>
+    <key>aTurnedmod</key>
+    <string>aT_urnedmod.glif</string>
     <key>aacute</key>
     <string>aacute.glif</string>
     <key>aacute.sc</key>
     <string>aacute.sc.glif</string>
     <key>abreve</key>
     <string>abreve.glif</string>
+    <key>abreve-cy</key>
+    <string>abreve-cy.glif</string>
+    <key>abreve-cy.sc</key>
+    <string>abreve-cy.sc.glif</string>
     <key>abreve.sc</key>
     <string>abreve.sc.glif</string>
     <key>abreveacute</key>
@@ -1838,6 +2380,8 @@
     <string>acute.glif</string>
     <key>acute.sc</key>
     <string>acute.sc.glif</string>
+    <key>acutebelowcomb</key>
+    <string>acutebelowcomb.glif</string>
     <key>acutecomb</key>
     <string>acutecomb.glif</string>
     <key>acutecomb.allcaps</key>
@@ -1846,6 +2390,10 @@
     <string>acutecomb.case.glif</string>
     <key>acutecomb.sc</key>
     <string>acutecomb.sc.glif</string>
+    <key>acutegraveacutecomb</key>
+    <string>acutegraveacutecomb.glif</string>
+    <key>acutelowmod</key>
+    <string>acutelowmod.glif</string>
     <key>acutetonecomb</key>
     <string>acutetonecomb.glif</string>
     <key>adblgrave</key>
@@ -1854,6 +2402,10 @@
     <string>adblgrave.sc.glif</string>
     <key>adieresis</key>
     <string>adieresis.glif</string>
+    <key>adieresis-cy</key>
+    <string>adieresis-cy.glif</string>
+    <key>adieresis-cy.sc</key>
+    <string>adieresis-cy.sc.glif</string>
     <key>adieresis.sc</key>
     <string>adieresis.sc.glif</string>
     <key>adieresismacron</key>
@@ -1876,6 +2428,10 @@
     <string>ae.glif</string>
     <key>ae.sc</key>
     <string>ae.sc.glif</string>
+    <key>aeTurned</key>
+    <string>aeT_urned.glif</string>
+    <key>aeTurnedmod</key>
+    <string>aeT_urnedmod.glif</string>
     <key>aeacute</key>
     <string>aeacute.glif</string>
     <key>aeacute.sc</key>
@@ -1884,6 +2440,8 @@
     <string>aemacron.glif</string>
     <key>aemacron.sc</key>
     <string>aemacron.sc.glif</string>
+    <key>aemod</key>
+    <string>aemod.glif</string>
     <key>agrave</key>
     <string>agrave.glif</string>
     <key>agrave.sc</key>
@@ -1892,12 +2450,26 @@
     <string>ahookabove.glif</string>
     <key>ahookabove.sc</key>
     <string>ahookabove.sc.glif</string>
+    <key>aie-cy</key>
+    <string>aie-cy.glif</string>
+    <key>aie-cy.sc</key>
+    <string>aie-cy.sc.glif</string>
+    <key>ain</key>
+    <string>ain.glif</string>
+    <key>ainferior</key>
+    <string>ainferior.glif</string>
+    <key>ainmod</key>
+    <string>ainmod.glif</string>
     <key>ainvertedbreve</key>
     <string>ainvertedbreve.glif</string>
     <key>ainvertedbreve.sc</key>
     <string>ainvertedbreve.sc.glif</string>
+    <key>almostequaltoabovecomb</key>
+    <string>almostequaltoabovecomb.glif</string>
     <key>alpha</key>
     <string>alpha.glif</string>
+    <key>alpha-latin</key>
+    <string>alpha-latin.glif</string>
     <key>alpha.perispomenicomb.polytonic.brevecomb.sc</key>
     <string>alpha.perispomenicomb.polytonic.brevecomb.sc.glif</string>
     <key>alpha.perispomenicomb.polytonic.macroncomb.sc</key>
@@ -1906,6 +2478,8 @@
     <string>alpha.perispomenicomb.polytonic.sc.glif</string>
     <key>alpha.sc</key>
     <string>alpha.sc.glif</string>
+    <key>alphabarred</key>
+    <string>alphabarred.glif</string>
     <key>alphadasia</key>
     <string>alphadasia.glif</string>
     <key>alphadasia.brevecomb.sc</key>
@@ -1982,10 +2556,14 @@
     <string>alphadasiaypogegrammeni.glif</string>
     <key>alphadasiaypogegrammeni.sc</key>
     <string>alphadasiaypogegrammeni.sc.glif</string>
+    <key>alphainverted-latin</key>
+    <string>alphainverted-latin.glif</string>
     <key>alphamacron</key>
     <string>alphamacron.glif</string>
     <key>alphamacron.sc</key>
     <string>alphamacron.sc.glif</string>
+    <key>alphamod-latin</key>
+    <string>alphamod-latin.glif</string>
     <key>alphaoxia</key>
     <string>alphaoxia.glif</string>
     <key>alphaoxia.brevecomb.sc</key>
@@ -2080,6 +2658,8 @@
     <string>alphapsiliypogegrammeni.glif</string>
     <key>alphapsiliypogegrammeni.sc</key>
     <string>alphapsiliypogegrammeni.sc.glif</string>
+    <key>alpharetroflexhook</key>
+    <string>alpharetroflexhook.glif</string>
     <key>alphatonos</key>
     <string>alphatonos.glif</string>
     <key>alphatonos.brevecomb.sc</key>
@@ -2088,6 +2668,10 @@
     <string>alphatonos.macroncomb.sc.glif</string>
     <key>alphatonos.sc</key>
     <string>alphatonos.sc.glif</string>
+    <key>alphaturned-latin</key>
+    <string>alphaturned-latin.glif</string>
+    <key>alphaturnedmod-latin</key>
+    <string>alphaturnedmod-latin.glif</string>
     <key>alphavaria</key>
     <string>alphavaria.glif</string>
     <key>alphavaria.brevecomb.sc</key>
@@ -2116,6 +2700,10 @@
     <string>amacron_gravecomb.glif</string>
     <key>amacron_gravecomb.sc</key>
     <string>amacron_gravecomb.sc.glif</string>
+    <key>amod</key>
+    <string>amod.glif</string>
+    <key>amod-cy</key>
+    <string>amod-cy.glif</string>
     <key>ampersand</key>
     <string>ampersand.glif</string>
     <key>anoteleia</key>
@@ -2124,6 +2712,8 @@
     <string>anoteleia.allcaps.glif</string>
     <key>anoteleia.sc</key>
     <string>anoteleia.sc.glif</string>
+    <key>ao</key>
+    <string>ao.glif</string>
     <key>aogonek</key>
     <string>aogonek.glif</string>
     <key>aogonek.sc</key>
@@ -2144,6 +2734,8 @@
     <string>archaicsampi.glif</string>
     <key>archaicsampi.sc</key>
     <string>archaicsampi.sc.glif</string>
+    <key>aretroflexhook</key>
+    <string>aretroflexhook.glif</string>
     <key>arighthalfring</key>
     <string>arighthalfring.glif</string>
     <key>arighthalfring.sc</key>
@@ -2160,18 +2752,102 @@
     <string>aringbelow.glif</string>
     <key>aringbelow.sc</key>
     <string>aringbelow.sc.glif</string>
+    <key>arrowdoublerightbelowcomb</key>
+    <string>arrowdoublerightbelowcomb.glif</string>
+    <key>arrowdoublerightbelowcomb.span10</key>
+    <string>arrowdoublerightbelowcomb.span10.glif</string>
+    <key>arrowdoublerightbelowcomb.span100</key>
+    <string>arrowdoublerightbelowcomb.span100.glif</string>
+    <key>arrowdoublerightbelowcomb.span110</key>
+    <string>arrowdoublerightbelowcomb.span110.glif</string>
+    <key>arrowdoublerightbelowcomb.span120</key>
+    <string>arrowdoublerightbelowcomb.span120.glif</string>
+    <key>arrowdoublerightbelowcomb.span130</key>
+    <string>arrowdoublerightbelowcomb.span130.glif</string>
+    <key>arrowdoublerightbelowcomb.span140</key>
+    <string>arrowdoublerightbelowcomb.span140.glif</string>
+    <key>arrowdoublerightbelowcomb.span150</key>
+    <string>arrowdoublerightbelowcomb.span150.glif</string>
+    <key>arrowdoublerightbelowcomb.span160</key>
+    <string>arrowdoublerightbelowcomb.span160.glif</string>
+    <key>arrowdoublerightbelowcomb.span170</key>
+    <string>arrowdoublerightbelowcomb.span170.glif</string>
+    <key>arrowdoublerightbelowcomb.span180</key>
+    <string>arrowdoublerightbelowcomb.span180.glif</string>
+    <key>arrowdoublerightbelowcomb.span190</key>
+    <string>arrowdoublerightbelowcomb.span190.glif</string>
+    <key>arrowdoublerightbelowcomb.span20</key>
+    <string>arrowdoublerightbelowcomb.span20.glif</string>
+    <key>arrowdoublerightbelowcomb.span200</key>
+    <string>arrowdoublerightbelowcomb.span200.glif</string>
+    <key>arrowdoublerightbelowcomb.span210</key>
+    <string>arrowdoublerightbelowcomb.span210.glif</string>
+    <key>arrowdoublerightbelowcomb.span220</key>
+    <string>arrowdoublerightbelowcomb.span220.glif</string>
+    <key>arrowdoublerightbelowcomb.span230</key>
+    <string>arrowdoublerightbelowcomb.span230.glif</string>
+    <key>arrowdoublerightbelowcomb.span240</key>
+    <string>arrowdoublerightbelowcomb.span240.glif</string>
+    <key>arrowdoublerightbelowcomb.span250</key>
+    <string>arrowdoublerightbelowcomb.span250.glif</string>
+    <key>arrowdoublerightbelowcomb.span260</key>
+    <string>arrowdoublerightbelowcomb.span260.glif</string>
+    <key>arrowdoublerightbelowcomb.span270</key>
+    <string>arrowdoublerightbelowcomb.span270.glif</string>
+    <key>arrowdoublerightbelowcomb.span280</key>
+    <string>arrowdoublerightbelowcomb.span280.glif</string>
+    <key>arrowdoublerightbelowcomb.span290</key>
+    <string>arrowdoublerightbelowcomb.span290.glif</string>
+    <key>arrowdoublerightbelowcomb.span30</key>
+    <string>arrowdoublerightbelowcomb.span30.glif</string>
+    <key>arrowdoublerightbelowcomb.span300</key>
+    <string>arrowdoublerightbelowcomb.span300.glif</string>
+    <key>arrowdoublerightbelowcomb.span310</key>
+    <string>arrowdoublerightbelowcomb.span310.glif</string>
+    <key>arrowdoublerightbelowcomb.span320</key>
+    <string>arrowdoublerightbelowcomb.span320.glif</string>
+    <key>arrowdoublerightbelowcomb.span330</key>
+    <string>arrowdoublerightbelowcomb.span330.glif</string>
+    <key>arrowdoublerightbelowcomb.span40</key>
+    <string>arrowdoublerightbelowcomb.span40.glif</string>
+    <key>arrowdoublerightbelowcomb.span50</key>
+    <string>arrowdoublerightbelowcomb.span50.glif</string>
+    <key>arrowdoublerightbelowcomb.span60</key>
+    <string>arrowdoublerightbelowcomb.span60.glif</string>
+    <key>arrowdoublerightbelowcomb.span70</key>
+    <string>arrowdoublerightbelowcomb.span70.glif</string>
+    <key>arrowdoublerightbelowcomb.span80</key>
+    <string>arrowdoublerightbelowcomb.span80.glif</string>
+    <key>arrowdoublerightbelowcomb.span90</key>
+    <string>arrowdoublerightbelowcomb.span90.glif</string>
+    <key>arrowheaddownmod</key>
+    <string>arrowheaddownmod.glif</string>
+    <key>arrowheadleftmod</key>
+    <string>arrowheadleftmod.glif</string>
+    <key>arrowheadrightmod</key>
+    <string>arrowheadrightmod.glif</string>
+    <key>arrowheadupmod</key>
+    <string>arrowheadupmod.glif</string>
+    <key>arrowleftrightbelowcomb</key>
+    <string>arrowleftrightbelowcomb.glif</string>
     <key>asciicircum</key>
     <string>asciicircum.glif</string>
     <key>asciitilde</key>
     <string>asciitilde.glif</string>
     <key>asterisk</key>
     <string>asterisk.glif</string>
+    <key>asteriskbelowcomb</key>
+    <string>asteriskbelowcomb.glif</string>
+    <key>asubscript-cy</key>
+    <string>asubscript-cy.glif</string>
     <key>at</key>
     <string>at.glif</string>
     <key>atilde</key>
     <string>atilde.glif</string>
     <key>atilde.sc</key>
     <string>atilde.sc.glif</string>
+    <key>aturned</key>
+    <string>aturned.glif</string>
     <key>b</key>
     <string>b.glif</string>
     <key>b.sc</key>
@@ -2180,6 +2856,8 @@
     <string>backslash.glif</string>
     <key>bar</key>
     <string>bar.glif</string>
+    <key>barredomod</key>
+    <string>barredomod.glif</string>
     <key>bdotaccent</key>
     <string>bdotaccent.glif</string>
     <key>bdotaccent.sc</key>
@@ -2188,14 +2866,60 @@
     <string>bdotbelow.glif</string>
     <key>bdotbelow.sc</key>
     <string>bdotbelow.sc.glif</string>
+    <key>be-cy</key>
+    <string>be-cy.glif</string>
+    <key>be-cy.loclMKD</key>
+    <string>be-cy.loclM_K_D_.glif</string>
+    <key>be-cy.loclSRB</key>
+    <string>be-cy.loclS_R_B_.glif</string>
+    <key>be-cy.sc</key>
+    <string>be-cy.sc.glif</string>
+    <key>beginhightonemod</key>
+    <string>beginhightonemod.glif</string>
+    <key>beginlowtonemod</key>
+    <string>beginlowtonemod.glif</string>
+    <key>bemod-cy</key>
+    <string>bemod-cy.glif</string>
+    <key>besubscript-cy</key>
+    <string>besubscript-cy.glif</string>
     <key>beta</key>
     <string>beta.glif</string>
+    <key>beta-latin</key>
+    <string>beta-latin.glif</string>
     <key>beta.sc</key>
     <string>beta.sc.glif</string>
+    <key>betamod</key>
+    <string>betamod.glif</string>
+    <key>betamod.ipa</key>
+    <string>betamod.ipa.glif</string>
+    <key>betasubscript</key>
+    <string>betasubscript.glif</string>
+    <key>betasubscript.ipa</key>
+    <string>betasubscript.ipa.glif</string>
+    <key>bhook</key>
+    <string>bhook.glif</string>
+    <key>bhookmod</key>
+    <string>bhookmod.glif</string>
+    <key>bidentalpercussive</key>
+    <string>bidentalpercussive.glif</string>
+    <key>bilabialclick</key>
+    <string>bilabialclick.glif</string>
+    <key>bilabialclickmod</key>
+    <string>bilabialclickmod.glif</string>
+    <key>bilabialpercussive</key>
+    <string>bilabialpercussive.glif</string>
+    <key>blank</key>
+    <string>blank.glif</string>
     <key>bmacronbelow</key>
     <string>bmacronbelow.glif</string>
     <key>bmacronbelow.sc</key>
     <string>bmacronbelow.sc.glif</string>
+    <key>bmiddletilde</key>
+    <string>bmiddletilde.glif</string>
+    <key>bmod</key>
+    <string>bmod.glif</string>
+    <key>bpalatalhook</key>
+    <string>bpalatalhook.glif</string>
     <key>braceleft</key>
     <string>braceleft.glif</string>
     <key>braceright</key>
@@ -2238,8 +2962,354 @@
     <string>brevecomb_tildecomb.glif</string>
     <key>brevecomb_tildecomb.sc</key>
     <string>brevecomb_tildecomb.sc.glif</string>
+    <key>breveinvertedbelowcomb</key>
+    <string>breveinvertedbelowcomb.glif</string>
     <key>breveinvertedcomb</key>
     <string>breveinvertedcomb.glif</string>
+    <key>breveinverteddoublecomb</key>
+    <string>breveinverteddoublecomb.glif</string>
+    <key>breveinverteddoublecomb.spanstate0</key>
+    <string>breveinverteddoublecomb.spanstate0.glif</string>
+    <key>breveinverteddoublecomb.spanstate1</key>
+    <string>breveinverteddoublecomb.spanstate1.glif</string>
+    <key>breveinverteddoublecomb.spanstate10</key>
+    <string>breveinverteddoublecomb.spanstate10.glif</string>
+    <key>breveinverteddoublecomb.spanstate12</key>
+    <string>breveinverteddoublecomb.spanstate12.glif</string>
+    <key>breveinverteddoublecomb.spanstate13</key>
+    <string>breveinverteddoublecomb.spanstate13.glif</string>
+    <key>breveinverteddoublecomb.spanstate14</key>
+    <string>breveinverteddoublecomb.spanstate14.glif</string>
+    <key>breveinverteddoublecomb.spanstate15</key>
+    <string>breveinverteddoublecomb.spanstate15.glif</string>
+    <key>breveinverteddoublecomb.spanstate16</key>
+    <string>breveinverteddoublecomb.spanstate16.glif</string>
+    <key>breveinverteddoublecomb.spanstate17</key>
+    <string>breveinverteddoublecomb.spanstate17.glif</string>
+    <key>breveinverteddoublecomb.spanstate18</key>
+    <string>breveinverteddoublecomb.spanstate18.glif</string>
+    <key>breveinverteddoublecomb.spanstate19</key>
+    <string>breveinverteddoublecomb.spanstate19.glif</string>
+    <key>breveinverteddoublecomb.spanstate2</key>
+    <string>breveinverteddoublecomb.spanstate2.glif</string>
+    <key>breveinverteddoublecomb.spanstate20</key>
+    <string>breveinverteddoublecomb.spanstate20.glif</string>
+    <key>breveinverteddoublecomb.spanstate21</key>
+    <string>breveinverteddoublecomb.spanstate21.glif</string>
+    <key>breveinverteddoublecomb.spanstate22</key>
+    <string>breveinverteddoublecomb.spanstate22.glif</string>
+    <key>breveinverteddoublecomb.spanstate23</key>
+    <string>breveinverteddoublecomb.spanstate23.glif</string>
+    <key>breveinverteddoublecomb.spanstate24</key>
+    <string>breveinverteddoublecomb.spanstate24.glif</string>
+    <key>breveinverteddoublecomb.spanstate25</key>
+    <string>breveinverteddoublecomb.spanstate25.glif</string>
+    <key>breveinverteddoublecomb.spanstate26</key>
+    <string>breveinverteddoublecomb.spanstate26.glif</string>
+    <key>breveinverteddoublecomb.spanstate27</key>
+    <string>breveinverteddoublecomb.spanstate27.glif</string>
+    <key>breveinverteddoublecomb.spanstate28</key>
+    <string>breveinverteddoublecomb.spanstate28.glif</string>
+    <key>breveinverteddoublecomb.spanstate3</key>
+    <string>breveinverteddoublecomb.spanstate3.glif</string>
+    <key>breveinverteddoublecomb.spanstate30</key>
+    <string>breveinverteddoublecomb.spanstate30.glif</string>
+    <key>breveinverteddoublecomb.spanstate31</key>
+    <string>breveinverteddoublecomb.spanstate31.glif</string>
+    <key>breveinverteddoublecomb.spanstate32</key>
+    <string>breveinverteddoublecomb.spanstate32.glif</string>
+    <key>breveinverteddoublecomb.spanstate33</key>
+    <string>breveinverteddoublecomb.spanstate33.glif</string>
+    <key>breveinverteddoublecomb.spanstate35</key>
+    <string>breveinverteddoublecomb.spanstate35.glif</string>
+    <key>breveinverteddoublecomb.spanstate36</key>
+    <string>breveinverteddoublecomb.spanstate36.glif</string>
+    <key>breveinverteddoublecomb.spanstate37</key>
+    <string>breveinverteddoublecomb.spanstate37.glif</string>
+    <key>breveinverteddoublecomb.spanstate38</key>
+    <string>breveinverteddoublecomb.spanstate38.glif</string>
+    <key>breveinverteddoublecomb.spanstate39</key>
+    <string>breveinverteddoublecomb.spanstate39.glif</string>
+    <key>breveinverteddoublecomb.spanstate40</key>
+    <string>breveinverteddoublecomb.spanstate40.glif</string>
+    <key>breveinverteddoublecomb.spanstate41</key>
+    <string>breveinverteddoublecomb.spanstate41.glif</string>
+    <key>breveinverteddoublecomb.spanstate42</key>
+    <string>breveinverteddoublecomb.spanstate42.glif</string>
+    <key>breveinverteddoublecomb.spanstate43</key>
+    <string>breveinverteddoublecomb.spanstate43.glif</string>
+    <key>breveinverteddoublecomb.spanstate44</key>
+    <string>breveinverteddoublecomb.spanstate44.glif</string>
+    <key>breveinverteddoublecomb.spanstate45</key>
+    <string>breveinverteddoublecomb.spanstate45.glif</string>
+    <key>breveinverteddoublecomb.spanstate46</key>
+    <string>breveinverteddoublecomb.spanstate46.glif</string>
+    <key>breveinverteddoublecomb.spanstate47</key>
+    <string>breveinverteddoublecomb.spanstate47.glif</string>
+    <key>breveinverteddoublecomb.spanstate48</key>
+    <string>breveinverteddoublecomb.spanstate48.glif</string>
+    <key>breveinverteddoublecomb.spanstate49</key>
+    <string>breveinverteddoublecomb.spanstate49.glif</string>
+    <key>breveinverteddoublecomb.spanstate5</key>
+    <string>breveinverteddoublecomb.spanstate5.glif</string>
+    <key>breveinverteddoublecomb.spanstate50</key>
+    <string>breveinverteddoublecomb.spanstate50.glif</string>
+    <key>breveinverteddoublecomb.spanstate51</key>
+    <string>breveinverteddoublecomb.spanstate51.glif</string>
+    <key>breveinverteddoublecomb.spanstate52</key>
+    <string>breveinverteddoublecomb.spanstate52.glif</string>
+    <key>breveinverteddoublecomb.spanstate53</key>
+    <string>breveinverteddoublecomb.spanstate53.glif</string>
+    <key>breveinverteddoublecomb.spanstate54</key>
+    <string>breveinverteddoublecomb.spanstate54.glif</string>
+    <key>breveinverteddoublecomb.spanstate55</key>
+    <string>breveinverteddoublecomb.spanstate55.glif</string>
+    <key>breveinverteddoublecomb.spanstate56</key>
+    <string>breveinverteddoublecomb.spanstate56.glif</string>
+    <key>breveinverteddoublecomb.spanstate57</key>
+    <string>breveinverteddoublecomb.spanstate57.glif</string>
+    <key>breveinverteddoublecomb.spanstate58</key>
+    <string>breveinverteddoublecomb.spanstate58.glif</string>
+    <key>breveinverteddoublecomb.spanstate59</key>
+    <string>breveinverteddoublecomb.spanstate59.glif</string>
+    <key>breveinverteddoublecomb.spanstate6</key>
+    <string>breveinverteddoublecomb.spanstate6.glif</string>
+    <key>breveinverteddoublecomb.spanstate60</key>
+    <string>breveinverteddoublecomb.spanstate60.glif</string>
+    <key>breveinverteddoublecomb.spanstate61</key>
+    <string>breveinverteddoublecomb.spanstate61.glif</string>
+    <key>breveinverteddoublecomb.spanstate62</key>
+    <string>breveinverteddoublecomb.spanstate62.glif</string>
+    <key>breveinverteddoublecomb.spanstate63</key>
+    <string>breveinverteddoublecomb.spanstate63.glif</string>
+    <key>breveinverteddoublecomb.spanstate64</key>
+    <string>breveinverteddoublecomb.spanstate64.glif</string>
+    <key>breveinverteddoublecomb.spanstate65</key>
+    <string>breveinverteddoublecomb.spanstate65.glif</string>
+    <key>breveinverteddoublecomb.spanstate66</key>
+    <string>breveinverteddoublecomb.spanstate66.glif</string>
+    <key>breveinverteddoublecomb.spanstate8</key>
+    <string>breveinverteddoublecomb.spanstate8.glif</string>
+    <key>breveinverteddoublecomb.spanstate9</key>
+    <string>breveinverteddoublecomb.spanstate9.glif</string>
+    <key>breveinverteddoublecomb.spanup10</key>
+    <string>breveinverteddoublecomb.spanup10.glif</string>
+    <key>breveinverteddoublecomb.spanup100</key>
+    <string>breveinverteddoublecomb.spanup100.glif</string>
+    <key>breveinverteddoublecomb.spanup1000</key>
+    <string>breveinverteddoublecomb.spanup1000.glif</string>
+    <key>breveinverteddoublecomb.spanup1010</key>
+    <string>breveinverteddoublecomb.spanup1010.glif</string>
+    <key>breveinverteddoublecomb.spanup1020</key>
+    <string>breveinverteddoublecomb.spanup1020.glif</string>
+    <key>breveinverteddoublecomb.spanup1030</key>
+    <string>breveinverteddoublecomb.spanup1030.glif</string>
+    <key>breveinverteddoublecomb.spanup1040</key>
+    <string>breveinverteddoublecomb.spanup1040.glif</string>
+    <key>breveinverteddoublecomb.spanup1050</key>
+    <string>breveinverteddoublecomb.spanup1050.glif</string>
+    <key>breveinverteddoublecomb.spanup1060</key>
+    <string>breveinverteddoublecomb.spanup1060.glif</string>
+    <key>breveinverteddoublecomb.spanup1070</key>
+    <string>breveinverteddoublecomb.spanup1070.glif</string>
+    <key>breveinverteddoublecomb.spanup110</key>
+    <string>breveinverteddoublecomb.spanup110.glif</string>
+    <key>breveinverteddoublecomb.spanup120</key>
+    <string>breveinverteddoublecomb.spanup120.glif</string>
+    <key>breveinverteddoublecomb.spanup130</key>
+    <string>breveinverteddoublecomb.spanup130.glif</string>
+    <key>breveinverteddoublecomb.spanup140</key>
+    <string>breveinverteddoublecomb.spanup140.glif</string>
+    <key>breveinverteddoublecomb.spanup150</key>
+    <string>breveinverteddoublecomb.spanup150.glif</string>
+    <key>breveinverteddoublecomb.spanup160</key>
+    <string>breveinverteddoublecomb.spanup160.glif</string>
+    <key>breveinverteddoublecomb.spanup170</key>
+    <string>breveinverteddoublecomb.spanup170.glif</string>
+    <key>breveinverteddoublecomb.spanup180</key>
+    <string>breveinverteddoublecomb.spanup180.glif</string>
+    <key>breveinverteddoublecomb.spanup190</key>
+    <string>breveinverteddoublecomb.spanup190.glif</string>
+    <key>breveinverteddoublecomb.spanup20</key>
+    <string>breveinverteddoublecomb.spanup20.glif</string>
+    <key>breveinverteddoublecomb.spanup200</key>
+    <string>breveinverteddoublecomb.spanup200.glif</string>
+    <key>breveinverteddoublecomb.spanup210</key>
+    <string>breveinverteddoublecomb.spanup210.glif</string>
+    <key>breveinverteddoublecomb.spanup220</key>
+    <string>breveinverteddoublecomb.spanup220.glif</string>
+    <key>breveinverteddoublecomb.spanup230</key>
+    <string>breveinverteddoublecomb.spanup230.glif</string>
+    <key>breveinverteddoublecomb.spanup240</key>
+    <string>breveinverteddoublecomb.spanup240.glif</string>
+    <key>breveinverteddoublecomb.spanup250</key>
+    <string>breveinverteddoublecomb.spanup250.glif</string>
+    <key>breveinverteddoublecomb.spanup260</key>
+    <string>breveinverteddoublecomb.spanup260.glif</string>
+    <key>breveinverteddoublecomb.spanup270</key>
+    <string>breveinverteddoublecomb.spanup270.glif</string>
+    <key>breveinverteddoublecomb.spanup280</key>
+    <string>breveinverteddoublecomb.spanup280.glif</string>
+    <key>breveinverteddoublecomb.spanup290</key>
+    <string>breveinverteddoublecomb.spanup290.glif</string>
+    <key>breveinverteddoublecomb.spanup30</key>
+    <string>breveinverteddoublecomb.spanup30.glif</string>
+    <key>breveinverteddoublecomb.spanup300</key>
+    <string>breveinverteddoublecomb.spanup300.glif</string>
+    <key>breveinverteddoublecomb.spanup310</key>
+    <string>breveinverteddoublecomb.spanup310.glif</string>
+    <key>breveinverteddoublecomb.spanup320</key>
+    <string>breveinverteddoublecomb.spanup320.glif</string>
+    <key>breveinverteddoublecomb.spanup330</key>
+    <string>breveinverteddoublecomb.spanup330.glif</string>
+    <key>breveinverteddoublecomb.spanup340</key>
+    <string>breveinverteddoublecomb.spanup340.glif</string>
+    <key>breveinverteddoublecomb.spanup350</key>
+    <string>breveinverteddoublecomb.spanup350.glif</string>
+    <key>breveinverteddoublecomb.spanup360</key>
+    <string>breveinverteddoublecomb.spanup360.glif</string>
+    <key>breveinverteddoublecomb.spanup370</key>
+    <string>breveinverteddoublecomb.spanup370.glif</string>
+    <key>breveinverteddoublecomb.spanup380</key>
+    <string>breveinverteddoublecomb.spanup380.glif</string>
+    <key>breveinverteddoublecomb.spanup390</key>
+    <string>breveinverteddoublecomb.spanup390.glif</string>
+    <key>breveinverteddoublecomb.spanup40</key>
+    <string>breveinverteddoublecomb.spanup40.glif</string>
+    <key>breveinverteddoublecomb.spanup400</key>
+    <string>breveinverteddoublecomb.spanup400.glif</string>
+    <key>breveinverteddoublecomb.spanup410</key>
+    <string>breveinverteddoublecomb.spanup410.glif</string>
+    <key>breveinverteddoublecomb.spanup420</key>
+    <string>breveinverteddoublecomb.spanup420.glif</string>
+    <key>breveinverteddoublecomb.spanup430</key>
+    <string>breveinverteddoublecomb.spanup430.glif</string>
+    <key>breveinverteddoublecomb.spanup440</key>
+    <string>breveinverteddoublecomb.spanup440.glif</string>
+    <key>breveinverteddoublecomb.spanup450</key>
+    <string>breveinverteddoublecomb.spanup450.glif</string>
+    <key>breveinverteddoublecomb.spanup460</key>
+    <string>breveinverteddoublecomb.spanup460.glif</string>
+    <key>breveinverteddoublecomb.spanup470</key>
+    <string>breveinverteddoublecomb.spanup470.glif</string>
+    <key>breveinverteddoublecomb.spanup480</key>
+    <string>breveinverteddoublecomb.spanup480.glif</string>
+    <key>breveinverteddoublecomb.spanup490</key>
+    <string>breveinverteddoublecomb.spanup490.glif</string>
+    <key>breveinverteddoublecomb.spanup50</key>
+    <string>breveinverteddoublecomb.spanup50.glif</string>
+    <key>breveinverteddoublecomb.spanup500</key>
+    <string>breveinverteddoublecomb.spanup500.glif</string>
+    <key>breveinverteddoublecomb.spanup510</key>
+    <string>breveinverteddoublecomb.spanup510.glif</string>
+    <key>breveinverteddoublecomb.spanup520</key>
+    <string>breveinverteddoublecomb.spanup520.glif</string>
+    <key>breveinverteddoublecomb.spanup530</key>
+    <string>breveinverteddoublecomb.spanup530.glif</string>
+    <key>breveinverteddoublecomb.spanup540</key>
+    <string>breveinverteddoublecomb.spanup540.glif</string>
+    <key>breveinverteddoublecomb.spanup550</key>
+    <string>breveinverteddoublecomb.spanup550.glif</string>
+    <key>breveinverteddoublecomb.spanup560</key>
+    <string>breveinverteddoublecomb.spanup560.glif</string>
+    <key>breveinverteddoublecomb.spanup570</key>
+    <string>breveinverteddoublecomb.spanup570.glif</string>
+    <key>breveinverteddoublecomb.spanup580</key>
+    <string>breveinverteddoublecomb.spanup580.glif</string>
+    <key>breveinverteddoublecomb.spanup590</key>
+    <string>breveinverteddoublecomb.spanup590.glif</string>
+    <key>breveinverteddoublecomb.spanup60</key>
+    <string>breveinverteddoublecomb.spanup60.glif</string>
+    <key>breveinverteddoublecomb.spanup600</key>
+    <string>breveinverteddoublecomb.spanup600.glif</string>
+    <key>breveinverteddoublecomb.spanup610</key>
+    <string>breveinverteddoublecomb.spanup610.glif</string>
+    <key>breveinverteddoublecomb.spanup620</key>
+    <string>breveinverteddoublecomb.spanup620.glif</string>
+    <key>breveinverteddoublecomb.spanup630</key>
+    <string>breveinverteddoublecomb.spanup630.glif</string>
+    <key>breveinverteddoublecomb.spanup640</key>
+    <string>breveinverteddoublecomb.spanup640.glif</string>
+    <key>breveinverteddoublecomb.spanup650</key>
+    <string>breveinverteddoublecomb.spanup650.glif</string>
+    <key>breveinverteddoublecomb.spanup660</key>
+    <string>breveinverteddoublecomb.spanup660.glif</string>
+    <key>breveinverteddoublecomb.spanup670</key>
+    <string>breveinverteddoublecomb.spanup670.glif</string>
+    <key>breveinverteddoublecomb.spanup680</key>
+    <string>breveinverteddoublecomb.spanup680.glif</string>
+    <key>breveinverteddoublecomb.spanup690</key>
+    <string>breveinverteddoublecomb.spanup690.glif</string>
+    <key>breveinverteddoublecomb.spanup70</key>
+    <string>breveinverteddoublecomb.spanup70.glif</string>
+    <key>breveinverteddoublecomb.spanup700</key>
+    <string>breveinverteddoublecomb.spanup700.glif</string>
+    <key>breveinverteddoublecomb.spanup710</key>
+    <string>breveinverteddoublecomb.spanup710.glif</string>
+    <key>breveinverteddoublecomb.spanup720</key>
+    <string>breveinverteddoublecomb.spanup720.glif</string>
+    <key>breveinverteddoublecomb.spanup730</key>
+    <string>breveinverteddoublecomb.spanup730.glif</string>
+    <key>breveinverteddoublecomb.spanup740</key>
+    <string>breveinverteddoublecomb.spanup740.glif</string>
+    <key>breveinverteddoublecomb.spanup750</key>
+    <string>breveinverteddoublecomb.spanup750.glif</string>
+    <key>breveinverteddoublecomb.spanup760</key>
+    <string>breveinverteddoublecomb.spanup760.glif</string>
+    <key>breveinverteddoublecomb.spanup770</key>
+    <string>breveinverteddoublecomb.spanup770.glif</string>
+    <key>breveinverteddoublecomb.spanup780</key>
+    <string>breveinverteddoublecomb.spanup780.glif</string>
+    <key>breveinverteddoublecomb.spanup790</key>
+    <string>breveinverteddoublecomb.spanup790.glif</string>
+    <key>breveinverteddoublecomb.spanup80</key>
+    <string>breveinverteddoublecomb.spanup80.glif</string>
+    <key>breveinverteddoublecomb.spanup800</key>
+    <string>breveinverteddoublecomb.spanup800.glif</string>
+    <key>breveinverteddoublecomb.spanup810</key>
+    <string>breveinverteddoublecomb.spanup810.glif</string>
+    <key>breveinverteddoublecomb.spanup820</key>
+    <string>breveinverteddoublecomb.spanup820.glif</string>
+    <key>breveinverteddoublecomb.spanup830</key>
+    <string>breveinverteddoublecomb.spanup830.glif</string>
+    <key>breveinverteddoublecomb.spanup840</key>
+    <string>breveinverteddoublecomb.spanup840.glif</string>
+    <key>breveinverteddoublecomb.spanup850</key>
+    <string>breveinverteddoublecomb.spanup850.glif</string>
+    <key>breveinverteddoublecomb.spanup860</key>
+    <string>breveinverteddoublecomb.spanup860.glif</string>
+    <key>breveinverteddoublecomb.spanup870</key>
+    <string>breveinverteddoublecomb.spanup870.glif</string>
+    <key>breveinverteddoublecomb.spanup880</key>
+    <string>breveinverteddoublecomb.spanup880.glif</string>
+    <key>breveinverteddoublecomb.spanup890</key>
+    <string>breveinverteddoublecomb.spanup890.glif</string>
+    <key>breveinverteddoublecomb.spanup90</key>
+    <string>breveinverteddoublecomb.spanup90.glif</string>
+    <key>breveinverteddoublecomb.spanup900</key>
+    <string>breveinverteddoublecomb.spanup900.glif</string>
+    <key>breveinverteddoublecomb.spanup910</key>
+    <string>breveinverteddoublecomb.spanup910.glif</string>
+    <key>breveinverteddoublecomb.spanup920</key>
+    <string>breveinverteddoublecomb.spanup920.glif</string>
+    <key>breveinverteddoublecomb.spanup930</key>
+    <string>breveinverteddoublecomb.spanup930.glif</string>
+    <key>breveinverteddoublecomb.spanup940</key>
+    <string>breveinverteddoublecomb.spanup940.glif</string>
+    <key>breveinverteddoublecomb.spanup950</key>
+    <string>breveinverteddoublecomb.spanup950.glif</string>
+    <key>breveinverteddoublecomb.spanup960</key>
+    <string>breveinverteddoublecomb.spanup960.glif</string>
+    <key>breveinverteddoublecomb.spanup970</key>
+    <string>breveinverteddoublecomb.spanup970.glif</string>
+    <key>breveinverteddoublecomb.spanup980</key>
+    <string>breveinverteddoublecomb.spanup980.glif</string>
+    <key>breveinverteddoublecomb.spanup990</key>
+    <string>breveinverteddoublecomb.spanup990.glif</string>
+    <key>bridgebelowcomb</key>
+    <string>bridgebelowcomb.glif</string>
+    <key>bridgeinvertedbelowcomb</key>
+    <string>bridgeinvertedbelowcomb.glif</string>
     <key>brokenbar</key>
     <string>brokenbar.glif</string>
     <key>bstroke</key>
@@ -2252,6 +3322,8 @@
     <string>c.glif</string>
     <key>c.sc</key>
     <string>c.sc.glif</string>
+    <key>cPalatalhook</key>
+    <string>cP_alatalhook.glif</string>
     <key>c_dieresiscomb</key>
     <string>c_dieresiscomb.glif</string>
     <key>c_dieresiscomb.sc</key>
@@ -2268,6 +3340,8 @@
     <string>caron.glif</string>
     <key>caron.sc</key>
     <string>caron.sc.glif</string>
+    <key>caronbelowcomb</key>
+    <string>caronbelowcomb.glif</string>
     <key>caroncomb</key>
     <string>caroncomb.glif</string>
     <key>caroncomb.alt</key>
@@ -2290,6 +3364,10 @@
     <string>ccircumflex.glif</string>
     <key>ccircumflex.sc</key>
     <string>ccircumflex.sc.glif</string>
+    <key>ccurl</key>
+    <string>ccurl.glif</string>
+    <key>ccurlmod</key>
+    <string>ccurlmod.glif</string>
     <key>cdotaccent</key>
     <string>cdotaccent.glif</string>
     <key>cdotaccent.sc</key>
@@ -2300,10 +3378,78 @@
     <string>cedillacomb.glif</string>
     <key>cent</key>
     <string>cent.glif</string>
+    <key>charactertie</key>
+    <string>charactertie.glif</string>
+    <key>che-cy</key>
+    <string>che-cy.glif</string>
+    <key>che-cy.loclBGR</key>
+    <string>che-cy.loclB_G_R_.glif</string>
+    <key>che-cy.sc</key>
+    <string>che-cy.sc.glif</string>
+    <key>cheabkhasian-cy</key>
+    <string>cheabkhasian-cy.glif</string>
+    <key>cheabkhasian-cy.sc</key>
+    <string>cheabkhasian-cy.sc.glif</string>
+    <key>chedescender-cy</key>
+    <string>chedescender-cy.glif</string>
+    <key>chedescender-cy.sc</key>
+    <string>chedescender-cy.sc.glif</string>
+    <key>chedescenderabkhasian-cy</key>
+    <string>chedescenderabkhasian-cy.glif</string>
+    <key>chedescenderabkhasian-cy.sc</key>
+    <string>chedescenderabkhasian-cy.sc.glif</string>
+    <key>chedieresis-cy</key>
+    <string>chedieresis-cy.glif</string>
+    <key>chedieresis-cy.loclBGR</key>
+    <string>chedieresis-cy.loclB_G_R_.glif</string>
+    <key>chedieresis-cy.sc</key>
+    <string>chedieresis-cy.sc.glif</string>
+    <key>chekhakassian-cy</key>
+    <string>chekhakassian-cy.glif</string>
+    <key>chekhakassian-cy.sc</key>
+    <string>chekhakassian-cy.sc.glif</string>
+    <key>chemod-cy</key>
+    <string>chemod-cy.glif</string>
+    <key>chesubscript-cy</key>
+    <string>chesubscript-cy.glif</string>
+    <key>cheverticalstroke-cy</key>
+    <string>cheverticalstroke-cy.glif</string>
+    <key>cheverticalstroke-cy.sc</key>
+    <string>cheverticalstroke-cy.sc.glif</string>
     <key>chi</key>
     <string>chi.glif</string>
+    <key>chi-latin</key>
+    <string>chi-latin.glif</string>
+    <key>chi.ipa</key>
+    <string>chi.ipa.glif</string>
     <key>chi.sc</key>
     <string>chi.sc.glif</string>
+    <key>chimod</key>
+    <string>chimod.glif</string>
+    <key>chimod.ipa</key>
+    <string>chimod.ipa.glif</string>
+    <key>chineseToneYangPingmod</key>
+    <string>chineseT_oneY_angP_ingmod.glif</string>
+    <key>chineseToneYangQumod</key>
+    <string>chineseT_oneY_angQ_umod.glif</string>
+    <key>chineseToneYangRumod</key>
+    <string>chineseT_oneY_angR_umod.glif</string>
+    <key>chineseToneYangShangmod</key>
+    <string>chineseT_oneY_angS_hangmod.glif</string>
+    <key>chineseToneYinPingmod</key>
+    <string>chineseT_oneY_inP_ingmod.glif</string>
+    <key>chineseToneYinQumod</key>
+    <string>chineseT_oneY_inQ_umod.glif</string>
+    <key>chineseToneYinRumod</key>
+    <string>chineseT_oneY_inR_umod.glif</string>
+    <key>chineseToneYinShangmod</key>
+    <string>chineseT_oneY_inS_hangmod.glif</string>
+    <key>chisubscript</key>
+    <string>chisubscript.glif</string>
+    <key>chisubscript.ipa</key>
+    <string>chisubscript.ipa.glif</string>
+    <key>chook</key>
+    <string>chook.glif</string>
     <key>circumflex</key>
     <string>circumflex.glif</string>
     <key>circumflex.sc</key>
@@ -2334,8 +3480,36 @@
     <string>circumflexcomb_tildecomb.glif</string>
     <key>circumflexcomb_tildecomb.sc</key>
     <string>circumflexcomb_tildecomb.sc.glif</string>
+    <key>clickalveolar</key>
+    <string>clickalveolar.glif</string>
+    <key>clickalveolarmod</key>
+    <string>clickalveolarmod.glif</string>
+    <key>clickdental</key>
+    <string>clickdental.glif</string>
+    <key>clickdentalmod</key>
+    <string>clickdentalmod.glif</string>
+    <key>clicklateral</key>
+    <string>clicklateral.glif</string>
+    <key>clicklateralmod</key>
+    <string>clicklateralmod.glif</string>
+    <key>clickretroflex</key>
+    <string>clickretroflex.glif</string>
+    <key>clickretroflexhookretroflexmod</key>
+    <string>clickretroflexhookretroflexmod.glif</string>
+    <key>cmod</key>
+    <string>cmod.glif</string>
     <key>colon</key>
     <string>colon.glif</string>
+    <key>colonmod</key>
+    <string>colonmod.glif</string>
+    <key>colontriangularhalfmod</key>
+    <string>colontriangularhalfmod.glif</string>
+    <key>colontriangularhalfsuperior</key>
+    <string>colontriangularhalfsuperior.glif</string>
+    <key>colontriangularmod</key>
+    <string>colontriangularmod.glif</string>
+    <key>colontriangularsuperior</key>
+    <string>colontriangularsuperior.glif</string>
     <key>comma</key>
     <string>comma.glif</string>
     <key>commaabovecomb</key>
@@ -2370,6 +3544,8 @@
     <string>commaabovecomb_perispomenicomb.case.glif</string>
     <key>commaabovecomb_perispomenicomb.sc</key>
     <string>commaabovecomb_perispomenicomb.sc.glif</string>
+    <key>commaaboverightcomb</key>
+    <string>commaaboverightcomb.glif</string>
     <key>commaaccentcomb</key>
     <string>commaaccentcomb.glif</string>
     <key>commaaccentcomb.loclMAH</key>
@@ -2414,10 +3590,40 @@
     <string>commaturnedabovecomb.glif</string>
     <key>commaturnedabovecomb.sc</key>
     <string>commaturnedabovecomb.sc.glif</string>
+    <key>commaturnedmod</key>
+    <string>commaturnedmod.glif</string>
     <key>copyright</key>
     <string>copyright.glif</string>
+    <key>crossaccentmod</key>
+    <string>crossaccentmod.glif</string>
+    <key>cstretched</key>
+    <string>cstretched.glif</string>
+    <key>cstroke</key>
+    <string>cstroke.glif</string>
+    <key>cuatrillo</key>
+    <string>cuatrillo.glif</string>
     <key>currency</key>
     <string>currency.glif</string>
+    <key>cyrdelta.tex</key>
+    <string>cyrdelta.tex.glif</string>
+    <key>cyrdelta.tex.sc</key>
+    <string>cyrdelta.tex.sc.glif</string>
+    <key>cyrmhk.tex</key>
+    <string>cyrmhk.tex.glif</string>
+    <key>cyrmhk.tex.sc</key>
+    <string>cyrmhk.tex.sc.glif</string>
+    <key>cyrrdsc.tex</key>
+    <string>cyrrdsc.tex.glif</string>
+    <key>cyrrdsc.tex.sc</key>
+    <string>cyrrdsc.tex.sc.glif</string>
+    <key>cyrrhk.tex</key>
+    <string>cyrrhk.tex.glif</string>
+    <key>cyrrhk.tex.sc</key>
+    <string>cyrrhk.tex.sc.glif</string>
+    <key>cyrsacrs.tex</key>
+    <string>cyrsacrs.tex.glif</string>
+    <key>cyrsacrs.tex.sc</key>
+    <string>cyrsacrs.tex.sc.glif</string>
     <key>d</key>
     <string>d.glif</string>
     <key>d.sc</key>
@@ -2434,10 +3640,22 @@
     <string>dasiaperispomeni.glif</string>
     <key>dasiavaria</key>
     <string>dasiavaria.glif</string>
+    <key>dbdigraph</key>
+    <string>dbdigraph.glif</string>
+    <key>dblarchinvertedbelowcomb</key>
+    <string>dblarchinvertedbelowcomb.glif</string>
     <key>dblgravecomb</key>
     <string>dblgravecomb.glif</string>
     <key>dblgravecomb.sc</key>
     <string>dblgravecomb.sc.glif</string>
+    <key>dbllowlinecomb</key>
+    <string>dbllowlinecomb.glif</string>
+    <key>dbloverlinecomb</key>
+    <string>dbloverlinecomb.glif</string>
+    <key>dblverticalbar</key>
+    <string>dblverticalbar.glif</string>
+    <key>dblverticallineabovecomb</key>
+    <string>dblverticallineabovecomb.glif</string>
     <key>dcaron</key>
     <string>dcaron.glif</string>
     <key>dcaron.sc</key>
@@ -2454,6 +3672,8 @@
     <string>dcroat.glif</string>
     <key>dcroat.sc</key>
     <string>dcroat.sc.glif</string>
+    <key>dcurl</key>
+    <string>dcurl.glif</string>
     <key>ddotaccent</key>
     <string>ddotaccent.glif</string>
     <key>ddotaccent.sc</key>
@@ -2462,12 +3682,38 @@
     <string>ddotbelow.glif</string>
     <key>ddotbelow.sc</key>
     <string>ddotbelow.sc.glif</string>
+    <key>de-cy</key>
+    <string>de-cy.glif</string>
+    <key>de-cy.loclBGR</key>
+    <string>de-cy.loclB_G_R_.glif</string>
+    <key>de-cy.sc</key>
+    <string>de-cy.sc.glif</string>
     <key>degree</key>
     <string>degree.glif</string>
     <key>delta</key>
     <string>delta.glif</string>
     <key>delta.sc</key>
     <string>delta.sc.glif</string>
+    <key>deltamod</key>
+    <string>deltamod.glif</string>
+    <key>deltaturned</key>
+    <string>deltaturned.glif</string>
+    <key>demod-cy</key>
+    <string>demod-cy.glif</string>
+    <key>desubscript-cy</key>
+    <string>desubscript-cy.glif</string>
+    <key>dezh</key>
+    <string>dezh.glif</string>
+    <key>dezhmod</key>
+    <string>dezhmod.glif</string>
+    <key>dhook</key>
+    <string>dhook.glif</string>
+    <key>dhookandtail</key>
+    <string>dhookandtail.glif</string>
+    <key>dhookandtailmod</key>
+    <string>dhookandtailmod.glif</string>
+    <key>dhookmod</key>
+    <string>dhookmod.glif</string>
     <key>dialytikaoxia</key>
     <string>dialytikaoxia.glif</string>
     <key>dialytikaperispomeni</key>
@@ -2526,10 +3772,20 @@
     <string>digamma.sc.glif</string>
     <key>divide</key>
     <string>divide.glif</string>
+    <key>dje-cy</key>
+    <string>dje-cy.glif</string>
+    <key>dje-cy.sc</key>
+    <string>dje-cy.sc.glif</string>
+    <key>dleftmidhook</key>
+    <string>dleftmidhook.glif</string>
     <key>dmacronbelow</key>
     <string>dmacronbelow.glif</string>
     <key>dmacronbelow.sc</key>
     <string>dmacronbelow.sc.glif</string>
+    <key>dmiddletilde</key>
+    <string>dmiddletilde.glif</string>
+    <key>dmod</key>
+    <string>dmod.glif</string>
     <key>dollar</key>
     <string>dollar.glif</string>
     <key>dotaccent</key>
@@ -2542,12 +3798,146 @@
     <string>dotaccentcomb.sc.glif</string>
     <key>dotbelowcomb</key>
     <string>dotbelowcomb.glif</string>
+    <key>dothorizontalbarmod</key>
+    <string>dothorizontalbarmod.glif</string>
+    <key>dotslashmod</key>
+    <string>dotslashmod.glif</string>
+    <key>dotverticalbarmod</key>
+    <string>dotverticalbarmod.glif</string>
+    <key>doubleapostrophemod</key>
+    <string>doubleapostrophemod.glif</string>
+    <key>doublebrevebelowcomb</key>
+    <string>doublebrevebelowcomb.glif</string>
+    <key>doublebrevebelowcomb.span10</key>
+    <string>doublebrevebelowcomb.span10.glif</string>
+    <key>doublebrevebelowcomb.span100</key>
+    <string>doublebrevebelowcomb.span100.glif</string>
+    <key>doublebrevebelowcomb.span110</key>
+    <string>doublebrevebelowcomb.span110.glif</string>
+    <key>doublebrevebelowcomb.span120</key>
+    <string>doublebrevebelowcomb.span120.glif</string>
+    <key>doublebrevebelowcomb.span130</key>
+    <string>doublebrevebelowcomb.span130.glif</string>
+    <key>doublebrevebelowcomb.span140</key>
+    <string>doublebrevebelowcomb.span140.glif</string>
+    <key>doublebrevebelowcomb.span150</key>
+    <string>doublebrevebelowcomb.span150.glif</string>
+    <key>doublebrevebelowcomb.span160</key>
+    <string>doublebrevebelowcomb.span160.glif</string>
+    <key>doublebrevebelowcomb.span170</key>
+    <string>doublebrevebelowcomb.span170.glif</string>
+    <key>doublebrevebelowcomb.span180</key>
+    <string>doublebrevebelowcomb.span180.glif</string>
+    <key>doublebrevebelowcomb.span190</key>
+    <string>doublebrevebelowcomb.span190.glif</string>
+    <key>doublebrevebelowcomb.span20</key>
+    <string>doublebrevebelowcomb.span20.glif</string>
+    <key>doublebrevebelowcomb.span200</key>
+    <string>doublebrevebelowcomb.span200.glif</string>
+    <key>doublebrevebelowcomb.span210</key>
+    <string>doublebrevebelowcomb.span210.glif</string>
+    <key>doublebrevebelowcomb.span220</key>
+    <string>doublebrevebelowcomb.span220.glif</string>
+    <key>doublebrevebelowcomb.span230</key>
+    <string>doublebrevebelowcomb.span230.glif</string>
+    <key>doublebrevebelowcomb.span240</key>
+    <string>doublebrevebelowcomb.span240.glif</string>
+    <key>doublebrevebelowcomb.span250</key>
+    <string>doublebrevebelowcomb.span250.glif</string>
+    <key>doublebrevebelowcomb.span260</key>
+    <string>doublebrevebelowcomb.span260.glif</string>
+    <key>doublebrevebelowcomb.span270</key>
+    <string>doublebrevebelowcomb.span270.glif</string>
+    <key>doublebrevebelowcomb.span280</key>
+    <string>doublebrevebelowcomb.span280.glif</string>
+    <key>doublebrevebelowcomb.span290</key>
+    <string>doublebrevebelowcomb.span290.glif</string>
+    <key>doublebrevebelowcomb.span30</key>
+    <string>doublebrevebelowcomb.span30.glif</string>
+    <key>doublebrevebelowcomb.span300</key>
+    <string>doublebrevebelowcomb.span300.glif</string>
+    <key>doublebrevebelowcomb.span310</key>
+    <string>doublebrevebelowcomb.span310.glif</string>
+    <key>doublebrevebelowcomb.span320</key>
+    <string>doublebrevebelowcomb.span320.glif</string>
+    <key>doublebrevebelowcomb.span330</key>
+    <string>doublebrevebelowcomb.span330.glif</string>
+    <key>doublebrevebelowcomb.span40</key>
+    <string>doublebrevebelowcomb.span40.glif</string>
+    <key>doublebrevebelowcomb.span50</key>
+    <string>doublebrevebelowcomb.span50.glif</string>
+    <key>doublebrevebelowcomb.span60</key>
+    <string>doublebrevebelowcomb.span60.glif</string>
+    <key>doublebrevebelowcomb.span70</key>
+    <string>doublebrevebelowcomb.span70.glif</string>
+    <key>doublebrevebelowcomb.span80</key>
+    <string>doublebrevebelowcomb.span80.glif</string>
+    <key>doublebrevebelowcomb.span90</key>
+    <string>doublebrevebelowcomb.span90.glif</string>
     <key>doublemacronbelowcomb</key>
     <string>doublemacronbelowcomb.glif</string>
+    <key>doubleprimemod</key>
+    <string>doubleprimemod.glif</string>
+    <key>downArrow</key>
+    <string>downA_rrow.glif</string>
+    <key>downtackbelowcomb</key>
+    <string>downtackbelowcomb.glif</string>
+    <key>downtackmod</key>
+    <string>downtackmod.glif</string>
+    <key>dpalatalhook</key>
+    <string>dpalatalhook.glif</string>
+    <key>dtail</key>
+    <string>dtail.glif</string>
+    <key>dtailmod</key>
+    <string>dtailmod.glif</string>
+    <key>dzaltone</key>
+    <string>dzaltone.glif</string>
+    <key>dzaltonemod</key>
+    <string>dzaltonemod.glif</string>
+    <key>dzcurl</key>
+    <string>dzcurl.glif</string>
+    <key>dzcurlmod</key>
+    <string>dzcurlmod.glif</string>
+    <key>dze-cy</key>
+    <string>dze-cy.glif</string>
+    <key>dze-cy.sc</key>
+    <string>dze-cy.sc.glif</string>
+    <key>dzeabkhasian-cy</key>
+    <string>dzeabkhasian-cy.glif</string>
+    <key>dzeabkhasian-cy.sc</key>
+    <string>dzeabkhasian-cy.sc.glif</string>
+    <key>dzesubscript-cy</key>
+    <string>dzesubscript-cy.glif</string>
+    <key>dzhe-cy</key>
+    <string>dzhe-cy.glif</string>
+    <key>dzhe-cy.sc</key>
+    <string>dzhe-cy.sc.glif</string>
+    <key>dzhesubscript-cy</key>
+    <string>dzhesubscript-cy.glif</string>
+    <key>dzretroflexhook</key>
+    <string>dzretroflexhook.glif</string>
+    <key>dzretroflexhookmod</key>
+    <string>dzretroflexhookmod.glif</string>
+    <key>dzze-cy</key>
+    <string>dzze-cy.glif</string>
+    <key>dzze-cy.sc</key>
+    <string>dzze-cy.sc.glif</string>
+    <key>dzzemod-cy</key>
+    <string>dzzemod-cy.glif</string>
     <key>e</key>
     <string>e.glif</string>
+    <key>e-cy</key>
+    <string>e-cy.glif</string>
+    <key>e-cy.sc</key>
+    <string>e-cy.sc.glif</string>
     <key>e.sc</key>
     <string>e.sc.glif</string>
+    <key>eOpenmod</key>
+    <string>eO_penmod.glif</string>
+    <key>eTurnedopen</key>
+    <string>eT_urnedopen.glif</string>
+    <key>eTurnedopenmod</key>
+    <string>eT_urnedopenmod.glif</string>
     <key>eacute</key>
     <string>eacute.glif</string>
     <key>eacute.sc</key>
@@ -2610,6 +4000,10 @@
     <string>edblgrave.sc.glif</string>
     <key>edieresis</key>
     <string>edieresis.glif</string>
+    <key>edieresis-cy</key>
+    <string>edieresis-cy.glif</string>
+    <key>edieresis-cy.sc</key>
+    <string>edieresis-cy.sc.glif</string>
     <key>edieresis.sc</key>
     <string>edieresis.sc.glif</string>
     <key>edotaccent</key>
@@ -2628,6 +4022,18 @@
     <string>edotbelow.glif</string>
     <key>edotbelow.sc</key>
     <string>edotbelow.sc.glif</string>
+    <key>ef-cy</key>
+    <string>ef-cy.glif</string>
+    <key>ef-cy.loclBGR</key>
+    <string>ef-cy.loclB_G_R_.glif</string>
+    <key>ef-cy.sc</key>
+    <string>ef-cy.sc.glif</string>
+    <key>ef-cy.sc.loclBGR</key>
+    <string>ef-cy.sc.loclB_G_R_.glif</string>
+    <key>efmod-cy</key>
+    <string>efmod-cy.glif</string>
+    <key>efsubscript-cy</key>
+    <string>efsubscript-cy.glif</string>
     <key>egrave</key>
     <string>egrave.glif</string>
     <key>egrave.sc</key>
@@ -2654,12 +4060,42 @@
     <string>eightinferior.glif</string>
     <key>eightsuperior</key>
     <string>eightsuperior.glif</string>
+    <key>einferior</key>
+    <string>einferior.glif</string>
     <key>einvertedbreve</key>
     <string>einvertedbreve.glif</string>
     <key>einvertedbreve.sc</key>
     <string>einvertedbreve.sc.glif</string>
+    <key>el-cy</key>
+    <string>el-cy.glif</string>
+    <key>el-cy.loclBGR</key>
+    <string>el-cy.loclB_G_R_.glif</string>
+    <key>el-cy.sc</key>
+    <string>el-cy.sc.glif</string>
+    <key>el-cy.sc.loclBGR</key>
+    <string>el-cy.sc.loclB_G_R_.glif</string>
+    <key>eldescender-cy</key>
+    <string>eldescender-cy.glif</string>
+    <key>eldescender-cy.sc</key>
+    <string>eldescender-cy.sc.glif</string>
+    <key>elhook-cy</key>
+    <string>elhook-cy.glif</string>
+    <key>elhook-cy.sc</key>
+    <string>elhook-cy.sc.glif</string>
     <key>ellipsis</key>
     <string>ellipsis.glif</string>
+    <key>elmod-cy</key>
+    <string>elmod-cy.glif</string>
+    <key>elsubscript-cy</key>
+    <string>elsubscript-cy.glif</string>
+    <key>eltail-cy</key>
+    <string>eltail-cy.glif</string>
+    <key>eltail-cy.sc</key>
+    <string>eltail-cy.sc.glif</string>
+    <key>em-cy</key>
+    <string>em-cy.glif</string>
+    <key>em-cy.sc</key>
+    <string>em-cy.sc.glif</string>
     <key>emacron</key>
     <string>emacron.glif</string>
     <key>emacron.sc</key>
@@ -2674,16 +4110,64 @@
     <string>emacrongrave.sc.glif</string>
     <key>emdash</key>
     <string>emdash.glif</string>
+    <key>emmod-cy</key>
+    <string>emmod-cy.glif</string>
+    <key>emod</key>
+    <string>emod.glif</string>
+    <key>emod-cy</key>
+    <string>emod-cy.glif</string>
     <key>emquad</key>
     <string>emquad.glif</string>
     <key>emspace</key>
     <string>emspace.glif</string>
+    <key>emtail-cy</key>
+    <string>emtail-cy.glif</string>
+    <key>emtail-cy.sc</key>
+    <string>emtail-cy.sc.glif</string>
+    <key>en-cy</key>
+    <string>en-cy.glif</string>
+    <key>en-cy.loclBGR</key>
+    <string>en-cy.loclB_G_R_.glif</string>
+    <key>en-cy.sc</key>
+    <string>en-cy.sc.glif</string>
     <key>endash</key>
     <string>endash.glif</string>
+    <key>endescender-cy</key>
+    <string>endescender-cy.glif</string>
+    <key>endescender-cy.sc</key>
+    <string>endescender-cy.sc.glif</string>
+    <key>endhightonemod</key>
+    <string>endhightonemod.glif</string>
+    <key>endlowtonemod</key>
+    <string>endlowtonemod.glif</string>
+    <key>eng</key>
+    <string>eng.glif</string>
+    <key>enge-cy</key>
+    <string>enge-cy.glif</string>
+    <key>enge-cy.sc</key>
+    <string>enge-cy.sc.glif</string>
+    <key>engmod</key>
+    <string>engmod.glif</string>
+    <key>enhook-cy</key>
+    <string>enhook-cy.glif</string>
+    <key>enhook-cy.sc</key>
+    <string>enhook-cy.sc.glif</string>
+    <key>enlefthook-cy</key>
+    <string>enlefthook-cy.glif</string>
+    <key>enlefthook-cy.sc</key>
+    <string>enlefthook-cy.sc.glif</string>
+    <key>enmod-cy</key>
+    <string>enmod-cy.glif</string>
+    <key>enotch</key>
+    <string>enotch.glif</string>
     <key>enquad</key>
     <string>enquad.glif</string>
     <key>enspace</key>
     <string>enspace.glif</string>
+    <key>entail-cy</key>
+    <string>entail-cy.glif</string>
+    <key>entail-cy.sc</key>
+    <string>entail-cy.sc.glif</string>
     <key>eogonek</key>
     <string>eogonek.glif</string>
     <key>eogonek.sc</key>
@@ -2696,6 +4180,24 @@
     <string>eogonek_tildecomb.glif</string>
     <key>eogonek_tildecomb.sc</key>
     <string>eogonek_tildecomb.sc.glif</string>
+    <key>eopen</key>
+    <string>eopen.glif</string>
+    <key>eopenclosed</key>
+    <string>eopenclosed.glif</string>
+    <key>eopenretroflexhook</key>
+    <string>eopenretroflexhook.glif</string>
+    <key>eopenreversed</key>
+    <string>eopenreversed.glif</string>
+    <key>eopenreversedclosed</key>
+    <string>eopenreversedclosed.glif</string>
+    <key>eopenreversedclosedmod</key>
+    <string>eopenreversedclosedmod.glif</string>
+    <key>eopenreversedhook</key>
+    <string>eopenreversedhook.glif</string>
+    <key>eopenreversedmod</key>
+    <string>eopenreversedmod.glif</string>
+    <key>eopenreversedretroflexhook</key>
+    <string>eopenreversedretroflexhook.glif</string>
     <key>epsilon</key>
     <string>epsilon.glif</string>
     <key>epsilon.commaabovecomb_perispomenicomb.polytonic.brevecomb.noaccent.sc</key>
@@ -2796,6 +4298,56 @@
     <string>epsilonvaria.sc.glif</string>
     <key>equal</key>
     <string>equal.glif</string>
+    <key>equalbelowcomb</key>
+    <string>equalbelowcomb.glif</string>
+    <key>er-cy</key>
+    <string>er-cy.glif</string>
+    <key>er-cy.sc</key>
+    <string>er-cy.sc.glif</string>
+    <key>eretroflexhook</key>
+    <string>eretroflexhook.glif</string>
+    <key>ereversed</key>
+    <string>ereversed.glif</string>
+    <key>ereversed-cy</key>
+    <string>ereversed-cy.glif</string>
+    <key>ereversed-cy.sc</key>
+    <string>ereversed-cy.sc.glif</string>
+    <key>ereversedmod</key>
+    <string>ereversedmod.glif</string>
+    <key>ermod-cy</key>
+    <string>ermod-cy.glif</string>
+    <key>ertick-cy</key>
+    <string>ertick-cy.glif</string>
+    <key>ertick-cy.sc</key>
+    <string>ertick-cy.sc.glif</string>
+    <key>es-cy</key>
+    <string>es-cy.glif</string>
+    <key>es-cy.sc</key>
+    <string>es-cy.sc.glif</string>
+    <key>esdescender-cy</key>
+    <string>esdescender-cy.glif</string>
+    <key>esdescender-cy.sc</key>
+    <string>esdescender-cy.sc.glif</string>
+    <key>esdescendermod-cy</key>
+    <string>esdescendermod-cy.glif</string>
+    <key>esh</key>
+    <string>esh.glif</string>
+    <key>eshcurl</key>
+    <string>eshcurl.glif</string>
+    <key>eshmod</key>
+    <string>eshmod.glif</string>
+    <key>eshpalatalhook</key>
+    <string>eshpalatalhook.glif</string>
+    <key>eshretroflexhook</key>
+    <string>eshretroflexhook.glif</string>
+    <key>eshreversedloop</key>
+    <string>eshreversedloop.glif</string>
+    <key>eshsquatreversed</key>
+    <string>eshsquatreversed.glif</string>
+    <key>esmod-cy</key>
+    <string>esmod-cy.glif</string>
+    <key>essubscript-cy</key>
+    <string>essubscript-cy.glif</string>
     <key>eta</key>
     <string>eta.glif</string>
     <key>eta.perispomenicomb.polytonic.brevecomb.noaccent.sc</key>
@@ -3008,6 +4560,8 @@
     <string>eth.glif</string>
     <key>eth.sc</key>
     <string>eth.sc.glif</string>
+    <key>ethmod</key>
+    <string>ethmod.glif</string>
     <key>etilde</key>
     <string>etilde.glif</string>
     <key>etilde.sc</key>
@@ -3016,16 +4570,48 @@
     <string>etildebelow.glif</string>
     <key>etildebelow.sc</key>
     <string>etildebelow.sc.glif</string>
+    <key>eturned</key>
+    <string>eturned.glif</string>
+    <key>eturned.sc</key>
+    <string>eturned.sc.glif</string>
     <key>euro</key>
     <string>euro.glif</string>
     <key>exclam</key>
     <string>exclam.glif</string>
     <key>exclamdown</key>
     <string>exclamdown.glif</string>
+    <key>extraHighDottedLeftStemToneBarmod</key>
+    <string>extraH_ighD_ottedL_eftS_temT_oneB_armod.glif</string>
+    <key>extraHighDottedToneBarmod</key>
+    <string>extraH_ighD_ottedT_oneB_armod.glif</string>
+    <key>extraHighLeftStemToneBarmod</key>
+    <string>extraH_ighL_eftS_temT_oneB_armod.glif</string>
+    <key>extraLowDottedLeftStemToneBarmod</key>
+    <string>extraL_owD_ottedL_eftS_temT_oneB_armod.glif</string>
+    <key>extraLowDottedToneBarmod</key>
+    <string>extraL_owD_ottedT_oneB_armod.glif</string>
+    <key>extraLowLeftStemToneBarmod</key>
+    <string>extraL_owL_eftS_temT_oneB_armod.glif</string>
+    <key>ezh</key>
+    <string>ezh.glif</string>
+    <key>ezhcaron</key>
+    <string>ezhcaron.glif</string>
+    <key>ezhcurl</key>
+    <string>ezhcurl.glif</string>
+    <key>ezhmod</key>
+    <string>ezhmod.glif</string>
+    <key>ezhretroflexhook</key>
+    <string>ezhretroflexhook.glif</string>
+    <key>ezhreversed</key>
+    <string>ezhreversed.glif</string>
+    <key>ezhtail</key>
+    <string>ezhtail.glif</string>
     <key>f</key>
     <string>f.glif</string>
     <key>f.sc</key>
     <string>f.sc.glif</string>
+    <key>fStroke</key>
+    <string>fS_troke.glif</string>
     <key>f_b.liga</key>
     <string>f_b.liga.glif</string>
     <key>f_f.liga</key>
@@ -3076,12 +4662,22 @@
     <string>fdotaccent.glif</string>
     <key>fdotaccent.sc</key>
     <string>fdotaccent.sc.glif</string>
+    <key>fengdigraph</key>
+    <string>fengdigraph.glif</string>
+    <key>fengdigraphmod</key>
+    <string>fengdigraphmod.glif</string>
     <key>fi</key>
     <string>fi.glif</string>
     <key>fi.sc</key>
     <string>fi.sc.glif</string>
     <key>figurespace</key>
     <string>figurespace.glif</string>
+    <key>firsttonechinese</key>
+    <string>firsttonechinese.glif</string>
+    <key>fita-cy</key>
+    <string>fita-cy.glif</string>
+    <key>fita-cy.sc</key>
+    <string>fita-cy.sc.glif</string>
     <key>five</key>
     <string>five.glif</string>
     <key>five.dnom</key>
@@ -3108,6 +4704,10 @@
     <string>fl.sc.glif</string>
     <key>florin</key>
     <string>florin.glif</string>
+    <key>fmiddletilde</key>
+    <string>fmiddletilde.glif</string>
+    <key>fmod</key>
+    <string>fmod.glif</string>
     <key>four</key>
     <string>four.glif</string>
     <key>four.dnom</key>
@@ -3128,6 +4728,10 @@
     <string>fourperemspace.glif</string>
     <key>foursuperior</key>
     <string>foursuperior.glif</string>
+    <key>fourthtonechinese</key>
+    <string>fourthtonechinese.glif</string>
+    <key>fpalatalhook</key>
+    <string>fpalatalhook.glif</string>
     <key>fraction</key>
     <string>fraction.glif</string>
     <key>g</key>
@@ -3140,12 +4744,22 @@
     <string>gacute.sc.glif</string>
     <key>gamma</key>
     <string>gamma.glif</string>
+    <key>gamma-latin</key>
+    <string>gamma-latin.glif</string>
     <key>gamma.sc</key>
     <string>gamma.sc.glif</string>
+    <key>gammamod</key>
+    <string>gammamod.glif</string>
+    <key>gammamod-latin</key>
+    <string>gammamod-latin.glif</string>
+    <key>gammasubscript</key>
+    <string>gammasubscript.glif</string>
     <key>gbreve</key>
     <string>gbreve.glif</string>
     <key>gbreve.sc</key>
     <string>gbreve.sc.glif</string>
+    <key>gbridgeabovecomb</key>
+    <string>gbridgeabovecomb.glif</string>
     <key>gcaron</key>
     <string>gcaron.glif</string>
     <key>gcaron.sc</key>
@@ -3162,18 +4776,96 @@
     <string>gdotaccent.glif</string>
     <key>gdotaccent.sc</key>
     <string>gdotaccent.sc.glif</string>
+    <key>ge-cy</key>
+    <string>ge-cy.glif</string>
+    <key>ge-cy.loclBGR</key>
+    <string>ge-cy.loclB_G_R_.glif</string>
+    <key>ge-cy.sc</key>
+    <string>ge-cy.sc.glif</string>
+    <key>gedescender-cy</key>
+    <string>gedescender-cy.glif</string>
+    <key>gedescender-cy.sc</key>
+    <string>gedescender-cy.sc.glif</string>
+    <key>gemiddlehook-cy</key>
+    <string>gemiddlehook-cy.glif</string>
+    <key>gemiddlehook-cy.sc</key>
+    <string>gemiddlehook-cy.sc.glif</string>
     <key>germandbls</key>
     <string>germandbls.glif</string>
     <key>germandbls.sc</key>
     <string>germandbls.sc.glif</string>
+    <key>gestroke-cy</key>
+    <string>gestroke-cy.glif</string>
+    <key>gestroke-cy.sc</key>
+    <string>gestroke-cy.sc.glif</string>
+    <key>gestrokehook-cy</key>
+    <string>gestrokehook-cy.glif</string>
+    <key>gestrokehook-cy.sc</key>
+    <string>gestrokehook-cy.sc.glif</string>
+    <key>geupturn-cy</key>
+    <string>geupturn-cy.glif</string>
+    <key>geupturn-cy.sc</key>
+    <string>geupturn-cy.sc.glif</string>
+    <key>geupturnsubscript-cy</key>
+    <string>geupturnsubscript-cy.glif</string>
+    <key>ghemod-cy</key>
+    <string>ghemod-cy.glif</string>
+    <key>ghesubscript-cy</key>
+    <string>ghesubscript-cy.glif</string>
+    <key>ghook</key>
+    <string>ghook.glif</string>
+    <key>ghookmod</key>
+    <string>ghookmod.glif</string>
+    <key>ginsular</key>
+    <string>ginsular.glif</string>
+    <key>gje-cy</key>
+    <string>gje-cy.glif</string>
+    <key>gje-cy.loclBGR</key>
+    <string>gje-cy.loclB_G_R_.glif</string>
+    <key>gje-cy.sc</key>
+    <string>gje-cy.sc.glif</string>
+    <key>glottalinvertedstroke</key>
+    <string>glottalinvertedstroke.glif</string>
+    <key>glottalstop</key>
+    <string>glottalstop.glif</string>
+    <key>glottalstopcurlinverted</key>
+    <string>glottalstopcurlinverted.glif</string>
+    <key>glottalstopinverted</key>
+    <string>glottalstopinverted.glif</string>
+    <key>glottalstopmod</key>
+    <string>glottalstopmod.glif</string>
+    <key>glottalstopreversed</key>
+    <string>glottalstopreversed.glif</string>
+    <key>glottalstopreversedmod</key>
+    <string>glottalstopreversedmod.glif</string>
+    <key>glottalstopreversedsuperior</key>
+    <string>glottalstopreversedsuperior.glif</string>
+    <key>glottalstopsmall</key>
+    <string>glottalstopsmall.glif</string>
+    <key>glottalstopstroke</key>
+    <string>glottalstopstroke.glif</string>
+    <key>glottalstopstrokemod</key>
+    <string>glottalstopstrokemod.glif</string>
+    <key>glottalstopstrokereversed</key>
+    <string>glottalstopstrokereversed.glif</string>
+    <key>glottalstopstrokereversedmod</key>
+    <string>glottalstopstrokereversedmod.glif</string>
     <key>gmacron</key>
     <string>gmacron.glif</string>
     <key>gmacron.sc</key>
     <string>gmacron.sc.glif</string>
+    <key>gmod</key>
+    <string>gmod.glif</string>
+    <key>gpalatalhook</key>
+    <string>gpalatalhook.glif</string>
     <key>grave</key>
     <string>grave.glif</string>
     <key>grave.sc</key>
     <string>grave.sc.glif</string>
+    <key>graveacutegravecomb</key>
+    <string>graveacutegravecomb.glif</string>
+    <key>gravebelowcomb</key>
+    <string>gravebelowcomb.glif</string>
     <key>gravecomb</key>
     <string>gravecomb.glif</string>
     <key>gravecomb.allcaps</key>
@@ -3182,12 +4874,22 @@
     <string>gravecomb.case.glif</string>
     <key>gravecomb.sc</key>
     <string>gravecomb.sc.glif</string>
+    <key>gravelowmod</key>
+    <string>gravelowmod.glif</string>
+    <key>gravemacroncomb</key>
+    <string>gravemacroncomb.glif</string>
     <key>gravetonecomb</key>
     <string>gravetonecomb.glif</string>
     <key>greater</key>
     <string>greater.glif</string>
     <key>greaterequal</key>
     <string>greaterequal.glif</string>
+    <key>gsingle</key>
+    <string>gsingle.glif</string>
+    <key>gstroke</key>
+    <string>gstroke.glif</string>
+    <key>gturned</key>
+    <string>gturned.glif</string>
     <key>guillemetleft</key>
     <string>guillemetleft.glif</string>
     <key>guillemetright</key>
@@ -3200,12 +4902,48 @@
     <string>h.glif</string>
     <key>h.sc</key>
     <string>h.sc.glif</string>
+    <key>hPalatalhook</key>
+    <string>hP_alatalhook.glif</string>
+    <key>ha-cy</key>
+    <string>ha-cy.glif</string>
+    <key>ha-cy.sc</key>
+    <string>ha-cy.sc.glif</string>
+    <key>haabkhasian-cy</key>
+    <string>haabkhasian-cy.glif</string>
+    <key>haabkhasian-cy.sc</key>
+    <string>haabkhasian-cy.sc.glif</string>
+    <key>hadescender-cy</key>
+    <string>hadescender-cy.glif</string>
+    <key>hadescender-cy.sc</key>
+    <string>hadescender-cy.sc.glif</string>
+    <key>hahook-cy</key>
+    <string>hahook-cy.glif</string>
+    <key>hahook-cy.sc</key>
+    <string>hahook-cy.sc.glif</string>
     <key>hairspace</key>
     <string>hairspace.glif</string>
+    <key>hamod-cy</key>
+    <string>hamod-cy.glif</string>
+    <key>hardsign-cy</key>
+    <string>hardsign-cy.glif</string>
+    <key>hardsign-cy.loclBGR</key>
+    <string>hardsign-cy.loclB_G_R_.glif</string>
+    <key>hardsign-cy.sc</key>
+    <string>hardsign-cy.sc.glif</string>
+    <key>hardsignsubscript-cy</key>
+    <string>hardsignsubscript-cy.glif</string>
+    <key>hastroke-cy</key>
+    <string>hastroke-cy.glif</string>
+    <key>hastroke-cy.sc</key>
+    <string>hastroke-cy.sc.glif</string>
+    <key>hasubscript-cy</key>
+    <string>hasubscript-cy.glif</string>
     <key>hbar</key>
     <string>hbar.glif</string>
     <key>hbar.sc</key>
     <string>hbar.sc.glif</string>
+    <key>hbarmod</key>
+    <string>hbarmod.glif</string>
     <key>hbrevebelow</key>
     <string>hbrevebelow.glif</string>
     <key>hbrevebelow.sc</key>
@@ -3234,14 +4972,36 @@
     <string>hdotbelow.glif</string>
     <key>hdotbelow.sc</key>
     <string>hdotbelow.sc.glif</string>
+    <key>heng</key>
+    <string>heng.glif</string>
+    <key>henghook</key>
+    <string>henghook.glif</string>
+    <key>henghookmod</key>
+    <string>henghookmod.glif</string>
+    <key>hengmod</key>
+    <string>hengmod.glif</string>
     <key>heta</key>
     <string>heta.glif</string>
     <key>heta.sc</key>
     <string>heta.sc.glif</string>
+    <key>hhook</key>
+    <string>hhook.glif</string>
+    <key>hhookmod</key>
+    <string>hhookmod.glif</string>
+    <key>highDottedLeftStemToneBarmod</key>
+    <string>highD_ottedL_eftS_temT_oneB_armod.glif</string>
+    <key>highDottedToneBarmod</key>
+    <string>highD_ottedT_oneB_armod.glif</string>
+    <key>highLeftStemToneBarmod</key>
+    <string>highL_eftS_temT_oneB_armod.glif</string>
+    <key>hinferior</key>
+    <string>hinferior.glif</string>
     <key>hmacronbelow</key>
     <string>hmacronbelow.glif</string>
     <key>hmacronbelow.sc</key>
     <string>hmacronbelow.sc.glif</string>
+    <key>hmod</key>
+    <string>hmod.glif</string>
     <key>hookabovecomb</key>
     <string>hookabovecomb.glif</string>
     <key>hookabovecomb.sc</key>
@@ -3250,6 +5010,14 @@
     <string>horncomb.glif</string>
     <key>horncomb.sc</key>
     <string>horncomb.sc.glif</string>
+    <key>hturned</key>
+    <string>hturned.glif</string>
+    <key>hturnedfishhook</key>
+    <string>hturnedfishhook.glif</string>
+    <key>hturnedfishhookandtail</key>
+    <string>hturnedfishhookandtail.glif</string>
+    <key>hturnedmod</key>
+    <string>hturnedmod.glif</string>
     <key>hungarumlaut</key>
     <string>hungarumlaut.glif</string>
     <key>hungarumlaut.sc</key>
@@ -3258,12 +5026,24 @@
     <string>hungarumlautcomb.glif</string>
     <key>hungarumlautcomb.sc</key>
     <string>hungarumlautcomb.sc.glif</string>
+    <key>hwair</key>
+    <string>hwair.glif</string>
     <key>hyphen</key>
     <string>hyphen.glif</string>
     <key>i</key>
     <string>i.glif</string>
+    <key>i-cy</key>
+    <string>i-cy.glif</string>
+    <key>i-cy.dotless</key>
+    <string>i-cy.dotless.glif</string>
+    <key>i-cy.sc</key>
+    <string>i-cy.sc.glif</string>
     <key>i.sc</key>
     <string>i.sc.glif</string>
+    <key>iTurned</key>
+    <string>iT_urned.glif</string>
+    <key>iTurnedmod</key>
+    <string>iT_urnedmod.glif</string>
     <key>iacute</key>
     <string>iacute.glif</string>
     <key>iacute.sc</key>
@@ -3272,6 +5052,8 @@
     <string>ibreve.glif</string>
     <key>ibreve.sc</key>
     <string>ibreve.sc.glif</string>
+    <key>icapitalsmall</key>
+    <string>icapitalsmall.glif</string>
     <key>icaron</key>
     <string>icaron.glif</string>
     <key>icaron.sc</key>
@@ -3286,6 +5068,12 @@
     <string>idblgrave.sc.glif</string>
     <key>idieresis</key>
     <string>idieresis.glif</string>
+    <key>idieresis-cy</key>
+    <string>idieresis-cy.glif</string>
+    <key>idieresis-cy.loclBGR</key>
+    <string>idieresis-cy.loclB_G_R_.glif</string>
+    <key>idieresis-cy.sc</key>
+    <string>idieresis-cy.sc.glif</string>
     <key>idieresis.sc</key>
     <string>idieresis.sc.glif</string>
     <key>idieresisacute</key>
@@ -3304,6 +5092,22 @@
     <string>idotless.glif</string>
     <key>idotless.sc</key>
     <string>idotless.sc.glif</string>
+    <key>ie-cy</key>
+    <string>ie-cy.glif</string>
+    <key>ie-cy.sc</key>
+    <string>ie-cy.sc.glif</string>
+    <key>iebreve-cy</key>
+    <string>iebreve-cy.glif</string>
+    <key>iebreve-cy.sc</key>
+    <string>iebreve-cy.sc.glif</string>
+    <key>iegrave-cy</key>
+    <string>iegrave-cy.glif</string>
+    <key>iegrave-cy.sc</key>
+    <string>iegrave-cy.sc.glif</string>
+    <key>iemod-cy</key>
+    <string>iemod-cy.glif</string>
+    <key>iesubscript-cy</key>
+    <string>iesubscript-cy.glif</string>
     <key>igrave</key>
     <string>igrave.glif</string>
     <key>igrave.sc</key>
@@ -3312,34 +5116,76 @@
     <string>ihookabove.glif</string>
     <key>ihookabove.sc</key>
     <string>ihookabove.sc.glif</string>
+    <key>ii-cy</key>
+    <string>ii-cy.glif</string>
+    <key>ii-cy.loclBGR</key>
+    <string>ii-cy.loclB_G_R_.glif</string>
+    <key>ii-cy.sc</key>
+    <string>ii-cy.sc.glif</string>
+    <key>iigrave-cy</key>
+    <string>iigrave-cy.glif</string>
+    <key>iigrave-cy.loclBGR</key>
+    <string>iigrave-cy.loclB_G_R_.glif</string>
+    <key>iigrave-cy.sc</key>
+    <string>iigrave-cy.sc.glif</string>
+    <key>iimod-cy</key>
+    <string>iimod-cy.glif</string>
     <key>iinvertedbreve</key>
     <string>iinvertedbreve.glif</string>
     <key>iinvertedbreve.sc</key>
     <string>iinvertedbreve.sc.glif</string>
+    <key>iishort-cy</key>
+    <string>iishort-cy.glif</string>
+    <key>iishort-cy.loclBGR</key>
+    <string>iishort-cy.loclB_G_R_.glif</string>
+    <key>iishort-cy.sc</key>
+    <string>iishort-cy.sc.glif</string>
+    <key>iishorttail-cy</key>
+    <string>iishorttail-cy.glif</string>
+    <key>iishorttail-cy.sc</key>
+    <string>iishorttail-cy.sc.glif</string>
+    <key>iisubscript-cy</key>
+    <string>iisubscript-cy.glif</string>
     <key>ij</key>
     <string>ij.glif</string>
     <key>ij.sc</key>
     <string>ij.sc.glif</string>
     <key>imacron</key>
     <string>imacron.glif</string>
+    <key>imacron-cy</key>
+    <string>imacron-cy.glif</string>
+    <key>imacron-cy.loclBGR</key>
+    <string>imacron-cy.loclB_G_R_.glif</string>
+    <key>imacron-cy.sc</key>
+    <string>imacron-cy.sc.glif</string>
     <key>imacron.sc</key>
     <string>imacron.sc.glif</string>
     <key>imacron_gravecomb</key>
     <string>imacron_gravecomb.glif</string>
     <key>imacron_gravecomb.sc</key>
     <string>imacron_gravecomb.sc.glif</string>
+    <key>imod</key>
+    <string>imod.glif</string>
+    <key>imod-cy</key>
+    <string>imod-cy.glif</string>
     <key>increment</key>
     <string>increment.glif</string>
     <key>infinity</key>
     <string>infinity.glif</string>
     <key>integral</key>
     <string>integral.glif</string>
+    <key>io-cy</key>
+    <string>io-cy.glif</string>
+    <key>io-cy.sc</key>
+    <string>io-cy.sc.glif</string>
     <key>iogonek</key>
     <string>iogonek.glif</string>
     <key>iogonek.sc</key>
     <string>iogonek.sc.glif</string>
     <key>iota</key>
     <string>iota.glif</string>
+    <key>iota-latin</key>
+    <string>iota-latin.glif</string>
     <key>iota.adscript</key>
     <string>iota.adscript.glif</string>
     <key>iota.adscript.sc</key>
@@ -3410,6 +5256,8 @@
     <string>iotamacron.glif</string>
     <key>iotamacron.sc</key>
     <string>iotamacron.sc.glif</string>
+    <key>iotamod</key>
+    <string>iotamod.glif</string>
     <key>iotaoxia</key>
     <string>iotaoxia.glif</string>
     <key>iotaoxia.brevecomb.sc</key>
@@ -3454,6 +5302,8 @@
     <string>iotapsilivaria.macroncomb.sc.glif</string>
     <key>iotapsilivaria.sc</key>
     <string>iotapsilivaria.sc.glif</string>
+    <key>iotastroke</key>
+    <string>iotastroke.glif</string>
     <key>iotatonos</key>
     <string>iotatonos.glif</string>
     <key>iotatonos.brevecomb.sc</key>
@@ -3474,10 +5324,32 @@
     <string>iotavrachy.glif</string>
     <key>iotavrachy.sc</key>
     <string>iotavrachy.sc.glif</string>
+    <key>iretroflexhook</key>
+    <string>iretroflexhook.glif</string>
+    <key>iretroflexhook.dotless</key>
+    <string>iretroflexhook.dotless.glif</string>
+    <key>istroke</key>
+    <string>istroke.glif</string>
+    <key>istroke.dotless</key>
+    <string>istroke.dotless.glif</string>
+    <key>istrokemod</key>
+    <string>istrokemod.glif</string>
+    <key>isubscript</key>
+    <string>isubscript.glif</string>
+    <key>isubscript-cy</key>
+    <string>isubscript-cy.glif</string>
     <key>itilde</key>
     <string>itilde.glif</string>
     <key>itilde.sc</key>
     <string>itilde.sc.glif</string>
+    <key>izhitsa-cy</key>
+    <string>izhitsa-cy.glif</string>
+    <key>izhitsa-cy.sc</key>
+    <string>izhitsa-cy.sc.glif</string>
+    <key>izhitsadblgrave-cy</key>
+    <string>izhitsadblgrave-cy.glif</string>
+    <key>izhitsadblgrave-cy.sc</key>
+    <string>izhitsadblgrave-cy.sc.glif</string>
     <key>j</key>
     <string>j.glif</string>
     <key>j.sc</key>
@@ -3498,26 +5370,82 @@
     <string>jcircumflex.glif</string>
     <key>jcircumflex.sc</key>
     <string>jcircumflex.sc.glif</string>
+    <key>jcrossedtail</key>
+    <string>jcrossedtail.glif</string>
+    <key>jcrossedtail.dotless</key>
+    <string>jcrossedtail.dotless.glif</string>
+    <key>jcrossedtailmod</key>
+    <string>jcrossedtailmod.glif</string>
     <key>jdotless</key>
     <string>jdotless.glif</string>
     <key>jdotless.sc</key>
     <string>jdotless.sc.glif</string>
+    <key>jdotlessstroke</key>
+    <string>jdotlessstroke.glif</string>
+    <key>jdotlessstrokehook</key>
+    <string>jdotlessstrokehook.glif</string>
+    <key>jdotlessstrokehookmod</key>
+    <string>jdotlessstrokehookmod.glif</string>
+    <key>jdotlessstrokemod</key>
+    <string>jdotlessstrokemod.glif</string>
+    <key>je-cy</key>
+    <string>je-cy.glif</string>
+    <key>je-cy.dotless</key>
+    <string>je-cy.dotless.glif</string>
+    <key>je-cy.sc</key>
+    <string>je-cy.sc.glif</string>
+    <key>jemod-cy</key>
+    <string>jemod-cy.glif</string>
+    <key>jmod</key>
+    <string>jmod.glif</string>
+    <key>jsubscript</key>
+    <string>jsubscript.glif</string>
     <key>k</key>
     <string>k.glif</string>
     <key>k.sc</key>
     <string>k.sc.glif</string>
+    <key>ka-cy</key>
+    <string>ka-cy.glif</string>
+    <key>ka-cy.loclBGR</key>
+    <string>ka-cy.loclB_G_R_.glif</string>
+    <key>ka-cy.sc</key>
+    <string>ka-cy.sc.glif</string>
+    <key>kabashkir-cy</key>
+    <string>kabashkir-cy.glif</string>
+    <key>kabashkir-cy.sc</key>
+    <string>kabashkir-cy.sc.glif</string>
     <key>kacute</key>
     <string>kacute.glif</string>
     <key>kacute.sc</key>
     <string>kacute.sc.glif</string>
+    <key>kadescender-cy</key>
+    <string>kadescender-cy.glif</string>
+    <key>kadescender-cy.sc</key>
+    <string>kadescender-cy.sc.glif</string>
+    <key>kahook-cy</key>
+    <string>kahook-cy.glif</string>
+    <key>kahook-cy.sc</key>
+    <string>kahook-cy.sc.glif</string>
     <key>kaiSymbol</key>
     <string>kaiS_ymbol.glif</string>
     <key>kaiSymbol.sc</key>
     <string>kaiS_ymbol.sc.glif</string>
+    <key>kamod-cy</key>
+    <string>kamod-cy.glif</string>
     <key>kappa</key>
     <string>kappa.glif</string>
     <key>kappa.sc</key>
     <string>kappa.sc.glif</string>
+    <key>kastroke-cy</key>
+    <string>kastroke-cy.glif</string>
+    <key>kastroke-cy.sc</key>
+    <string>kastroke-cy.sc.glif</string>
+    <key>kasubscript-cy</key>
+    <string>kasubscript-cy.glif</string>
+    <key>kaverticalstroke-cy</key>
+    <string>kaverticalstroke-cy.glif</string>
+    <key>kaverticalstroke-cy.sc</key>
+    <string>kaverticalstroke-cy.sc.glif</string>
     <key>kcaron</key>
     <string>kcaron.glif</string>
     <key>kcaron.sc</key>
@@ -3530,10 +5458,24 @@
     <string>kdotbelow.glif</string>
     <key>kdotbelow.sc</key>
     <string>kdotbelow.sc.glif</string>
+    <key>kgreenlandic</key>
+    <string>kgreenlandic.glif</string>
+    <key>khook</key>
+    <string>khook.glif</string>
+    <key>kinferior</key>
+    <string>kinferior.glif</string>
+    <key>kje-cy</key>
+    <string>kje-cy.glif</string>
+    <key>kje-cy.loclBGR</key>
+    <string>kje-cy.loclB_G_R_.glif</string>
+    <key>kje-cy.sc</key>
+    <string>kje-cy.sc.glif</string>
     <key>kmacronbelow</key>
     <string>kmacronbelow.glif</string>
     <key>kmacronbelow.sc</key>
     <string>kmacronbelow.sc.glif</string>
+    <key>kmod</key>
+    <string>kmod.glif</string>
     <key>koppa</key>
     <string>koppa.glif</string>
     <key>koppa.sc</key>
@@ -3546,6 +5488,10 @@
     <string>koronis.glif</string>
     <key>koroniscomb</key>
     <string>koroniscomb.glif</string>
+    <key>kpalatalhook</key>
+    <string>kpalatalhook.glif</string>
+    <key>kturned</key>
+    <string>kturned.glif</string>
     <key>l</key>
     <string>l.glif</string>
     <key>l.sc</key>
@@ -3562,6 +5508,14 @@
     <string>lambda.glif</string>
     <key>lambda.sc</key>
     <string>lambda.sc.glif</string>
+    <key>lambdastroke-latin</key>
+    <string>lambdastroke-latin.glif</string>
+    <key>lbar</key>
+    <string>lbar.glif</string>
+    <key>lbelt</key>
+    <string>lbelt.glif</string>
+    <key>lbeltmod</key>
+    <string>lbeltmod.glif</string>
     <key>lcaron</key>
     <string>lcaron.glif</string>
     <key>lcaron.sc</key>
@@ -3578,6 +5532,8 @@
     <string>lcommaaccent.sc.glif</string>
     <key>lcommaaccent.sc.loclMAH</key>
     <string>lcommaaccent.sc.loclM_A_H_.glif</string>
+    <key>lcurl</key>
+    <string>lcurl.glif</string>
     <key>ldot</key>
     <string>ldot.glif</string>
     <key>ldot.sc</key>
@@ -3590,16 +5546,42 @@
     <string>ldotbelowmacron.glif</string>
     <key>ldotbelowmacron.sc</key>
     <string>ldotbelowmacron.sc.glif</string>
+    <key>leftangleabovecomb</key>
+    <string>leftangleabovecomb.glif</string>
+    <key>leftanglebracket-math</key>
+    <string>leftanglebracket-math.glif</string>
+    <key>lefttackbelowcomb</key>
+    <string>lefttackbelowcomb.glif</string>
     <key>less</key>
     <string>less.glif</string>
     <key>lessequal</key>
     <string>lessequal.glif</string>
+    <key>lezh</key>
+    <string>lezh.glif</string>
+    <key>lezhhookretroflexmod</key>
+    <string>lezhhookretroflexmod.glif</string>
+    <key>lezhmod</key>
+    <string>lezhmod.glif</string>
+    <key>lhookretroflex</key>
+    <string>lhookretroflex.glif</string>
+    <key>linferior</key>
+    <string>linferior.glif</string>
     <key>lira</key>
     <string>lira.glif</string>
+    <key>lje-cy</key>
+    <string>lje-cy.glif</string>
+    <key>lje-cy.sc</key>
+    <string>lje-cy.sc.glif</string>
     <key>lmacronbelow</key>
     <string>lmacronbelow.glif</string>
     <key>lmacronbelow.sc</key>
     <string>lmacronbelow.sc.glif</string>
+    <key>lmiddletilde</key>
+    <string>lmiddletilde.glif</string>
+    <key>lmiddletildemod</key>
+    <string>lmiddletildemod.glif</string>
+    <key>lmod</key>
+    <string>lmod.glif</string>
     <key>logicalnot</key>
     <string>logicalnot.glif</string>
     <key>longs</key>
@@ -3610,18 +5592,68 @@
     <string>longsdotaccent.glif</string>
     <key>longsdotaccent.sc</key>
     <string>longsdotaccent.sc.glif</string>
+    <key>lowDottedLeftStemToneBarmod</key>
+    <string>lowD_ottedL_eftS_temT_oneB_armod.glif</string>
+    <key>lowDottedToneBarmod</key>
+    <string>lowD_ottedT_oneB_armod.glif</string>
+    <key>lowLeftStemToneBarmod</key>
+    <string>lowL_eftS_temT_oneB_armod.glif</string>
+    <key>lowcircumflexmod</key>
+    <string>lowcircumflexmod.glif</string>
+    <key>lowdownarrowheadmod</key>
+    <string>lowdownarrowheadmod.glif</string>
     <key>lowernumeral-greek</key>
     <string>lowernumeral-greek.glif</string>
+    <key>lowerrightcorneranglemod</key>
+    <string>lowerrightcorneranglemod.glif</string>
+    <key>lowinvertedexclamationmarkmod</key>
+    <string>lowinvertedexclamationmarkmod.glif</string>
+    <key>lowleftarrowheadmod</key>
+    <string>lowleftarrowheadmod.glif</string>
+    <key>lowleftarrowmod</key>
+    <string>lowleftarrowmod.glif</string>
+    <key>lowlinecomb</key>
+    <string>lowlinecomb.glif</string>
+    <key>lowrightarrowheadmod</key>
+    <string>lowrightarrowheadmod.glif</string>
+    <key>lowringmod</key>
+    <string>lowringmod.glif</string>
+    <key>lowtildemod</key>
+    <string>lowtildemod.glif</string>
+    <key>lowuparrowheadmod</key>
+    <string>lowuparrowheadmod.glif</string>
     <key>lozenge</key>
     <string>lozenge.glif</string>
+    <key>lpalatalhook</key>
+    <string>lpalatalhook.glif</string>
+    <key>lpalatalhookmod</key>
+    <string>lpalatalhookmod.glif</string>
+    <key>lretroflexhookandbelt</key>
+    <string>lretroflexhookandbelt.glif</string>
+    <key>lretroflexhookandbeltmod</key>
+    <string>lretroflexhookandbeltmod.glif</string>
+    <key>lretroflexhookmod</key>
+    <string>lretroflexhookmod.glif</string>
+    <key>lsdigraph</key>
+    <string>lsdigraph.glif</string>
+    <key>lsdigraphmod</key>
+    <string>lsdigraphmod.glif</string>
     <key>lslash</key>
     <string>lslash.glif</string>
     <key>lslash.sc</key>
     <string>lslash.sc.glif</string>
+    <key>lzdigraph</key>
+    <string>lzdigraph.glif</string>
+    <key>lzdigraphmod</key>
+    <string>lzdigraphmod.glif</string>
     <key>m</key>
     <string>m.glif</string>
     <key>m.sc</key>
     <string>m.sc.glif</string>
+    <key>mSidewaysTurned</key>
+    <string>mS_idewaysT_urned.glif</string>
+    <key>mTurnedmod</key>
+    <string>mT_urnedmod.glif</string>
     <key>m_tildecomb</key>
     <string>m_tildecomb.glif</string>
     <key>m_tildecomb.sc</key>
@@ -3630,6 +5662,8 @@
     <string>macron.glif</string>
     <key>macron.sc</key>
     <string>macron.sc.glif</string>
+    <key>macronacutecomb</key>
+    <string>macronacutecomb.glif</string>
     <key>macronbelowcomb</key>
     <string>macronbelowcomb.glif</string>
     <key>macroncomb</key>
@@ -3644,6 +5678,8 @@
     <string>macroncomb.grek.sc.glif</string>
     <key>macroncomb.sc</key>
     <string>macroncomb.sc.glif</string>
+    <key>macronlowmod</key>
+    <string>macronlowmod.glif</string>
     <key>macute</key>
     <string>macute.glif</string>
     <key>macute.sc</key>
@@ -3718,10 +5754,48 @@
     <string>mfbG_reekS_wap03450314.ccmp.glif</string>
     <key>mfbGreekSwap03450342.ccmp</key>
     <string>mfbG_reekS_wap03450342.ccmp.glif</string>
+    <key>mhook</key>
+    <string>mhook.glif</string>
+    <key>mhookmod</key>
+    <string>mhookmod.glif</string>
     <key>micro</key>
     <string>micro.glif</string>
+    <key>midDottedLeftStemToneBarmod</key>
+    <string>midD_ottedL_eftS_temT_oneB_armod.glif</string>
+    <key>midDottedToneBarmod</key>
+    <string>midD_ottedT_oneB_armod.glif</string>
+    <key>midLeftStemToneBarmod</key>
+    <string>midL_eftS_temT_oneB_armod.glif</string>
+    <key>middledoubleacuteaccentmod</key>
+    <string>middledoubleacuteaccentmod.glif</string>
+    <key>middledoublegraveaccentmod</key>
+    <string>middledoublegraveaccentmod.glif</string>
+    <key>middlegraveaccentmod</key>
+    <string>middlegraveaccentmod.glif</string>
+    <key>minferior</key>
+    <string>minferior.glif</string>
     <key>minus</key>
     <string>minus.glif</string>
+    <key>minusbelowcomb</key>
+    <string>minusbelowcomb.glif</string>
+    <key>minusmod</key>
+    <string>minusmod.glif</string>
+    <key>mlonglegturned</key>
+    <string>mlonglegturned.glif</string>
+    <key>mlonglegturnedmod</key>
+    <string>mlonglegturnedmod.glif</string>
+    <key>mmiddletilde</key>
+    <string>mmiddletilde.glif</string>
+    <key>mmod</key>
+    <string>mmod.glif</string>
+    <key>modifierhardsign-cy</key>
+    <string>modifierhardsign-cy.glif</string>
+    <key>modifiersoftsign-cy</key>
+    <string>modifiersoftsign-cy.glif</string>
+    <key>mpalatalhook</key>
+    <string>mpalatalhook.glif</string>
+    <key>mturned</key>
+    <string>mturned.glif</string>
     <key>mu</key>
     <string>mu.glif</string>
     <key>mu.sc</key>
@@ -3756,6 +5830,8 @@
     <string>ncommaaccent.sc.glif</string>
     <key>ncommaaccent.sc.loclMAH</key>
     <string>ncommaaccent.sc.loclM_A_H_.glif</string>
+    <key>ncurl</key>
+    <string>ncurl.glif</string>
     <key>ndotaccent</key>
     <string>ndotaccent.glif</string>
     <key>ndotaccent.sc</key>
@@ -3764,10 +5840,16 @@
     <string>ndotbelow.glif</string>
     <key>ndotbelow.sc</key>
     <string>ndotbelow.sc.glif</string>
+    <key>neuter</key>
+    <string>neuter.glif</string>
     <key>ngrave</key>
     <string>ngrave.glif</string>
     <key>ngrave.sc</key>
     <string>ngrave.sc.glif</string>
+    <key>nhookleft</key>
+    <string>nhookleft.glif</string>
+    <key>nhookretroflex</key>
+    <string>nhookretroflex.glif</string>
     <key>nine</key>
     <string>nine.glif</string>
     <key>nine.dnom</key>
@@ -3786,12 +5868,32 @@
     <string>nineinferior.glif</string>
     <key>ninesuperior</key>
     <string>ninesuperior.glif</string>
+    <key>ninferior</key>
+    <string>ninferior.glif</string>
+    <key>nje-cy</key>
+    <string>nje-cy.glif</string>
+    <key>nje-cy.sc</key>
+    <string>nje-cy.sc.glif</string>
+    <key>nlefthookmod</key>
+    <string>nlefthookmod.glif</string>
+    <key>nlongrightleg</key>
+    <string>nlongrightleg.glif</string>
     <key>nmacronbelow</key>
     <string>nmacronbelow.glif</string>
     <key>nmacronbelow.sc</key>
     <string>nmacronbelow.sc.glif</string>
+    <key>nmiddletilde</key>
+    <string>nmiddletilde.glif</string>
+    <key>nmod</key>
+    <string>nmod.glif</string>
+    <key>northEastArrow</key>
+    <string>northE_astA_rrow.glif</string>
     <key>notequal</key>
     <string>notequal.glif</string>
+    <key>npalatalhook</key>
+    <string>npalatalhook.glif</string>
+    <key>nretroflexhookmod</key>
+    <string>nretroflexhookmod.glif</string>
     <key>ntilde</key>
     <string>ntilde.glif</string>
     <key>ntilde.sc</key>
@@ -3804,14 +5906,46 @@
     <string>numbersign.glif</string>
     <key>numeral-greek</key>
     <string>numeral-greek.glif</string>
+    <key>numero</key>
+    <string>numero.glif</string>
     <key>o</key>
     <string>o.glif</string>
+    <key>o-cy</key>
+    <string>o-cy.glif</string>
+    <key>o-cy.sc</key>
+    <string>o-cy.sc.glif</string>
     <key>o.sc</key>
     <string>o.sc.glif</string>
+    <key>oBottomhalf</key>
+    <string>oB_ottomhalf.glif</string>
+    <key>oBottomhalfmod</key>
+    <string>oB_ottomhalfmod.glif</string>
+    <key>oOpenmod</key>
+    <string>oO_penmod.glif</string>
+    <key>oSideways</key>
+    <string>oS_ideways.glif</string>
+    <key>oSidewaysOpen</key>
+    <string>oS_idewaysO_pen.glif</string>
+    <key>oTophalf</key>
+    <string>oT_ophalf.glif</string>
+    <key>oTophalfmod</key>
+    <string>oT_ophalfmod.glif</string>
     <key>oacute</key>
     <string>oacute.glif</string>
     <key>oacute.sc</key>
     <string>oacute.sc.glif</string>
+    <key>obarred</key>
+    <string>obarred.glif</string>
+    <key>obarred-cy</key>
+    <string>obarred-cy.glif</string>
+    <key>obarred-cy.sc</key>
+    <string>obarred-cy.sc.glif</string>
+    <key>obarreddieresis-cy</key>
+    <string>obarreddieresis-cy.glif</string>
+    <key>obarreddieresis-cy.sc</key>
+    <string>obarreddieresis-cy.sc.glif</string>
+    <key>obarredmod-cy</key>
+    <string>obarredmod-cy.glif</string>
     <key>obreve</key>
     <string>obreve.glif</string>
     <key>obreve.sc</key>
@@ -3850,6 +5984,10 @@
     <string>odblgrave.sc.glif</string>
     <key>odieresis</key>
     <string>odieresis.glif</string>
+    <key>odieresis-cy</key>
+    <string>odieresis-cy.glif</string>
+    <key>odieresis-cy.sc</key>
+    <string>odieresis-cy.sc.glif</string>
     <key>odieresis.sc</key>
     <string>odieresis.sc.glif</string>
     <key>odieresismacron</key>
@@ -3872,6 +6010,12 @@
     <string>oe.glif</string>
     <key>oe.sc</key>
     <string>oe.sc.glif</string>
+    <key>oeTurned</key>
+    <string>oeT_urned.glif</string>
+    <key>oemod</key>
+    <string>oemod.glif</string>
+    <key>oeopen</key>
+    <string>oeopen.glif</string>
     <key>ogonek</key>
     <string>ogonek.glif</string>
     <key>ogonekcomb</key>
@@ -3912,10 +6056,14 @@
     <string>ohungarumlaut.glif</string>
     <key>ohungarumlaut.sc</key>
     <string>ohungarumlaut.sc.glif</string>
+    <key>oinferior</key>
+    <string>oinferior.glif</string>
     <key>oinvertedbreve</key>
     <string>oinvertedbreve.glif</string>
     <key>oinvertedbreve.sc</key>
     <string>oinvertedbreve.sc.glif</string>
+    <key>olowringinside</key>
+    <string>olowringinside.glif</string>
     <key>omacron</key>
     <string>omacron.glif</string>
     <key>omacron.sc</key>
@@ -3942,6 +6090,10 @@
     <string>omega.perispomenicomb.polytonic.sc.glif</string>
     <key>omega.sc</key>
     <string>omega.sc.glif</string>
+    <key>omegaclosed-latin</key>
+    <string>omegaclosed-latin.glif</string>
+    <key>omegaclosedmod-latin</key>
+    <string>omegaclosedmod-latin.glif</string>
     <key>omegadasia</key>
     <string>omegadasia.glif</string>
     <key>omegadasia.brevecomb.sc</key>
@@ -4234,6 +6386,10 @@
     <string>omicronvaria.macroncomb.sc.glif</string>
     <key>omicronvaria.sc</key>
     <string>omicronvaria.sc.glif</string>
+    <key>omod</key>
+    <string>omod.glif</string>
+    <key>omod-cy</key>
+    <string>omod-cy.glif</string>
     <key>one</key>
     <string>one.glif</string>
     <key>one.dnom</key>
@@ -4266,6 +6422,12 @@
     <string>oogonekmacron.glif</string>
     <key>oogonekmacron.sc</key>
     <string>oogonekmacron.sc.glif</string>
+    <key>oopen</key>
+    <string>oopen.glif</string>
+    <key>oopenretroflexhook</key>
+    <string>oopenretroflexhook.glif</string>
+    <key>openshelfmod</key>
+    <string>openshelfmod.glif</string>
     <key>ordfeminine</key>
     <string>ordfeminine.glif</string>
     <key>ordmasculine</key>
@@ -4274,10 +6436,16 @@
     <string>oslash.glif</string>
     <key>oslash.sc</key>
     <string>oslash.sc.glif</string>
+    <key>oslashSideways</key>
+    <string>oslashS_ideways.glif</string>
     <key>oslashacute</key>
     <string>oslashacute.glif</string>
     <key>oslashacute.sc</key>
     <string>oslashacute.sc.glif</string>
+    <key>oslashmod</key>
+    <string>oslashmod.glif</string>
+    <key>osubscript-cy</key>
+    <string>osubscript-cy.glif</string>
     <key>otilde</key>
     <string>otilde.glif</string>
     <key>otilde.sc</key>
@@ -4294,6 +6462,8 @@
     <string>otildemacron.glif</string>
     <key>otildemacron.sc</key>
     <string>otildemacron.sc.glif</string>
+    <key>overlinecomb</key>
+    <string>overlinecomb.glif</string>
     <key>oxia</key>
     <string>oxia.glif</string>
     <key>p</key>
@@ -4304,6 +6474,18 @@
     <string>pacute.glif</string>
     <key>pacute.sc</key>
     <string>pacute.sc.glif</string>
+    <key>palatalhookcomb</key>
+    <string>palatalhookcomb.glif</string>
+    <key>palatalhookcomb.regularCurlEntry</key>
+    <string>palatalhookcomb.regularC_urlE_ntry.glif</string>
+    <key>palatalhookcomb.regularLongCurlEntry</key>
+    <string>palatalhookcomb.regularL_ongC_urlE_ntry.glif</string>
+    <key>palochka-cy</key>
+    <string>palochka-cy.glif</string>
+    <key>palochka-cy.sc</key>
+    <string>palochka-cy.sc.glif</string>
+    <key>palochkamod-cy</key>
+    <string>palochkamod-cy.glif</string>
     <key>pamphyliandigamma</key>
     <string>pamphyliandigamma.glif</string>
     <key>pamphyliandigamma.sc</key>
@@ -4320,6 +6502,22 @@
     <string>pdotaccent.glif</string>
     <key>pdotaccent.sc</key>
     <string>pdotaccent.sc.glif</string>
+    <key>pe-cy</key>
+    <string>pe-cy.glif</string>
+    <key>pe-cy.loclBGR</key>
+    <string>pe-cy.loclB_G_R_.glif</string>
+    <key>pe-cy.sc</key>
+    <string>pe-cy.sc.glif</string>
+    <key>pedescender-cy</key>
+    <string>pedescender-cy.glif</string>
+    <key>pedescender-cy.sc</key>
+    <string>pedescender-cy.sc.glif</string>
+    <key>pemiddlehook-cy</key>
+    <string>pemiddlehook-cy.glif</string>
+    <key>pemiddlehook-cy.sc</key>
+    <string>pemiddlehook-cy.sc.glif</string>
+    <key>pemod-cy</key>
+    <string>pemod-cy.glif</string>
     <key>percent</key>
     <string>percent.glif</string>
     <key>period</key>
@@ -4338,18 +6536,44 @@
     <string>perispomenicomb.sc.glif</string>
     <key>perthousand</key>
     <string>perthousand.glif</string>
+    <key>perthousandzero</key>
+    <string>perthousandzero.glif</string>
+    <key>pesubscript-cy</key>
+    <string>pesubscript-cy.glif</string>
     <key>phi</key>
     <string>phi.glif</string>
+    <key>phi-latin</key>
+    <string>phi-latin.glif</string>
     <key>phi.sc</key>
     <string>phi.sc.glif</string>
+    <key>phiModifier-latin</key>
+    <string>phiM_odifier-latin.glif</string>
+    <key>phimod</key>
+    <string>phimod.glif</string>
+    <key>phisubscript</key>
+    <string>phisubscript.glif</string>
+    <key>phook</key>
+    <string>phook.glif</string>
     <key>pi</key>
     <string>pi.glif</string>
     <key>pi.sc</key>
     <string>pi.sc.glif</string>
+    <key>pinferior</key>
+    <string>pinferior.glif</string>
     <key>plus</key>
     <string>plus.glif</string>
+    <key>plusbelowcomb</key>
+    <string>plusbelowcomb.glif</string>
     <key>plusminus</key>
     <string>plusminus.glif</string>
+    <key>plusmod</key>
+    <string>plusmod.glif</string>
+    <key>pmiddletilde</key>
+    <string>pmiddletilde.glif</string>
+    <key>pmod</key>
+    <string>pmod.glif</string>
+    <key>ppalatalhook</key>
+    <string>ppalatalhook.glif</string>
     <key>primemod</key>
     <string>primemod.glif</string>
     <key>product</key>
@@ -4368,6 +6592,8 @@
     <string>psiliperispomeni.glif</string>
     <key>psilivaria</key>
     <string>psilivaria.glif</string>
+    <key>pstroke</key>
+    <string>pstroke.glif</string>
     <key>punctuationspace</key>
     <string>punctuationspace.glif</string>
     <key>q</key>
@@ -4378,6 +6604,18 @@
     <string>q_tildecomb.glif</string>
     <key>q_tildecomb.sc</key>
     <string>q_tildecomb.sc.glif</string>
+    <key>qa-cy</key>
+    <string>qa-cy.glif</string>
+    <key>qa-cy.sc</key>
+    <string>qa-cy.sc.glif</string>
+    <key>qhook</key>
+    <string>qhook.glif</string>
+    <key>qhooktail</key>
+    <string>qhooktail.glif</string>
+    <key>qmod</key>
+    <string>qmod.glif</string>
+    <key>qpdigraph</key>
+    <string>qpdigraph.glif</string>
     <key>question</key>
     <string>question.glif</string>
     <key>questiondown</key>
@@ -4414,6 +6652,20 @@
     <string>racute.sc.glif</string>
     <key>radical</key>
     <string>radical.glif</string>
+    <key>raisedcolonmod</key>
+    <string>raisedcolonmod.glif</string>
+    <key>raiseddownarrowmod</key>
+    <string>raiseddownarrowmod.glif</string>
+    <key>raisedexclamationmarkmod</key>
+    <string>raisedexclamationmarkmod.glif</string>
+    <key>raisedinvertedexclamationmarkmod</key>
+    <string>raisedinvertedexclamationmarkmod.glif</string>
+    <key>raiseduparrowmod</key>
+    <string>raiseduparrowmod.glif</string>
+    <key>ramshorn</key>
+    <string>ramshorn.glif</string>
+    <key>ramshornmod</key>
+    <string>ramshornmod.glif</string>
     <key>rcaron</key>
     <string>rcaron.glif</string>
     <key>rcaron.sc</key>
@@ -4440,6 +6692,24 @@
     <string>rdotbelowmacron.sc.glif</string>
     <key>registered</key>
     <string>registered.glif</string>
+    <key>retroflexhookcomb</key>
+    <string>retroflexhookcomb.glif</string>
+    <key>retroflexhookcomb.regularCurlEntry</key>
+    <string>retroflexhookcomb.regularC_urlE_ntry.glif</string>
+    <key>retroflexhookcomb.regularLongCurlEntry</key>
+    <string>retroflexhookcomb.regularL_ongC_urlE_ntry.glif</string>
+    <key>reversedze-cy</key>
+    <string>reversedze-cy.glif</string>
+    <key>reversedze-cy.sc</key>
+    <string>reversedze-cy.sc.glif</string>
+    <key>rfishhook</key>
+    <string>rfishhook.glif</string>
+    <key>rfishhookmiddletilde</key>
+    <string>rfishhookmiddletilde.glif</string>
+    <key>rfishhookmod</key>
+    <string>rfishhookmod.glif</string>
+    <key>rfishhookreversed</key>
+    <string>rfishhookreversed.glif</string>
     <key>rho</key>
     <string>rho.glif</string>
     <key>rho.acutecomb.polytonic.brevecomb.noaccent.sc</key>
@@ -4516,10 +6786,22 @@
     <string>rhodasia.macroncomb.sc.glif</string>
     <key>rhodasia.sc</key>
     <string>rhodasia.sc.glif</string>
+    <key>rhookturned</key>
+    <string>rhookturned.glif</string>
+    <key>rhookturnedmod</key>
+    <string>rhookturnedmod.glif</string>
     <key>rhopsili</key>
     <string>rhopsili.glif</string>
     <key>rhopsili.sc</key>
     <string>rhopsili.sc.glif</string>
+    <key>rhosubscript</key>
+    <string>rhosubscript.glif</string>
+    <key>rhotichookmod</key>
+    <string>rhotichookmod.glif</string>
+    <key>rightanglebracket-math</key>
+    <string>rightanglebracket-math.glif</string>
+    <key>righttackbelowcomb</key>
+    <string>righttackbelowcomb.glif</string>
     <key>ring</key>
     <string>ring.glif</string>
     <key>ring.sc</key>
@@ -4532,16 +6814,52 @@
     <string>ringcomb.sc.glif</string>
     <key>ringhalfleft</key>
     <string>ringhalfleft.glif</string>
+    <key>ringhalfleftbelowcomb</key>
+    <string>ringhalfleftbelowcomb.glif</string>
+    <key>ringhalfleftcentered</key>
+    <string>ringhalfleftcentered.glif</string>
     <key>ringhalfright</key>
     <string>ringhalfright.glif</string>
+    <key>ringhalfrightbelowcomb</key>
+    <string>ringhalfrightbelowcomb.glif</string>
+    <key>ringhalfrightcentered</key>
+    <string>ringhalfrightcentered.glif</string>
     <key>rinvertedbreve</key>
     <string>rinvertedbreve.glif</string>
     <key>rinvertedbreve.sc</key>
     <string>rinvertedbreve.sc.glif</string>
+    <key>rlongleg</key>
+    <string>rlongleg.glif</string>
+    <key>rlonglegmod</key>
+    <string>rlonglegmod.glif</string>
+    <key>rlonglegturned</key>
+    <string>rlonglegturned.glif</string>
+    <key>rlonglegturnedhookretroflexmod</key>
+    <string>rlonglegturnedhookretroflexmod.glif</string>
     <key>rmacronbelow</key>
     <string>rmacronbelow.glif</string>
     <key>rmacronbelow.sc</key>
     <string>rmacronbelow.sc.glif</string>
+    <key>rmiddletilde</key>
+    <string>rmiddletilde.glif</string>
+    <key>rmiddletildeturned</key>
+    <string>rmiddletildeturned.glif</string>
+    <key>rmod</key>
+    <string>rmod.glif</string>
+    <key>rpalatalhook</key>
+    <string>rpalatalhook.glif</string>
+    <key>rstroke</key>
+    <string>rstroke.glif</string>
+    <key>rsubscript</key>
+    <string>rsubscript.glif</string>
+    <key>rtail</key>
+    <string>rtail.glif</string>
+    <key>rtailmod</key>
+    <string>rtailmod.glif</string>
+    <key>rturned</key>
+    <string>rturned.glif</string>
+    <key>rturnedmod</key>
+    <string>rturnedmod.glif</string>
     <key>s</key>
     <string>s.glif</string>
     <key>s.sc</key>
@@ -4586,6 +6904,26 @@
     <string>scedilla.sc.glif</string>
     <key>schwa</key>
     <string>schwa.glif</string>
+    <key>schwa-cy</key>
+    <string>schwa-cy.glif</string>
+    <key>schwa-cy.sc</key>
+    <string>schwa-cy.sc.glif</string>
+    <key>schwa.latn.sc</key>
+    <string>schwa.latn.sc.glif</string>
+    <key>schwadieresis-cy</key>
+    <string>schwadieresis-cy.glif</string>
+    <key>schwadieresis-cy.sc</key>
+    <string>schwadieresis-cy.sc.glif</string>
+    <key>schwahook</key>
+    <string>schwahook.glif</string>
+    <key>schwainferior</key>
+    <string>schwainferior.glif</string>
+    <key>schwamod</key>
+    <string>schwamod.glif</string>
+    <key>schwamod-cy</key>
+    <string>schwamod-cy.glif</string>
+    <key>schwaretroflexhook</key>
+    <string>schwaretroflexhook.glif</string>
     <key>scircumflex</key>
     <string>scircumflex.glif</string>
     <key>scircumflex.sc</key>
@@ -4594,6 +6932,12 @@
     <string>scommaaccent.glif</string>
     <key>scommaaccent.sc</key>
     <string>scommaaccent.sc.glif</string>
+    <key>scriptgmod</key>
+    <string>scriptgmod.glif</string>
+    <key>scurl</key>
+    <string>scurl.glif</string>
+    <key>scurlmod</key>
+    <string>scurlmod.glif</string>
     <key>sdotaccent</key>
     <string>sdotaccent.glif</string>
     <key>sdotaccent.sc</key>
@@ -4606,10 +6950,18 @@
     <string>sdotbelowdotaccent.glif</string>
     <key>sdotbelowdotaccent.sc</key>
     <string>sdotbelowdotaccent.sc.glif</string>
+    <key>seagullbelowcomb</key>
+    <string>seagullbelowcomb.glif</string>
+    <key>secondtonechinese</key>
+    <string>secondtonechinese.glif</string>
     <key>section</key>
     <string>section.glif</string>
     <key>semicolon</key>
     <string>semicolon.glif</string>
+    <key>semisoftsign-cy</key>
+    <string>semisoftsign-cy.glif</string>
+    <key>semisoftsign-cy.sc</key>
+    <string>semisoftsign-cy.sc.glif</string>
     <key>seven</key>
     <string>seven.glif</string>
     <key>seven.dnom</key>
@@ -4630,16 +6982,52 @@
     <string>seveninferior.glif</string>
     <key>sevensuperior</key>
     <string>sevensuperior.glif</string>
+    <key>sha-cy</key>
+    <string>sha-cy.glif</string>
+    <key>sha-cy.loclBGR</key>
+    <string>sha-cy.loclB_G_R_.glif</string>
+    <key>sha-cy.sc</key>
+    <string>sha-cy.sc.glif</string>
+    <key>shamod-cy</key>
+    <string>shamod-cy.glif</string>
+    <key>shasubscript-cy</key>
+    <string>shasubscript-cy.glif</string>
+    <key>shcha-cy</key>
+    <string>shcha-cy.glif</string>
+    <key>shcha-cy.loclBGR</key>
+    <string>shcha-cy.loclB_G_R_.glif</string>
+    <key>shcha-cy.sc</key>
+    <string>shcha-cy.sc.glif</string>
+    <key>shelfmod</key>
+    <string>shelfmod.glif</string>
+    <key>shha-cy</key>
+    <string>shha-cy.glif</string>
+    <key>shha-cy.sc</key>
+    <string>shha-cy.sc.glif</string>
+    <key>shhadescender-cy</key>
+    <string>shhadescender-cy.glif</string>
+    <key>shhadescender-cy.sc</key>
+    <string>shhadescender-cy.sc.glif</string>
     <key>sho</key>
     <string>sho.glif</string>
     <key>sho.sc</key>
     <string>sho.sc.glif</string>
+    <key>shook</key>
+    <string>shook.glif</string>
+    <key>shookmod</key>
+    <string>shookmod.glif</string>
+    <key>shortequalmod</key>
+    <string>shortequalmod.glif</string>
     <key>sigma</key>
     <string>sigma.glif</string>
     <key>sigma.sc</key>
     <string>sigma.sc.glif</string>
     <key>sigmafinal</key>
     <string>sigmafinal.glif</string>
+    <key>sinferior</key>
+    <string>sinferior.glif</string>
+    <key>sinologicaldot</key>
+    <string>sinologicaldot.glif</string>
     <key>six</key>
     <string>six.glif</string>
     <key>six.dnom</key>
@@ -4662,30 +7050,74 @@
     <string>sixsuperior.glif</string>
     <key>slash</key>
     <string>slash.glif</string>
+    <key>slashlongcomb</key>
+    <string>slashlongcomb.glif</string>
+    <key>slashshortcomb</key>
+    <string>slashshortcomb.glif</string>
+    <key>smiddletilde</key>
+    <string>smiddletilde.glif</string>
+    <key>smod</key>
+    <string>smod.glif</string>
     <key>softhyphen</key>
     <string>softhyphen.glif</string>
+    <key>softsign-cy</key>
+    <string>softsign-cy.glif</string>
+    <key>softsign-cy.loclBGR</key>
+    <string>softsign-cy.loclB_G_R_.glif</string>
+    <key>softsign-cy.sc</key>
+    <string>softsign-cy.sc.glif</string>
+    <key>southEastArrow</key>
+    <string>southE_astA_rrow.glif</string>
     <key>space</key>
     <string>space.glif</string>
+    <key>spalatalhook</key>
+    <string>spalatalhook.glif</string>
+    <key>spirantVoicedlaryngeal</key>
+    <string>spirantV_oicedlaryngeal.glif</string>
+    <key>squarebelowcomb</key>
+    <string>squarebelowcomb.glif</string>
+    <key>sswashtail</key>
+    <string>sswashtail.glif</string>
     <key>sterling</key>
     <string>sterling.glif</string>
     <key>stigma</key>
     <string>stigma.glif</string>
     <key>stigma.sc</key>
     <string>stigma.sc.glif</string>
+    <key>stressAndHighTonemod</key>
+    <string>stressA_ndH_ighT_onemod.glif</string>
+    <key>stressAndLowTonemod</key>
+    <string>stressA_ndL_owT_onemod.glif</string>
+    <key>strokelongcomb</key>
+    <string>strokelongcomb.glif</string>
+    <key>strokeshortcomb</key>
+    <string>strokeshortcomb.glif</string>
     <key>summation</key>
     <string>summation.glif</string>
     <key>t</key>
     <string>t.glif</string>
     <key>t.sc</key>
     <string>t.sc.glif</string>
+    <key>tackleftmod</key>
+    <string>tackleftmod.glif</string>
+    <key>tackrightmod</key>
+    <string>tackrightmod.glif</string>
+    <key>taillessphi</key>
+    <string>taillessphi.glif</string>
     <key>tau</key>
     <string>tau.glif</string>
     <key>tau.sc</key>
     <string>tau.sc.glif</string>
+    <key>tbar</key>
+    <string>tbar.glif</string>
     <key>tcaron</key>
     <string>tcaron.glif</string>
     <key>tcaron.sc</key>
     <string>tcaron.sc.glif</string>
+    <key>tccurl</key>
+    <string>tccurl.glif</string>
+    <key>tccurlmod</key>
+    <string>tccurlmod.glif</string>
     <key>tcedilla</key>
     <string>tcedilla.glif</string>
     <key>tcedilla.sc</key>
@@ -4698,6 +7130,8 @@
     <string>tcommaaccent.glif</string>
     <key>tcommaaccent.sc</key>
     <string>tcommaaccent.sc.glif</string>
+    <key>tcurl</key>
+    <string>tcurl.glif</string>
     <key>tdieresis</key>
     <string>tdieresis.glif</string>
     <key>tdieresis.sc</key>
@@ -4710,12 +7144,36 @@
     <string>tdotbelow.glif</string>
     <key>tdotbelow.sc</key>
     <string>tdotbelow.sc.glif</string>
+    <key>te-cy</key>
+    <string>te-cy.glif</string>
+    <key>te-cy.loclBGR</key>
+    <string>te-cy.loclB_G_R_.glif</string>
+    <key>te-cy.sc</key>
+    <string>te-cy.sc.glif</string>
+    <key>tedescender-cy</key>
+    <string>tedescender-cy.glif</string>
+    <key>tedescender-cy.sc</key>
+    <string>tedescender-cy.sc.glif</string>
+    <key>temod-cy</key>
+    <string>temod-cy.glif</string>
+    <key>tesh</key>
+    <string>tesh.glif</string>
+    <key>teshmod</key>
+    <string>teshmod.glif</string>
+    <key>tetse-cy</key>
+    <string>tetse-cy.glif</string>
+    <key>tetse-cy.sc</key>
+    <string>tetse-cy.sc.glif</string>
     <key>theta</key>
     <string>theta.glif</string>
     <key>theta.sc</key>
     <string>theta.sc.glif</string>
+    <key>thetamod</key>
+    <string>thetamod.glif</string>
     <key>thinspace</key>
     <string>thinspace.glif</string>
+    <key>thook</key>
+    <string>thook.glif</string>
     <key>thorn</key>
     <string>thorn.glif</string>
     <key>thorn.sc</key>
@@ -4744,6 +7202,8 @@
     <string>threequarters.glif</string>
     <key>threesuperior</key>
     <string>threesuperior.glif</string>
+    <key>thstrikethrough</key>
+    <string>thstrikethrough.glif</string>
     <key>tilde</key>
     <string>tilde.glif</string>
     <key>tilde.sc</key>
@@ -4754,14 +7214,708 @@
     <string>tildecomb.glif</string>
     <key>tildecomb.sc</key>
     <string>tildecomb.sc.glif</string>
+    <key>tildedoublecomb</key>
+    <string>tildedoublecomb.glif</string>
+    <key>tildedoublecomb.spanstate0</key>
+    <string>tildedoublecomb.spanstate0.glif</string>
+    <key>tildedoublecomb.spanstate1</key>
+    <string>tildedoublecomb.spanstate1.glif</string>
+    <key>tildedoublecomb.spanstate10</key>
+    <string>tildedoublecomb.spanstate10.glif</string>
+    <key>tildedoublecomb.spanstate11</key>
+    <string>tildedoublecomb.spanstate11.glif</string>
+    <key>tildedoublecomb.spanstate12</key>
+    <string>tildedoublecomb.spanstate12.glif</string>
+    <key>tildedoublecomb.spanstate14</key>
+    <string>tildedoublecomb.spanstate14.glif</string>
+    <key>tildedoublecomb.spanstate15</key>
+    <string>tildedoublecomb.spanstate15.glif</string>
+    <key>tildedoublecomb.spanstate16</key>
+    <string>tildedoublecomb.spanstate16.glif</string>
+    <key>tildedoublecomb.spanstate17</key>
+    <string>tildedoublecomb.spanstate17.glif</string>
+    <key>tildedoublecomb.spanstate18</key>
+    <string>tildedoublecomb.spanstate18.glif</string>
+    <key>tildedoublecomb.spanstate19</key>
+    <string>tildedoublecomb.spanstate19.glif</string>
+    <key>tildedoublecomb.spanstate2</key>
+    <string>tildedoublecomb.spanstate2.glif</string>
+    <key>tildedoublecomb.spanstate20</key>
+    <string>tildedoublecomb.spanstate20.glif</string>
+    <key>tildedoublecomb.spanstate21</key>
+    <string>tildedoublecomb.spanstate21.glif</string>
+    <key>tildedoublecomb.spanstate22</key>
+    <string>tildedoublecomb.spanstate22.glif</string>
+    <key>tildedoublecomb.spanstate23</key>
+    <string>tildedoublecomb.spanstate23.glif</string>
+    <key>tildedoublecomb.spanstate24</key>
+    <string>tildedoublecomb.spanstate24.glif</string>
+    <key>tildedoublecomb.spanstate25</key>
+    <string>tildedoublecomb.spanstate25.glif</string>
+    <key>tildedoublecomb.spanstate26</key>
+    <string>tildedoublecomb.spanstate26.glif</string>
+    <key>tildedoublecomb.spanstate27</key>
+    <string>tildedoublecomb.spanstate27.glif</string>
+    <key>tildedoublecomb.spanstate28</key>
+    <string>tildedoublecomb.spanstate28.glif</string>
+    <key>tildedoublecomb.spanstate29</key>
+    <string>tildedoublecomb.spanstate29.glif</string>
+    <key>tildedoublecomb.spanstate3</key>
+    <string>tildedoublecomb.spanstate3.glif</string>
+    <key>tildedoublecomb.spanstate30</key>
+    <string>tildedoublecomb.spanstate30.glif</string>
+    <key>tildedoublecomb.spanstate31</key>
+    <string>tildedoublecomb.spanstate31.glif</string>
+    <key>tildedoublecomb.spanstate32</key>
+    <string>tildedoublecomb.spanstate32.glif</string>
+    <key>tildedoublecomb.spanstate34</key>
+    <string>tildedoublecomb.spanstate34.glif</string>
+    <key>tildedoublecomb.spanstate35</key>
+    <string>tildedoublecomb.spanstate35.glif</string>
+    <key>tildedoublecomb.spanstate36</key>
+    <string>tildedoublecomb.spanstate36.glif</string>
+    <key>tildedoublecomb.spanstate37</key>
+    <string>tildedoublecomb.spanstate37.glif</string>
+    <key>tildedoublecomb.spanstate39</key>
+    <string>tildedoublecomb.spanstate39.glif</string>
+    <key>tildedoublecomb.spanstate4</key>
+    <string>tildedoublecomb.spanstate4.glif</string>
+    <key>tildedoublecomb.spanstate40</key>
+    <string>tildedoublecomb.spanstate40.glif</string>
+    <key>tildedoublecomb.spanstate41</key>
+    <string>tildedoublecomb.spanstate41.glif</string>
+    <key>tildedoublecomb.spanstate42</key>
+    <string>tildedoublecomb.spanstate42.glif</string>
+    <key>tildedoublecomb.spanstate43</key>
+    <string>tildedoublecomb.spanstate43.glif</string>
+    <key>tildedoublecomb.spanstate44</key>
+    <string>tildedoublecomb.spanstate44.glif</string>
+    <key>tildedoublecomb.spanstate45</key>
+    <string>tildedoublecomb.spanstate45.glif</string>
+    <key>tildedoublecomb.spanstate46</key>
+    <string>tildedoublecomb.spanstate46.glif</string>
+    <key>tildedoublecomb.spanstate47</key>
+    <string>tildedoublecomb.spanstate47.glif</string>
+    <key>tildedoublecomb.spanstate48</key>
+    <string>tildedoublecomb.spanstate48.glif</string>
+    <key>tildedoublecomb.spanstate49</key>
+    <string>tildedoublecomb.spanstate49.glif</string>
+    <key>tildedoublecomb.spanstate5</key>
+    <string>tildedoublecomb.spanstate5.glif</string>
+    <key>tildedoublecomb.spanstate50</key>
+    <string>tildedoublecomb.spanstate50.glif</string>
+    <key>tildedoublecomb.spanstate51</key>
+    <string>tildedoublecomb.spanstate51.glif</string>
+    <key>tildedoublecomb.spanstate52</key>
+    <string>tildedoublecomb.spanstate52.glif</string>
+    <key>tildedoublecomb.spanstate53</key>
+    <string>tildedoublecomb.spanstate53.glif</string>
+    <key>tildedoublecomb.spanstate54</key>
+    <string>tildedoublecomb.spanstate54.glif</string>
+    <key>tildedoublecomb.spanstate55</key>
+    <string>tildedoublecomb.spanstate55.glif</string>
+    <key>tildedoublecomb.spanstate56</key>
+    <string>tildedoublecomb.spanstate56.glif</string>
+    <key>tildedoublecomb.spanstate57</key>
+    <string>tildedoublecomb.spanstate57.glif</string>
+    <key>tildedoublecomb.spanstate58</key>
+    <string>tildedoublecomb.spanstate58.glif</string>
+    <key>tildedoublecomb.spanstate59</key>
+    <string>tildedoublecomb.spanstate59.glif</string>
+    <key>tildedoublecomb.spanstate60</key>
+    <string>tildedoublecomb.spanstate60.glif</string>
+    <key>tildedoublecomb.spanstate61</key>
+    <string>tildedoublecomb.spanstate61.glif</string>
+    <key>tildedoublecomb.spanstate62</key>
+    <string>tildedoublecomb.spanstate62.glif</string>
+    <key>tildedoublecomb.spanstate63</key>
+    <string>tildedoublecomb.spanstate63.glif</string>
+    <key>tildedoublecomb.spanstate64</key>
+    <string>tildedoublecomb.spanstate64.glif</string>
+    <key>tildedoublecomb.spanstate65</key>
+    <string>tildedoublecomb.spanstate65.glif</string>
+    <key>tildedoublecomb.spanstate66</key>
+    <string>tildedoublecomb.spanstate66.glif</string>
+    <key>tildedoublecomb.spanstate7</key>
+    <string>tildedoublecomb.spanstate7.glif</string>
+    <key>tildedoublecomb.spanstate8</key>
+    <string>tildedoublecomb.spanstate8.glif</string>
+    <key>tildedoublecomb.spanup10</key>
+    <string>tildedoublecomb.spanup10.glif</string>
+    <key>tildedoublecomb.spanup100</key>
+    <string>tildedoublecomb.spanup100.glif</string>
+    <key>tildedoublecomb.spanup1000</key>
+    <string>tildedoublecomb.spanup1000.glif</string>
+    <key>tildedoublecomb.spanup1010</key>
+    <string>tildedoublecomb.spanup1010.glif</string>
+    <key>tildedoublecomb.spanup1020</key>
+    <string>tildedoublecomb.spanup1020.glif</string>
+    <key>tildedoublecomb.spanup1030</key>
+    <string>tildedoublecomb.spanup1030.glif</string>
+    <key>tildedoublecomb.spanup1040</key>
+    <string>tildedoublecomb.spanup1040.glif</string>
+    <key>tildedoublecomb.spanup1050</key>
+    <string>tildedoublecomb.spanup1050.glif</string>
+    <key>tildedoublecomb.spanup1060</key>
+    <string>tildedoublecomb.spanup1060.glif</string>
+    <key>tildedoublecomb.spanup110</key>
+    <string>tildedoublecomb.spanup110.glif</string>
+    <key>tildedoublecomb.spanup120</key>
+    <string>tildedoublecomb.spanup120.glif</string>
+    <key>tildedoublecomb.spanup130</key>
+    <string>tildedoublecomb.spanup130.glif</string>
+    <key>tildedoublecomb.spanup140</key>
+    <string>tildedoublecomb.spanup140.glif</string>
+    <key>tildedoublecomb.spanup150</key>
+    <string>tildedoublecomb.spanup150.glif</string>
+    <key>tildedoublecomb.spanup160</key>
+    <string>tildedoublecomb.spanup160.glif</string>
+    <key>tildedoublecomb.spanup170</key>
+    <string>tildedoublecomb.spanup170.glif</string>
+    <key>tildedoublecomb.spanup180</key>
+    <string>tildedoublecomb.spanup180.glif</string>
+    <key>tildedoublecomb.spanup190</key>
+    <string>tildedoublecomb.spanup190.glif</string>
+    <key>tildedoublecomb.spanup20</key>
+    <string>tildedoublecomb.spanup20.glif</string>
+    <key>tildedoublecomb.spanup200</key>
+    <string>tildedoublecomb.spanup200.glif</string>
+    <key>tildedoublecomb.spanup210</key>
+    <string>tildedoublecomb.spanup210.glif</string>
+    <key>tildedoublecomb.spanup220</key>
+    <string>tildedoublecomb.spanup220.glif</string>
+    <key>tildedoublecomb.spanup230</key>
+    <string>tildedoublecomb.spanup230.glif</string>
+    <key>tildedoublecomb.spanup240</key>
+    <string>tildedoublecomb.spanup240.glif</string>
+    <key>tildedoublecomb.spanup250</key>
+    <string>tildedoublecomb.spanup250.glif</string>
+    <key>tildedoublecomb.spanup260</key>
+    <string>tildedoublecomb.spanup260.glif</string>
+    <key>tildedoublecomb.spanup270</key>
+    <string>tildedoublecomb.spanup270.glif</string>
+    <key>tildedoublecomb.spanup280</key>
+    <string>tildedoublecomb.spanup280.glif</string>
+    <key>tildedoublecomb.spanup290</key>
+    <string>tildedoublecomb.spanup290.glif</string>
+    <key>tildedoublecomb.spanup30</key>
+    <string>tildedoublecomb.spanup30.glif</string>
+    <key>tildedoublecomb.spanup300</key>
+    <string>tildedoublecomb.spanup300.glif</string>
+    <key>tildedoublecomb.spanup310</key>
+    <string>tildedoublecomb.spanup310.glif</string>
+    <key>tildedoublecomb.spanup320</key>
+    <string>tildedoublecomb.spanup320.glif</string>
+    <key>tildedoublecomb.spanup330</key>
+    <string>tildedoublecomb.spanup330.glif</string>
+    <key>tildedoublecomb.spanup340</key>
+    <string>tildedoublecomb.spanup340.glif</string>
+    <key>tildedoublecomb.spanup350</key>
+    <string>tildedoublecomb.spanup350.glif</string>
+    <key>tildedoublecomb.spanup360</key>
+    <string>tildedoublecomb.spanup360.glif</string>
+    <key>tildedoublecomb.spanup370</key>
+    <string>tildedoublecomb.spanup370.glif</string>
+    <key>tildedoublecomb.spanup380</key>
+    <string>tildedoublecomb.spanup380.glif</string>
+    <key>tildedoublecomb.spanup390</key>
+    <string>tildedoublecomb.spanup390.glif</string>
+    <key>tildedoublecomb.spanup40</key>
+    <string>tildedoublecomb.spanup40.glif</string>
+    <key>tildedoublecomb.spanup400</key>
+    <string>tildedoublecomb.spanup400.glif</string>
+    <key>tildedoublecomb.spanup410</key>
+    <string>tildedoublecomb.spanup410.glif</string>
+    <key>tildedoublecomb.spanup420</key>
+    <string>tildedoublecomb.spanup420.glif</string>
+    <key>tildedoublecomb.spanup430</key>
+    <string>tildedoublecomb.spanup430.glif</string>
+    <key>tildedoublecomb.spanup440</key>
+    <string>tildedoublecomb.spanup440.glif</string>
+    <key>tildedoublecomb.spanup450</key>
+    <string>tildedoublecomb.spanup450.glif</string>
+    <key>tildedoublecomb.spanup460</key>
+    <string>tildedoublecomb.spanup460.glif</string>
+    <key>tildedoublecomb.spanup470</key>
+    <string>tildedoublecomb.spanup470.glif</string>
+    <key>tildedoublecomb.spanup480</key>
+    <string>tildedoublecomb.spanup480.glif</string>
+    <key>tildedoublecomb.spanup490</key>
+    <string>tildedoublecomb.spanup490.glif</string>
+    <key>tildedoublecomb.spanup50</key>
+    <string>tildedoublecomb.spanup50.glif</string>
+    <key>tildedoublecomb.spanup500</key>
+    <string>tildedoublecomb.spanup500.glif</string>
+    <key>tildedoublecomb.spanup510</key>
+    <string>tildedoublecomb.spanup510.glif</string>
+    <key>tildedoublecomb.spanup520</key>
+    <string>tildedoublecomb.spanup520.glif</string>
+    <key>tildedoublecomb.spanup530</key>
+    <string>tildedoublecomb.spanup530.glif</string>
+    <key>tildedoublecomb.spanup540</key>
+    <string>tildedoublecomb.spanup540.glif</string>
+    <key>tildedoublecomb.spanup550</key>
+    <string>tildedoublecomb.spanup550.glif</string>
+    <key>tildedoublecomb.spanup560</key>
+    <string>tildedoublecomb.spanup560.glif</string>
+    <key>tildedoublecomb.spanup570</key>
+    <string>tildedoublecomb.spanup570.glif</string>
+    <key>tildedoublecomb.spanup580</key>
+    <string>tildedoublecomb.spanup580.glif</string>
+    <key>tildedoublecomb.spanup590</key>
+    <string>tildedoublecomb.spanup590.glif</string>
+    <key>tildedoublecomb.spanup60</key>
+    <string>tildedoublecomb.spanup60.glif</string>
+    <key>tildedoublecomb.spanup600</key>
+    <string>tildedoublecomb.spanup600.glif</string>
+    <key>tildedoublecomb.spanup610</key>
+    <string>tildedoublecomb.spanup610.glif</string>
+    <key>tildedoublecomb.spanup620</key>
+    <string>tildedoublecomb.spanup620.glif</string>
+    <key>tildedoublecomb.spanup630</key>
+    <string>tildedoublecomb.spanup630.glif</string>
+    <key>tildedoublecomb.spanup640</key>
+    <string>tildedoublecomb.spanup640.glif</string>
+    <key>tildedoublecomb.spanup650</key>
+    <string>tildedoublecomb.spanup650.glif</string>
+    <key>tildedoublecomb.spanup660</key>
+    <string>tildedoublecomb.spanup660.glif</string>
+    <key>tildedoublecomb.spanup670</key>
+    <string>tildedoublecomb.spanup670.glif</string>
+    <key>tildedoublecomb.spanup680</key>
+    <string>tildedoublecomb.spanup680.glif</string>
+    <key>tildedoublecomb.spanup690</key>
+    <string>tildedoublecomb.spanup690.glif</string>
+    <key>tildedoublecomb.spanup70</key>
+    <string>tildedoublecomb.spanup70.glif</string>
+    <key>tildedoublecomb.spanup700</key>
+    <string>tildedoublecomb.spanup700.glif</string>
+    <key>tildedoublecomb.spanup710</key>
+    <string>tildedoublecomb.spanup710.glif</string>
+    <key>tildedoublecomb.spanup720</key>
+    <string>tildedoublecomb.spanup720.glif</string>
+    <key>tildedoublecomb.spanup730</key>
+    <string>tildedoublecomb.spanup730.glif</string>
+    <key>tildedoublecomb.spanup740</key>
+    <string>tildedoublecomb.spanup740.glif</string>
+    <key>tildedoublecomb.spanup750</key>
+    <string>tildedoublecomb.spanup750.glif</string>
+    <key>tildedoublecomb.spanup760</key>
+    <string>tildedoublecomb.spanup760.glif</string>
+    <key>tildedoublecomb.spanup770</key>
+    <string>tildedoublecomb.spanup770.glif</string>
+    <key>tildedoublecomb.spanup780</key>
+    <string>tildedoublecomb.spanup780.glif</string>
+    <key>tildedoublecomb.spanup790</key>
+    <string>tildedoublecomb.spanup790.glif</string>
+    <key>tildedoublecomb.spanup80</key>
+    <string>tildedoublecomb.spanup80.glif</string>
+    <key>tildedoublecomb.spanup800</key>
+    <string>tildedoublecomb.spanup800.glif</string>
+    <key>tildedoublecomb.spanup810</key>
+    <string>tildedoublecomb.spanup810.glif</string>
+    <key>tildedoublecomb.spanup820</key>
+    <string>tildedoublecomb.spanup820.glif</string>
+    <key>tildedoublecomb.spanup830</key>
+    <string>tildedoublecomb.spanup830.glif</string>
+    <key>tildedoublecomb.spanup840</key>
+    <string>tildedoublecomb.spanup840.glif</string>
+    <key>tildedoublecomb.spanup850</key>
+    <string>tildedoublecomb.spanup850.glif</string>
+    <key>tildedoublecomb.spanup860</key>
+    <string>tildedoublecomb.spanup860.glif</string>
+    <key>tildedoublecomb.spanup870</key>
+    <string>tildedoublecomb.spanup870.glif</string>
+    <key>tildedoublecomb.spanup880</key>
+    <string>tildedoublecomb.spanup880.glif</string>
+    <key>tildedoublecomb.spanup890</key>
+    <string>tildedoublecomb.spanup890.glif</string>
+    <key>tildedoublecomb.spanup90</key>
+    <string>tildedoublecomb.spanup90.glif</string>
+    <key>tildedoublecomb.spanup900</key>
+    <string>tildedoublecomb.spanup900.glif</string>
+    <key>tildedoublecomb.spanup910</key>
+    <string>tildedoublecomb.spanup910.glif</string>
+    <key>tildedoublecomb.spanup920</key>
+    <string>tildedoublecomb.spanup920.glif</string>
+    <key>tildedoublecomb.spanup930</key>
+    <string>tildedoublecomb.spanup930.glif</string>
+    <key>tildedoublecomb.spanup940</key>
+    <string>tildedoublecomb.spanup940.glif</string>
+    <key>tildedoublecomb.spanup950</key>
+    <string>tildedoublecomb.spanup950.glif</string>
+    <key>tildedoublecomb.spanup960</key>
+    <string>tildedoublecomb.spanup960.glif</string>
+    <key>tildedoublecomb.spanup970</key>
+    <string>tildedoublecomb.spanup970.glif</string>
+    <key>tildedoublecomb.spanup980</key>
+    <string>tildedoublecomb.spanup980.glif</string>
+    <key>tildedoublecomb.spanup990</key>
+    <string>tildedoublecomb.spanup990.glif</string>
+    <key>tildeoverlaycomb</key>
+    <string>tildeoverlaycomb.glif</string>
+    <key>tildeverticalcomb</key>
+    <string>tildeverticalcomb.glif</string>
+    <key>tinferior</key>
+    <string>tinferior.glif</string>
+    <key>tipaT3.035</key>
+    <string>tipaT_3.035.glif</string>
+    <key>tipaT3.060</key>
+    <string>tipaT_3.060.glif</string>
+    <key>tipaT3.062</key>
+    <string>tipaT_3.062.glif</string>
+    <key>tipaT3.128</key>
+    <string>tipaT_3.128.glif</string>
+    <key>tipaT3.129</key>
+    <string>tipaT_3.129.glif</string>
+    <key>tipaT3.130</key>
+    <string>tipaT_3.130.glif</string>
+    <key>tipaT3.131</key>
+    <string>tipaT_3.131.glif</string>
+    <key>tipaT3.132</key>
+    <string>tipaT_3.132.glif</string>
+    <key>tipaT3.133</key>
+    <string>tipaT_3.133.glif</string>
+    <key>tipaT3.134</key>
+    <string>tipaT_3.134.glif</string>
+    <key>tipaT3.135</key>
+    <string>tipaT_3.135.glif</string>
+    <key>tipaT3.136</key>
+    <string>tipaT_3.136.glif</string>
+    <key>tipaT3.137</key>
+    <string>tipaT_3.137.glif</string>
+    <key>tipaT3.138</key>
+    <string>tipaT_3.138.glif</string>
+    <key>tipaT3.139</key>
+    <string>tipaT_3.139.glif</string>
+    <key>tipaT3.140</key>
+    <string>tipaT_3.140.glif</string>
+    <key>tipaT3.141</key>
+    <string>tipaT_3.141.glif</string>
+    <key>tipaT3.142</key>
+    <string>tipaT_3.142.glif</string>
+    <key>tipaT3.143</key>
+    <string>tipaT_3.143.glif</string>
+    <key>tipaT3.144</key>
+    <string>tipaT_3.144.glif</string>
+    <key>tipaT3.145</key>
+    <string>tipaT_3.145.glif</string>
+    <key>tipaT3.146</key>
+    <string>tipaT_3.146.glif</string>
+    <key>tipaT3.147</key>
+    <string>tipaT_3.147.glif</string>
+    <key>tipaT3.166</key>
+    <string>tipaT_3.166.glif</string>
+    <key>tipaT3.173</key>
+    <string>tipaT_3.173.glif</string>
+    <key>tipaT3.191</key>
+    <string>tipaT_3.191.glif</string>
+    <key>tipaT3.200</key>
+    <string>tipaT_3.200.glif</string>
+    <key>tipaT3.205</key>
+    <string>tipaT_3.205.glif</string>
+    <key>tipaTS3.000</key>
+    <string>tipaT_S_3.000.glif</string>
+    <key>tipaTS3.001</key>
+    <string>tipaT_S_3.001.glif</string>
+    <key>tipaTS3.002</key>
+    <string>tipaT_S_3.002.glif</string>
+    <key>tipaTS3.003</key>
+    <string>tipaT_S_3.003.glif</string>
+    <key>tipaTS3.004</key>
+    <string>tipaT_S_3.004.glif</string>
+    <key>tipaTS3.036</key>
+    <string>tipaT_S_3.036.glif</string>
+    <key>tipaTS3.038</key>
+    <string>tipaT_S_3.038.glif</string>
+    <key>tipaTS3.040</key>
+    <string>tipaT_S_3.040.glif</string>
+    <key>tipaTS3.045</key>
+    <string>tipaT_S_3.045.glif</string>
+    <key>tipaTS3.046</key>
+    <string>tipaT_S_3.046.glif</string>
+    <key>tipaTS3.047</key>
+    <string>tipaT_S_3.047.glif</string>
+    <key>tipaTS3.050</key>
+    <string>tipaT_S_3.050.glif</string>
+    <key>tipaTS3.050.dotless</key>
+    <string>tipaT_S_3.050.dotless.glif</string>
+    <key>tipaTS3.051</key>
+    <string>tipaT_S_3.051.glif</string>
+    <key>tipaTS3.052</key>
+    <string>tipaT_S_3.052.glif</string>
+    <key>tipaTS3.053</key>
+    <string>tipaT_S_3.053.glif</string>
+    <key>tipaTS3.057</key>
+    <string>tipaT_S_3.057.glif</string>
+    <key>tipaTS3.059</key>
+    <string>tipaT_S_3.059.glif</string>
+    <key>tipaTS3.060</key>
+    <string>tipaT_S_3.060.glif</string>
+    <key>tipaTS3.065</key>
+    <string>tipaT_S_3.065.glif</string>
+    <key>tipaTS3.067</key>
+    <string>tipaT_S_3.067.glif</string>
+    <key>tipaTS3.069</key>
+    <string>tipaT_S_3.069.glif</string>
+    <key>tipaTS3.070</key>
+    <string>tipaT_S_3.070.glif</string>
+    <key>tipaTS3.071</key>
+    <string>tipaT_S_3.071.glif</string>
+    <key>tipaTS3.072</key>
+    <string>tipaT_S_3.072.glif</string>
+    <key>tipaTS3.080</key>
+    <string>tipaT_S_3.080.glif</string>
+    <key>tipaTS3.081</key>
+    <string>tipaT_S_3.081.glif</string>
+    <key>tipaTS3.082</key>
+    <string>tipaT_S_3.082.glif</string>
+    <key>tipaTS3.083</key>
+    <string>tipaT_S_3.083.glif</string>
+    <key>tipaTS3.084</key>
+    <string>tipaT_S_3.084.glif</string>
+    <key>tipaTS3.085</key>
+    <string>tipaT_S_3.085.glif</string>
+    <key>tipaTS3.086</key>
+    <string>tipaT_S_3.086.glif</string>
+    <key>tipaTS3.112</key>
+    <string>tipaT_S_3.112.glif</string>
+    <key>tipaTS3.113</key>
+    <string>tipaT_S_3.113.glif</string>
+    <key>tipaTS3.114</key>
+    <string>tipaT_S_3.114.glif</string>
+    <key>tipaTS3.118</key>
+    <string>tipaT_S_3.118.glif</string>
+    <key>tipaTS3.123</key>
+    <string>tipaT_S_3.123.glif</string>
+    <key>tleftmidhook</key>
+    <string>tleftmidhook.glif</string>
     <key>tmacronbelow</key>
     <string>tmacronbelow.glif</string>
     <key>tmacronbelow.sc</key>
     <string>tmacronbelow.sc.glif</string>
+    <key>tmiddletilde</key>
+    <string>tmiddletilde.glif</string>
+    <key>tmod</key>
+    <string>tmod.glif</string>
+    <key>toneContour.l.end.1</key>
+    <string>toneC_ontour.l.end.1.glif</string>
+    <key>toneContour.l.end.2</key>
+    <string>toneC_ontour.l.end.2.glif</string>
+    <key>toneContour.l.end.3</key>
+    <string>toneC_ontour.l.end.3.glif</string>
+    <key>toneContour.l.end.4</key>
+    <string>toneC_ontour.l.end.4.glif</string>
+    <key>toneContour.l.end.5</key>
+    <string>toneC_ontour.l.end.5.glif</string>
+    <key>toneContour.l.segment.11</key>
+    <string>toneC_ontour.l.segment.11.glif</string>
+    <key>toneContour.l.segment.12</key>
+    <string>toneC_ontour.l.segment.12.glif</string>
+    <key>toneContour.l.segment.13</key>
+    <string>toneC_ontour.l.segment.13.glif</string>
+    <key>toneContour.l.segment.14</key>
+    <string>toneC_ontour.l.segment.14.glif</string>
+    <key>toneContour.l.segment.15</key>
+    <string>toneC_ontour.l.segment.15.glif</string>
+    <key>toneContour.l.segment.21</key>
+    <string>toneC_ontour.l.segment.21.glif</string>
+    <key>toneContour.l.segment.22</key>
+    <string>toneC_ontour.l.segment.22.glif</string>
+    <key>toneContour.l.segment.23</key>
+    <string>toneC_ontour.l.segment.23.glif</string>
+    <key>toneContour.l.segment.24</key>
+    <string>toneC_ontour.l.segment.24.glif</string>
+    <key>toneContour.l.segment.25</key>
+    <string>toneC_ontour.l.segment.25.glif</string>
+    <key>toneContour.l.segment.31</key>
+    <string>toneC_ontour.l.segment.31.glif</string>
+    <key>toneContour.l.segment.32</key>
+    <string>toneC_ontour.l.segment.32.glif</string>
+    <key>toneContour.l.segment.33</key>
+    <string>toneC_ontour.l.segment.33.glif</string>
+    <key>toneContour.l.segment.34</key>
+    <string>toneC_ontour.l.segment.34.glif</string>
+    <key>toneContour.l.segment.35</key>
+    <string>toneC_ontour.l.segment.35.glif</string>
+    <key>toneContour.l.segment.41</key>
+    <string>toneC_ontour.l.segment.41.glif</string>
+    <key>toneContour.l.segment.42</key>
+    <string>toneC_ontour.l.segment.42.glif</string>
+    <key>toneContour.l.segment.43</key>
+    <string>toneC_ontour.l.segment.43.glif</string>
+    <key>toneContour.l.segment.44</key>
+    <string>toneC_ontour.l.segment.44.glif</string>
+    <key>toneContour.l.segment.45</key>
+    <string>toneC_ontour.l.segment.45.glif</string>
+    <key>toneContour.l.segment.51</key>
+    <string>toneC_ontour.l.segment.51.glif</string>
+    <key>toneContour.l.segment.52</key>
+    <string>toneC_ontour.l.segment.52.glif</string>
+    <key>toneContour.l.segment.53</key>
+    <string>toneC_ontour.l.segment.53.glif</string>
+    <key>toneContour.l.segment.54</key>
+    <string>toneC_ontour.l.segment.54.glif</string>
+    <key>toneContour.l.segment.55</key>
+    <string>toneC_ontour.l.segment.55.glif</string>
+    <key>toneContour.l.start.11</key>
+    <string>toneC_ontour.l.start.11.glif</string>
+    <key>toneContour.l.start.12</key>
+    <string>toneC_ontour.l.start.12.glif</string>
+    <key>toneContour.l.start.13</key>
+    <string>toneC_ontour.l.start.13.glif</string>
+    <key>toneContour.l.start.14</key>
+    <string>toneC_ontour.l.start.14.glif</string>
+    <key>toneContour.l.start.15</key>
+    <string>toneC_ontour.l.start.15.glif</string>
+    <key>toneContour.l.start.21</key>
+    <string>toneC_ontour.l.start.21.glif</string>
+    <key>toneContour.l.start.22</key>
+    <string>toneC_ontour.l.start.22.glif</string>
+    <key>toneContour.l.start.23</key>
+    <string>toneC_ontour.l.start.23.glif</string>
+    <key>toneContour.l.start.24</key>
+    <string>toneC_ontour.l.start.24.glif</string>
+    <key>toneContour.l.start.25</key>
+    <string>toneC_ontour.l.start.25.glif</string>
+    <key>toneContour.l.start.31</key>
+    <string>toneC_ontour.l.start.31.glif</string>
+    <key>toneContour.l.start.32</key>
+    <string>toneC_ontour.l.start.32.glif</string>
+    <key>toneContour.l.start.33</key>
+    <string>toneC_ontour.l.start.33.glif</string>
+    <key>toneContour.l.start.34</key>
+    <string>toneC_ontour.l.start.34.glif</string>
+    <key>toneContour.l.start.35</key>
+    <string>toneC_ontour.l.start.35.glif</string>
+    <key>toneContour.l.start.41</key>
+    <string>toneC_ontour.l.start.41.glif</string>
+    <key>toneContour.l.start.42</key>
+    <string>toneC_ontour.l.start.42.glif</string>
+    <key>toneContour.l.start.43</key>
+    <string>toneC_ontour.l.start.43.glif</string>
+    <key>toneContour.l.start.44</key>
+    <string>toneC_ontour.l.start.44.glif</string>
+    <key>toneContour.l.start.45</key>
+    <string>toneC_ontour.l.start.45.glif</string>
+    <key>toneContour.l.start.51</key>
+    <string>toneC_ontour.l.start.51.glif</string>
+    <key>toneContour.l.start.52</key>
+    <string>toneC_ontour.l.start.52.glif</string>
+    <key>toneContour.l.start.53</key>
+    <string>toneC_ontour.l.start.53.glif</string>
+    <key>toneContour.l.start.54</key>
+    <string>toneC_ontour.l.start.54.glif</string>
+    <key>toneContour.l.start.55</key>
+    <string>toneC_ontour.l.start.55.glif</string>
+    <key>toneContour.r.end.1</key>
+    <string>toneC_ontour.r.end.1.glif</string>
+    <key>toneContour.r.end.2</key>
+    <string>toneC_ontour.r.end.2.glif</string>
+    <key>toneContour.r.end.3</key>
+    <string>toneC_ontour.r.end.3.glif</string>
+    <key>toneContour.r.end.4</key>
+    <string>toneC_ontour.r.end.4.glif</string>
+    <key>toneContour.r.end.5</key>
+    <string>toneC_ontour.r.end.5.glif</string>
+    <key>toneContour.r.segment.11</key>
+    <string>toneC_ontour.r.segment.11.glif</string>
+    <key>toneContour.r.segment.12</key>
+    <string>toneC_ontour.r.segment.12.glif</string>
+    <key>toneContour.r.segment.13</key>
+    <string>toneC_ontour.r.segment.13.glif</string>
+    <key>toneContour.r.segment.14</key>
+    <string>toneC_ontour.r.segment.14.glif</string>
+    <key>toneContour.r.segment.15</key>
+    <string>toneC_ontour.r.segment.15.glif</string>
+    <key>toneContour.r.segment.21</key>
+    <string>toneC_ontour.r.segment.21.glif</string>
+    <key>toneContour.r.segment.22</key>
+    <string>toneC_ontour.r.segment.22.glif</string>
+    <key>toneContour.r.segment.23</key>
+    <string>toneC_ontour.r.segment.23.glif</string>
+    <key>toneContour.r.segment.24</key>
+    <string>toneC_ontour.r.segment.24.glif</string>
+    <key>toneContour.r.segment.25</key>
+    <string>toneC_ontour.r.segment.25.glif</string>
+    <key>toneContour.r.segment.31</key>
+    <string>toneC_ontour.r.segment.31.glif</string>
+    <key>toneContour.r.segment.32</key>
+    <string>toneC_ontour.r.segment.32.glif</string>
+    <key>toneContour.r.segment.33</key>
+    <string>toneC_ontour.r.segment.33.glif</string>
+    <key>toneContour.r.segment.34</key>
+    <string>toneC_ontour.r.segment.34.glif</string>
+    <key>toneContour.r.segment.35</key>
+    <string>toneC_ontour.r.segment.35.glif</string>
+    <key>toneContour.r.segment.41</key>
+    <string>toneC_ontour.r.segment.41.glif</string>
+    <key>toneContour.r.segment.42</key>
+    <string>toneC_ontour.r.segment.42.glif</string>
+    <key>toneContour.r.segment.43</key>
+    <string>toneC_ontour.r.segment.43.glif</string>
+    <key>toneContour.r.segment.44</key>
+    <string>toneC_ontour.r.segment.44.glif</string>
+    <key>toneContour.r.segment.45</key>
+    <string>toneC_ontour.r.segment.45.glif</string>
+    <key>toneContour.r.segment.51</key>
+    <string>toneC_ontour.r.segment.51.glif</string>
+    <key>toneContour.r.segment.52</key>
+    <string>toneC_ontour.r.segment.52.glif</string>
+    <key>toneContour.r.segment.53</key>
+    <string>toneC_ontour.r.segment.53.glif</string>
+    <key>toneContour.r.segment.54</key>
+    <string>toneC_ontour.r.segment.54.glif</string>
+    <key>toneContour.r.segment.55</key>
+    <string>toneC_ontour.r.segment.55.glif</string>
+    <key>tonebarextrahighmod</key>
+    <string>tonebarextrahighmod.glif</string>
+    <key>tonebarextralowmod</key>
+    <string>tonebarextralowmod.glif</string>
+    <key>tonebarhighmod</key>
+    <string>tonebarhighmod.glif</string>
+    <key>tonebarlowmod</key>
+    <string>tonebarlowmod.glif</string>
+    <key>tonebarmidmod</key>
+    <string>tonebarmidmod.glif</string>
     <key>tonos</key>
     <string>tonos.glif</string>
+    <key>tpalatalhook</key>
+    <string>tpalatalhook.glif</string>
+    <key>tpalatalhookmod</key>
+    <string>tpalatalhookmod.glif</string>
     <key>trademark</key>
     <string>trademark.glif</string>
+    <key>tretroflexhook</key>
+    <string>tretroflexhook.glif</string>
+    <key>tretroflexhookmod</key>
+    <string>tretroflexhookmod.glif</string>
+    <key>ts</key>
+    <string>ts.glif</string>
+    <key>tse-cy</key>
+    <string>tse-cy.glif</string>
+    <key>tse-cy.loclBGR</key>
+    <string>tse-cy.loclB_G_R_.glif</string>
+    <key>tse-cy.sc</key>
+    <string>tse-cy.sc.glif</string>
+    <key>tsemod-cy</key>
+    <string>tsemod-cy.glif</string>
+    <key>tsesubscript-cy</key>
+    <string>tsesubscript-cy.glif</string>
+    <key>tshe-cy</key>
+    <string>tshe-cy.glif</string>
+    <key>tshe-cy.sc</key>
+    <string>tshe-cy.sc.glif</string>
+    <key>tsmod</key>
+    <string>tsmod.glif</string>
+    <key>tsretroflexhook</key>
+    <string>tsretroflexhook.glif</string>
+    <key>tsretroflexhookmod</key>
+    <string>tsretroflexhookmod.glif</string>
+    <key>tturned</key>
+    <string>tturned.glif</string>
+    <key>turnedrtail</key>
+    <string>turnedrtail.glif</string>
     <key>two</key>
     <string>two.glif</string>
     <key>two.dnom</key>
@@ -4778,16 +7932,30 @@
     <string>two.tosf.glif</string>
     <key>twoinferior</key>
     <string>twoinferior.glif</string>
+    <key>twostroke</key>
+    <string>twostroke.glif</string>
     <key>twosuperior</key>
     <string>twosuperior.glif</string>
     <key>u</key>
     <string>u.glif</string>
+    <key>u-cy</key>
+    <string>u-cy.glif</string>
+    <key>u-cy.sc</key>
+    <string>u-cy.sc.glif</string>
     <key>u.sc</key>
     <string>u.sc.glif</string>
+    <key>uSideways</key>
+    <string>uS_ideways.glif</string>
+    <key>uSidewaysmod</key>
+    <string>uS_idewaysmod.glif</string>
     <key>uacute</key>
     <string>uacute.glif</string>
     <key>uacute.sc</key>
     <string>uacute.sc.glif</string>
+    <key>ubar</key>
+    <string>ubar.glif</string>
+    <key>ubarmod</key>
+    <string>ubarmod.glif</string>
     <key>ubreve</key>
     <string>ubreve.glif</string>
     <key>ubreve.sc</key>
@@ -4810,8 +7978,14 @@
     <string>udblgrave.sc.glif</string>
     <key>udieresis</key>
     <string>udieresis.glif</string>
+    <key>udieresis-cy</key>
+    <string>udieresis-cy.glif</string>
+    <key>udieresis-cy.sc</key>
+    <string>udieresis-cy.sc.glif</string>
     <key>udieresis.sc</key>
     <string>udieresis.sc.glif</string>
+    <key>udieresisSideways</key>
+    <string>udieresisS_ideways.glif</string>
     <key>udieresisacute</key>
     <string>udieresisacute.glif</string>
     <key>udieresisacute.sc</key>
@@ -4836,6 +8010,8 @@
     <string>udotbelow.glif</string>
     <key>udotbelow.sc</key>
     <string>udotbelow.sc.glif</string>
+    <key>ue</key>
+    <string>ue.glif</string>
     <key>ugrave</key>
     <string>ugrave.glif</string>
     <key>ugrave.sc</key>
@@ -4870,6 +8046,10 @@
     <string>uhorntilde.sc.glif</string>
     <key>uhungarumlaut</key>
     <string>uhungarumlaut.glif</string>
+    <key>uhungarumlaut-cy</key>
+    <string>uhungarumlaut-cy.glif</string>
+    <key>uhungarumlaut-cy.sc</key>
+    <string>uhungarumlaut-cy.sc.glif</string>
     <key>uhungarumlaut.sc</key>
     <string>uhungarumlaut.sc.glif</string>
     <key>uinvertedbreve</key>
@@ -4878,6 +8058,10 @@
     <string>uinvertedbreve.sc.glif</string>
     <key>umacron</key>
     <string>umacron.glif</string>
+    <key>umacron-cy</key>
+    <string>umacron-cy.glif</string>
+    <key>umacron-cy.sc</key>
+    <string>umacron-cy.sc.glif</string>
     <key>umacron.sc</key>
     <string>umacron.sc.glif</string>
     <key>umacron_acutecomb</key>
@@ -4896,8 +8080,78 @@
     <string>umacrondieresis.glif</string>
     <key>umacrondieresis.sc</key>
     <string>umacrondieresis.sc.glif</string>
+    <key>umod</key>
+    <string>umod.glif</string>
+    <key>umod-cy</key>
+    <string>umod-cy.glif</string>
+    <key>unaspiratedmod</key>
+    <string>unaspiratedmod.glif</string>
     <key>underscore</key>
     <string>underscore.glif</string>
+    <key>uni1ADE</key>
+    <string>uni1A_D_E_.glif</string>
+    <key>uni1ADF</key>
+    <string>uni1A_D_F_.glif</string>
+    <key>uni1DF00</key>
+    <string>uni1D_F_00.glif</string>
+    <key>uni1DF01</key>
+    <string>uni1D_F_01.glif</string>
+    <key>uni1DF02</key>
+    <string>uni1D_F_02.glif</string>
+    <key>uni1DF03</key>
+    <string>uni1D_F_03.glif</string>
+    <key>uni1DF04</key>
+    <string>uni1D_F_04.glif</string>
+    <key>uni1DF05</key>
+    <string>uni1D_F_05.glif</string>
+    <key>uni1DF06</key>
+    <string>uni1D_F_06.glif</string>
+    <key>uni1DF07</key>
+    <string>uni1D_F_07.glif</string>
+    <key>uni1DF08</key>
+    <string>uni1D_F_08.glif</string>
+    <key>uni1DF09</key>
+    <string>uni1D_F_09.glif</string>
+    <key>uni1DF0A</key>
+    <string>uni1D_F_0A_.glif</string>
+    <key>uni1DF0B</key>
+    <string>uni1D_F_0B_.glif</string>
+    <key>uni1DF0C</key>
+    <string>uni1D_F_0C_.glif</string>
+    <key>uni1DF0D</key>
+    <string>uni1D_F_0D_.glif</string>
+    <key>uni1DF0F</key>
+    <string>uni1D_F_0F_.glif</string>
+    <key>uni1DF10</key>
+    <string>uni1D_F_10.glif</string>
+    <key>uni1DF11</key>
+    <string>uni1D_F_11.glif</string>
+    <key>uni1DF12</key>
+    <string>uni1D_F_12.glif</string>
+    <key>uni1DF13</key>
+    <string>uni1D_F_13.glif</string>
+    <key>uni1DF14</key>
+    <string>uni1D_F_14.glif</string>
+    <key>uni1DF15</key>
+    <string>uni1D_F_15.glif</string>
+    <key>uni1DF16</key>
+    <string>uni1D_F_16.glif</string>
+    <key>uni1DF17</key>
+    <string>uni1D_F_17.glif</string>
+    <key>uni1DF18</key>
+    <string>uni1D_F_18.glif</string>
+    <key>uni1DF19</key>
+    <string>uni1D_F_19.glif</string>
+    <key>uni1DF1A</key>
+    <string>uni1D_F_1A_.glif</string>
+    <key>uni1DF1A.dotless</key>
+    <string>uni1D_F_1A_.dotless.glif</string>
+    <key>uni1DF1B</key>
+    <string>uni1D_F_1B_.glif</string>
+    <key>uni1DF1C</key>
+    <string>uni1D_F_1C_.glif</string>
+    <key>uni1DF1D</key>
+    <string>uni1D_F_1D_.glif</string>
     <key>uogonek</key>
     <string>uogonek.glif</string>
     <key>uogonek.sc</key>
@@ -4910,8 +8164,12 @@
     <string>uogonek_tildecomb.glif</string>
     <key>uogonek_tildecomb.sc</key>
     <string>uogonek_tildecomb.sc.glif</string>
+    <key>upArrow</key>
+    <string>upA_rrow.glif</string>
     <key>upsilon</key>
     <string>upsilon.glif</string>
+    <key>upsilon-latin</key>
+    <string>upsilon-latin.glif</string>
     <key>upsilon.commaabovecomb.polytonic.brevecomb.sc</key>
     <string>upsilon.commaabovecomb.polytonic.brevecomb.sc.glif</string>
     <key>upsilon.commaabovecomb.polytonic.macroncomb.sc</key>
@@ -5000,6 +8258,8 @@
     <string>upsilonmacron.glif</string>
     <key>upsilonmacron.sc</key>
     <string>upsilonmacron.sc.glif</string>
+    <key>upsilonmod</key>
+    <string>upsilonmod.glif</string>
     <key>upsilonoxia</key>
     <string>upsilonoxia.glif</string>
     <key>upsilonoxia.brevecomb.sc</key>
@@ -5028,6 +8288,8 @@
     <string>upsilonpsilivaria.glif</string>
     <key>upsilonpsilivaria.sc</key>
     <string>upsilonpsilivaria.sc.glif</string>
+    <key>upsilonstroke</key>
+    <string>upsilonstroke.glif</string>
     <key>upsilontonos</key>
     <string>upsilontonos.glif</string>
     <key>upsilontonos.brevecomb.sc</key>
@@ -5048,10 +8310,36 @@
     <string>upsilonvrachy.glif</string>
     <key>upsilonvrachy.sc</key>
     <string>upsilonvrachy.sc.glif</string>
+    <key>uptackbelowcomb</key>
+    <string>uptackbelowcomb.glif</string>
+    <key>uptackmod</key>
+    <string>uptackmod.glif</string>
+    <key>uretroflexhook</key>
+    <string>uretroflexhook.glif</string>
     <key>uring</key>
     <string>uring.glif</string>
     <key>uring.sc</key>
     <string>uring.sc.glif</string>
+    <key>ushort-cy</key>
+    <string>ushort-cy.glif</string>
+    <key>ushort-cy.sc</key>
+    <string>ushort-cy.sc.glif</string>
+    <key>ustraight-cy</key>
+    <string>ustraight-cy.glif</string>
+    <key>ustraight-cy.sc</key>
+    <string>ustraight-cy.sc.glif</string>
+    <key>ustraightmod-cy</key>
+    <string>ustraightmod-cy.glif</string>
+    <key>ustraightstroke-cy</key>
+    <string>ustraightstroke-cy.glif</string>
+    <key>ustraightstroke-cy.sc</key>
+    <string>ustraightstroke-cy.sc.glif</string>
+    <key>ustraightstrokemod-cy</key>
+    <string>ustraightstrokemod-cy.glif</string>
+    <key>usubscript</key>
+    <string>usubscript.glif</string>
+    <key>usubscript-cy</key>
+    <string>usubscript-cy.glif</string>
     <key>utilde</key>
     <string>utilde.glif</string>
     <key>utilde.sc</key>
@@ -5070,14 +8358,58 @@
     <string>v.sc.glif</string>
     <key>varia</key>
     <string>varia.glif</string>
+    <key>vcurl</key>
+    <string>vcurl.glif</string>
     <key>vdotbelow</key>
     <string>vdotbelow.glif</string>
     <key>vdotbelow.sc</key>
     <string>vdotbelow.sc.glif</string>
+    <key>ve-cy</key>
+    <string>ve-cy.glif</string>
+    <key>ve-cy.loclBGR</key>
+    <string>ve-cy.loclB_G_R_.glif</string>
+    <key>ve-cy.sc</key>
+    <string>ve-cy.sc.glif</string>
+    <key>vemod-cy</key>
+    <string>vemod-cy.glif</string>
+    <key>venus</key>
+    <string>venus.glif</string>
+    <key>verticallineabovecomb</key>
+    <string>verticallineabovecomb.glif</string>
+    <key>verticallinebelowcomb</key>
+    <string>verticallinebelowcomb.glif</string>
+    <key>verticallinelowmod</key>
+    <string>verticallinelowmod.glif</string>
+    <key>verticallinemod</key>
+    <string>verticallinemod.glif</string>
+    <key>verticaltilde</key>
+    <string>verticaltilde.glif</string>
+    <key>vesubscript-cy</key>
+    <string>vesubscript-cy.glif</string>
+    <key>vhook</key>
+    <string>vhook.glif</string>
+    <key>vhookmod</key>
+    <string>vhookmod.glif</string>
+    <key>vmod</key>
+    <string>vmod.glif</string>
+    <key>voicingmod</key>
+    <string>voicingmod.glif</string>
+    <key>vpalatalhook</key>
+    <string>vpalatalhook.glif</string>
+    <key>vrighthook</key>
+    <string>vrighthook.glif</string>
+    <key>vrighthookmod</key>
+    <string>vrighthookmod.glif</string>
+    <key>vsubscript</key>
+    <string>vsubscript.glif</string>
     <key>vtilde</key>
     <string>vtilde.glif</string>
     <key>vtilde.sc</key>
     <string>vtilde.sc.glif</string>
+    <key>vturned</key>
+    <string>vturned.glif</string>
+    <key>vturnedmod</key>
+    <string>vturnedmod.glif</string>
     <key>w</key>
     <string>w.glif</string>
     <key>w.sc</key>
@@ -5102,14 +8434,28 @@
     <string>wdotbelow.glif</string>
     <key>wdotbelow.sc</key>
     <string>wdotbelow.sc.glif</string>
+    <key>we-cy</key>
+    <string>we-cy.glif</string>
+    <key>we-cy.sc</key>
+    <string>we-cy.sc.glif</string>
     <key>wgrave</key>
     <string>wgrave.glif</string>
     <key>wgrave.sc</key>
     <string>wgrave.sc.glif</string>
+    <key>whook</key>
+    <string>whook.glif</string>
+    <key>wmod</key>
+    <string>wmod.glif</string>
     <key>wring</key>
     <string>wring.glif</string>
     <key>wring.sc</key>
     <string>wring.sc.glif</string>
+    <key>wturned</key>
+    <string>wturned.glif</string>
+    <key>wturnedmod</key>
+    <string>wturnedmod.glif</string>
+    <key>wynn</key>
+    <string>wynn.glif</string>
     <key>x</key>
     <string>x.glif</string>
     <key>x.sc</key>
@@ -5118,6 +8464,8 @@
     <string>x_circumflexcomb.glif</string>
     <key>x_circumflexcomb.sc</key>
     <string>x_circumflexcomb.sc.glif</string>
+    <key>xabovecomb</key>
+    <string>xabovecomb.glif</string>
     <key>xdieresis</key>
     <string>xdieresis.glif</string>
     <key>xdieresis.sc</key>
@@ -5130,14 +8478,30 @@
     <string>xi.glif</string>
     <key>xi.sc</key>
     <string>xi.sc.glif</string>
+    <key>xinferior</key>
+    <string>xinferior.glif</string>
+    <key>xmod</key>
+    <string>xmod.glif</string>
+    <key>xpalatalhook</key>
+    <string>xpalatalhook.glif</string>
     <key>y</key>
     <string>y.glif</string>
     <key>y.sc</key>
     <string>y.sc.glif</string>
+    <key>ya-cy</key>
+    <string>ya-cy.glif</string>
+    <key>ya-cy.sc</key>
+    <string>ya-cy.sc.glif</string>
     <key>yacute</key>
     <string>yacute.glif</string>
     <key>yacute.sc</key>
     <string>yacute.sc.glif</string>
+    <key>yangdepartingtone</key>
+    <string>yangdepartingtone.glif</string>
+    <key>yat-cy</key>
+    <string>yat-cy.glif</string>
+    <key>yat-cy.sc</key>
+    <string>yat-cy.sc.glif</string>
     <key>ycircumflex</key>
     <string>ycircumflex.glif</string>
     <key>ycircumflex.sc</key>
@@ -5156,18 +8520,46 @@
     <string>ydotbelow.sc.glif</string>
     <key>yen</key>
     <string>yen.glif</string>
+    <key>yeru-cy</key>
+    <string>yeru-cy.glif</string>
+    <key>yeru-cy.sc</key>
+    <string>yeru-cy.sc.glif</string>
+    <key>yeruBackyer-cy</key>
+    <string>yeruB_ackyer-cy.glif</string>
+    <key>yeruBackyer-cy.sc</key>
+    <string>yeruB_ackyer-cy.sc.glif</string>
+    <key>yeruBackyermod-cy</key>
+    <string>yeruB_ackyermod-cy.glif</string>
+    <key>yerudieresis-cy</key>
+    <string>yerudieresis-cy.glif</string>
+    <key>yerudieresis-cy.sc</key>
+    <string>yerudieresis-cy.sc.glif</string>
+    <key>yerumod-cy</key>
+    <string>yerumod-cy.glif</string>
+    <key>yerusubscript-cy</key>
+    <string>yerusubscript-cy.glif</string>
     <key>ygrave</key>
     <string>ygrave.glif</string>
     <key>ygrave.sc</key>
     <string>ygrave.sc.glif</string>
+    <key>yhook</key>
+    <string>yhook.glif</string>
     <key>yhookabove</key>
     <string>yhookabove.glif</string>
     <key>yhookabove.sc</key>
     <string>yhookabove.sc.glif</string>
+    <key>yi-cy</key>
+    <string>yi-cy.glif</string>
+    <key>yi-cy.sc</key>
+    <string>yi-cy.sc.glif</string>
+    <key>yindepartingtonemod</key>
+    <string>yindepartingtonemod.glif</string>
     <key>ymacron</key>
     <string>ymacron.glif</string>
     <key>ymacron.sc</key>
     <string>ymacron.sc.glif</string>
+    <key>ymod</key>
+    <string>ymod.glif</string>
     <key>ypogegrammeni</key>
     <string>ypogegrammeni.glif</string>
     <key>ypogegrammenicomb</key>
@@ -5180,6 +8572,24 @@
     <string>ytilde.glif</string>
     <key>ytilde.sc</key>
     <string>ytilde.sc.glif</string>
+    <key>yturned</key>
+    <string>yturned.glif</string>
+    <key>yturnedbeltmod</key>
+    <string>yturnedbeltmod.glif</string>
+    <key>yturnedmod</key>
+    <string>yturnedmod.glif</string>
+    <key>yu-cy</key>
+    <string>yu-cy.glif</string>
+    <key>yu-cy.loclBGR</key>
+    <string>yu-cy.loclB_G_R_.glif</string>
+    <key>yu-cy.sc</key>
+    <string>yu-cy.sc.glif</string>
+    <key>yumod-cy</key>
+    <string>yumod-cy.glif</string>
+    <key>yusbig-cy</key>
+    <string>yusbig-cy.glif</string>
+    <key>yusbig-cy.sc</key>
+    <string>yusbig-cy.sc.glif</string>
     <key>z</key>
     <string>z.glif</string>
     <key>z.sc</key>
@@ -5196,6 +8606,10 @@
     <string>zcircumflex.glif</string>
     <key>zcircumflex.sc</key>
     <string>zcircumflex.sc.glif</string>
+    <key>zcurl</key>
+    <string>zcurl.glif</string>
+    <key>zcurlmod</key>
+    <string>zcurlmod.glif</string>
     <key>zdotaccent</key>
     <string>zdotaccent.glif</string>
     <key>zdotaccent.sc</key>
@@ -5204,6 +8618,24 @@
     <string>zdotbelow.glif</string>
     <key>zdotbelow.sc</key>
     <string>zdotbelow.sc.glif</string>
+    <key>ze-cy</key>
+    <string>ze-cy.glif</string>
+    <key>ze-cy.loclBGR</key>
+    <string>ze-cy.loclB_G_R_.glif</string>
+    <key>ze-cy.sc</key>
+    <string>ze-cy.sc.glif</string>
+    <key>zedescender-cy</key>
+    <string>zedescender-cy.glif</string>
+    <key>zedescender-cy.sc</key>
+    <string>zedescender-cy.sc.glif</string>
+    <key>zedieresis-cy</key>
+    <string>zedieresis-cy.glif</string>
+    <key>zedieresis-cy.loclBGR</key>
+    <string>zedieresis-cy.loclB_G_R_.glif</string>
+    <key>zedieresis-cy.sc</key>
+    <string>zedieresis-cy.sc.glif</string>
+    <key>zemod-cy</key>
+    <string>zemod-cy.glif</string>
     <key>zero</key>
     <string>zero.glif</string>
     <key>zero.dnom</key>
@@ -5224,13 +8656,55 @@
     <string>zerosuperior.glif</string>
     <key>zerowidthspace</key>
     <string>zerowidthspace.glif</string>
+    <key>zesubscript-cy</key>
+    <string>zesubscript-cy.glif</string>
     <key>zeta</key>
     <string>zeta.glif</string>
     <key>zeta.sc</key>
     <string>zeta.sc.glif</string>
+    <key>zhe-cy</key>
+    <string>zhe-cy.glif</string>
+    <key>zhe-cy.loclBGR</key>
+    <string>zhe-cy.loclB_G_R_.glif</string>
+    <key>zhe-cy.sc</key>
+    <string>zhe-cy.sc.glif</string>
+    <key>zhebreve-cy</key>
+    <string>zhebreve-cy.glif</string>
+    <key>zhebreve-cy.loclBGR</key>
+    <string>zhebreve-cy.loclB_G_R_.glif</string>
+    <key>zhebreve-cy.sc</key>
+    <string>zhebreve-cy.sc.glif</string>
+    <key>zhedescender-cy</key>
+    <string>zhedescender-cy.glif</string>
+    <key>zhedescender-cy.sc</key>
+    <string>zhedescender-cy.sc.glif</string>
+    <key>zhedieresis-cy</key>
+    <string>zhedieresis-cy.glif</string>
+    <key>zhedieresis-cy.loclBGR</key>
+    <string>zhedieresis-cy.loclB_G_R_.glif</string>
+    <key>zhedieresis-cy.sc</key>
+    <string>zhedieresis-cy.sc.glif</string>
+    <key>zhemod-cy</key>
+    <string>zhemod-cy.glif</string>
+    <key>zhesubscript-cy</key>
+    <string>zhesubscript-cy.glif</string>
+    <key>zhook</key>
+    <string>zhook.glif</string>
     <key>zmacronbelow</key>
     <string>zmacronbelow.glif</string>
     <key>zmacronbelow.sc</key>
     <string>zmacronbelow.sc.glif</string>
+    <key>zmiddletilde</key>
+    <string>zmiddletilde.glif</string>
+    <key>zmod</key>
+    <string>zmod.glif</string>
+    <key>zpalatalhook</key>
+    <string>zpalatalhook.glif</string>
+    <key>zretroflexhook</key>
+    <string>zretroflexhook.glif</string>
+    <key>zretroflexhookmod</key>
+    <string>zretroflexhookmod.glif</string>
+    <key>zswashtail</key>
+    <string>zswashtail.glif</string>
   </dict>
 </plist>

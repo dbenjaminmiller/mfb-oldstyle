@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowinvertedexclamationmarkmod" format="2">
+  <advance width="245"/>
+  <unicode hex="A71F"/>
+  <anchor x="3" y="-197" name="dotbelow"/>
+  <anchor x="380" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="138.946" y="17.85"/>
+      <point x="151.596" y="74.5" type="curve"/>
+      <point x="127.396" y="80" type="line"/>
+      <point x="100.996" y="-14.6" type="line"/>
+      <point x="81.746" y="-83.9"/>
+      <point x="37.196" y="-118"/>
+      <point x="37.196" y="-163.1" type="curve" smooth="yes"/>
+      <point x="37.196" y="-187.85"/>
+      <point x="50.396" y="-206"/>
+      <point x="77.896" y="-206" type="curve" smooth="yes"/>
+      <point x="106.496" y="-206"/>
+      <point x="127.946" y="-185.65"/>
+      <point x="127.946" y="-91.05" type="curve" smooth="yes"/>
+      <point x="127.946" y="-5.8"/>
+    </contour>
+    <contour>
+      <point x="186.796" y="205.95"/>
+      <point x="162.596" y="205.95" type="curve" smooth="yes"/>
+      <point x="138.946" y="205.95"/>
+      <point x="119.146" y="187.8"/>
+      <point x="119.146" y="161.95" type="curve" smooth="yes"/>
+      <point x="119.146" y="136.1"/>
+      <point x="138.946" y="117.95"/>
+      <point x="162.596" y="117.95" type="curve" smooth="yes"/>
+      <point x="186.796" y="117.95"/>
+      <point x="207.146" y="136.1"/>
+      <point x="207.146" y="161.95" type="curve" smooth="yes"/>
+      <point x="207.146" y="187.8"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>lowinvertedexclamationmarkmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

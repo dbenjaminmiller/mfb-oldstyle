@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zmiddletilde" format="2">
+  <advance width="464"/>
+  <unicode hex="1D76"/>
+  <anchor x="272.404" y="-17" name="attachcedilla"/>
+  <anchor x="168.3" y="0" name="bottom"/>
+  <anchor x="232.876" y="241" name="center"/>
+  <anchor x="173" y="0" name="commaaccentbelow"/>
+  <anchor x="123" y="0" name="dotbelow"/>
+  <anchor x="312.95" y="0" name="ogonek"/>
+  <anchor x="281.6" y="-9" name="palatalhook"/>
+  <anchor x="281.6" y="-9" name="retroflexhook"/>
+  <anchor x="434" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="33.893" y="71.741"/>
+      <point x="24" y="-14" type="curve"/>
+      <point x="59" y="-14" type="line"/>
+      <point x="78" y="29"/>
+      <point x="92" y="38"/>
+      <point x="113" y="38" type="curve" smooth="yes"/>
+      <point x="163" y="38"/>
+      <point x="229" y="-14"/>
+      <point x="286" y="-14" type="curve" smooth="yes"/>
+      <point x="335" y="-14"/>
+      <point x="389" y="24"/>
+      <point x="389" y="81" type="curve" smooth="yes"/>
+      <point x="389" y="116"/>
+      <point x="368" y="135"/>
+      <point x="342" y="135" type="curve" smooth="yes"/>
+      <point x="327" y="135"/>
+      <point x="303" y="129"/>
+      <point x="303" y="101" type="curve" smooth="yes"/>
+      <point x="303" y="72"/>
+      <point x="328" y="55"/>
+      <point x="328" y="46" type="curve" smooth="yes"/>
+      <point x="328" y="44"/>
+      <point x="328" y="37"/>
+      <point x="317" y="37" type="curve" smooth="yes"/>
+      <point x="280" y="37"/>
+      <point x="249" y="114"/>
+      <point x="181" y="114" type="curve" smooth="yes"/>
+      <point x="159" y="114"/>
+      <point x="137" y="106"/>
+      <point x="119" y="99" type="curve"/>
+      <point x="162" y="144"/>
+      <point x="210" y="176"/>
+      <point x="240" y="196" type="curve"/>
+      <point x="242.668" y="197.767"/>
+      <point x="245.385" y="199.616"/>
+      <point x="248.143" y="201.544" type="curve"/>
+      <point x="271.196" y="192.68"/>
+      <point x="293.508" y="185.5"/>
+      <point x="310.074" y="185.5" type="curve" smooth="yes"/>
+      <point x="365.518" y="185.5"/>
+      <point x="423.668" y="267.5"/>
+      <point x="433.134" y="279.5" type="curve"/>
+      <point x="393.917" y="290.5" type="line"/>
+      <point x="376.337" y="271.5"/>
+      <point x="360.109" y="247.5"/>
+      <point x="335.767" y="247.5" type="curve" smooth="yes"/>
+      <point x="328.693" y="247.5"/>
+      <point x="319.868" y="249.483"/>
+      <point x="309.919" y="252.652" type="curve"/>
+      <point x="369.808" y="310.011"/>
+      <point x="428.744" y="390.985"/>
+      <point x="438" y="475" type="curve"/>
+      <point x="406" y="482" type="line"/>
+      <point x="395" y="460"/>
+      <point x="383" y="443"/>
+      <point x="365" y="443" type="curve" smooth="yes"/>
+      <point x="338" y="443"/>
+      <point x="301" y="478"/>
+      <point x="253" y="478" type="curve" smooth="yes"/>
+      <point x="196" y="478"/>
+      <point x="141" y="428"/>
+      <point x="97" y="338" type="curve"/>
+      <point x="131" y="320" type="line"/>
+      <point x="159" y="372"/>
+      <point x="184" y="397"/>
+      <point x="210" y="397" type="curve" smooth="yes"/>
+      <point x="234" y="397"/>
+      <point x="281" y="374"/>
+      <point x="315" y="374" type="curve" smooth="yes"/>
+      <point x="333" y="374"/>
+      <point x="343" y="380"/>
+      <point x="362" y="387" type="curve"/>
+      <point x="322.062" y="335.165"/>
+      <point x="277.069" y="303.548"/>
+      <point x="242.361" y="279.265" type="curve"/>
+      <point x="218.636" y="288.667"/>
+      <point x="195.389" y="296.5"/>
+      <point x="177.547" y="296.5" type="curve" smooth="yes"/>
+      <point x="126.159" y="296.5"/>
+      <point x="78.828" y="234.5"/>
+      <point x="53.134" y="202.5" type="curve"/>
+      <point x="92.351" y="191.5" type="line"/>
+      <point x="113.988" y="215.5"/>
+      <point x="131.568" y="234.5"/>
+      <point x="151.853" y="234.5" type="curve" smooth="yes"/>
+      <point x="158.57" y="234.5"/>
+      <point x="167.429" y="232.401"/>
+      <point x="177.641" y="229.073" type="curve"/>
+      <point x="103.598" y="163.598"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic tilde through measured body ink at full accent weight; authored body remains exact outside crossing.</string>
+          <key>donor</key>
+          <string>z</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native z body; native tilde at241, span380.0, height111. Projection and crossing voids receive individual optical review.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

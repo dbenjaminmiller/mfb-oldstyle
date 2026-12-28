@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="o-cy.sc" format="2">
+  <advance width="530"/>
+  <anchor x="386" y="368" name="attachhorn"/>
+  <anchor x="264" y="0" name="dotbelow"/>
+  <anchor x="296" y="0" name="ogonek"/>
+  <anchor x="263" y="558" name="top"/>
+  <anchor x="265" y="-26" name="palatalhook"/>
+  <anchor x="265" y="-26" name="retroflexhook"/>
+  <anchor x="264" y="0" name="bottom"/>
+  <anchor x="265" y="250.5" name="center"/>
+  <outline>
+    <component base="o.sc" identifier="D3DA3F12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=o.sc</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=o.sc</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>uppercase</key>
+          <string>041E</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>donor</key>
+          <string>o.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>D3DA3F12</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

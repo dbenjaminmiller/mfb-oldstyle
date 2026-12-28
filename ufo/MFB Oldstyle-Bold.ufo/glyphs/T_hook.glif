@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thook" format="2">
+  <advance width="778"/>
+  <unicode hex="01AC"/>
+  <anchor x="409.5" y="0" name="bottom"/>
+  <anchor x="409.5" y="360.5" name="center"/>
+  <anchor x="409.5" y="0" name="commaaccentbelow"/>
+  <anchor x="409.5" y="0" name="dotbelow"/>
+  <anchor x="409.5" y="813" name="top"/>
+  <outline>
+    <contour>
+      <point x="697" y="575"/>
+      <point x="740" y="511" type="curve"/>
+      <point x="786" y="523" type="line"/>
+      <point x="738" y="721" type="line"/>
+      <point x="193" y="721" type="line" smooth="yes"/>
+      <point x="72" y="721"/>
+      <point x="33" y="679"/>
+      <point x="33" y="621" type="curve" smooth="yes"/>
+      <point x="33" y="577"/>
+      <point x="63" y="549"/>
+      <point x="104" y="549" type="curve" smooth="yes"/>
+      <point x="144" y="549"/>
+      <point x="175" y="578"/>
+      <point x="175" y="617" type="curve" smooth="yes"/>
+      <point x="175" y="644"/>
+      <point x="164" y="660"/>
+      <point x="148" y="670" type="curve"/>
+      <point x="385" y="670" type="line"/>
+      <point x="385" y="131" type="line" smooth="yes"/>
+      <point x="385" y="65"/>
+      <point x="382" y="46"/>
+      <point x="295" y="43" type="curve"/>
+      <point x="295" y="0" type="line"/>
+      <point x="629" y="0" type="line"/>
+      <point x="629" y="43" type="line"/>
+      <point x="541" y="46"/>
+      <point x="539" y="65"/>
+      <point x="539" y="131" type="curve" smooth="yes"/>
+      <point x="539" y="670" type="line"/>
+      <point x="639" y="653"/>
+    </contour>
+  </outline>
+</glyph>

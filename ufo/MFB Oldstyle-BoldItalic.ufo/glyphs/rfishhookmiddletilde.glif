@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rfishhookmiddletilde" format="2">
+  <advance width="487"/>
+  <unicode hex="1D73"/>
+  <anchor x="166" y="-3" name="attachcedilla"/>
+  <anchor x="211" y="0" name="bottom"/>
+  <anchor x="277" y="245" name="center"/>
+  <anchor x="211" y="0" name="commaaccentbelow"/>
+  <anchor x="103" y="0" name="dotbelow"/>
+  <anchor x="165" y="0" name="ogonek"/>
+  <anchor x="152.514" y="-0.718" name="palatalhook"/>
+  <anchor x="153.273" y="-0.718" name="retroflexhook"/>
+  <anchor x="346" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="258.36" y="182.5"/>
+      <point x="263.59" y="182.5" type="curve" smooth="yes"/>
+      <point x="306.593" y="182.5"/>
+      <point x="374.17" y="258.94"/>
+      <point x="384" y="269.86" type="curve"/>
+      <point x="340.996" y="281.62" type="line"/>
+      <point x="325.023" y="265.66"/>
+      <point x="304.136" y="244.66"/>
+      <point x="289.392" y="244.66" type="curve" smooth="yes"/>
+      <point x="281.88" y="244.66"/>
+      <point x="272.262" y="247.029"/>
+      <point x="261.401" y="250.652" type="curve"/>
+      <point x="283.292" y="343.12"/>
+      <point x="306.175" y="414"/>
+      <point x="331.75" y="414" type="curve" smooth="yes"/>
+      <point x="350.75" y="414"/>
+      <point x="368.75" y="385"/>
+      <point x="400.75" y="385" type="curve" smooth="yes"/>
+      <point x="435.75" y="385"/>
+      <point x="460.75" y="416"/>
+      <point x="460.75" y="445" type="curve" smooth="yes"/>
+      <point x="460.75" y="468"/>
+      <point x="440.75" y="490"/>
+      <point x="390.75" y="490" type="curve" smooth="yes"/>
+      <point x="273.188" y="490"/>
+      <point x="205.882" y="395.071"/>
+      <point x="161.617" y="285.829" type="curve"/>
+      <point x="155.966" y="286.895"/>
+      <point x="150.602" y="287.5"/>
+      <point x="145.638" y="287.5" type="curve" smooth="yes"/>
+      <point x="102.634" y="287.5"/>
+      <point x="51.03" y="229.54"/>
+      <point x="24" y="200.14" type="curve"/>
+      <point x="67.003" y="188.38" type="line"/>
+      <point x="87.89" y="208.54"/>
+      <point x="103.863" y="225.34"/>
+      <point x="119.836" y="225.34" type="curve" smooth="yes"/>
+      <point x="124.891" y="225.34"/>
+      <point x="131.245" y="224.081"/>
+      <point x="138.509" y="221.995" type="curve"/>
+      <point x="120.256" y="165.997"/>
+      <point x="106.477" y="110.286"/>
+      <point x="93.75" y="65" type="curve"/>
+      <point x="75.422" y="0" type="line"/>
+      <point x="199.422" y="0" type="line"/>
+      <point x="217.75" y="65" type="line"/>
+      <point x="229.149" y="106.574"/>
+      <point x="238.301" y="147.699"/>
+      <point x="246.41" y="184.455" type="curve"/>
+      <point x="252.578" y="183.213"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native fishhook r crossed by the same native middle tilde used throughout the phonetic family.</string>
+          <key>donor</key>
+          <string>638</string>
+          <key>status</key>
+          <string>complete-scope initial drawing; all refinement and native review remain pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>rfishhookmiddletilde</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Narrow cropped-esh bearings; all relative contours and anchor positions preserved.</string>
+          <key>status</key>
+          <string>source proposal; native spacing review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

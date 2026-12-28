@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaaboverightcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="0315"/>
+  <anchor x="7" y="558" name="_top"/>
+  <anchor x="7" y="804" name="top"/>
+  <outline>
+    <contour>
+      <point x="128.204" y="644.193"/>
+      <point x="128.204" y="623.462" type="curve" smooth="yes"/>
+      <point x="128.204" y="600.686"/>
+      <point x="93.965" y="567.186"/>
+      <point x="70" y="545.895" type="curve"/>
+      <point x="99.444" y="520.094" type="line"/>
+      <point x="142.96" y="557.441"/>
+      <point x="218.307" y="623.136"/>
+      <point x="218.307" y="673.67" type="curve" smooth="yes"/>
+      <point x="218.307" y="724.667"/>
+      <point x="178.007" y="751.384"/>
+      <point x="141.933" y="751.384" type="curve" smooth="yes"/>
+      <point x="108.165" y="751.384"/>
+      <point x="72.282" y="729.475"/>
+      <point x="72.282" y="685.484" type="curve" smooth="yes"/>
+      <point x="72.282" y="639.928"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB above mark; zero advance; explicit top stack anchors</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>commaaboverightcomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

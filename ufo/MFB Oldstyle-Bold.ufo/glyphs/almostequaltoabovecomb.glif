@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="almostequaltoabovecomb" format="2">
+  <advance width="0"/>
+  <unicode hex="034C"/>
+  <anchor x="13" y="558" name="_top"/>
+  <anchor x="13" y="855" name="top"/>
+  <outline>
+    <contour>
+      <point x="-74.093" y="578.782"/>
+      <point x="-58.005" y="578.782" type="curve" smooth="yes"/>
+      <point x="-32.13" y="578.782"/>
+      <point x="44.79" y="533.379"/>
+      <point x="79.995" y="533.379" type="curve" smooth="yes"/>
+      <point x="100.33" y="533.379"/>
+      <point x="130.363" y="572.085"/>
+      <point x="167.457" y="628.511" type="curve"/>
+      <point x="115.88" y="643.625" type="line"/>
+      <point x="110.651" y="627.237"/>
+      <point x="100.193" y="603.254"/>
+      <point x="83.995" y="603.254" type="curve" smooth="yes"/>
+      <point x="58.116" y="603.254"/>
+      <point x="-18.806" y="648.634"/>
+      <point x="-54.005" y="648.634" type="curve" smooth="yes"/>
+      <point x="-87.058" y="648.634"/>
+      <point x="-113.15" y="609.054"/>
+      <point x="-134.355" y="551.594" type="curve"/>
+      <point x="-88.956" y="539.399" type="line"/>
+      <point x="-83.762" y="554.865"/>
+    </contour>
+    <contour>
+      <point x="-74.093" y="720.782"/>
+      <point x="-58.005" y="720.782" type="curve" smooth="yes"/>
+      <point x="-32.13" y="720.782"/>
+      <point x="44.79" y="675.379"/>
+      <point x="79.995" y="675.379" type="curve" smooth="yes"/>
+      <point x="113.047" y="675.379"/>
+      <point x="140.171" y="714.914"/>
+      <point x="161.338" y="772.304" type="curve"/>
+      <point x="115.88" y="785.625" type="line"/>
+      <point x="110.651" y="769.237"/>
+      <point x="100.193" y="745.254"/>
+      <point x="83.995" y="745.254" type="curve" smooth="yes"/>
+      <point x="58.116" y="745.254"/>
+      <point x="-18.806" y="790.634"/>
+      <point x="-54.005" y="790.634" type="curve" smooth="yes"/>
+      <point x="-74.007" y="790.634"/>
+      <point x="-103.29" y="751.816"/>
+      <point x="-140.5" y="695.245" type="curve"/>
+      <point x="-88.956" y="681.399" type="line"/>
+      <point x="-83.762" y="696.865"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB above mark; zero advance; explicit top stack anchors</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>almostequaltoabovecomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

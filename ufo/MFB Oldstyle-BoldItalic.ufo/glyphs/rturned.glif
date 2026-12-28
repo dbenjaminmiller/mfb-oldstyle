@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rturned" format="2">
+  <advance width="496"/>
+  <unicode hex="0279"/>
+  <anchor x="6.695" y="-10" name="attachcedilla"/>
+  <anchor x="94" y="-8" name="bottom"/>
+  <anchor x="160.938" y="241" name="center"/>
+  <anchor x="94" y="-8" name="commaaccentbelow"/>
+  <anchor x="107" y="-8" name="dotbelow"/>
+  <anchor x="206.168" y="0" name="ogonek"/>
+  <anchor x="252.229" y="-1.718" name="palatalhook"/>
+  <anchor x="252.636" y="-1.718" name="retroflexhook"/>
+  <anchor x="422" y="494" name="top"/>
+  <outline>
+    <component base="r" xScale="-1" yScale="-1" xOffset="483" yOffset="482" identifier="4D153143"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic letter turned180 degrees about its lowercase body; slant and pen stress turn with the letter.</string>
+          <key>donor</key>
+          <string>r</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>rturned</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>4D153143</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="phi-latin" format="2">
+  <advance width="732"/>
+  <unicode hex="0278"/>
+  <anchor x="224" y="-226" name="attachcedilla"/>
+  <anchor x="239" y="-209" name="bottom"/>
+  <anchor x="330" y="245" name="center"/>
+  <anchor x="224" y="-223" name="commaaccentbelow"/>
+  <anchor x="175" y="-223" name="dotbelow"/>
+  <anchor x="361" y="-209" name="ogonek"/>
+  <anchor x="244.147" y="-209.718" name="palatalhook"/>
+  <anchor x="244.553" y="-209.718" name="retroflexhook"/>
+  <anchor x="622" y="747" name="top"/>
+  <outline>
+    <contour>
+      <point x="150.654" y="-171.87"/>
+      <point x="76.448" y="-175.077" type="curve"/>
+      <point x="63.607" y="-223" type="line"/>
+      <point x="420.357" y="-223" type="line"/>
+      <point x="433.556" y="-173.743" type="line"/>
+      <point x="337" y="-173.743"/>
+      <point x="334.558" y="-153.988"/>
+      <point x="346.616" y="-108.988" type="curve"/>
+      <point x="373.942" y="-10.895" type="line"/>
+      <point x="557.769" y="14.266"/>
+      <point x="705.848" y="179.89"/>
+      <point x="705.849" y="318.027" type="curve" smooth="yes"/>
+      <point x="705.849" y="398.067"/>
+      <point x="626.327" y="457.784"/>
+      <point x="510.599" y="479.678" type="curve"/>
+      <point x="538.065" y="592.626" type="line"/>
+      <point x="559.745" y="673.538"/>
+      <point x="563.602" y="675.879"/>
+      <point x="648.175" y="679.979" type="curve"/>
+      <point x="660.791" y="727.065" type="line"/>
+      <point x="303.039" y="727.065" type="line"/>
+      <point x="290.016" y="678.462" type="line"/>
+      <point x="380" y="678.462"/>
+      <point x="386.368" y="653.354"/>
+      <point x="374.31" y="608.354" type="curve"/>
+      <point x="339.823" y="486.269" type="line"/>
+      <point x="159.305" y="460.268"/>
+      <point x="15.051" y="292.378"/>
+      <point x="15.051" y="157.904" type="curve" smooth="yes"/>
+      <point x="15.051" y="78.098"/>
+      <point x="93.714" y="21.251"/>
+      <point x="209.098" y="-3.275" type="curve"/>
+      <point x="182.324" y="-109.268" type="line"/>
+      <point x="166.73" y="-167.463"/>
+    </contour>
+    <contour>
+      <point x="579.175" y="387.518"/>
+      <point x="579.176" y="358.932" type="curve"/>
+      <point x="579.175" y="250.301"/>
+      <point x="507.046" y="76.685"/>
+      <point x="383.163" y="46.199" type="curve"/>
+      <point x="484.351" y="423.839" type="line"/>
+      <point x="547.716" y="410.352"/>
+    </contour>
+    <contour>
+      <point x="220.805" y="396.352"/>
+      <point x="332.37" y="426.993" type="curve"/>
+      <point x="232.129" y="52.888" type="line"/>
+      <point x="171.923" y="66.748"/>
+      <point x="144.063" y="91.477"/>
+      <point x="144.063" y="125.585" type="curve" smooth="yes"/>
+      <point x="144.064" y="247.411"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic phi supplies initial phonetic form; compare conventional Latin anatomy before accepting.</string>
+          <key>donor</key>
+          <string>phi</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>phi-latin</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native phi bowl with native I-weight shaft, brackets and serifs; lower straight stem extended220units along native italic axis. STEP-style Latin phi anatomy; ordinary Greek phi unchanged.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thetamod" format="2">
+  <advance width="413"/>
+  <unicode hex="1DBF"/>
+  <anchor x="206" y="322" name="dotbelow"/>
+  <anchor x="206" y="923" name="top"/>
+  <outline>
+    <contour>
+      <point x="36.846" y="737.441"/>
+      <point x="36.846" y="582.504" type="curve" smooth="yes"/>
+      <point x="36.846" y="428.982"/>
+      <point x="109.442" y="317.2"/>
+      <point x="206.501" y="317.2" type="curve" smooth="yes"/>
+      <point x="303.558" y="317.2"/>
+      <point x="376.154" y="428.982"/>
+      <point x="376.154" y="582.504" type="curve" smooth="yes"/>
+      <point x="376.154" y="737.441"/>
+      <point x="302.769" y="847.1"/>
+      <point x="206.501" y="847.1" type="curve" smooth="yes"/>
+      <point x="110.231" y="847.1"/>
+    </contour>
+    <contour>
+      <point x="143.406" y="454.444"/>
+      <point x="142.552" y="565.7" type="curve"/>
+      <point x="270.46" y="565.7" type="line"/>
+      <point x="269.647" y="441.281"/>
+      <point x="252.489" y="351.5"/>
+      <point x="206.764" y="351.5" type="curve" smooth="yes"/>
+      <point x="157.791" y="351.5"/>
+    </contour>
+    <contour>
+      <point x="158.013" y="812.8"/>
+      <point x="206.237" y="812.8" type="curve" smooth="yes"/>
+      <point x="247.078" y="812.8"/>
+      <point x="268.135" y="740.146"/>
+      <point x="270.303" y="607" type="curve"/>
+      <point x="142.675" y="607" type="line"/>
+      <point x="144.27" y="711.752"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+03B8 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>theta</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

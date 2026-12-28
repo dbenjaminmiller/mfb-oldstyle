@@ -2,6 +2,8 @@
 <glyph name="Uhookabove" format="2">
   <advance width="794"/>
   <unicode hex="1EE6"/>
+  <anchor x="318" y="-9" name="dotbelow"/>
+  <anchor x="720" y="992" name="top"/>
   <outline>
     <component base="U"/>
     <component base="hookabovecomb" xOffset="294" yOffset="247"/>

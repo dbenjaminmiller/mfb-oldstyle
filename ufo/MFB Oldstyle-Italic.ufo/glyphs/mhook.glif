@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mhook" format="2">
+  <advance width="800"/>
+  <unicode hex="0271"/>
+  <anchor x="435.158" y="-195" name="attachcedilla"/>
+  <anchor x="242.269" y="-178" name="bottom"/>
+  <anchor x="354.539" y="241" name="center"/>
+  <anchor x="242.269" y="-178" name="commaaccentbelow"/>
+  <anchor x="182" y="-178" name="dotbelow"/>
+  <anchor x="471.559" y="-178" name="ogonek"/>
+  <anchor x="448.6" y="-178" name="palatalhook"/>
+  <anchor x="448.6" y="-178" name="retroflexhook"/>
+  <anchor x="537" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="617.238" y="-15"/>
+      <point x="629.234" y="29" type="curve"/>
+      <point x="672.106" y="189"/>
+      <point x="737" y="322"/>
+      <point x="737" y="412" type="curve" smooth="yes"/>
+      <point x="737" y="451"/>
+      <point x="717" y="482"/>
+      <point x="677" y="482" type="curve" smooth="yes"/>
+      <point x="621" y="482"/>
+      <point x="568" y="419"/>
+      <point x="530" y="361" type="curve"/>
+      <point x="505" y="323"/>
+      <point x="460" y="247"/>
+      <point x="438" y="199" type="curve"/>
+      <point x="456" y="266"/>
+      <point x="485" y="347"/>
+      <point x="485" y="407" type="curve" smooth="yes"/>
+      <point x="485" y="461"/>
+      <point x="462" y="482"/>
+      <point x="431" y="482" type="curve" smooth="yes"/>
+      <point x="374" y="482"/>
+      <point x="317" y="409"/>
+      <point x="278" y="347" type="curve"/>
+      <point x="252" y="305"/>
+      <point x="228" y="262"/>
+      <point x="204" y="219" type="curve"/>
+      <point x="221" y="276"/>
+      <point x="253" y="372"/>
+      <point x="253" y="418" type="curve" smooth="yes"/>
+      <point x="253" y="457"/>
+      <point x="230" y="482"/>
+      <point x="202" y="482" type="curve" smooth="yes"/>
+      <point x="145" y="482"/>
+      <point x="67" y="376"/>
+      <point x="29" y="318" type="curve"/>
+      <point x="61" y="296" type="line"/>
+      <point x="106" y="355"/>
+      <point x="149" y="416"/>
+      <point x="167" y="416" type="curve" smooth="yes"/>
+      <point x="171" y="416"/>
+      <point x="175" y="412"/>
+      <point x="175" y="403" type="curve" smooth="yes"/>
+      <point x="175" y="376"/>
+      <point x="137" y="262"/>
+      <point x="115" y="196" type="curve" smooth="yes"/>
+      <point x="95" y="136"/>
+      <point x="69" y="67"/>
+      <point x="39" y="0" type="curve"/>
+      <point x="131" y="0" type="line"/>
+      <point x="179" y="112"/>
+      <point x="248" y="243"/>
+      <point x="297" y="320" type="curve"/>
+      <point x="328" y="369"/>
+      <point x="368" y="423"/>
+      <point x="392" y="423" type="curve" smooth="yes"/>
+      <point x="402" y="423"/>
+      <point x="405" y="413"/>
+      <point x="405" y="401" type="curve" smooth="yes"/>
+      <point x="405" y="364"/>
+      <point x="379" y="268"/>
+      <point x="359" y="205" type="curve"/>
+      <point x="294" y="0" type="line"/>
+      <point x="374" y="0" type="line"/>
+      <point x="424" y="99"/>
+      <point x="478" y="210"/>
+      <point x="536" y="303" type="curve"/>
+      <point x="561" y="343"/>
+      <point x="613" y="422"/>
+      <point x="643" y="422" type="curve" smooth="yes"/>
+      <point x="652" y="422"/>
+      <point x="654" y="414"/>
+      <point x="654" y="405" type="curve" smooth="yes"/>
+      <point x="654" y="335"/>
+      <point x="560.562" y="86"/>
+      <point x="517.69" y="-74" type="curve"/>
+      <point x="513.689" y="-89"/>
+      <point x="502.735" y="-120"/>
+      <point x="488.974" y="-120" type="curve" smooth="yes"/>
+      <point x="477.178" y="-120"/>
+      <point x="459.599" y="-95"/>
+      <point x="426.179" y="-95" type="curve" smooth="yes"/>
+      <point x="395.707" y="-95"/>
+      <point x="382.837" y="-115"/>
+      <point x="382.727" y="-139" type="curve"/>
+      <point x="382.581" y="-171"/>
+      <point x="406.076" y="-192"/>
+      <point x="444.412" y="-192" type="curve" smooth="yes"/>
+      <point x="554.503" y="-192"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with full native j return; selected stem measured at175, directional hook transformed in slanted coordinates. Optical join review pending.</string>
+          <key>donor</key>
+          <string>m</string>
+          <key>status</key>
+          <string>baseline hook draft; measured joints require visual review</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -11,7 +11,7 @@
     <key>familyName</key>
     <string>MFB Oldstyle</string>
     <key>openTypeHeadCreated</key>
-    <string>2026/11/03 17:00:00</string>
+    <string>2026/12/28 17:00:00</string>
     <key>openTypeHheaAscender</key>
     <integer>962</integer>
     <key>openTypeHheaDescender</key>
@@ -26,12 +26,18 @@
     <integer>-283</integer>
     <key>openTypeOS2TypoLineGap</key>
     <integer>0</integer>
+    <key>openTypeOS2WeightClass</key>
+    <integer>400</integer>
+    <key>openTypeOS2WidthClass</key>
+    <integer>5</integer>
     <key>openTypeOS2WinAscent</key>
     <integer>1300</integer>
     <key>openTypeOS2WinDescent</key>
     <integer>365</integer>
     <key>postscriptFontName</key>
     <string>MFBOldstyle-Regular</string>
+    <key>styleMapStyleName</key>
+    <string>regular</string>
     <key>styleName</key>
     <string>Regular</string>
     <key>unitsPerEm</key>
@@ -39,7 +45,7 @@
     <key>versionMajor</key>
     <integer>2</integer>
     <key>versionMinor</key>
-    <integer>200</integer>
+    <integer>300</integer>
     <key>xHeight</key>
     <integer>468</integer>
   </dict>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="shha-cy" format="2">
+  <advance width="546"/>
+  <unicode hex="04BB"/>
+  <anchor x="118" y="-17" name="attachcedilla"/>
+  <anchor x="268" y="0" name="dotbelow"/>
+  <anchor x="264" y="813" name="top"/>
+  <anchor x="271.5" y="234" name="center"/>
+  <anchor x="411.5" y="0" name="palatalhook"/>
+  <anchor x="411.5" y="0" name="retroflexhook"/>
+  <anchor x="268" y="0" name="commaaccentbelow"/>
+  <anchor x="483" y="0" name="ogonek"/>
+  <anchor x="268" y="0" name="bottom"/>
+  <outline>
+    <component base="h" identifier="6BE39F23"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=h</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=h</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>h</string>
+          <key>recipe</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+          <key>donor</key>
+          <string>h</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>6BE39F23</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

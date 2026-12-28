@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gbridgeabovecomb" format="2">
+  <advance width="0"/>
+  <unicode hex="0346"/>
+  <anchor x="6" y="558" name="_top"/>
+  <anchor x="6" y="738" name="top"/>
+  <outline>
+    <contour>
+      <point x="-125" y="671.805" type="line"/>
+      <point x="-125" y="537.227" type="line"/>
+      <point x="-70.39" y="537.227" type="line"/>
+      <point x="-70.39" y="617.195" type="line"/>
+      <point x="82" y="617.195" type="line"/>
+      <point x="82" y="537.227" type="line"/>
+      <point x="136.61" y="537.227" type="line"/>
+      <point x="136.61" y="671.805" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB above mark; zero advance; explicit top stack anchors</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>gbridgeabovecomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

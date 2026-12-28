@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="IstrokeSmallmod" format="2">
+  <advance width="353"/>
+  <unicode hex="1DA7"/>
+  <anchor x="78" y="336" name="dotbelow"/>
+  <anchor x="362" y="676" name="top"/>
+  <outline>
+    <contour>
+      <point x="79.457" y="354.635"/>
+      <point x="51.823" y="353.349" type="curve"/>
+      <point x="44.111" y="327" type="line"/>
+      <point x="221.487" y="327" type="line"/>
+      <point x="229.199" y="353.349" type="line"/>
+      <point x="184.855" y="353.349"/>
+      <point x="184.855" y="360.419"/>
+      <point x="184.855" y="366.203" type="curve" smooth="yes"/>
+      <point x="184.855" y="368.773"/>
+      <point x="186.14" y="376.485"/>
+      <point x="188.068" y="383.554" type="curve"/>
+      <point x="214.484" y="481" type="line"/>
+      <point x="299.611" y="481" type="line"/>
+      <point x="299.611" y="513.2" type="line"/>
+      <point x="223.213" y="513.2" type="line"/>
+      <point x="245.908" y="596.92" type="line"/>
+      <point x="256.834" y="638.051"/>
+      <point x="269.044" y="636.765"/>
+      <point x="301.178" y="638.051" type="curve"/>
+      <point x="308.889" y="664.4" type="line"/>
+      <point x="130.228" y="664.4" type="line"/>
+      <point x="122.517" y="638.051" type="line"/>
+      <point x="167.503" y="638.051"/>
+      <point x="167.503" y="629.053"/>
+      <point x="167.503" y="621.342" type="curve" smooth="yes"/>
+      <point x="167.503" y="618.77"/>
+      <point x="167.503" y="616.2"/>
+      <point x="164.29" y="604.632" type="curve"/>
+      <point x="139.571" y="513.2" type="line"/>
+      <point x="70.711" y="513.2" type="line"/>
+      <point x="70.711" y="481" type="line"/>
+      <point x="130.866" y="481" type="line"/>
+      <point x="104.522" y="383.554" type="line"/>
+      <point x="96.167" y="353.349"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+1D7B, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>Ismallstroke</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>Ismallstroke</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

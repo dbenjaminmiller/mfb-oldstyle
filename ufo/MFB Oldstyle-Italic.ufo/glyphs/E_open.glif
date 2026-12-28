@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eopen" format="2">
+  <advance width="577"/>
+  <unicode hex="0190"/>
+  <anchor x="200.613" y="-23.942" name="attachcedilla"/>
+  <anchor x="197.537" y="-6.942" name="bottom"/>
+  <anchor x="263.973" y="241" name="center"/>
+  <anchor x="197.537" y="-6.942" name="commaaccentbelow"/>
+  <anchor x="137" y="-7" name="dotbelow"/>
+  <anchor x="271.227" y="-6.942" name="ogonek"/>
+  <anchor x="223" y="-7" name="palatalhook"/>
+  <anchor x="223" y="-7" name="retroflexhook"/>
+  <anchor x="510" y="733" name="top"/>
+  <outline>
+    <contour>
+      <point x="491.943" y="721"/>
+      <point x="390.982" y="721" type="curve" smooth="yes"/>
+      <point x="273.301" y="721"/>
+      <point x="114.639" y="662.008"/>
+      <point x="108.484" y="527.694" type="curve"/>
+      <point x="105.14" y="454.739"/>
+      <point x="157.527" y="406.871"/>
+      <point x="220.225" y="367.979" type="curve"/>
+      <point x="152.579" y="353.021"/>
+      <point x="42.225" y="326.095"/>
+      <point x="35.918" y="188.477" type="curve" smooth="yes"/>
+      <point x="30.091" y="61.33"/>
+      <point x="119.816" y="-20.942"/>
+      <point x="224.72" y="-20.942" type="curve" smooth="yes"/>
+      <point x="322.68" y="-20.942"/>
+      <point x="417.176" y="65.817"/>
+      <point x="484.455" y="180.998" type="curve"/>
+      <point x="450.003" y="213.907" type="line"/>
+      <point x="398.079" y="136.122"/>
+      <point x="329.691" y="50.859"/>
+      <point x="247.851" y="50.859" type="curve" smooth="yes"/>
+      <point x="179.651" y="50.859"/>
+      <point x="140.582" y="91.247"/>
+      <point x="143.941" y="164.544" type="curve" smooth="yes"/>
+      <point x="148.26" y="258.782"/>
+      <point x="211.831" y="320.112"/>
+      <point x="307.305" y="347.037" type="curve"/>
+      <point x="354.702" y="356.958"/>
+      <point x="397.242" y="357.508"/>
+      <point x="433.013" y="364.988" type="curve"/>
+      <point x="459.225" y="372.311"/>
+      <point x="471.452" y="383.947"/>
+      <point x="472.182" y="399.863" type="curve"/>
+      <point x="472.197" y="400.203"/>
+      <point x="472.208" y="400.545"/>
+      <point x="472.213" y="400.888" type="curve"/>
+      <point x="472.503" y="420.374"/>
+      <point x="458.138" y="427.813"/>
+      <point x="440.594" y="427.813" type="curve" smooth="yes"/>
+      <point x="396.308" y="427.813"/>
+      <point x="365.51" y="402.375"/>
+      <point x="319.31" y="396.4" type="curve"/>
+      <point x="313.716" y="395.566"/>
+      <point x="309.459" y="395.144"/>
+      <point x="305.461" y="395.144" type="curve" smooth="yes"/>
+      <point x="266.424" y="395.144"/>
+      <point x="251.95" y="435.349"/>
+      <point x="236.884" y="523.548" type="curve"/>
+      <point x="236.56" y="535.417"/>
+      <point x="236.565" y="546.44"/>
+      <point x="237.033" y="556.646" type="curve"/>
+      <point x="240.396" y="630.037"/>
+      <point x="267.723" y="661.166"/>
+      <point x="369.205" y="661.166" type="curve" smooth="yes"/>
+      <point x="439.439" y="661.166"/>
+      <point x="413.768" y="529.531"/>
+      <point x="484.002" y="529.531" type="curve" smooth="yes"/>
+      <point x="521.388" y="529.531"/>
+      <point x="548.798" y="559.002"/>
+      <point x="550.628" y="598.931" type="curve"/>
+      <point x="550.732" y="601.194"/>
+      <point x="550.752" y="603.492"/>
+      <point x="550.689" y="605.82" type="curve"/>
+      <point x="548.892" y="671.637"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Optical cap-size draft from the native Italic lower phonetic body; weight and terminals require cap-context review.</string>
+          <key>donor</key>
+          <string>603</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native epsilon cap-size adaptation with independently broadened upper bowl and medial arm projection. Ordinary epsilon and lower bowl remain unmodified.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

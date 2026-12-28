@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ereversedmod" format="2">
+  <advance width="414"/>
+  <unicode hex="1078E"/>
+  <anchor x="207" y="322" name="dotbelow"/>
+  <anchor x="207" y="746" name="top"/>
+  <outline>
+    <contour>
+      <point x="309.55" y="317.2"/>
+      <point x="199.65" y="317.2" type="curve" smooth="yes"/>
+      <point x="105.85" y="317.2"/>
+      <point x="59.65" y="371.8"/>
+      <point x="37.25" y="403.3" type="curve"/>
+      <point x="61.75" y="421.5" type="line"/>
+      <point x="90.45" y="385.1"/>
+      <point x="124.05" y="367.6"/>
+      <point x="161.85" y="367.6" type="curve" smooth="yes"/>
+      <point x="237.45" y="367.6"/>
+      <point x="274.55" y="439"/>
+      <point x="274.55" y="500.6" type="curve"/>
+      <point x="43.55" y="500.6" type="line"/>
+      <point x="42.15" y="514.6" type="line"/>
+      <point x="42.15" y="609.8"/>
+      <point x="120.55" y="670"/>
+      <point x="200.35" y="670" type="curve" smooth="yes"/>
+      <point x="285.05" y="670"/>
+      <point x="376.75" y="602.1"/>
+      <point x="376.75" y="489.4" type="curve" smooth="yes"/>
+      <point x="376.75" y="392.8"/>
+    </contour>
+    <contour>
+      <point x="137.35" y="591.6"/>
+      <point x="137.35" y="537.7" type="curve"/>
+      <point x="276.65" y="537.7" type="line"/>
+      <point x="276.65" y="553.8"/>
+      <point x="267.55" y="642"/>
+      <point x="203.85" y="642" type="curve" smooth="yes"/>
+      <point x="191.25" y="642"/>
+      <point x="174.45" y="638.5"/>
+      <point x="159.75" y="623.8" type="curve" smooth="yes"/>
+      <point x="147.15" y="611.2"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0258 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>ereversed</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaaboverightcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="0315"/>
+  <anchor x="0" y="558" name="_top"/>
+  <anchor x="0" y="804" name="top"/>
+  <outline>
+    <contour>
+      <point x="94.5" y="568.824"/>
+      <point x="70" y="545.935" type="curve"/>
+      <point x="92.75" y="526" type="line"/>
+      <point x="130.375" y="558.487"/>
+      <point x="196" y="616.817"/>
+      <point x="196" y="673.67" type="curve" smooth="yes"/>
+      <point x="196" y="712.803"/>
+      <point x="164.5" y="732"/>
+      <point x="134.75" y="732" type="curve" smooth="yes"/>
+      <point x="108.5" y="732"/>
+      <point x="80.5" y="716.495"/>
+      <point x="80.5" y="685.484" type="curve" smooth="yes"/>
+      <point x="80.5" y="644.136"/>
+      <point x="129.5" y="645.613"/>
+      <point x="129.5" y="623.462" type="curve" smooth="yes"/>
+      <point x="129.5" y="604.265"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB above mark; zero advance; explicit top stack anchors</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jdotlessstrokemod" format="2">
+  <advance width="316"/>
+  <unicode hex="1DA1"/>
+  <anchor x="158" y="198" name="dotbelow"/>
+  <anchor x="158" y="751" name="top"/>
+  <outline>
+    <contour>
+      <point x="36.854" y="263.685"/>
+      <point x="36.854" y="235.203" type="curve" smooth="yes"/>
+      <point x="36.854" y="209.269"/>
+      <point x="64.28" y="193.3"/>
+      <point x="95.499" y="193.3" type="curve" smooth="yes"/>
+      <point x="132.275" y="193.3"/>
+      <point x="218.248" y="217.411"/>
+      <point x="218.248" y="342.616" type="curve" smooth="yes"/>
+      <point x="218.248" y="477.225" type="line"/>
+      <point x="279.146" y="477.225" type="line"/>
+      <point x="279.146" y="506.416" type="line"/>
+      <point x="218.696" y="506.416" type="line"/>
+      <point x="218.696" y="675.482" type="line"/>
+      <point x="71.752" y="647.343" type="line"/>
+      <point x="71.752" y="616.032" type="line"/>
+      <point x="120.377" y="609.041"/>
+      <point x="127.21" y="607.235"/>
+      <point x="127.21" y="566.933" type="curve" smooth="yes"/>
+      <point x="127.21" y="506.416" type="line"/>
+      <point x="68.446" y="506.416" type="line"/>
+      <point x="68.446" y="477.225" type="line"/>
+      <point x="128.385" y="477.225" type="line"/>
+      <point x="128.385" y="306.816" type="line" smooth="yes"/>
+      <point x="128.385" y="288.697"/>
+      <point x="129.687" y="274.769"/>
+      <point x="130.623" y="264.759" type="curve"/>
+      <point x="131.878" y="251.347"/>
+      <point x="132.474" y="244.968"/>
+      <point x="128.399" y="244.968" type="curve" smooth="yes"/>
+      <point x="118.316" y="244.968"/>
+      <point x="117.408" y="282.629"/>
+      <point x="84.299" y="282.629" type="curve" smooth="yes"/>
+      <point x="58.954" y="282.629"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+025F body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>jdotlessstroke</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

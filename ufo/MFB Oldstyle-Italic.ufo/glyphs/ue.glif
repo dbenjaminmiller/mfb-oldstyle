@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ue" format="2">
+  <advance width="729"/>
+  <unicode hex="1D6B"/>
+  <anchor x="456.382" y="-17" name="attachcedilla"/>
+  <anchor x="304.08" y="0" name="bottom"/>
+  <anchor x="368.656" y="241" name="center"/>
+  <anchor x="304.08" y="0" name="commaaccentbelow"/>
+  <anchor x="237" y="0" name="dotbelow"/>
+  <anchor x="510.769" y="0" name="ogonek"/>
+  <anchor x="475.3" y="-13" name="palatalhook"/>
+  <anchor x="475.3" y="-13" name="retroflexhook"/>
+  <anchor x="545" y="495" name="top"/>
+  <outline>
+    <contour>
+      <point x="95" y="-14"/>
+      <point x="130" y="-14" type="curve" smooth="yes"/>
+      <point x="183" y="-14"/>
+      <point x="241" y="55"/>
+      <point x="277" y="105" type="curve"/>
+      <point x="305" y="144"/>
+      <point x="337" y="195"/>
+      <point x="378.653" y="274" type="curve"/>
+      <point x="361.178" y="232.632"/>
+      <point x="350.828" y="188.745"/>
+      <point x="350.828" y="146" type="curve" smooth="yes"/>
+      <point x="350.828" y="70"/>
+      <point x="383.828" y="-14"/>
+      <point x="470.828" y="-14" type="curve" smooth="yes"/>
+      <point x="565.829" y="-14"/>
+      <point x="646.829" y="85"/>
+      <point x="684.829" y="132" type="curve"/>
+      <point x="657.829" y="157" type="line"/>
+      <point x="612.829" y="107"/>
+      <point x="546.829" y="35"/>
+      <point x="492.829" y="35" type="curve" smooth="yes"/>
+      <point x="463.829" y="35"/>
+      <point x="440.829" y="55"/>
+      <point x="440.829" y="119" type="curve" smooth="yes"/>
+      <point x="440.829" y="129"/>
+      <point x="440.829" y="134"/>
+      <point x="441.829" y="147" type="curve"/>
+      <point x="508.829" y="184"/>
+      <point x="586.829" y="226"/>
+      <point x="639.829" y="281" type="curve"/>
+      <point x="666.829" y="309"/>
+      <point x="702.829" y="357"/>
+      <point x="702.829" y="405" type="curve" smooth="yes"/>
+      <point x="702.829" y="455"/>
+      <point x="664.829" y="482"/>
+      <point x="616.829" y="482" type="curve" smooth="yes"/>
+      <point x="582" y="482"/>
+      <point x="554" y="468"/>
+      <point x="525" y="440" type="curve"/>
+      <point x="537" y="483" type="line"/>
+      <point x="453" y="483" type="line"/>
+      <point x="399" y="378"/>
+      <point x="332" y="250"/>
+      <point x="271" y="164" type="curve"/>
+      <point x="249" y="133"/>
+      <point x="197" y="54"/>
+      <point x="165" y="54" type="curve" smooth="yes"/>
+      <point x="155" y="54"/>
+      <point x="149" y="62"/>
+      <point x="149" y="74" type="curve" smooth="yes"/>
+      <point x="149" y="94"/>
+      <point x="167" y="142"/>
+      <point x="201" y="241" type="curve"/>
+      <point x="233" y="334"/>
+      <point x="253" y="391"/>
+      <point x="253" y="420" type="curve" smooth="yes"/>
+      <point x="253" y="454"/>
+      <point x="226" y="483"/>
+      <point x="192" y="483" type="curve" smooth="yes"/>
+      <point x="148" y="483"/>
+      <point x="101" y="434"/>
+      <point x="31" y="328" type="curve"/>
+      <point x="65" y="306" type="line"/>
+      <point x="90" y="343"/>
+      <point x="139" y="418"/>
+      <point x="160" y="418" type="curve" smooth="yes"/>
+      <point x="166" y="418"/>
+      <point x="169" y="413"/>
+      <point x="169" y="407" type="curve" smooth="yes"/>
+      <point x="169" y="396"/>
+      <point x="158" y="366"/>
+      <point x="133" y="293" type="curve"/>
+      <point x="90" y="168"/>
+      <point x="64" y="95"/>
+      <point x="64" y="57" type="curve" smooth="yes"/>
+      <point x="64" y="16"/>
+    </contour>
+    <contour>
+      <point x="475.829" y="205"/>
+      <point x="446.829" y="186" type="curve"/>
+      <point x="460.829" y="301"/>
+      <point x="534.829" y="446"/>
+      <point x="605.829" y="446" type="curve" smooth="yes"/>
+      <point x="628.829" y="446"/>
+      <point x="635.829" y="431"/>
+      <point x="635.829" y="408" type="curve" smooth="yes"/>
+      <point x="635.829" y="346"/>
+      <point x="587.829" y="286"/>
+      <point x="535.829" y="245" type="curve"/>
+      <point x="506.829" y="222"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>One continuous native u/e outside contour and the exact native e counter; shared-stroke boundary follows the native e curve without duplicate u exit or clipped-stem hairline.</string>
+          <key>donor</key>
+          <string>('u', 'e')</string>
+          <key>status</key>
+          <string>initial shared-body construction; anatomy/counter/joins and context review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

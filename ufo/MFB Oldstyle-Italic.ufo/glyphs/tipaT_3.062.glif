@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaT3.062" format="2">
+  <advance width="700"/>
+  <outline>
+    <contour>
+      <point x="25" y="0" type="curve"/>
+      <point x="40" y="-8" type="line"/>
+      <point x="160" y="151"/>
+      <point x="540" y="151"/>
+      <point x="660" y="-8" type="curve"/>
+      <point x="675" y="0" type="line"/>
+      <point x="555" y="206"/>
+      <point x="145" y="206"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>T3:62</string>
+          <key>legacy_name</key>
+          <string>uni2322</string>
+          <key>native_donor</key>
+          <string>native 43-unit IPA line weight; optical tapered arc</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

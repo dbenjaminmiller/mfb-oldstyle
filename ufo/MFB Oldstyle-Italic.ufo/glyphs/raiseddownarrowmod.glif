@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="raiseddownarrowmod" format="2">
+  <advance width="324"/>
+  <unicode hex="A71C"/>
+  <anchor x="44" y="424" name="dotbelow"/>
+  <anchor x="321" y="762" name="top"/>
+  <outline>
+    <contour>
+      <point x="37" y="625" type="line"/>
+      <point x="162" y="410" type="line"/>
+      <point x="287" y="625" type="line"/>
+      <point x="261" y="655" type="line"/>
+      <point x="183.5" y="522" type="line"/>
+      <point x="183.5" y="750" type="line"/>
+      <point x="140.5" y="750" type="line"/>
+      <point x="140.5" y="522" type="line"/>
+      <point x="63" y="655" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

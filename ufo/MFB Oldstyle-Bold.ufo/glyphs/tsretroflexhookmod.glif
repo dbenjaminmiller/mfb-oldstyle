@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tsretroflexhookmod" format="2">
+  <advance width="578"/>
+  <unicode hex="107AD"/>
+  <anchor x="289" y="198" name="dotbelow"/>
+  <anchor x="289" y="849" name="top"/>
+  <outline>
+    <contour>
+      <point x="64.402" y="661.357"/>
+      <point x="37.206" y="653.349" type="curve"/>
+      <point x="37.206" y="627.894" type="line"/>
+      <point x="72.958" y="627.894" type="line"/>
+      <point x="72.958" y="418.132" type="line" smooth="yes"/>
+      <point x="72.958" y="378.814"/>
+      <point x="79.071" y="317.038"/>
+      <point x="174.015" y="317.038" type="curve" smooth="yes"/>
+      <point x="194.054" y="317.038"/>
+      <point x="213.373" y="323.013"/>
+      <point x="234.6" y="333.492" type="curve"/>
+      <point x="268.496" y="213.455"/>
+      <point x="293.96" y="193.3"/>
+      <point x="319.567" y="193.3" type="curve" smooth="yes"/>
+      <point x="350.786" y="193.3"/>
+      <point x="378.212" y="209.27"/>
+      <point x="378.212" y="235.203" type="curve" smooth="yes"/>
+      <point x="378.212" y="263.672"/>
+      <point x="356.113" y="282.607"/>
+      <point x="330.767" y="282.607" type="curve" smooth="yes"/>
+      <point x="297.397" y="282.607"/>
+      <point x="296.745" y="244.375"/>
+      <point x="286.667" y="244.375" type="curve" smooth="yes"/>
+      <point x="280.672" y="244.375"/>
+      <point x="274.694" y="263.475"/>
+      <point x="274.694" y="306.972" type="curve" smooth="yes"/>
+      <point x="274.694" y="324.567"/>
+      <point x="303.622" y="330.534"/>
+      <point x="334.797" y="330.534" type="curve" smooth="yes"/>
+      <point x="362.277" y="330.534"/>
+      <point x="383.263" y="317.038"/>
+      <point x="415.79" y="317.038" type="curve" smooth="yes"/>
+      <point x="480.118" y="317.038"/>
+      <point x="540.794" y="362.946"/>
+      <point x="540.794" y="423.827" type="curve" smooth="yes"/>
+      <point x="540.794" y="563.217"/>
+      <point x="304.667" y="515.193"/>
+      <point x="304.667" y="592.563" type="curve" smooth="yes"/>
+      <point x="304.667" y="615.38"/>
+      <point x="328.344" y="633.89"/>
+      <point x="363.078" y="633.89" type="curve" smooth="yes"/>
+      <point x="420.187" y="633.89"/>
+      <point x="470.963" y="582.366"/>
+      <point x="494.716" y="551.351" type="curve"/>
+      <point x="522.879" y="568.102" type="line"/>
+      <point x="454.582" y="672.703" type="line"/>
+      <point x="451.797" y="665.206"/>
+      <point x="446.098" y="656.657"/>
+      <point x="435.348" y="656.657" type="curve" smooth="yes"/>
+      <point x="419.614" y="656.657"/>
+      <point x="387.909" y="669.925"/>
+      <point x="353.941" y="669.925" type="curve" smooth="yes"/>
+      <point x="327.189" y="669.925"/>
+      <point x="289.281" y="660.2"/>
+      <point x="261.499" y="660.2" type="curve" smooth="yes"/>
+      <point x="159.247" y="660.2" type="line"/>
+      <point x="159.247" y="772.731" type="line"/>
+      <point x="118.137" y="772.731" type="line"/>
+      <point x="106.726" y="693.094"/>
+    </contour>
+    <contour>
+      <point x="225.019" y="364.208"/>
+      <point x="197.348" y="364.208" type="curve" smooth="yes"/>
+      <point x="180.861" y="364.208"/>
+      <point x="165.681" y="371.16"/>
+      <point x="165.681" y="432.371" type="curve" smooth="yes"/>
+      <point x="165.681" y="628.874" type="line"/>
+      <point x="271.132" y="628.874" type="line"/>
+      <point x="256.794" y="612.034"/>
+      <point x="248.535" y="592.947"/>
+      <point x="248.535" y="574.052" type="curve" smooth="yes"/>
+      <point x="248.535" y="490.222"/>
+      <point x="359.486" y="456.524"/>
+      <point x="413.619" y="440.918" type="curve"/>
+      <point x="435.987" y="434.706"/>
+      <point x="476.099" y="422.354"/>
+      <point x="476.099" y="403.892" type="curve" smooth="yes"/>
+      <point x="476.099" y="379.064"/>
+      <point x="457.417" y="353.314"/>
+      <point x="416.495" y="353.314" type="curve" smooth="yes"/>
+      <point x="375.034" y="353.314"/>
+      <point x="311.444" y="402.176"/>
+      <point x="266.962" y="442.947" type="curve"/>
+      <point x="258.789" y="408.07"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+AB67 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>tsretroflexhook</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+        <key>com.mfb.release22.retroflexCompoundJoins</key>
+        <string>Regenerated from its live corrected compound parent with native modifier compensation.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

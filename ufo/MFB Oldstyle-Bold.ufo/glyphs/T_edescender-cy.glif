@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tedescender-cy" format="2">
+  <advance width="682"/>
+  <unicode hex="04AC"/>
+  <anchor x="341" y="-86" name="bottom"/>
+  <anchor x="341" y="360" name="center"/>
+  <anchor x="341" y="-95" name="dotbelow"/>
+  <anchor x="341" y="813" name="top"/>
+  <outline>
+    <contour>
+      <point x="263.856" y="661.528"/>
+      <point x="263.856" y="615" type="curve" smooth="yes"/>
+      <point x="263.856" y="131" type="line" smooth="yes"/>
+      <point x="263.856" y="53.425"/>
+      <point x="255.842" y="43.686"/>
+      <point x="219.727" y="43.686" type="curve" smooth="yes"/>
+      <point x="159.727" y="43.686" type="line"/>
+      <point x="159.727" y="0" type="line"/>
+      <point x="386.727" y="0" type="line" smooth="yes"/>
+      <point x="446.168" y="0"/>
+      <point x="466.701" y="-30.978"/>
+      <point x="494.345" y="-100" type="curve"/>
+      <point x="531.889" y="-100" type="line"/>
+      <point x="493.297" y="67.296" type="line"/>
+      <point x="462.727" y="67.296" type="line" smooth="yes"/>
+      <point x="423.775" y="67.296"/>
+      <point x="418.597" y="70.481"/>
+      <point x="418.597" y="131" type="curve" smooth="yes"/>
+      <point x="418.597" y="615" type="line" smooth="yes"/>
+      <point x="418.597" y="661.528"/>
+      <point x="419.254" y="674.275"/>
+      <point x="431.727" y="674.275" type="curve" smooth="yes"/>
+      <point x="479.148" y="674.275"/>
+      <point x="544.035" y="640.316"/>
+      <point x="631.996" y="519.067" type="curve"/>
+      <point x="690.453" y="543.681" type="line"/>
+      <point x="627.609" y="721" type="line"/>
+      <point x="54.845" y="721" type="line"/>
+      <point x="-8" y="543.681" type="line"/>
+      <point x="50.457" y="519.067" type="line"/>
+      <point x="138.419" y="640.316"/>
+      <point x="203.305" y="674.275"/>
+      <point x="250.727" y="674.275" type="curve" smooth="yes"/>
+      <point x="263.2" y="674.275"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>Te-cy</string>
+          <key>recipe</key>
+          <string>Native Cyrillic base with a bracketed short right descender; native baseline serif retained.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Cyrillic base with a bracketed short right descender; native baseline serif retained.</string>
+          <key>donor</key>
+          <string>Te-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Tedescender-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

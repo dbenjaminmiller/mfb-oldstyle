@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedmod" format="2">
+  <advance width="267"/>
+  <unicode hex="02BB"/>
+  <anchor x="133.5" y="807" name="top"/>
+  <anchor x="133.5" y="470" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="97.5" y="456"/>
+      <point x="130.5" y="456" type="curve" smooth="yes"/>
+      <point x="161.5" y="456"/>
+      <point x="193.5" y="478"/>
+      <point x="193.5" y="520" type="curve" smooth="yes"/>
+      <point x="193.5" y="575"/>
+      <point x="137.5" y="574"/>
+      <point x="137.5" y="604" type="curve" smooth="yes"/>
+      <point x="137.5" y="629"/>
+      <point x="178.5" y="678"/>
+      <point x="205.5" y="708" type="curve"/>
+      <point x="179.5" y="735" type="line"/>
+      <point x="132.5" y="689"/>
+      <point x="61.5" y="611"/>
+      <point x="61.5" y="536" type="curve" smooth="yes"/>
+      <point x="61.5" y="482"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

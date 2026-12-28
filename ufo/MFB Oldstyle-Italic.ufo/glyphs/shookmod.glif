@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="shookmod" format="2">
+  <advance width="334"/>
+  <unicode hex="1DB3"/>
+  <anchor x="56.93" y="187" name="dotbelow"/>
+  <anchor x="355" y="679" name="top"/>
+  <outline>
+    <contour>
+      <point x="109.141" y="317.2"/>
+      <point x="143.763" y="317.2" type="curve" smooth="yes"/>
+      <point x="215.163" y="317.2"/>
+      <point x="271.863" y="368.3"/>
+      <point x="271.863" y="426.4" type="curve" smooth="yes"/>
+      <point x="271.863" y="513.9"/>
+      <point x="142.363" y="531.4"/>
+      <point x="142.363" y="590.9" type="curve" smooth="yes"/>
+      <point x="142.363" y="613.3"/>
+      <point x="160.563" y="635"/>
+      <point x="192.763" y="635" type="curve" smooth="yes"/>
+      <point x="222.863" y="635"/>
+      <point x="225.663" y="615.4"/>
+      <point x="231.963" y="600" type="curve"/>
+      <point x="236.863" y="588.1"/>
+      <point x="246.663" y="572.7"/>
+      <point x="265.563" y="572.7" type="curve" smooth="yes"/>
+      <point x="283.063" y="572.7"/>
+      <point x="297.063" y="586"/>
+      <point x="297.063" y="604.9" type="curve" smooth="yes"/>
+      <point x="297.063" y="637.1"/>
+      <point x="257.863" y="664.4"/>
+      <point x="210.263" y="664.4" type="curve" smooth="yes"/>
+      <point x="149.363" y="664.4"/>
+      <point x="94.763" y="619.6"/>
+      <point x="94.763" y="565" type="curve" smooth="yes"/>
+      <point x="94.763" y="482.4"/>
+      <point x="222.163" y="467"/>
+      <point x="222.163" y="401.2" type="curve" smooth="yes"/>
+      <point x="222.163" y="370.4"/>
+      <point x="193.463" y="348"/>
+      <point x="159.163" y="348" type="curve" smooth="yes"/>
+      <point x="134.663" y="348"/>
+      <point x="125.563" y="358.5"/>
+      <point x="118.563" y="376" type="curve"/>
+      <point x="112.263" y="391.4"/>
+      <point x="110.163" y="407.5"/>
+      <point x="100.363" y="407.5" type="curve" smooth="yes"/>
+      <point x="85.663" y="407.5"/>
+      <point x="77.963" y="384.4"/>
+      <point x="70.263" y="355.7" type="curve"/>
+      <point x="41.925" y="250" type="line"/>
+      <point x="29.17" y="202.4"/>
+      <point x="41.802" y="173"/>
+      <point x="81.002" y="173" type="curve" smooth="yes"/>
+      <point x="116.702" y="173"/>
+      <point x="149.305" y="195.4"/>
+      <point x="155.682" y="219.2" type="curve"/>
+      <point x="160.933" y="238.8"/>
+      <point x="152.409" y="251.4"/>
+      <point x="137.009" y="251.4" type="curve" smooth="yes"/>
+      <point x="120.909" y="251.4"/>
+      <point x="107.733" y="238.8"/>
+      <point x="103.794" y="224.1" type="curve"/>
+      <point x="102.106" y="217.8"/>
+      <point x="106.393" y="212.9"/>
+      <point x="105.456" y="209.4" type="curve"/>
+      <point x="103.955" y="203.8"/>
+      <point x="97.417" y="200.3"/>
+      <point x="91.117" y="200.3" type="curve" smooth="yes"/>
+      <point x="74.317" y="200.3"/>
+      <point x="68.644" y="215.7"/>
+      <point x="76.709" y="245.8" type="curve" smooth="yes"/>
+      <point x="90.776" y="298.3"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+0282, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>shook</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.problematic-repair</key>
+        <dict>
+          <key>construction</key>
+          <string>Reuse the isolated post-native03 repair at proofs/ipa/italic-20261017/retroflex-s-review-04/MFB Oldstyle-Italic.glyphs</string>
+          <key>status</key>
+          <string>isolated source proposal; five-cycle review incomplete</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

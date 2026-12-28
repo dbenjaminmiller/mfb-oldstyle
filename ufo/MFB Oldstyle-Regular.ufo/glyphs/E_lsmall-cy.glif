@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Elsmall-cy" format="2">
+  <advance width="567"/>
+  <unicode hex="1D2B"/>
+  <anchor x="266.986" y="558" name="top"/>
+  <anchor x="266.986" y="-1.287" name="bottom"/>
+  <anchor x="266.986" y="0" name="dotbelow"/>
+  <anchor x="266.986" y="250.5" name="center"/>
+  <outline>
+    <component base="el-cy.sc" identifier="4C8C88F6"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=el-cy.sc</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=el-cy.sc</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.modifiers</key>
+        <dict>
+          <key>donor</key>
+          <string>041B</string>
+          <key>kind</key>
+          <string>smallcap</string>
+          <key>recipe</key>
+          <string>Independent native 501-unit Cyrillic small-cap EL, shared with el-cy.sc.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Independent native 501-unit Cyrillic small-cap EL, shared with el-cy.sc.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>4C8C88F6</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

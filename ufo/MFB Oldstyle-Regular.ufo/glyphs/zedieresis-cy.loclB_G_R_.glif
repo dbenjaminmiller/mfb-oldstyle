@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zedieresis-cy.loclBGR" format="2">
+  <advance width="486"/>
+  <anchor x="252.5" y="726" name="top"/>
+  <anchor x="252.5" y="-174" name="bottom"/>
+  <anchor x="252.5" y="-174" name="dotbelow"/>
+  <anchor x="252.5" y="234" name="center"/>
+  <outline>
+    <component base="ze-cy.loclBGR" identifier="ACA99255"/>
+    <component base="dieresiscomb" xOffset="114.5" identifier="5500C307"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>ze-cy</string>
+          <key>recipe</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+          <key>donor</key>
+          <string>ze-cy</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>5500C307</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>ACA99255</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

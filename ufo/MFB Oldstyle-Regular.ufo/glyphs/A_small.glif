@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Asmall" format="2">
+  <advance width="469"/>
+  <unicode hex="1D00"/>
+  <anchor x="234.5" y="558" name="top"/>
+  <anchor x="234.5" y="0" name="dotbelow"/>
+  <anchor x="234.255" y="234" name="center"/>
+  <anchor x="370.5" y="0" name="palatalhook"/>
+  <anchor x="370.5" y="0" name="retroflexhook"/>
+  <anchor x="234.5" y="0" name="commaaccentbelow"/>
+  <anchor x="292.6" y="-3" name="attachcedilla"/>
+  <anchor x="436.5" y="0" name="ogonek"/>
+  <outline>
+    <component base="a.sc" xScale="0.97" yScale="0.934" identifier="CC0A9C00"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native text small capital fitted to IPA x-height; stem width retained optically.</string>
+          <key>donor</key>
+          <string>a.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>CC0A9C00</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

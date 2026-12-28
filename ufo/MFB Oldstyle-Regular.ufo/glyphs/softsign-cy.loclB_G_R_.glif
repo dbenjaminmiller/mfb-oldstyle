@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="softsign-cy.loclBGR" format="2">
+  <advance width="522"/>
+  <anchor x="249" y="805" name="top"/>
+  <anchor x="249" y="-4" name="bottom"/>
+  <anchor x="249" y="-4" name="dotbelow"/>
+  <anchor x="249" y="234" name="center"/>
+  <outline>
+    <component base="b" identifier="47C439C4"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=b</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=b</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string>b</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>47C439C4</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

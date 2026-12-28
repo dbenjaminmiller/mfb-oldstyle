@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowinvertedexclamationmarkmod" format="2">
+  <advance width="197"/>
+  <unicode hex="A71F"/>
+  <anchor x="98" y="-201" name="dotbelow"/>
+  <anchor x="98" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="82.504" y="89.666"/>
+      <point x="80.252" y="87.603" type="curve"/>
+      <point x="78.809" y="86.28"/>
+      <point x="79.483" y="84.937"/>
+      <point x="80.098" y="83.713" type="curve"/>
+      <point x="80.409" y="83.094"/>
+      <point x="80.704" y="82.506"/>
+      <point x="80.704" y="81.966" type="curve" smooth="yes"/>
+      <point x="80.704" y="45.492" type="line" smooth="yes"/>
+      <point x="80.704" y="8.019"/>
+      <point x="79.068" y="-23.4"/>
+      <point x="75.184" y="-47.963" type="curve"/>
+      <point x="73.074" y="-58.401"/>
+      <point x="64.67" y="-76.573"/>
+      <point x="49.877" y="-103.11" type="curve"/>
+      <point x="45.268" y="-111.89"/>
+      <point x="41.849" y="-120.475"/>
+      <point x="39.621" y="-128.9" type="curve"/>
+      <point x="37.743" y="-136.121"/>
+      <point x="36.82" y="-145.33"/>
+      <point x="36.82" y="-156.645" type="curve" smooth="yes"/>
+      <point x="36.82" y="-169.887"/>
+      <point x="45.827" y="-183.131"/>
+      <point x="63.443" y="-195.503" type="curve" smooth="yes"/>
+      <point x="73.413" y="-202.505"/>
+      <point x="84.946" y="-206"/>
+      <point x="98.06" y="-206" type="curve" smooth="yes"/>
+      <point x="111.262" y="-206"/>
+      <point x="122.878" y="-202.485"/>
+      <point x="132.916" y="-195.445" type="curve"/>
+      <point x="150.768" y="-183.004"/>
+      <point x="159.889" y="-169.608"/>
+      <point x="159.889" y="-156.109" type="curve" smooth="yes"/>
+      <point x="159.889" y="-145.049"/>
+      <point x="158.946" y="-135.944"/>
+      <point x="157.035" y="-128.681" type="curve"/>
+      <point x="154.863" y="-120.428"/>
+      <point x="151.48" y="-111.916"/>
+      <point x="146.891" y="-103.16" type="curve"/>
+      <point x="131.998" y="-76.421"/>
+      <point x="123.568" y="-58.287"/>
+      <point x="121.499" y="-48.114" type="curve"/>
+      <point x="117.585" y="-23.547"/>
+      <point x="115.944" y="7.934"/>
+      <point x="115.944" y="45.492" type="curve" smooth="yes"/>
+      <point x="115.944" y="81.966" type="line" smooth="yes"/>
+      <point x="115.944" y="82.506"/>
+      <point x="116.239" y="83.094"/>
+      <point x="116.55" y="83.712" type="curve"/>
+      <point x="117.164" y="84.936"/>
+      <point x="117.838" y="86.279"/>
+      <point x="116.395" y="87.601" type="curve"/>
+      <point x="114.142" y="89.666"/>
+      <point x="112.138" y="90.772"/>
+      <point x="111.049" y="90.772" type="curve" smooth="yes"/>
+      <point x="85.6" y="90.772" type="line" smooth="yes"/>
+      <point x="84.509" y="90.772"/>
+    </contour>
+    <contour>
+      <point x="141.526" y="177.428"/>
+      <point x="132.139" y="186.719" type="curve"/>
+      <point x="122.947" y="195.818"/>
+      <point x="111.784" y="200.368"/>
+      <point x="98.651" y="200.368" type="curve" smooth="yes"/>
+      <point x="85.485" y="200.368"/>
+      <point x="74.221" y="195.825"/>
+      <point x="64.858" y="186.74" type="curve"/>
+      <point x="55.239" y="177.408"/>
+      <point x="50.429" y="165.876"/>
+      <point x="50.429" y="152.146" type="curve" smooth="yes"/>
+      <point x="50.429" y="138.444"/>
+      <point x="55.246" y="127.014"/>
+      <point x="64.881" y="117.857" type="curve"/>
+      <point x="74.194" y="109.004"/>
+      <point x="85.45" y="104.579"/>
+      <point x="98.651" y="104.579" type="curve" smooth="yes"/>
+      <point x="111.818" y="104.579"/>
+      <point x="122.973" y="109.012"/>
+      <point x="132.116" y="117.878" type="curve"/>
+      <point x="141.518" y="126.994"/>
+      <point x="146.219" y="138.417"/>
+      <point x="146.219" y="152.146" type="curve" smooth="yes"/>
+      <point x="146.219" y="165.903"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>lowinvertedexclamationmarkmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

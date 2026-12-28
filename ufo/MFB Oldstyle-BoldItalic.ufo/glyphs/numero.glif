@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numero" format="2">
+  <advance width="1213"/>
+  <unicode hex="2116"/>
+  <outline>
+    <contour>
+      <point x="180.305" y="94.273"/>
+      <point x="180.305" y="103.969" type="curve" smooth="yes"/>
+      <point x="180.305" y="107.963"/>
+      <point x="179.817" y="112.307"/>
+      <point x="179.293" y="116.965" type="curve"/>
+      <point x="178.123" y="127.368"/>
+      <point x="176.776" y="139.341"/>
+      <point x="180.301" y="152.497" type="curve"/>
+      <point x="294.505" y="578.71" type="line"/>
+      <point x="535.584" y="-18.289" type="line"/>
+      <point x="580.764" y="-18.289" type="line"/>
+      <point x="740.011" y="576.027" type="line" smooth="yes"/>
+      <point x="761.442" y="656.008"/>
+      <point x="794.605" y="670.074"/>
+      <point x="872.615" y="674.814" type="curve"/>
+      <point x="883.467" y="721" type="line"/>
+      <point x="606.989" y="721" type="line"/>
+      <point x="596.357" y="675.688" type="line"/>
+      <point x="660.628" y="668.527"/>
+      <point x="675.02" y="658.511"/>
+      <point x="683.602" y="649.141" type="curve"/>
+      <point x="689.187" y="643.316"/>
+      <point x="691.465" y="639.299"/>
+      <point x="691.465" y="632.023" type="curve" smooth="yes"/>
+      <point x="691.465" y="599.789"/>
+      <point x="690.721" y="583.058"/>
+      <point x="688.832" y="576.007" type="curve"/>
+      <point x="584.596" y="186.996" type="line"/>
+      <point x="361.933" y="721" type="line"/>
+      <point x="161.811" y="721" type="line"/>
+      <point x="149.192" y="673.905" type="line"/>
+      <point x="234.878" y="672.53"/>
+      <point x="247.686" y="650.599"/>
+      <point x="255.66" y="628.338" type="curve"/>
+      <point x="128.156" y="152.489" type="line" smooth="yes"/>
+      <point x="113.672" y="98.433"/>
+      <point x="96.841" y="66.905"/>
+      <point x="-3.734" y="45.776" type="curve"/>
+      <point x="-16" y="0" type="line"/>
+      <point x="272.56" y="0" type="line"/>
+      <point x="285.698" y="49.031" type="line"/>
+      <point x="221.991" y="51.692"/>
+      <point x="200.612" y="61.58"/>
+      <point x="191.647" y="75.014" type="curve"/>
+      <point x="184.894" y="85.039"/>
+    </contour>
+    <contour>
+      <point x="892.562" y="599.652"/>
+      <point x="892.562" y="512.751" type="curve" smooth="yes"/>
+      <point x="892.562" y="448.786"/>
+      <point x="931.009" y="400.902"/>
+      <point x="989.56" y="400.902" type="curve" smooth="yes"/>
+      <point x="1078.114" y="400.902"/>
+      <point x="1159.989" y="509.855"/>
+      <point x="1159.989" y="600.672" type="curve"/>
+      <point x="1159.988" y="658.063"/>
+      <point x="1121.96" y="704.962"/>
+      <point x="1060.38" y="704.962" type="curve" smooth="yes"/>
+      <point x="973.008" y="704.962"/>
+    </contour>
+    <contour>
+      <point x="1089.098" y="656.643"/>
+      <point x="1089.098" y="630.243" type="curve" smooth="yes"/>
+      <point x="1089.098" y="583.502"/>
+      <point x="1037.442" y="445.222"/>
+      <point x="997.933" y="445.222" type="curve" smooth="yes"/>
+      <point x="972.878" y="445.222"/>
+      <point x="964.319" y="466.703"/>
+      <point x="964.318" y="490" type="curve"/>
+      <point x="964.318" y="539.121"/>
+      <point x="1014.189" y="668.103"/>
+      <point x="1055.007" y="668.103" type="curve" smooth="yes"/>
+      <point x="1074.314" y="668.103"/>
+    </contour>
+    <contour>
+      <point x="1172.668" y="372.609" type="line"/>
+      <point x="880.053" y="372.609" type="line"/>
+      <point x="880.053" y="318.677" type="line"/>
+      <point x="1172.668" y="318.677" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>numero</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex-shared</key>
+        <dict>
+          <key>construction</key>
+          <string>Native N and optically drawn ordmasculine, unchanged; underline matches the native50-unit underscore weight, with37-unit open gap.</string>
+          <key>status</key>
+          <string>source refinement candidate; native review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

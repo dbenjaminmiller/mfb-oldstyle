@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Schwa-cy" format="2">
+  <advance width="764"/>
+  <unicode hex="04D8"/>
+  <anchor x="336.014" y="-4" name="bottom"/>
+  <anchor x="428" y="360" name="center"/>
+  <anchor x="281" y="-9" name="dotbelow"/>
+  <anchor x="663" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="202" y="-18"/>
+      <point x="368" y="-18" type="curve" smooth="yes"/>
+      <point x="599" y="-18"/>
+      <point x="789" y="239"/>
+      <point x="789" y="444" type="curve" smooth="yes"/>
+      <point x="789" y="589"/>
+      <point x="681" y="739"/>
+      <point x="504" y="739" type="curve" smooth="yes"/>
+      <point x="352" y="739"/>
+      <point x="232" y="646"/>
+      <point x="156" y="516" type="curve"/>
+      <point x="198" y="491" type="line"/>
+      <point x="248" y="574"/>
+      <point x="370" y="694"/>
+      <point x="502" y="694" type="curve" smooth="yes"/>
+      <point x="588" y="694"/>
+      <point x="631" y="628"/>
+      <point x="631" y="485" type="curve" smooth="yes"/>
+      <point x="631" y="449"/>
+      <point x="626" y="410"/>
+      <point x="620" y="378.348" type="curve"/>
+      <point x="113.945" y="378.348" type="line"/>
+      <point x="104" y="344"/>
+      <point x="83" y="305"/>
+      <point x="83" y="271" type="curve" smooth="yes"/>
+      <point x="83" y="108"/>
+    </contour>
+    <contour>
+      <point x="242" y="291"/>
+      <point x="252" y="323.652" type="curve"/>
+      <point x="607" y="323.652" type="line"/>
+      <point x="584" y="170"/>
+      <point x="506" y="27"/>
+      <point x="364" y="27" type="curve" smooth="yes"/>
+      <point x="272" y="27"/>
+      <point x="235" y="107"/>
+      <point x="235" y="222" type="curve" smooth="yes"/>
+      <point x="235" y="254"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>O / C</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04D8</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Schwa-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

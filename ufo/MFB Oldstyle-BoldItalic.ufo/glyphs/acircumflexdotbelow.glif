@@ -2,15 +2,17 @@
 <glyph name="acircumflexdotbelow" format="2">
   <advance width="636"/>
   <unicode hex="1EAD"/>
+  <anchor x="148" y="-190" name="dotbelow"/>
+  <anchor x="574" y="716" name="top"/>
   <outline>
     <component base="a"/>
-    <component base="dotbelowcomb" xOffset="108"/>
+    <component base="dotbelowcomb" xOffset="75" yOffset="-5"/>
     <component base="circumflexcomb" xOffset="157"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:39:41 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

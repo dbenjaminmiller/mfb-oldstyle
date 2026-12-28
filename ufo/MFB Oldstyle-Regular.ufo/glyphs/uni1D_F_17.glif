@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF17" format="2">
+  <advance width="584"/>
+  <unicode hex="1DF17"/>
+  <anchor x="294.5" y="813" name="top"/>
+  <anchor x="294.5" y="-174" name="dotbelow"/>
+  <anchor x="294.5" y="-174" name="bottom"/>
+  <anchor x="294.5" y="234" name="center"/>
+  <anchor x="432.1" y="-174" name="palatalhook"/>
+  <anchor x="432.1" y="-174" name="retroflexhook"/>
+  <anchor x="294.5" y="-174" name="commaaccentbelow"/>
+  <anchor x="236.284" y="-191" name="attachcedilla"/>
+  <anchor x="454.47" y="-174" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="99" y="-14"/>
+      <point x="206" y="-14" type="curve" smooth="yes"/>
+      <point x="239.668" y="-14"/>
+      <point x="267.8" y="-5.144"/>
+      <point x="292" y="10.237" type="curve"/>
+      <point x="292" y="-28" type="line" smooth="yes"/>
+      <point x="292" y="-94"/>
+      <point x="281" y="-123"/>
+      <point x="270" y="-123" type="curve" smooth="yes"/>
+      <point x="255" y="-123"/>
+      <point x="251" y="-76"/>
+      <point x="207" y="-76" type="curve" smooth="yes"/>
+      <point x="178" y="-76"/>
+      <point x="153" y="-97"/>
+      <point x="153" y="-129" type="curve" smooth="yes"/>
+      <point x="153" y="-165"/>
+      <point x="186" y="-188"/>
+      <point x="223" y="-188" type="curve" smooth="yes"/>
+      <point x="266.058" y="-188"/>
+      <point x="365.881" y="-156.871"/>
+      <point x="374.416" y="0" type="curve"/>
+      <point x="499" y="0" type="line"/>
+      <point x="499" y="-28" type="line" smooth="yes"/>
+      <point x="499" y="-94"/>
+      <point x="488" y="-123"/>
+      <point x="477" y="-123" type="curve" smooth="yes"/>
+      <point x="462" y="-123"/>
+      <point x="458" y="-76"/>
+      <point x="414" y="-76" type="curve" smooth="yes"/>
+      <point x="385" y="-76"/>
+      <point x="360" y="-97"/>
+      <point x="360" y="-129" type="curve" smooth="yes"/>
+      <point x="360" y="-165"/>
+      <point x="393" y="-188"/>
+      <point x="430" y="-188" type="curve" smooth="yes"/>
+      <point x="475" y="-188"/>
+      <point x="555" y="-154"/>
+      <point x="555" y="22" type="curve" smooth="yes"/>
+      <point x="555" y="40" type="line"/>
+      <point x="375" y="40" type="line"/>
+      <point x="375" y="572" type="line" smooth="yes"/>
+      <point x="375" y="638"/>
+      <point x="426" y="667"/>
+      <point x="437" y="667" type="curve" smooth="yes"/>
+      <point x="452" y="667"/>
+      <point x="456" y="620"/>
+      <point x="500" y="620" type="curve" smooth="yes"/>
+      <point x="529" y="620"/>
+      <point x="554" y="641"/>
+      <point x="554" y="673" type="curve" smooth="yes"/>
+      <point x="554" y="709"/>
+      <point x="521" y="732"/>
+      <point x="484" y="732" type="curve" smooth="yes"/>
+      <point x="439" y="732"/>
+      <point x="292" y="698"/>
+      <point x="292" y="522" type="curve" smooth="yes"/>
+      <point x="292" y="468" type="line"/>
+      <point x="183" y="468" type="line"/>
+      <point x="183" y="630" type="line"/>
+      <point x="142" y="630" type="line"/>
+      <point x="128" y="512"/>
+      <point x="76" y="472"/>
+      <point x="34" y="458" type="curve"/>
+      <point x="34" y="425" type="line"/>
+      <point x="99" y="425" type="line"/>
+      <point x="99" y="128" type="line" smooth="yes"/>
+      <point x="99" y="74"/>
+    </contour>
+    <contour>
+      <point x="183" y="54"/>
+      <point x="183" y="148" type="curve" smooth="yes"/>
+      <point x="183" y="425" type="line"/>
+      <point x="292" y="425" type="line"/>
+      <point x="292" y="62.839" type="line"/>
+      <point x="276.363" y="50.405"/>
+      <point x="261.09" y="43"/>
+      <point x="238" y="43" type="curve" smooth="yes"/>
+      <point x="210" y="43"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic base with a lateral palatal branch at its lower-right stroke; complete native-j return with space beside the original descent.</string>
+          <key>donor</key>
+          <string>tesh</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breveinverteddoublecomb.spanup1280" format="2">
+  <advance width="0"/>
+  <anchor x="9" y="494" name="_top"/>
+  <anchor x="410.975" y="1993" name="top"/>
+  <outline>
+    <contour>
+      <point x="731.144" y="1977.364"/>
+      <point x="605.884" y="1977.364" type="curve" smooth="yes"/>
+      <point x="480.624" y="1977.364"/>
+      <point x="347.076" y="1920.246"/>
+      <point x="227.975" y="1812.375" type="curve"/>
+      <point x="269.057" y="1812.375" type="line"/>
+      <point x="357.289" y="1872.826"/>
+      <point x="467.552" y="1898.653"/>
+      <point x="584.794" y="1898.653" type="curve" smooth="yes"/>
+      <point x="702.035" y="1898.653"/>
+      <point x="798.457" y="1872.826"/>
+      <point x="854.293" y="1812.375" type="curve"/>
+      <point x="895.376" y="1812.375" type="line"/>
+      <point x="834.083" y="1920.246"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Above-spanning mark raised by an additional 1280 units to clear both letters, including the following dot or ascender.</string>
+          <key>donor</key>
+          <string>breveinverteddoublecomb</string>
+        </dict>
+        <key>com.mfb.release22.heavySupport</key>
+        <string>Fresh profile measured from heavy source and current attachment anchors.</string>
+        <key>com.mfb.release22.heavySupportPending</key>
+        <integer>0</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

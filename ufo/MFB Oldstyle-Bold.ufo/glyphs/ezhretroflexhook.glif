@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ezhretroflexhook" format="2">
+  <advance width="521"/>
+  <unicode hex="1D9A"/>
+  <anchor x="168" y="-364" name="attachcedilla"/>
+  <anchor x="247" y="-354" name="bottom"/>
+  <anchor x="228" y="238" name="center"/>
+  <anchor x="247" y="-354" name="commaaccentbelow"/>
+  <anchor x="247" y="-356" name="dotbelow"/>
+  <anchor x="178" y="-347" name="ogonek"/>
+  <anchor x="158.311" y="-347.718" name="palatalhook"/>
+  <anchor x="158.375" y="-347.718" name="retroflexhook"/>
+  <anchor x="247" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="307.304" y="-146.378"/>
+      <point x="257.853" y="-146.378" type="curve" smooth="yes"/>
+      <point x="214" y="-146.378"/>
+      <point x="154" y="-89.47"/>
+      <point x="117.042" y="-67.742" type="curve"/>
+      <point x="75.037" y="-43.077"/>
+      <point x="18" y="-68.929"/>
+      <point x="18" y="-91.492" type="curve" smooth="yes"/>
+      <point x="18" y="-150.453" type="line" smooth="yes"/>
+      <point x="18" y="-326.446"/>
+      <point x="105.335" y="-361"/>
+      <point x="158.845" y="-361" type="curve" smooth="yes"/>
+      <point x="203.604" y="-361"/>
+      <point x="242.623" y="-338.787"/>
+      <point x="242.623" y="-302" type="curve" smooth="yes"/>
+      <point x="242.623" y="-262.75"/>
+      <point x="211.187" y="-236.868"/>
+      <point x="174.845" y="-236.868" type="curve" smooth="yes"/>
+      <point x="127.833" y="-236.868"/>
+      <point x="125.819" y="-289.094"/>
+      <point x="111.845" y="-289.094" type="curve" smooth="yes"/>
+      <point x="102.609" y="-289.094"/>
+      <point x="92.036" y="-262"/>
+      <point x="92.036" y="-201" type="curve" smooth="yes"/>
+      <point x="92.036" y="-163.791" type="line"/>
+      <point x="135.394" y="-183.296"/>
+      <point x="200.538" y="-193"/>
+      <point x="252.853" y="-193" type="curve" smooth="yes"/>
+      <point x="390.041" y="-193"/>
+      <point x="482.283" y="-94.468"/>
+      <point x="482.283" y="40.295" type="curve" smooth="yes"/>
+      <point x="482.283" y="172.118"/>
+      <point x="397.636" y="260"/>
+      <point x="298.267" y="260" type="curve"/>
+      <point x="454.896" y="443.17" type="line"/>
+      <point x="443.824" y="476" type="line"/>
+      <point x="86.695" y="476" type="line"/>
+      <point x="18.624" y="324.351" type="line"/>
+      <point x="57.38" y="305.618" type="line"/>
+      <point x="129.27" y="397.13"/>
+      <point x="168.415" y="432.897"/>
+      <point x="270.904" y="432.897" type="curve" smooth="yes"/>
+      <point x="295.348" y="432.897" type="line"/>
+      <point x="107.21" y="192.789" type="line"/>
+      <point x="133.931" y="149.197" type="line"/>
+      <point x="161.973" y="164.906"/>
+      <point x="197.235" y="172.946"/>
+      <point x="259.682" y="172.946" type="curve" smooth="yes"/>
+      <point x="317.171" y="172.946"/>
+      <point x="331.214" y="121.783"/>
+      <point x="331.214" y="41.352" type="curve" smooth="yes"/>
+      <point x="331.214" y="-68.743"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Current ezh head and stressed bowl retained; the old ball becomes one continuous lower-left retroflex return.</string>
+          <key>donor</key>
+          <string>ezh</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ezhretroflexhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.retroflexMouths</key>
+        <string>Native ezh head/right bowl and full retroflex return retained; rounded lower-left entrance removes the pointed cap and forced flattened transition.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

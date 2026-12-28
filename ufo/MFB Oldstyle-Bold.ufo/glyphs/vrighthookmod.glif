@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vrighthookmod" format="2">
+  <advance width="571"/>
+  <unicode hex="107B0"/>
+  <anchor x="286" y="316" name="dotbelow"/>
+  <anchor x="286" y="853" name="top"/>
+  <outline>
+    <contour>
+      <point x="190.525" y="624.452"/>
+      <point x="228.021" y="625.882" type="curve"/>
+      <point x="228.021" y="660.2" type="line"/>
+      <point x="36.921" y="660.2" type="line"/>
+      <point x="36.921" y="625.564" type="line"/>
+      <point x="74.915" y="624.82"/>
+      <point x="83.457" y="612.893"/>
+      <point x="99.436" y="579.925" type="curve"/>
+      <point x="213.88" y="311.344" type="line"/>
+      <point x="249.471" y="311.344" type="line"/>
+      <point x="384.841" y="621.675" type="line"/>
+      <point x="407.101" y="674.931"/>
+      <point x="426.388" y="710.371"/>
+      <point x="448.189" y="710.371" type="curve" smooth="yes"/>
+      <point x="461.411" y="710.371"/>
+      <point x="467.427" y="687.837"/>
+      <point x="490.189" y="687.837" type="curve" smooth="yes"/>
+      <point x="514.606" y="687.837"/>
+      <point x="534.079" y="707.129"/>
+      <point x="534.079" y="731.053" type="curve" smooth="yes"/>
+      <point x="534.079" y="759.652"/>
+      <point x="506.864" y="776.899"/>
+      <point x="472.689" y="776.899" type="curve" smooth="yes"/>
+      <point x="418.915" y="776.899"/>
+      <point x="390.161" y="712.258"/>
+      <point x="360.891" y="643.848" type="curve"/>
+      <point x="262.563" y="417.794" type="line"/>
+      <point x="187.969" y="600.73" type="line"/>
+      <point x="182.373" y="609.467"/>
+      <point x="178.175" y="616.023"/>
+      <point x="178.175" y="616.058" type="curve" smooth="yes"/>
+      <point x="178.175" y="623.719"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+2C71 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>vrighthook</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

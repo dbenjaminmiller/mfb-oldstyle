@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zpalatalhook" format="2">
+  <advance width="503"/>
+  <unicode hex="1D8E"/>
+  <anchor x="224" y="-198" name="attachcedilla"/>
+  <anchor x="184" y="-188" name="bottom"/>
+  <anchor x="270" y="245" name="center"/>
+  <anchor x="184" y="-188" name="commaaccentbelow"/>
+  <anchor x="90" y="-188" name="dotbelow"/>
+  <anchor x="259" y="-181" name="ogonek"/>
+  <anchor x="232.395" y="-181.718" name="palatalhook"/>
+  <anchor x="232.801" y="-181.718" name="retroflexhook"/>
+  <anchor x="450" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="257.747" y="-13.871"/>
+      <point x="305.704" y="-13.871" type="curve"/>
+      <point x="289.592" y="-74" type="line"/>
+      <point x="286.645" y="-85"/>
+      <point x="284" y="-112.345"/>
+      <point x="280.176" y="-112.345" type="curve" smooth="yes"/>
+      <point x="269.416" y="-112.345"/>
+      <point x="254.81" y="-82.142"/>
+      <point x="219.899" y="-82.142" type="curve" smooth="yes"/>
+      <point x="177.804" y="-82.142"/>
+      <point x="156.466" y="-112.48"/>
+      <point x="156.466" y="-144.679" type="curve" smooth="yes"/>
+      <point x="156.466" y="-175.186"/>
+      <point x="185.661" y="-195"/>
+      <point x="233.169" y="-195" type="curve" smooth="yes"/>
+      <point x="358.475" y="-195"/>
+      <point x="412.953" y="-16.298"/>
+      <point x="425.249" y="29.592" type="curve" smooth="yes"/>
+      <point x="439.117" y="81.347" type="line"/>
+      <point x="448.031" y="113.437" type="line"/>
+      <point x="415.873" y="124.194" type="line"/>
+      <point x="395.462" y="82.891"/>
+      <point x="371.351" y="55.191"/>
+      <point x="337.326" y="55.191" type="curve" smooth="yes"/>
+      <point x="295.756" y="55.191"/>
+      <point x="228.639" y="126.119"/>
+      <point x="186.742" y="126.119" type="curve" smooth="yes"/>
+      <point x="152.975" y="126.119"/>
+      <point x="139.496" y="122.066"/>
+      <point x="130.375" y="118.766" type="curve"/>
+      <point x="137.748" y="125.088"/>
+      <point x="210.508" y="164.45"/>
+      <point x="255.896" y="188.94" type="curve"/>
+      <point x="343.596" y="236.849"/>
+      <point x="473.509" y="354.366"/>
+      <point x="477.471" y="482.973" type="curve"/>
+      <point x="442.4" y="490" type="line"/>
+      <point x="430.661" y="470.749"/>
+      <point x="416.835" y="455.794"/>
+      <point x="393.301" y="455.794" type="curve" smooth="yes"/>
+      <point x="360.557" y="455.794"/>
+      <point x="310.673" y="485.951"/>
+      <point x="251.663" y="485.951" type="curve" smooth="yes"/>
+      <point x="180.936" y="485.951"/>
+      <point x="116.315" y="431.258"/>
+      <point x="61.701" y="329.956" type="curve"/>
+      <point x="102.859" y="312.436" type="line"/>
+      <point x="141.422" y="365.035"/>
+      <point x="168.882" y="388.878"/>
+      <point x="199.385" y="388.878" type="curve" smooth="yes"/>
+      <point x="228.213" y="388.878"/>
+      <point x="289.233" y="370.514"/>
+      <point x="331.582" y="370.514" type="curve" smooth="yes"/>
+      <point x="347.626" y="370.514"/>
+      <point x="363.184" y="375.404"/>
+      <point x="380.833" y="381.07" type="curve"/>
+      <point x="366.377" y="365.898"/>
+      <point x="275.553" y="311.688"/>
+      <point x="224.897" y="281.529" type="curve"/>
+      <point x="118.75" y="215.575"/>
+      <point x="1.976" y="93.792"/>
+      <point x="23.999" y="-14.225" type="curve"/>
+      <point x="63.81" y="-14.225" type="line"/>
+      <point x="63.525" y="20.566"/>
+      <point x="77.852" y="32.528"/>
+      <point x="102.906" y="32.528" type="curve" smooth="yes"/>
+      <point x="163.887" y="32.528"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with measured leftward native-j return; joined at its own lower ink. Baseline terminal overlap requires optical review.</string>
+          <key>donor</key>
+          <string>z</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native z lower wave continues directly into the correct left-palatal or right-retroflex return; obsolete terminal ball removed. DZ retains its complete native d foot and shared upper bar; modifier uses live repaired body.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>zpalatalhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

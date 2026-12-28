@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dmod" format="2">
+  <advance width="458"/>
+  <unicode hex="1D30"/>
+  <anchor x="229" y="332" name="dotbelow"/>
+  <anchor x="229" y="800" name="top"/>
+  <outline>
+    <contour>
+      <point x="84.625" y="352.3"/>
+      <point x="36.775" y="350.65" type="curve"/>
+      <point x="36.775" y="327" type="line"/>
+      <point x="220.475" y="327" type="line" smooth="yes"/>
+      <point x="304.075" y="327"/>
+      <point x="346.975" y="354.5"/>
+      <point x="377.775" y="393" type="curve"/>
+      <point x="406.925" y="429.3"/>
+      <point x="421.225" y="470.55"/>
+      <point x="421.225" y="520.6" type="curve" smooth="yes"/>
+      <point x="421.225" y="570.1"/>
+      <point x="406.925" y="642.15"/>
+      <point x="345.875" y="688.35" type="curve"/>
+      <point x="313.425" y="712.55"/>
+      <point x="276.025" y="723.55"/>
+      <point x="208.375" y="723.55" type="curve" smooth="yes"/>
+      <point x="36.775" y="723.55" type="line"/>
+      <point x="36.775" y="699.9" type="line"/>
+      <point x="84.075" y="698.25"/>
+      <point x="85.725" y="692.75"/>
+      <point x="85.725" y="656.45" type="curve" smooth="yes"/>
+      <point x="85.725" y="399.05" type="line" smooth="yes"/>
+      <point x="85.725" y="362.75"/>
+    </contour>
+    <contour>
+      <point x="289.775" y="351.2"/>
+      <point x="213.325" y="351.2" type="curve" smooth="yes"/>
+      <point x="171.525" y="351.2"/>
+      <point x="170.975" y="362.75"/>
+      <point x="170.975" y="399.05" type="curve" smooth="yes"/>
+      <point x="170.975" y="656.45" type="line" smooth="yes"/>
+      <point x="170.975" y="692.75"/>
+      <point x="183.075" y="697.7"/>
+      <point x="214.975" y="697.7" type="curve" smooth="yes"/>
+      <point x="275.475" y="697.7"/>
+      <point x="327.725" y="680.65"/>
+      <point x="327.725" y="523.9" type="curve" smooth="yes"/>
+      <point x="327.725" y="390.25"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0044 body, 0.55 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>D</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

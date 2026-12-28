@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eshretroflexhook" format="2">
+  <advance width="436"/>
+  <unicode hex="1D98"/>
+  <anchor x="203.5" y="813" name="top"/>
+  <anchor x="203.5" y="-314" name="bottom"/>
+  <anchor x="203.5" y="-314" name="dotbelow"/>
+  <anchor x="203.5" y="234" name="center"/>
+  <anchor x="124.1" y="-314" name="palatalhook"/>
+  <anchor x="124.1" y="-314" name="retroflexhook"/>
+  <anchor x="203.5" y="-314" name="commaaccentbelow"/>
+  <anchor x="135.245" y="-331" name="attachcedilla"/>
+  <anchor x="145.263" y="-314" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="142" y="698"/>
+      <point x="142" y="522" type="curve" smooth="yes"/>
+      <point x="142" y="-28" type="line" smooth="yes"/>
+      <point x="142" y="-94"/>
+      <point x="131" y="-123"/>
+      <point x="110" y="-123" type="curve" smooth="yes"/>
+      <point x="90" y="-123"/>
+      <point x="66" y="-108"/>
+      <point x="49" y="-108" type="curve" smooth="yes"/>
+      <point x="23" y="-108"/>
+      <point x="3" y="-114"/>
+      <point x="3" y="-118" type="curve" smooth="yes"/>
+      <point x="3" y="-294"/>
+      <point x="81" y="-328"/>
+      <point x="126" y="-328" type="curve" smooth="yes"/>
+      <point x="163" y="-328"/>
+      <point x="196" y="-305"/>
+      <point x="196" y="-269" type="curve" smooth="yes"/>
+      <point x="196" y="-237"/>
+      <point x="171" y="-216"/>
+      <point x="142" y="-216" type="curve" smooth="yes"/>
+      <point x="98" y="-216"/>
+      <point x="94" y="-263"/>
+      <point x="79" y="-263" type="curve" smooth="yes"/>
+      <point x="68" y="-263"/>
+      <point x="57" y="-234"/>
+      <point x="57" y="-168" type="curve" smooth="yes"/>
+      <point x="57" y="-154" type="line" smooth="yes"/>
+      <point x="57" y="-146.579"/>
+      <point x="64.305" y="-149.554"/>
+      <point x="75.192" y="-153.988" type="curve"/>
+      <point x="75.196" y="-153.99" type="line"/>
+      <point x="84.848" y="-157.922"/>
+      <point x="97.313" y="-163"/>
+      <point x="110" y="-163" type="curve" smooth="yes"/>
+      <point x="190" y="-163"/>
+      <point x="225" y="-90"/>
+      <point x="225" y="22" type="curve" smooth="yes"/>
+      <point x="225" y="572" type="line" smooth="yes"/>
+      <point x="225" y="638"/>
+      <point x="276" y="667"/>
+      <point x="287" y="667" type="curve" smooth="yes"/>
+      <point x="302" y="667"/>
+      <point x="306" y="620"/>
+      <point x="350" y="620" type="curve" smooth="yes"/>
+      <point x="379" y="620"/>
+      <point x="404" y="641"/>
+      <point x="404" y="673" type="curve" smooth="yes"/>
+      <point x="404" y="709"/>
+      <point x="371" y="732"/>
+      <point x="334" y="732" type="curve" smooth="yes"/>
+      <point x="289" y="732"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Current esh upper stem and left return continue into one rightward retroflex hook; the old ball is removed. Shared construction with the tesh-retroflex digraph.</string>
+          <key>donor</key>
+          <string>esh</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

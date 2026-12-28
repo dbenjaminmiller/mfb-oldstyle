@@ -2,6 +2,14 @@
 <glyph name="longsdotaccent" format="2">
   <advance width="278"/>
   <unicode hex="1E9B"/>
+  <anchor x="-70.245" y="-191" name="attachcedilla"/>
+  <anchor x="127.48" y="241" name="center"/>
+  <anchor x="16.281" y="-174" name="commaaccentbelow"/>
+  <anchor x="16.281" y="-174" name="dotbelow"/>
+  <anchor x="-56.35" y="-174" name="ogonek"/>
+  <anchor x="-74.3" y="-174" name="palatalhook"/>
+  <anchor x="-74.3" y="-174" name="retroflexhook"/>
+  <anchor x="442" y="909" name="top"/>
   <outline>
     <component base="longs"/>
     <component base="dotaccentcomb" xOffset="139" yOffset="183"/>

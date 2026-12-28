@@ -2,9 +2,11 @@
 <glyph name="Uhorndotbelow" format="2">
   <advance width="916"/>
   <unicode hex="1EF0"/>
+  <anchor x="485" y="-196" name="dotbelow"/>
+  <anchor x="467" y="943" name="top"/>
   <outline>
     <component base="Uhorn"/>
-    <component base="dotbelowcomb" xOffset="319"/>
+    <component base="dotbelowcomb" xOffset="319" yOffset="-16"/>
   </outline>
   <lib>
     <dict>

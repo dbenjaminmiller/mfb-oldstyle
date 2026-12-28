@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="palatalhookcomb.clickEntry" format="2">
+  <advance width="0"/>
+  <anchor x="0" y="0" name="_palatalhook"/>
+  <anchor x="-110.058" y="-202" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="31.5" y="21" type="curve" smooth="yes"/>
+      <point x="38.735" y="48" type="line"/>
+      <point x="-24.265" y="48" type="line"/>
+      <point x="-31.5" y="21" type="line" smooth="yes"/>
+      <point x="-39.538" y="-9"/>
+      <point x="-47.544" y="-38"/>
+      <point x="-55.582" y="-68" type="curve"/>
+      <point x="-64.156" y="-100"/>
+      <point x="-88.322" y="-151"/>
+      <point x="-100.322" y="-151" type="curve" smooth="yes"/>
+      <point x="-113.322" y="-151"/>
+      <point x="-112.355" y="-125"/>
+      <point x="-132.355" y="-125" type="curve" smooth="yes"/>
+      <point x="-152.355" y="-125"/>
+      <point x="-172.982" y="-146"/>
+      <point x="-179.145" y="-169" type="curve"/>
+      <point x="-187.183" y="-199"/>
+      <point x="-172.739" y="-216"/>
+      <point x="-148.739" y="-216" type="curve" smooth="yes"/>
+      <point x="-105.16" y="-216"/>
+      <point x="-55.393" y="-146.776"/>
+      <point x="-18.442" y="-68" type="curve" smooth="yes"/>
+      <point x="-4.37" y="-38"/>
+      <point x="23.462" y="-9"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>native directional below hook; final contextual routing pending</string>
+          <key>donor</key>
+          <string>jdotless</string>
+          <key>status</key>
+          <string>initial mark candidate</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>49-unit attachment staff retained; lower palatal/retroflex return deepened and opened with a native-weight round terminal. Incoming anchor and zero advance unchanged; generic helper/cap regeneration required.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.click-hook-entry</key>
+        <dict>
+          <key>construction</key>
+          <string>63-unit native click staff continues through its baseline into the existing lower hook. Encoded bodies, generic hooks and all mark anchors remain exact.</string>
+          <key>donor</key>
+          <string>palatalhookcomb</string>
+          <key>status</key>
+          <string>Isolated source proposal; native shaping acceptance pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

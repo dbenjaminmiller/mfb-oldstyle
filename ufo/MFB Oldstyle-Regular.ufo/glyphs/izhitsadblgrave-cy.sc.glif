@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="izhitsadblgrave-cy.sc" format="2">
+  <advance width="565"/>
+  <anchor x="262" y="780" name="top"/>
+  <anchor x="263.666" y="0" name="bottom"/>
+  <anchor x="263.666" y="0" name="dotbelow"/>
+  <anchor x="263.666" y="250.5" name="center"/>
+  <outline>
+    <component base="izhitsa-cy.sc" identifier="4977AA6B"/>
+    <component base="dblgravecomb" xOffset="61" yOffset="34" identifier="29BE1B03"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>29BE1B03</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>4977AA6B</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

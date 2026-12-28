@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vrighthook" format="2">
+  <advance width="642"/>
+  <unicode hex="2C71"/>
+  <anchor x="302.5" y="712" name="top"/>
+  <anchor x="302.5" y="-8" name="dotbelow"/>
+  <anchor x="302.5" y="-8" name="bottom"/>
+  <anchor x="302.5" y="234" name="center"/>
+  <anchor x="232.1" y="-8" name="palatalhook"/>
+  <anchor x="232.1" y="-8" name="retroflexhook"/>
+  <anchor x="302.5" y="-8" name="commaaccentbelow"/>
+  <anchor x="237.995" y="-25" name="attachcedilla"/>
+  <anchor x="239.713" y="-8" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="55" y="409"/>
+      <point x="72" y="363" type="curve"/>
+      <point x="216" y="-22" type="line"/>
+      <point x="248" y="-22" type="line"/>
+      <point x="416" y="414" type="line"/>
+      <point x="448" y="497"/>
+      <point x="477" y="552"/>
+      <point x="505" y="552" type="curve" smooth="yes"/>
+      <point x="527" y="552"/>
+      <point x="535" y="520"/>
+      <point x="565" y="520" type="curve" smooth="yes"/>
+      <point x="592" y="520"/>
+      <point x="613" y="542"/>
+      <point x="613" y="570" type="curve" smooth="yes"/>
+      <point x="613" y="610"/>
+      <point x="580" y="636"/>
+      <point x="540" y="636" type="curve" smooth="yes"/>
+      <point x="468" y="636"/>
+      <point x="424" y="542"/>
+      <point x="386" y="445" type="curve"/>
+      <point x="253" y="105" type="line"/>
+      <point x="154" y="378" type="line"/>
+      <point x="150" y="389"/>
+      <point x="147" y="398"/>
+      <point x="147" y="406" type="curve" smooth="yes"/>
+      <point x="147" y="423"/>
+      <point x="161" y="426"/>
+      <point x="203" y="428" type="curve"/>
+      <point x="203" y="468" type="line"/>
+      <point x="-8" y="468" type="line"/>
+      <point x="-8" y="428" type="line"/>
+      <point x="43" y="427"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native v left diagonal/serif; its light right stroke continues into a full round upper hook.</string>
+          <key>donor</key>
+          <string>v</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

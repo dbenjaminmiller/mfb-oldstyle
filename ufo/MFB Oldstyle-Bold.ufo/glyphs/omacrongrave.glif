@@ -2,10 +2,12 @@
 <glyph name="omacrongrave" format="2">
   <advance width="569"/>
   <unicode hex="1E51"/>
+  <anchor x="270" y="-9" name="dotbelow"/>
+  <anchor x="283" y="941" name="top"/>
   <outline>
     <component base="o"/>
     <component base="macroncomb" xOffset="147"/>
-    <component base="gravecomb" xOffset="139" yOffset="168"/>
+    <component base="gravecomb" xOffset="139" yOffset="173"/>
   </outline>
   <lib>
     <dict>

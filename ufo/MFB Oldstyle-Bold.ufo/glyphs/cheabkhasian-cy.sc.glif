@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cheabkhasian-cy.sc" format="2">
+  <advance width="669"/>
+  <anchor x="310" y="0" name="bottom"/>
+  <anchor x="310" y="250" name="center"/>
+  <anchor x="310" y="0" name="dotbelow"/>
+  <anchor x="310" y="572" name="top"/>
+  <outline>
+    <contour>
+      <point x="-4.494" y="249.366"/>
+      <point x="98.967" y="249.366" type="curve" smooth="yes"/>
+      <point x="136.198" y="249.366" type="line"/>
+      <point x="136.198" y="101.93"/>
+      <point x="242.353" y="-14"/>
+      <point x="376.967" y="-14" type="curve" smooth="yes"/>
+      <point x="476.77" y="-14"/>
+      <point x="547.355" y="43.097"/>
+      <point x="596.279" y="110.645" type="curve"/>
+      <point x="561.778" y="136.818" type="line"/>
+      <point x="516.205" y="85.629"/>
+      <point x="460.467" y="41.634"/>
+      <point x="399.967" y="41.634" type="curve" smooth="yes"/>
+      <point x="331.875" y="41.634"/>
+      <point x="267.771" y="112.915"/>
+      <point x="267.771" y="250" type="curve"/>
+      <point x="629.024" y="250" type="line"/>
+      <point x="622.847" y="377.295"/>
+      <point x="536.621" y="515"/>
+      <point x="376.967" y="515" type="curve" smooth="yes"/>
+      <point x="257.629" y="515"/>
+      <point x="159.695" y="420.547"/>
+      <point x="139.676" y="292.72" type="curve"/>
+      <point x="109.967" y="292.72" type="line" smooth="yes"/>
+      <point x="59.389" y="292.72"/>
+      <point x="89.945" y="332.908"/>
+      <point x="129.139" y="355.091" type="curve"/>
+      <point x="99.68" y="393.142" type="line"/>
+      <point x="38.817" y="356.485"/>
+    </contour>
+    <contour>
+      <point x="321.301" y="474.5"/>
+      <point x="376.967" y="474.5" type="curve" smooth="yes"/>
+      <point x="443.207" y="474.5"/>
+      <point x="480.789" y="407.79"/>
+      <point x="483.12" y="292" type="curve"/>
+      <point x="272.812" y="292" type="line"/>
+      <point x="283.609" y="403.493"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular.release22refinement</key>
+        <dict>
+          <key>recipe</key>
+          <string>Larger left-facing Abkhaz Che curl with a continuous bar; native e topology and O/o.sc optical stroke dimensions.</string>
+          <key>review</key>
+          <string>root-focus-01</string>
+        </dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>uppercase</key>
+          <string>04BC</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>cheabkhasian-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

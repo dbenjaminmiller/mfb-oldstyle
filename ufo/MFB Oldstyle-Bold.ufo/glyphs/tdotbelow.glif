@@ -2,6 +2,8 @@
 <glyph name="tdotbelow" format="2">
   <advance width="369"/>
   <unicode hex="1E6D"/>
+  <anchor x="203" y="-213" name="dotbelow"/>
+  <anchor x="197" y="697" name="top"/>
   <outline>
     <component base="t"/>
     <component base="dotbelowcomb" xOffset="138" yOffset="-17"/>

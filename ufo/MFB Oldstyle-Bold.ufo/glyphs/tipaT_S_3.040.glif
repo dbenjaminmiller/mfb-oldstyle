@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.040" format="2">
+  <advance width="706"/>
+  <anchor x="341" y="-17.232" name="attachcedilla"/>
+  <anchor x="341" y="238" name="center"/>
+  <anchor x="341" y="0" name="commaaccentbelow"/>
+  <anchor x="341" y="0" name="dotbelow"/>
+  <anchor x="646.286" y="-0.232" name="ogonek"/>
+  <anchor x="582.834" y="-0.718" name="palatalhook"/>
+  <anchor x="582.898" y="-0.718" name="retroflexhook"/>
+  <anchor x="363" y="811" name="top"/>
+  <outline>
+    <contour>
+      <point x="108.688" y="318.998"/>
+      <point x="108.688" y="241.051" type="curve" smooth="yes"/>
+      <point x="108.688" y="111.447"/>
+      <point x="196.29" y="-14.232"/>
+      <point x="343.81" y="-14.232" type="curve" smooth="yes"/>
+      <point x="414.436" y="-14.232"/>
+      <point x="460.176" y="10.227"/>
+      <point x="486.602" y="39.572" type="curve"/>
+      <point x="486.602" y="-9.149" type="line"/>
+      <point x="678.286" y="0" type="line"/>
+      <point x="678.286" y="45.321" type="line"/>
+      <point x="618.615" y="46.16"/>
+      <point x="605.853" y="48.602"/>
+      <point x="605.853" y="110.955" type="curve" smooth="yes"/>
+      <point x="605.853" y="735" type="line"/>
+      <point x="397.284" y="706.353" type="line"/>
+      <point x="397.284" y="653.229" type="line"/>
+      <point x="464.495" y="642.331"/>
+      <point x="472.828" y="639.832"/>
+      <point x="472.828" y="583.569" type="curve" smooth="yes"/>
+      <point x="472.828" y="450.37" type="line"/>
+      <point x="452.752" y="463.697"/>
+      <point x="412.046" y="489.893"/>
+      <point x="351.36" y="489.893" type="curve" smooth="yes"/>
+      <point x="322.999" y="489.893"/>
+      <point x="276.245" y="478.662"/>
+      <point x="229.059" y="459.197" type="curve"/>
+      <point x="147.62" y="475.718"/>
+      <point x="77.339" y="473.177"/>
+      <point x="41.464" y="457.656" type="curve"/>
+      <point x="18.93" y="445.177"/>
+      <point x="42.491" y="364.595"/>
+      <point x="62.007" y="364.595" type="curve" smooth="yes"/>
+      <point x="98.44" y="364.595"/>
+      <point x="114.493" y="396.549"/>
+      <point x="101.253" y="423.636" type="curve"/>
+      <point x="98.523" y="430.795"/>
+      <point x="101.839" y="436.896"/>
+      <point x="113.448" y="436.918" type="curve"/>
+      <point x="148.263" y="438.46"/>
+      <point x="170.708" y="433.627"/>
+      <point x="185.8" y="425.915" type="curve"/>
+      <point x="138.475" y="384.693"/>
+    </contour>
+    <contour>
+      <point x="452.24" y="381.996"/>
+      <point x="475.523" y="357.346" type="curve"/>
+      <point x="475.523" y="127.966" type="line"/>
+      <point x="447.142" y="75.81"/>
+      <point x="404.24" y="48.767"/>
+      <point x="364.598" y="48.767" type="curve" smooth="yes"/>
+      <point x="316.639" y="48.767"/>
+      <point x="259.835" y="88.05"/>
+      <point x="259.835" y="227.829" type="curve" smooth="yes"/>
+      <point x="259.835" y="343.555"/>
+      <point x="301.214" y="423.005"/>
+      <point x="371.528" y="423.005" type="curve" smooth="yes"/>
+      <point x="412.665" y="423.005"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.040</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>TS3</string>
+          <key>legacy_name</key>
+          <string>dfronthook.var</string>
+          <key>native_donor</key>
+          <string>native d with an attached left-facing shoulder hook</string>
+          <key>slot</key>
+          <integer>40</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

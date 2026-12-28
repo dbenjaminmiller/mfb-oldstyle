@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rlonglegmod" format="2">
+  <advance width="445"/>
+  <unicode hex="107A6"/>
+  <anchor x="127" y="326" name="dotbelow"/>
+  <anchor x="467" y="853" name="top"/>
+  <outline>
+    <contour>
+      <point x="280.136" y="378.1"/>
+      <point x="281.536" y="383" type="curve" smooth="yes"/>
+      <point x="295.536" y="432"/>
+      <point x="315.836" y="503.4"/>
+      <point x="325.214" y="538.4" type="curve" smooth="yes"/>
+      <point x="406.429" y="841.5" type="line"/>
+      <point x="265.029" y="827.5" type="line"/>
+      <point x="255.929" y="796" type="line"/>
+      <point x="289.529" y="793.2"/>
+      <point x="308.429" y="790.4"/>
+      <point x="308.429" y="773.6" type="curve" smooth="yes"/>
+      <point x="308.429" y="768"/>
+      <point x="307.729" y="765.9"/>
+      <point x="295.829" y="725.3" type="curve"/>
+      <point x="275.195" y="656" type="line" smooth="yes"/>
+      <point x="253.311" y="582.5"/>
+      <point x="168.486" y="415.2"/>
+      <point x="103.736" y="411.7" type="curve" smooth="yes"/>
+      <point x="77.836" y="410.3"/>
+      <point x="38.636" y="396.3"/>
+      <point x="38.636" y="350.8" type="curve" smooth="yes"/>
+      <point x="38.636" y="330.5"/>
+      <point x="56.836" y="316.5"/>
+      <point x="81.336" y="316.5" type="curve" smooth="yes"/>
+      <point x="117.736" y="316.5"/>
+      <point x="133.136" y="331.9"/>
+      <point x="145.036" y="343.8" type="curve" smooth="yes"/>
+      <point x="184.236" y="383"/>
+      <point x="195.436" y="429.2"/>
+      <point x="225.536" y="475.4" type="curve"/>
+      <point x="214.336" y="439.7"/>
+      <point x="199.636" y="395.6"/>
+      <point x="199.636" y="360.6" type="curve" smooth="yes"/>
+      <point x="199.636" y="332.6"/>
+      <point x="224.136" y="321.4"/>
+      <point x="251.436" y="321.4" type="curve" smooth="yes"/>
+      <point x="302.536" y="321.4"/>
+      <point x="358.536" y="388.6"/>
+      <point x="395.636" y="437.6" type="curve"/>
+      <point x="364.136" y="454.4" type="line"/>
+      <point x="341.736" y="425.7"/>
+      <point x="297.636" y="368.3"/>
+      <point x="284.336" y="368.3" type="curve" smooth="yes"/>
+      <point x="282.236" y="368.3"/>
+      <point x="279.436" y="370.4"/>
+      <point x="279.436" y="371.8" type="curve" smooth="yes"/>
+      <point x="279.436" y="373.9"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+027A, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>rlonglegturned</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Live repaired U+027A body at.70 with5-unit optical compensation,baseline327; obsolete first-draft topology removed.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>rlonglegturned</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

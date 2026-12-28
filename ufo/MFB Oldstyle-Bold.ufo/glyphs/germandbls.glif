@@ -2,6 +2,8 @@
 <glyph name="germandbls" format="2">
   <advance width="662"/>
   <unicode hex="00DF"/>
+  <anchor x="330" y="-9" name="dotbelow"/>
+  <anchor x="330" y="797" name="top"/>
   <outline>
     <contour>
       <point x="439" y="-14" type="curve" smooth="yes"/>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yindepartingtonemod" format="2">
+  <advance width="312"/>
+  <unicode hex="02EA"/>
+  <anchor x="142" y="109.607" name="dotbelow"/>
+  <anchor x="142" y="443.957" name="top"/>
+  <outline>
+    <contour>
+      <point x="275" y="141.376" type="line"/>
+      <point x="84" y="141.376" type="line"/>
+      <point x="84" y="367.957" type="line"/>
+      <point x="37" y="367.957" type="line"/>
+      <point x="37" y="95.607" type="line"/>
+      <point x="275" y="95.607" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>yindepartingtonemod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

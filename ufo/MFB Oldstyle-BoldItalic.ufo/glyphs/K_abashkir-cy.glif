@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kabashkir-cy" format="2">
+  <advance width="865"/>
+  <unicode hex="04A0"/>
+  <anchor x="352.119" y="0" name="bottom"/>
+  <anchor x="448.581" y="360" name="center"/>
+  <anchor x="292" y="0" name="dotbelow"/>
+  <anchor x="671" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="70" y="45"/>
+      <point x="-4" y="42" type="curve"/>
+      <point x="-16" y="0" type="line"/>
+      <point x="333" y="0" type="line"/>
+      <point x="345" y="42" type="line"/>
+      <point x="273" y="42"/>
+      <point x="255" y="55"/>
+      <point x="255" y="76" type="curve" smooth="yes"/>
+      <point x="255" y="84"/>
+      <point x="258" y="101"/>
+      <point x="262" y="116" type="curve"/>
+      <point x="313" y="302" type="line"/>
+      <point x="385" y="363" type="line"/>
+      <point x="479" y="124" type="line"/>
+      <point x="485" y="109"/>
+      <point x="493" y="89"/>
+      <point x="493" y="76" type="curve" smooth="yes"/>
+      <point x="493" y="52"/>
+      <point x="474" y="44"/>
+      <point x="408" y="42" type="curve"/>
+      <point x="397" y="0" type="line"/>
+      <point x="732" y="0" type="line"/>
+      <point x="744" y="42" type="line"/>
+      <point x="679" y="44"/>
+      <point x="658" y="67"/>
+      <point x="638" y="119" type="curve"/>
+      <point x="507" y="462" type="line"/>
+      <point x="610" y="554" type="line"/>
+      <point x="667" y="605"/>
+      <point x="735" y="662"/>
+      <point x="844" y="681" type="curve"/>
+      <point x="856" y="721" type="line"/>
+      <point x="565" y="721" type="line"/>
+      <point x="550" y="675" type="line"/>
+      <point x="623" y="675"/>
+      <point x="631" y="667"/>
+      <point x="631" y="658" type="curve" smooth="yes"/>
+      <point x="631" y="640"/>
+      <point x="614" y="623"/>
+      <point x="599" y="610" type="curve"/>
+      <point x="327" y="378" type="line"/>
+      <point x="367.815" y="519.12" type="line"/>
+      <point x="385.202" y="584.011" type="line"/>
+      <point x="407.667" y="667.849"/>
+      <point x="418.394" y="673.198"/>
+      <point x="520.406" y="677.947" type="curve"/>
+      <point x="531.942" y="721" type="line"/>
+      <point x="179.465" y="721" type="line"/>
+      <point x="139.562" y="627.247" type="line"/>
+      <point x="171.525" y="613.465" type="line"/>
+      <point x="217.619" y="675.013" type="line"/>
+      <point x="249.126" y="671.725"/>
+      <point x="245.967" y="659.328"/>
+      <point x="246.31" y="634.231" type="curve"/>
+      <point x="246.417" y="626.334"/>
+      <point x="245.543" y="622.824"/>
+      <point x="239.399" y="600.01" type="curve"/>
+      <point x="217.725" y="519.12" type="line"/>
+      <point x="109" y="116" type="line"/>
+      <point x="93" y="55"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>Ka-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04A0</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>Ka-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Kabashkir-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

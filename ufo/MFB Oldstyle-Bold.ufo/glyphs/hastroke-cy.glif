@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hastroke-cy" format="2">
+  <advance width="578"/>
+  <unicode hex="04FF"/>
+  <anchor x="289" y="0" name="bottom"/>
+  <anchor x="289" y="238" name="center"/>
+  <anchor x="289" y="0" name="dotbelow"/>
+  <anchor x="289" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="75.214" y="404.47"/>
+      <point x="105.21" y="369.47" type="curve" smooth="yes"/>
+      <point x="198.271" y="260.885" type="line"/>
+      <point x="113.634" y="260.885" type="line"/>
+      <point x="113.634" y="215.115" type="line"/>
+      <point x="234.495" y="215.115" type="line"/>
+      <point x="145.018" y="111.352" type="line" smooth="yes"/>
+      <point x="119.148" y="81.352"/>
+      <point x="45" y="49.487"/>
+      <point x="0" y="49.487" type="curve"/>
+      <point x="0" y="0" type="line"/>
+      <point x="261.078" y="0" type="line"/>
+      <point x="261.078" y="43.615" type="line"/>
+      <point x="236.489" y="43.615" type="line" smooth="yes"/>
+      <point x="210" y="43.615"/>
+      <point x="184.789" y="49"/>
+      <point x="184.789" y="56.957" type="curve" smooth="yes"/>
+      <point x="184.789" y="71.957"/>
+      <point x="195.288" y="87.12"/>
+      <point x="212.707" y="107.12" type="curve"/>
+      <point x="271.852" y="175.03" type="line"/>
+      <point x="352.268" y="81.2" type="line"/>
+      <point x="362.552" y="69.2"/>
+      <point x="377.464" y="61.94"/>
+      <point x="377.464" y="55.94" type="curve" smooth="yes"/>
+      <point x="377.464" y="50.918"/>
+      <point x="371.443" y="43.229"/>
+      <point x="345.345" y="43.229" type="curve" smooth="yes"/>
+      <point x="315.145" y="43.229" type="line"/>
+      <point x="315.145" y="0" type="line"/>
+      <point x="578.345" y="0" type="line"/>
+      <point x="578.345" y="49.701" type="line"/>
+      <point x="548.345" y="49.701"/>
+      <point x="504.038" y="85.507"/>
+      <point x="482.423" y="110.507" type="curve" smooth="yes"/>
+      <point x="391.98" y="215.115" type="line"/>
+      <point x="464.834" y="215.115" type="line"/>
+      <point x="464.834" y="260.885" type="line"/>
+      <point x="352.408" y="260.885" type="line"/>
+      <point x="349.528" y="264.216" type="line"/>
+      <point x="435.426" y="362.843" type="line"/>
+      <point x="456.329" y="386.843"/>
+      <point x="532.345" y="426.562"/>
+      <point x="572.345" y="426.562" type="curve"/>
+      <point x="572.345" y="476" type="line"/>
+      <point x="325.245" y="476" type="line"/>
+      <point x="325.245" y="426.231" type="line"/>
+      <point x="356.491" y="426.231"/>
+      <point x="392.971" y="425.618"/>
+      <point x="392.971" y="413.957" type="curve" smooth="yes"/>
+      <point x="392.971" y="401.957"/>
+      <point x="381.786" y="385.922"/>
+      <point x="367.989" y="369.922" type="curve" smooth="yes"/>
+      <point x="313.135" y="306.31" type="line"/>
+      <point x="225.744" y="407.388" type="line"/>
+      <point x="220.556" y="413.388"/>
+      <point x="213.108" y="411.009"/>
+      <point x="213.108" y="417.009" type="curve" smooth="yes"/>
+      <point x="213.108" y="426.658"/>
+      <point x="221.491" y="432.734"/>
+      <point x="249.956" y="432.734" type="curve" smooth="yes"/>
+      <point x="281.278" y="432.734" type="line"/>
+      <point x="281.278" y="476" type="line"/>
+      <point x="1.283" y="476" type="line"/>
+      <point x="1.283" y="426.497" type="line"/>
+      <point x="41.283" y="426.497"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>ha-cy</string>
+          <key>recipe</key>
+          <string>Native ha with a fine horizontal cross-stroke at the diagonal junction.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native ha with a fine horizontal cross-stroke at the diagonal junction.</string>
+          <key>donor</key>
+          <string>ha-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>hastroke-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

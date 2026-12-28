@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="palochka-cy.sc" format="2">
+  <advance width="299"/>
+  <anchor x="149.5" y="0" name="palatalhook"/>
+  <anchor x="149.5" y="0" name="retroflexhook"/>
+  <anchor x="149.5" y="0" name="bottom"/>
+  <anchor x="149.5" y="0" name="dotbelow"/>
+  <anchor x="149.5" y="558" name="top"/>
+  <anchor x="149.5" y="250.5" name="center"/>
+  <outline>
+    <component base="i.sc" identifier="A9841AC4"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked native Latin small-cap donor, independently encoded as Cyrillic.</string>
+          <key>uppercase</key>
+          <string>04C0</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native Latin small-cap donor, independently encoded as Cyrillic.</string>
+          <key>donor</key>
+          <string>i.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>A9841AC4</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

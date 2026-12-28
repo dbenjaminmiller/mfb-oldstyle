@@ -2,9 +2,10 @@
 <glyph name="Udieresisbelow" format="2">
   <advance width="751"/>
   <unicode hex="1E72"/>
+  <anchor x="379" y="-208" name="dotbelow"/>
   <outline>
     <component base="U"/>
-    <component base="dieresisbelowcomb" xOffset="233"/>
+    <component base="dieresisbelowcomb" xOffset="233" yOffset="-16"/>
   </outline>
   <lib>
     <dict>

@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kaverticalstroke-cy" format="2">
+  <advance width="708"/>
+  <unicode hex="049C"/>
+  <anchor x="373.553" y="813" name="top"/>
+  <anchor x="373.553" y="0" name="bottom"/>
+  <anchor x="373.553" y="0" name="dotbelow"/>
+  <anchor x="373.553" y="360.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="109" y="42"/>
+      <point x="55" y="42" type="curve" smooth="yes"/>
+      <point x="32" y="42" type="line"/>
+      <point x="32" y="0" type="line"/>
+      <point x="321" y="0" type="line"/>
+      <point x="321" y="42" type="line"/>
+      <point x="298" y="42" type="line" smooth="yes"/>
+      <point x="244" y="42"/>
+      <point x="227" y="53"/>
+      <point x="227" y="131" type="curve" smooth="yes"/>
+      <point x="227" y="290.056" type="line"/>
+      <point x="300.73" y="364.615" type="line"/>
+      <point x="300.73" y="144.2" type="line"/>
+      <point x="340.73" y="144.2" type="line"/>
+      <point x="340.73" y="329.389" type="line"/>
+      <point x="472" y="128" type="line"/>
+      <point x="491" y="99"/>
+      <point x="505" y="76"/>
+      <point x="505" y="63" type="curve" smooth="yes"/>
+      <point x="505" y="42"/>
+      <point x="465" y="42"/>
+      <point x="447" y="42" type="curve" smooth="yes"/>
+      <point x="427" y="42" type="line"/>
+      <point x="427" y="0" type="line"/>
+      <point x="705" y="0" type="line"/>
+      <point x="705" y="42" type="line"/>
+      <point x="667" y="42"/>
+      <point x="638" y="48"/>
+      <point x="603" y="103" type="curve"/>
+      <point x="383" y="450" type="line"/>
+      <point x="490.105" y="560" type="line" smooth="yes"/>
+      <point x="536.842" y="608"/>
+      <point x="567.905" y="660.25"/>
+      <point x="580.555" y="660.25" type="curve" smooth="yes"/>
+      <point x="597.805" y="660.25"/>
+      <point x="602.405" y="606.2"/>
+      <point x="653.005" y="606.2" type="curve" smooth="yes"/>
+      <point x="686.355" y="606.2"/>
+      <point x="715.105" y="630.35"/>
+      <point x="715.105" y="667.15" type="curve" smooth="yes"/>
+      <point x="715.105" y="708.55"/>
+      <point x="677.155" y="735"/>
+      <point x="634.605" y="735" type="curve" smooth="yes"/>
+      <point x="554.105" y="735"/>
+      <point x="472.161" y="610"/>
+      <point x="424.782" y="560" type="curve" smooth="yes"/>
+      <point x="340.73" y="471.298" type="line"/>
+      <point x="340.73" y="576.8" type="line"/>
+      <point x="300.73" y="576.8" type="line"/>
+      <point x="300.73" y="429.086" type="line"/>
+      <point x="227" y="351.277" type="line"/>
+      <point x="227" y="599" type="line" smooth="yes"/>
+      <point x="227" y="662"/>
+      <point x="242" y="679"/>
+      <point x="297" y="679" type="curve" smooth="yes"/>
+      <point x="321" y="679" type="line"/>
+      <point x="321" y="721" type="line"/>
+      <point x="32" y="721" type="line"/>
+      <point x="32" y="679" type="line"/>
+      <point x="56" y="679" type="line" smooth="yes"/>
+      <point x="111" y="679"/>
+      <point x="126" y="662"/>
+      <point x="126" y="599" type="curve" smooth="yes"/>
+      <point x="126" y="131" type="line" smooth="yes"/>
+      <point x="126" y="53"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>Ka-cy</string>
+          <key>recipe</key>
+          <string>Ka with an independent 43-unit vertical stroke through its arms.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Ka with an independent 43-unit vertical stroke through its arms.</string>
+          <key>donor</key>
+          <string>Ka-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

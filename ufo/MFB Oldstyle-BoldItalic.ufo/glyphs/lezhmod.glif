@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lezhmod" format="2">
+  <advance width="526"/>
+  <unicode hex="1079E"/>
+  <anchor x="130" y="204" name="dotbelow"/>
+  <anchor x="496" y="854" name="top"/>
+  <outline>
+    <contour>
+      <point x="37" y="378.1"/>
+      <point x="37" y="358.5" type="curve" smooth="yes"/>
+      <point x="37" y="332.6"/>
+      <point x="62.2" y="317.2"/>
+      <point x="97.2" y="317.2" type="curve" smooth="yes"/>
+      <point x="135" y="317.2"/>
+      <point x="166.5" y="343.8"/>
+      <point x="200.8" y="380.2" type="curve"/>
+      <point x="186.1" y="403.3" type="line"/>
+      <point x="170.7" y="390.7"/>
+      <point x="156" y="377.4"/>
+      <point x="145.5" y="377.4" type="curve"/>
+      <point x="134.3" y="369.7"/>
+      <point x="130.1" y="375.3"/>
+      <point x="130.1" y="385.8" type="curve" smooth="yes"/>
+      <point x="130.1" y="397.7"/>
+      <point x="141.3" y="436.2"/>
+      <point x="149" y="465.6" type="curve"/>
+      <point x="184" y="599.3" type="line"/>
+      <point x="197.3" y="609.8"/>
+      <point x="211.3" y="614"/>
+      <point x="230.2" y="614" type="curve" smooth="yes"/>
+      <point x="265.9" y="614"/>
+      <point x="298.8" y="593.7"/>
+      <point x="338.7" y="593.7" type="curve" smooth="yes"/>
+      <point x="363.2" y="593.7"/>
+      <point x="378.6" y="597.9"/>
+      <point x="396.8" y="604.9" type="curve"/>
+      <point x="255.4" y="453" type="line"/>
+      <point x="279.2" y="429.2" type="line"/>
+      <point x="296.7" y="438.3"/>
+      <point x="314.2" y="443.9"/>
+      <point x="332.4" y="443.9" type="curve" smooth="yes"/>
+      <point x="372.3" y="443.9"/>
+      <point x="392.6" y="420.1"/>
+      <point x="392.6" y="380.2" type="curve" smooth="yes"/>
+      <point x="392.6" y="298.3"/>
+      <point x="343.6" y="226.2"/>
+      <point x="280.6" y="226.2" type="curve" smooth="yes"/>
+      <point x="253.3" y="226.2"/>
+      <point x="243.5" y="239.5"/>
+      <point x="243.5" y="254.2" type="curve" smooth="yes"/>
+      <point x="243.5" y="266.8"/>
+      <point x="254" y="274.5"/>
+      <point x="254" y="289.9" type="curve" smooth="yes"/>
+      <point x="254" y="313"/>
+      <point x="238.6" y="325.6"/>
+      <point x="216.9" y="325.6" type="curve" smooth="yes"/>
+      <point x="192.4" y="325.6"/>
+      <point x="175.6" y="307.4"/>
+      <point x="175.6" y="284.3" type="curve" smooth="yes"/>
+      <point x="175.6" y="234.6"/>
+      <point x="220.4" y="194.7"/>
+      <point x="286.9" y="194.7" type="curve" smooth="yes"/>
+      <point x="403.8" y="194.7"/>
+      <point x="484.3" y="270.3"/>
+      <point x="484.3" y="364.8" type="curve" smooth="yes"/>
+      <point x="484.3" y="436.2"/>
+      <point x="429" y="488.7"/>
+      <point x="354.1" y="492.9" type="curve"/>
+      <point x="489.2" y="633.6" type="line"/>
+      <point x="468.2" y="670" type="line"/>
+      <point x="444.4" y="653.2"/>
+      <point x="424.8" y="645.5"/>
+      <point x="395.4" y="645.5" type="curve" smooth="yes"/>
+      <point x="359" y="645.5"/>
+      <point x="324" y="667.9"/>
+      <point x="279.2" y="667.9" type="curve" smooth="yes"/>
+      <point x="248.4" y="667.9"/>
+      <point x="225.3" y="661.6"/>
+      <point x="196.6" y="644.8" type="curve"/>
+      <point x="250.5" y="841.5" type="line"/>
+      <point x="109.1" y="827.5" type="line"/>
+      <point x="100" y="796" type="line"/>
+      <point x="133.6" y="793.2"/>
+      <point x="152.5" y="790.4"/>
+      <point x="152.5" y="773.6" type="curve" smooth="yes"/>
+      <point x="152.5" y="765.2"/>
+      <point x="145.5" y="743.5"/>
+      <point x="139.9" y="725.3" type="curve"/>
+      <point x="65.7" y="476.1" type="line"/>
+      <point x="50.3" y="424.3"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+026E, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>lezh</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>lezh</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

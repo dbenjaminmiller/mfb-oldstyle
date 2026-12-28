@@ -2,15 +2,17 @@
 <glyph name="abrevetilde" format="2">
   <advance width="636"/>
   <unicode hex="1EB5"/>
+  <anchor x="130" y="-5" name="dotbelow"/>
+  <anchor x="600" y="864" name="top"/>
   <outline>
     <component base="a"/>
     <component base="brevecomb" xOffset="162"/>
-    <component base="tildecomb" xOffset="209" yOffset="179"/>
+    <component base="tildecomb" xOffset="227" yOffset="208"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:39:41 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="beginhightonemod" format="2">
+  <advance width="304"/>
+  <unicode hex="02F9"/>
+  <anchor x="152" y="656" name="top"/>
+  <anchor x="152" y="314" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="37" y="300" type="line"/>
+      <point x="80" y="300" type="line"/>
+      <point x="80" y="537" type="line"/>
+      <point x="267" y="537" type="line"/>
+      <point x="267" y="580" type="line"/>
+      <point x="37" y="580" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

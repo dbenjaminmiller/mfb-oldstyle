@@ -2,18 +2,18 @@
 <glyph name="KoppaArchaic" format="2">
   <advance width="765"/>
   <unicode hex="03D8"/>
-  <anchor x="381" y="813" name="top"/>
   <anchor x="382.5" y="0" name="bottom"/>
   <anchor x="382.5" y="-179" name="dotbelow"/>
+  <anchor x="381" y="813" name="top"/>
   <anchor x="103" y="680" name="topleft"/>
   <outline>
     <contour>
-      <point x="452" y="-11.18293" type="curve"/>
+      <point x="452" y="-11.183" type="curve"/>
       <point x="452" y="-164" type="line"/>
       <point x="313" y="-179" type="line"/>
-      <point x="313" y="-10.4978" type="line"/>
-      <point x="168.90523" y="20.33821"/>
-      <point x="43" y="145.99135"/>
+      <point x="313" y="-10.498" type="line"/>
+      <point x="168.905" y="20.338"/>
+      <point x="43" y="145.991"/>
       <point x="43" y="362" type="curve" smooth="yes"/>
       <point x="43" y="578"/>
       <point x="187" y="739"/>
@@ -21,8 +21,8 @@
       <point x="576" y="739"/>
       <point x="722" y="581"/>
       <point x="722" y="362" type="curve" smooth="yes"/>
-      <point x="722" y="164.55313"/>
-      <point x="608.79834" y="21.01181"/>
+      <point x="722" y="164.553"/>
+      <point x="608.798" y="21.012"/>
     </contour>
     <contour>
       <point x="381" y="26" type="curve" smooth="yes"/>

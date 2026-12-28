@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gestrokehook-cy.sc" format="2">
+  <advance width="442"/>
+  <anchor x="227.9" y="558" name="top"/>
+  <anchor x="227.9" y="-151.42" name="bottom"/>
+  <anchor x="227.9" y="-151.42" name="dotbelow"/>
+  <anchor x="227.9" y="250.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="56.8" y="40"/>
+      <point x="24.8" y="40" type="curve" smooth="yes"/>
+      <point x="15.8" y="40" type="line"/>
+      <point x="15.8" y="0" type="line"/>
+      <point x="179.305" y="0" type="line"/>
+      <point x="179.305" y="-43.02" type="line" smooth="yes"/>
+      <point x="179.305" y="-93.51"/>
+      <point x="136.465" y="-115.695"/>
+      <point x="128.05" y="-115.695" type="curve" smooth="yes"/>
+      <point x="116.575" y="-115.695"/>
+      <point x="113.515" y="-79.74"/>
+      <point x="79.855" y="-79.74" type="curve" smooth="yes"/>
+      <point x="57.67" y="-79.74"/>
+      <point x="38.545" y="-95.805"/>
+      <point x="38.545" y="-120.285" type="curve" smooth="yes"/>
+      <point x="38.545" y="-147.825"/>
+      <point x="63.79" y="-165.42"/>
+      <point x="92.095" y="-165.42" type="curve" smooth="yes"/>
+      <point x="126.52" y="-165.42"/>
+      <point x="242.8" y="-139.41"/>
+      <point x="242.8" y="-4.77" type="curve" smooth="yes"/>
+      <point x="242.8" y="40" type="line"/>
+      <point x="226.8" y="40" type="line" smooth="yes"/>
+      <point x="193.8" y="40"/>
+      <point x="166.8" y="43"/>
+      <point x="166.8" y="99" type="curve" smooth="yes"/>
+      <point x="166.8" y="233.3" type="line"/>
+      <point x="300.1" y="233.3" type="line"/>
+      <point x="300.1" y="267.7" type="line"/>
+      <point x="166.8" y="267.7" type="line"/>
+      <point x="166.8" y="426" type="line" smooth="yes"/>
+      <point x="166.8" y="456"/>
+      <point x="190.8" y="472.118"/>
+      <point x="226.8" y="472.118" type="curve" smooth="yes"/>
+      <point x="332.8" y="472.118"/>
+      <point x="366.8" y="423.671"/>
+      <point x="403.8" y="365.118" type="curve"/>
+      <point x="440.8" y="380.118" type="line"/>
+      <point x="390.8" y="501" type="line"/>
+      <point x="15.8" y="501" type="line"/>
+      <point x="15.8" y="461" type="line"/>
+      <point x="24.8" y="461" type="line" smooth="yes"/>
+      <point x="56.8" y="461"/>
+      <point x="83.8" y="457"/>
+      <point x="83.8" y="401" type="curve" smooth="yes"/>
+      <point x="83.8" y="267.7" type="line"/>
+      <point x="15" y="267.7" type="line"/>
+      <point x="15" y="233.3" type="line"/>
+      <point x="83.8" y="233.3" type="line"/>
+      <point x="83.8" y="99" type="line" smooth="yes"/>
+      <point x="83.8" y="43"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>uppercase</key>
+          <string>04FA</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Emtail-cy" format="2">
+  <advance width="950"/>
+  <unicode hex="04CD"/>
+  <anchor x="379" y="-126" name="bottom"/>
+  <anchor x="509" y="360" name="center"/>
+  <anchor x="313" y="-131" name="dotbelow"/>
+  <anchor x="727" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="773.438" y="57.37"/>
+      <point x="773.438" y="82.087" type="curve" smooth="yes"/>
+      <point x="773.438" y="88.461"/>
+      <point x="775.828" y="102.005"/>
+      <point x="779.015" y="113.956" type="curve"/>
+      <point x="904.957" y="583.977" type="line" smooth="yes"/>
+      <point x="927.858" y="669.443"/>
+      <point x="935.615" y="673.505"/>
+      <point x="1022.543" y="678.036" type="curve"/>
+      <point x="1034.055" y="721" type="line"/>
+      <point x="796.966" y="721" type="line"/>
+      <point x="474.195" y="211.646" type="line"/>
+      <point x="418.004" y="721" type="line"/>
+      <point x="161.951" y="721" type="line"/>
+      <point x="149.813" y="675.699" type="line"/>
+      <point x="241.345" y="675.699"/>
+      <point x="265.011" y="664.527"/>
+      <point x="265.011" y="635.538" type="curve" smooth="yes"/>
+      <point x="265.011" y="627.338"/>
+      <point x="264.1" y="623.693"/>
+      <point x="257.722" y="600.004" type="curve"/>
+      <point x="137.143" y="150" type="line" smooth="yes"/>
+      <point x="122.627" y="95.826"/>
+      <point x="104.836" y="63.667"/>
+      <point x="-5.595" y="38.832" type="curve"/>
+      <point x="-16" y="0" type="line"/>
+      <point x="274.22" y="0" type="line"/>
+      <point x="287.77" y="41.449" type="line"/>
+      <point x="223.77" y="51.318"/>
+      <point x="208.77" y="52.304"/>
+      <point x="193.77" y="65.134" type="curve" smooth="yes"/>
+      <point x="185.77" y="72.042"/>
+      <point x="181.77" y="77.963"/>
+      <point x="181.77" y="93.753" type="curve" smooth="yes"/>
+      <point x="181.77" y="106.582"/>
+      <point x="181.77" y="120.399"/>
+      <point x="189.77" y="150.005" type="curve" smooth="yes"/>
+      <point x="299.126" y="558.129" type="line"/>
+      <point x="347.031" y="0" type="line"/>
+      <point x="397.281" y="0" type="line"/>
+      <point x="760.88" y="589.313" type="line"/>
+      <point x="633.508" y="113.955" type="line" smooth="yes"/>
+      <point x="617.565" y="54.456"/>
+      <point x="596.924" y="46.862"/>
+      <point x="520.427" y="43.488" type="curve"/>
+      <point x="508.774" y="0" type="line"/>
+      <point x="757.782" y="0" type="line"/>
+      <point x="673.69" y="-128.437" type="line"/>
+      <point x="712.975" y="-140" type="line"/>
+      <point x="813.6" y="0" type="line"/>
+      <point x="847.144" y="0" type="line"/>
+      <point x="860.043" y="48.138" type="line"/>
+      <point x="784.66" y="48.138"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>Em-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04CD</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>Em-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Emtail-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Qsmall" format="2">
+  <advance width="517"/>
+  <unicode hex="A7AF"/>
+  <anchor x="321.018" y="-85.192" name="attachcedilla"/>
+  <anchor x="203.752" y="-68.202" name="bottom"/>
+  <anchor x="286.603" y="241" name="center"/>
+  <anchor x="203.752" y="-68.202" name="commaaccentbelow"/>
+  <anchor x="135" y="-68" name="dotbelow"/>
+  <anchor x="357.299" y="-68.192" name="ogonek"/>
+  <anchor x="333.5" y="-77" name="palatalhook"/>
+  <anchor x="333.5" y="-77" name="retroflexhook"/>
+  <anchor x="466" y="511" name="top"/>
+  <outline>
+    <component base="q.sc" xScale="0.97" yScale="0.934" yxScale="-0.0096" identifier="190A132F"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native optical Italic small capital fitted to lowercase height, retaining its15-degree slant.</string>
+          <key>donor</key>
+          <string>q.sc</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>190A132F</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

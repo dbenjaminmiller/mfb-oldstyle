@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lbar" format="2">
+  <advance width="313"/>
+  <unicode hex="019A"/>
+  <anchor x="76.453" y="-17" name="attachcedilla"/>
+  <anchor x="46.775" y="0" name="bottom"/>
+  <anchor x="165.893" y="241" name="center"/>
+  <anchor x="72.44" y="0" name="commaaccentbelow"/>
+  <anchor x="11" y="0" name="dotbelow"/>
+  <anchor x="103.077" y="0" name="ogonek"/>
+  <anchor x="86.831" y="0" name="palatalhook"/>
+  <anchor x="86.831" y="0" name="retroflexhook"/>
+  <anchor x="384" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="52.439" y="-14"/>
+      <point x="84.439" y="-14" type="curve" smooth="yes"/>
+      <point x="138.439" y="-14"/>
+      <point x="185.439" y="49"/>
+      <point x="248.439" y="149" type="curve"/>
+      <point x="218.439" y="169" type="line"/>
+      <point x="188.439" y="126"/>
+      <point x="148.439" y="57"/>
+      <point x="126.439" y="57" type="curve" smooth="yes"/>
+      <point x="119.439" y="57"/>
+      <point x="114.439" y="63"/>
+      <point x="114.439" y="69" type="curve" smooth="yes"/>
+      <point x="114.439" y="80"/>
+      <point x="129.439" y="140"/>
+      <point x="140.439" y="181" type="curve"/>
+      <point x="180.408" y="330" type="line"/>
+      <point x="250.414" y="330" type="line"/>
+      <point x="261.132" y="370" type="line"/>
+      <point x="191.138" y="370" type="line"/>
+      <point x="287.439" y="729" type="line"/>
+      <point x="121.439" y="699" type="line"/>
+      <point x="113.439" y="670" type="line"/>
+      <point x="151.439" y="667"/>
+      <point x="172.439" y="661"/>
+      <point x="172.439" y="634" type="curve" smooth="yes"/>
+      <point x="172.439" y="632.7"/>
+      <point x="172.49" y="631.755"/>
+      <point x="172.534" y="630.929" type="curve"/>
+      <point x="172.83" y="625.407"/>
+      <point x="172.839" y="625.249"/>
+      <point x="155.439" y="560" type="curve"/>
+      <point x="104.7" y="370" type="line"/>
+      <point x="34.718" y="370" type="line"/>
+      <point x="24" y="330" type="line"/>
+      <point x="94.019" y="330" type="line"/>
+      <point x="61.439" y="208" type="line"/>
+      <point x="42.439" y="137"/>
+      <point x="25.439" y="78"/>
+      <point x="25.439" y="47" type="curve" smooth="yes"/>
+      <point x="25.439" y="8"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic donor with projected horizontal diagnostic stroke; local ink controls its extent.</string>
+          <key>donor</key>
+          <string>l</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native l body;43-unit horizontal diagnostic stroke at350, projecting110units past local ink, with native inclined ends.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

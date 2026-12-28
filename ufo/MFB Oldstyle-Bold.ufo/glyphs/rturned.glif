@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rturned" format="2">
+  <advance width="441"/>
+  <unicode hex="0279"/>
+  <anchor x="220.2" y="-25" name="attachcedilla"/>
+  <anchor x="211" y="-97" name="bottom"/>
+  <anchor x="186" y="234" name="center"/>
+  <anchor x="186" y="-15" name="commaaccentbelow"/>
+  <anchor x="204" y="-17" name="dotbelow"/>
+  <anchor x="252.8" y="-8" name="ogonek"/>
+  <anchor x="244.686" y="-8.718" name="palatalhook"/>
+  <anchor x="244.75" y="-8.718" name="retroflexhook"/>
+  <anchor x="204" y="558" name="top"/>
+  <outline>
+    <component base="r" xScale="-1" yScale="-1" xOffset="449" yOffset="468" identifier="28F3E1B8"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Latin outline turned 180 degrees about x-height.</string>
+          <key>donor</key>
+          <string>r</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>rturned</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>28F3E1B8</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eng" format="2">
+  <advance width="745"/>
+  <unicode hex="014A"/>
+  <anchor x="343" y="-195" name="attachcedilla"/>
+  <anchor x="232" y="-185" name="bottom"/>
+  <anchor x="347" y="241" name="center"/>
+  <anchor x="232" y="-185" name="commaaccentbelow"/>
+  <anchor x="158" y="-185" name="dotbelow"/>
+  <anchor x="387" y="-178" name="ogonek"/>
+  <anchor x="352.918" y="-178.718" name="palatalhook"/>
+  <anchor x="353.324" y="-178.718" name="retroflexhook"/>
+  <anchor x="588" y="747" name="top"/>
+  <outline>
+    <contour>
+      <point x="251.155" y="55.902"/>
+      <point x="251.155" y="78.599" type="curve" smooth="yes"/>
+      <point x="251.155" y="85.677"/>
+      <point x="253.809" y="100.716"/>
+      <point x="257.348" y="113.987" type="curve" smooth="yes"/>
+      <point x="307.648" y="301.71" type="line"/>
+      <point x="445.501" y="543.795"/>
+      <point x="520.382" y="673.344"/>
+      <point x="574.754" y="673.344" type="curve" smooth="yes"/>
+      <point x="598.044" y="673.344"/>
+      <point x="606.064" y="648.162"/>
+      <point x="593.971" y="603.027" type="curve"/>
+      <point x="478.446" y="169.986" type="line"/>
+      <point x="422.716" y="-38" type="line"/>
+      <point x="411.998" y="-78"/>
+      <point x="412.33" y="-111.954"/>
+      <point x="404.33" y="-111.954" type="curve" smooth="yes"/>
+      <point x="392.301" y="-111.954"/>
+      <point x="375.157" y="-80.179"/>
+      <point x="335.906" y="-80.179" type="curve" smooth="yes"/>
+      <point x="296.659" y="-80.179"/>
+      <point x="274.595" y="-109.242"/>
+      <point x="269.998" y="-142.205" type="curve"/>
+      <point x="266.784" y="-171.883"/>
+      <point x="299.307" y="-192"/>
+      <point x="354.941" y="-192" type="curve" smooth="yes"/>
+      <point x="490.961" y="-192"/>
+      <point x="558.068" y="-14.482"/>
+      <point x="569.708" y="28.96" type="curve" smooth="yes"/>
+      <point x="607.473" y="169.903" type="line"/>
+      <point x="634.244" y="269.811"/>
+      <point x="688.288" y="481.814"/>
+      <point x="708.948" y="558.919" type="curve" smooth="yes"/>
+      <point x="742.416" y="683.825"/>
+      <point x="679.582" y="735"/>
+      <point x="587.09" y="735" type="curve" smooth="yes"/>
+      <point x="491.67" y="735"/>
+      <point x="423.615" y="675.637"/>
+      <point x="382.008" y="597.236" type="curve"/>
+      <point x="377.23" y="583.957" type="line"/>
+      <point x="413.95" y="721" type="line"/>
+      <point x="161.936" y="721" type="line"/>
+      <point x="149.798" y="675.699" type="line"/>
+      <point x="236.734" y="675.699"/>
+      <point x="241.518" y="664.932"/>
+      <point x="241.518" y="634.008" type="curve" smooth="yes"/>
+      <point x="241.518" y="626.163"/>
+      <point x="240.646" y="622.676"/>
+      <point x="234.544" y="600.011" type="curve"/>
+      <point x="104.296" y="113.918" type="line"/>
+      <point x="87.88" y="52.65"/>
+      <point x="70.159" y="46.583"/>
+      <point x="-4.429" y="43.184" type="curve"/>
+      <point x="-16" y="0" type="line"/>
+      <point x="334.732" y="0" type="line"/>
+      <point x="346.86" y="45.262" type="line"/>
+      <point x="262.819" y="45.262"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native capital with its final upright continued into a measured full native j return; original other stems remain exact.</string>
+          <key>donor</key>
+          <string>N + jdotless</string>
+          <key>status</key>
+          <string>initial anatomy draft; five complete visual cycles pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Rounded capital-n Eng anatomy matching STEP/SIL, with exact native I stem/serifs, authored capital shoulder and full native j-derived descending return.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Eng</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

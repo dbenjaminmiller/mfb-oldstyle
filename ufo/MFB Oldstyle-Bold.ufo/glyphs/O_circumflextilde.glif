@@ -2,10 +2,12 @@
 <glyph name="Ocircumflextilde" format="2">
   <advance width="765"/>
   <unicode hex="1ED6"/>
+  <anchor x="381" y="-13" name="dotbelow"/>
+  <anchor x="381" y="1180" name="top"/>
   <outline>
     <component base="O"/>
     <component base="circumflexcomb" xOffset="233" yOffset="255"/>
-    <component base="tildecomb" xOffset="231" yOffset="423"/>
+    <component base="tildecomb" xOffset="231" yOffset="475"/>
   </outline>
   <lib>
     <dict>

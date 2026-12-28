@@ -2,14 +2,16 @@
 <glyph name="uhornhookabove" format="2">
   <advance width="768"/>
   <unicode hex="1EED"/>
+  <anchor x="202" y="-5" name="dotbelow"/>
+  <anchor x="656" y="745" name="top"/>
   <outline>
     <component base="uhorn"/>
-    <component base="hookabovecomb" xOffset="163"/>
+    <component base="hookabovecomb" xOffset="320" yOffset="103"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:39:41 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

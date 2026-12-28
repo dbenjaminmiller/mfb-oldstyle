@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="stressAndHighTonemod" format="2">
+  <advance width="414"/>
+  <unicode hex="A720"/>
+  <anchor x="207" y="797" name="top"/>
+  <anchor x="207" y="545" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="216" y="678" type="line"/>
+      <point x="377" y="678" type="line"/>
+      <point x="377" y="721" type="line"/>
+      <point x="37" y="721" type="line"/>
+      <point x="37" y="531" type="line"/>
+      <point x="80" y="531" type="line"/>
+      <point x="80" y="678" type="line"/>
+      <point x="173" y="678" type="line"/>
+      <point x="173" y="531" type="line"/>
+      <point x="216" y="531" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

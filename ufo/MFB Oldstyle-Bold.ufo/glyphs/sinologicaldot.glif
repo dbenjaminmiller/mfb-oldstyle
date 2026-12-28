@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sinologicaldot" format="2">
+  <advance width="300"/>
+  <unicode hex="A78F"/>
+  <anchor x="150" y="169.906" name="attachcedilla"/>
+  <anchor x="150" y="0" name="bottom"/>
+  <anchor x="150" y="238" name="center"/>
+  <anchor x="150" y="0" name="commaaccentbelow"/>
+  <anchor x="150" y="0" name="dotbelow"/>
+  <anchor x="150" y="0" name="ogonek"/>
+  <anchor x="150.741" y="186.282" name="palatalhook"/>
+  <anchor x="150.805" y="186.282" name="retroflexhook"/>
+  <anchor x="150" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="65" y="308.066"/>
+      <point x="65" y="258.466" type="curve" smooth="yes"/>
+      <point x="65" y="208.866"/>
+      <point x="104.68" y="172.906"/>
+      <point x="150.56" y="172.906" type="curve" smooth="yes"/>
+      <point x="196.44" y="172.906"/>
+      <point x="234.88" y="208.866"/>
+      <point x="234.88" y="258.466" type="curve" smooth="yes"/>
+      <point x="234.88" y="308.066"/>
+      <point x="196.44" y="342.786"/>
+      <point x="150.56" y="342.786" type="curve" smooth="yes"/>
+      <point x="104.68" y="342.786"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Sinological dot linked in construction and spacing to the native middle dot.</string>
+          <key>donor</key>
+          <string>periodcentered</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>sinologicaldot</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

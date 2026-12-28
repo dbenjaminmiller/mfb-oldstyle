@@ -2,6 +2,8 @@
 <glyph name="ecedillabreve" format="2">
   <advance width="510"/>
   <unicode hex="1E1D"/>
+  <anchor x="270" y="748" name="top"/>
+  <anchor x="258" y="-196" name="dotbelow"/>
   <outline>
     <component base="e"/>
     <component base="cedillacomb" xOffset="143"/>

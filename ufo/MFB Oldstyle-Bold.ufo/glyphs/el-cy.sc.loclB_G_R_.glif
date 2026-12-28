@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="el-cy.sc.loclBGR" format="2">
+  <advance width="523"/>
+  <anchor x="495" y="0" name="adscript"/>
+  <anchor x="240" y="0" name="bottom"/>
+  <anchor x="240" y="0" name="dotbelow"/>
+  <anchor x="262" y="558" name="top"/>
+  <outline>
+    <component base="lambda.sc" identifier="10122BBB"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>localized</key>
+          <string>BGR</string>
+          <key>recipe</key>
+          <string>Bulgarian capital skeleton in native 501-unit small-cap weight.</string>
+          <key>uppercase</key>
+          <string>041B</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Bulgarian capital skeleton in native 501-unit small-cap weight.</string>
+          <key>donor</key>
+          <string>lambda.sc</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>el-cy.sc.loclBGR</string>
+          <key>method</key>
+          <string>exact heavy-native alias</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>10122BBB</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

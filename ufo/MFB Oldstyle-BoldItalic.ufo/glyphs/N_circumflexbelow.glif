@@ -2,14 +2,15 @@
 <glyph name="Ncircumflexbelow" format="2">
   <advance width="819"/>
   <unicode hex="1E4A"/>
+  <anchor x="224" y="-240" name="dotbelow"/>
   <outline>
     <component base="N"/>
-    <component base="circumflexbelowcomb" xOffset="206"/>
+    <component base="circumflexbelowcomb" xOffset="172" yOffset="-9"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

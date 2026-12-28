@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slashlongcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="0338"/>
+  <anchor x="15" y="241" name="_center"/>
+  <anchor x="15" y="241" name="center"/>
+  <outline>
+    <contour>
+      <point x="-292.07" y="-186.232" type="line"/>
+      <point x="-218.131" y="-186.232" type="line"/>
+      <point x="322.053" y="686.522" type="line"/>
+      <point x="246.192" y="686.522" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic overlay sign; projected bars retain the native15-degree end slope and horizontal axis.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>slashlongcomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Uniform native slash angle and terminal cuts; reduced short overlay receives4-unit optical expansion. Zero advance preserved.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="openshelfmod" format="2">
+  <advance width="367"/>
+  <unicode hex="02FE"/>
+  <anchor x="169" y="-164" name="dotbelow"/>
+  <anchor x="169" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="84" y="-133.171" type="line"/>
+      <point x="84" y="-44.465" type="line"/>
+      <point x="37" y="-44.465" type="line"/>
+      <point x="37" y="-177.908" type="line"/>
+      <point x="330" y="-177.908" type="line"/>
+      <point x="330" y="-133.171" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>openshelfmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

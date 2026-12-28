@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.112" format="2">
+  <advance width="556"/>
+  <anchor x="123.005" y="-16.078" name="attachcedilla"/>
+  <anchor x="279.847" y="234" name="center"/>
+  <anchor x="217.023" y="0" name="commaaccentbelow"/>
+  <anchor x="217.023" y="0" name="dotbelow"/>
+  <anchor x="116.043" y="0" name="ogonek"/>
+  <anchor x="109.5" y="0" name="palatalhook"/>
+  <anchor x="109.5" y="0" name="retroflexhook"/>
+  <anchor x="349.39" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="32.694" y="482" type="line"/>
+      <point x="24" y="446.504" type="line"/>
+      <point x="64.854" y="439.031"/>
+      <point x="69.044" y="423.151"/>
+      <point x="67.687" y="379.248" type="curve"/>
+      <point x="60.908" y="6.539" type="line"/>
+      <point x="84.317" y="1.868"/>
+      <point x="110.135" y="-7.473"/>
+      <point x="125.025" y="-13.078" type="curve"/>
+      <point x="437.57" y="398.864" type="line"/>
+      <point x="473.482" y="445.57"/>
+      <point x="485.482" y="445.57"/>
+      <point x="526.482" y="445.57" type="curve"/>
+      <point x="535.694" y="482" type="line"/>
+      <point x="334.694" y="482" type="line"/>
+      <point x="323" y="446.504" type="line"/>
+      <point x="324.765" y="446.382" type="line"/>
+      <point x="363.953" y="443.671"/>
+      <point x="380.783" y="442.507"/>
+      <point x="371.08" y="425.019" type="curve"/>
+      <point x="361.752" y="408.205"/>
+      <point x="343.833" y="386.721"/>
+      <point x="336.651" y="377.38" type="curve"/>
+      <point x="292.001" y="318.531" type="line"/>
+      <point x="120.001" y="318.531" type="line"/>
+      <point x="123.424" y="391.391" type="line"/>
+      <point x="124.271" y="409.14"/>
+      <point x="127.417" y="416.612"/>
+      <point x="130.526" y="422.217" type="curve"/>
+      <point x="140.891" y="440.899"/>
+      <point x="172.964" y="444.636"/>
+      <point x="203.482" y="445.57" type="curve"/>
+      <point x="213.694" y="482" type="line"/>
+    </contour>
+    <contour>
+      <point x="106.112" y="68.19" type="line"/>
+      <point x="118.716" y="278.364" type="line"/>
+      <point x="260.716" y="278.364" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>TS3:112</string>
+          <key>legacy_name</key>
+          <string>ascinverted</string>
+          <key>native_donor</key>
+          <string>a.sc</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

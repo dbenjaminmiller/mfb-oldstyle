@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aturned" format="2">
+  <advance width="636"/>
+  <unicode hex="0250"/>
+  <anchor x="263.331" y="-16.775" name="attachcedilla"/>
+  <anchor x="260" y="-7" name="bottom"/>
+  <anchor x="300" y="245" name="center"/>
+  <anchor x="260" y="-7" name="commaaccentbelow"/>
+  <anchor x="186" y="-7" name="dotbelow"/>
+  <anchor x="302.331" y="0.225" name="ogonek"/>
+  <anchor x="243.136" y="-18.493" name="palatalhook"/>
+  <anchor x="243.543" y="-18.493" name="retroflexhook"/>
+  <anchor x="502" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="567" y="490"/>
+      <point x="479" y="490" type="curve" smooth="yes"/>
+      <point x="387" y="490"/>
+      <point x="328" y="420"/>
+      <point x="307" y="395" type="curve"/>
+      <point x="307" y="396"/>
+      <point x="312" y="408"/>
+      <point x="312" y="433" type="curve" smooth="yes"/>
+      <point x="312" y="466"/>
+      <point x="280" y="490"/>
+      <point x="232" y="490" type="curve" smooth="yes"/>
+      <point x="176" y="490"/>
+      <point x="102" y="428"/>
+      <point x="33" y="319" type="curve"/>
+      <point x="69" y="299" type="line"/>
+      <point x="106" y="350"/>
+      <point x="160" y="416"/>
+      <point x="187" y="416" type="curve" smooth="yes"/>
+      <point x="192" y="416"/>
+      <point x="195" y="413"/>
+      <point x="195" y="411" type="curve" smooth="yes"/>
+      <point x="195" y="358"/>
+      <point x="68" y="121"/>
+      <point x="36" y="-13" type="curve"/>
+      <point x="140" y="-13" type="line"/>
+      <point x="168" y="32" type="line"/>
+      <point x="175" y="6"/>
+      <point x="200" y="-14"/>
+      <point x="261" y="-14" type="curve" smooth="yes"/>
+      <point x="433" y="-14"/>
+      <point x="632" y="195"/>
+      <point x="632" y="359" type="curve" smooth="yes"/>
+      <point x="632" y="440"/>
+    </contour>
+    <contour>
+      <point x="392" y="438"/>
+      <point x="462" y="438" type="curve" smooth="yes"/>
+      <point x="498" y="438"/>
+      <point x="504" y="412"/>
+      <point x="504" y="382" type="curve" smooth="yes"/>
+      <point x="504" y="325"/>
+      <point x="460" y="235"/>
+      <point x="413" y="154" type="curve"/>
+      <point x="385" y="106"/>
+      <point x="336" y="32"/>
+      <point x="268" y="32" type="curve" smooth="yes"/>
+      <point x="232" y="32"/>
+      <point x="210" y="52"/>
+      <point x="210" y="84" type="curve" smooth="yes"/>
+      <point x="210" y="123"/>
+      <point x="246" y="199"/>
+      <point x="275" y="249" type="curve"/>
+      <point x="315" y="318"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic letter turned180 degrees about its lowercase body; slant and pen stress turn with the letter.</string>
+          <key>donor</key>
+          <string>a</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>aturned</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.problematic-repair</key>
+        <dict>
+          <key>construction</key>
+          <string>Distinct two-storey turned-a: compact upper counter, lower open return and native round terminal; ordinary a and turned alpha remain exact.</string>
+          <key>status</key>
+          <string>isolated source proposal; five-cycle review incomplete</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

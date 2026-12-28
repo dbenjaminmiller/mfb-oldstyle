@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="qa-cy.sc" format="2">
+  <advance width="531"/>
+  <anchor x="263" y="558" name="top"/>
+  <anchor x="401" y="-65" name="palatalhook"/>
+  <anchor x="401" y="-65" name="retroflexhook"/>
+  <anchor x="268.5" y="-65" name="bottom"/>
+  <anchor x="268.5" y="-65" name="dotbelow"/>
+  <anchor x="265.5" y="250.5" name="center"/>
+  <outline>
+    <component base="q.sc" identifier="A8611F8A"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked native Latin small-cap donor, independently encoded as Cyrillic.</string>
+          <key>uppercase</key>
+          <string>051A</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native Latin small-cap donor, independently encoded as Cyrillic.</string>
+          <key>donor</key>
+          <string>q.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>A8611F8A</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

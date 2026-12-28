@@ -2,6 +2,8 @@
 <glyph name="Ohorn" format="2">
   <advance width="812"/>
   <unicode hex="01A0"/>
+  <anchor x="381" y="-13" name="dotbelow"/>
+  <anchor x="381" y="943" name="top"/>
   <outline>
     <component base="O" identifier="FAA8A157"/>
     <component base="horncomb" xOffset="623" identifier="1F5E2B91"/>

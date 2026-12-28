@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clicklateral" format="2">
+  <advance width="411"/>
+  <unicode hex="01C1"/>
+  <anchor x="144" y="-3" name="attachcedilla"/>
+  <anchor x="205" y="234" name="center"/>
+  <anchor x="205" y="0" name="commaaccentbelow"/>
+  <anchor x="205" y="-2" name="dotbelow"/>
+  <anchor x="281" y="0" name="ogonek"/>
+  <anchor x="274" y="0" name="palatalhook"/>
+  <anchor x="274" y="0" name="retroflexhook"/>
+  <anchor x="205" y="797" name="top"/>
+  <outline>
+    <contour>
+      <point x="168" y="-7" type="line"/>
+      <point x="168" y="734" type="line"/>
+      <point x="106" y="734" type="line"/>
+      <point x="106" y="-7" type="line"/>
+    </contour>
+    <contour>
+      <point x="305" y="-7" type="line"/>
+      <point x="305" y="734" type="line"/>
+      <point x="243" y="734" type="line"/>
+      <point x="243" y="-7" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Paired dental-click stems.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>clicklateral</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

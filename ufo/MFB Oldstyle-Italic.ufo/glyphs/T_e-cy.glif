@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Te-cy" format="2">
+  <advance width="643"/>
+  <unicode hex="0422"/>
+  <anchor x="246" y="0" name="attachcedilla"/>
+  <anchor x="259.504" y="0" name="bottom"/>
+  <anchor x="356.099" y="360.5" name="center"/>
+  <anchor x="252" y="0" name="commaaccentbelow"/>
+  <anchor x="198" y="0" name="dotbelow"/>
+  <anchor x="505" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="420.021" y="35.049" type="line"/>
+      <point x="386.641" y="37.051"/>
+      <point x="362.941" y="40.223"/>
+      <point x="348.922" y="44.562" type="curve" smooth="yes"/>
+      <point x="334.903" y="48.901"/>
+      <point x="327.893" y="58.748"/>
+      <point x="327.893" y="74.103" type="curve" smooth="yes"/>
+      <point x="327.893" y="81.446"/>
+      <point x="329.062" y="90.292"/>
+      <point x="331.398" y="100.64" type="curve"/>
+      <point x="333.734" y="110.987"/>
+      <point x="336.905" y="123.171"/>
+      <point x="340.911" y="137.19" type="curve"/>
+      <point x="463.08" y="579.804" type="line"/>
+      <point x="467.754" y="597.161"/>
+      <point x="471.759" y="612.349"/>
+      <point x="475.097" y="625.367" type="curve" smooth="yes"/>
+      <point x="478.435" y="638.385"/>
+      <point x="482.44" y="649.233"/>
+      <point x="487.114" y="657.913" type="curve"/>
+      <point x="491.787" y="666.592"/>
+      <point x="497.796" y="673.101"/>
+      <point x="505.139" y="677.44" type="curve" smooth="yes"/>
+      <point x="512.482" y="681.779"/>
+      <point x="522.83" y="683.949"/>
+      <point x="536.182" y="683.949" type="curve" smooth="yes"/>
+      <point x="608.95" y="683.949"/>
+      <point x="664.693" y="632.544"/>
+      <point x="703.414" y="529.735" type="curve"/>
+      <point x="734.457" y="535.743" type="line"/>
+      <point x="710.423" y="721" type="line"/>
+      <point x="170.675" y="721" type="line"/>
+      <point x="75.543" y="553.768" type="line"/>
+      <point x="99.576" y="534.742" type="line"/>
+      <point x="211.064" y="634.213"/>
+      <point x="293.846" y="683.949"/>
+      <point x="347.921" y="683.949" type="curve" smooth="yes"/>
+      <point x="371.286" y="683.949"/>
+      <point x="382.969" y="673.601"/>
+      <point x="382.969" y="652.906" type="curve" smooth="yes"/>
+      <point x="382.969" y="647.565"/>
+      <point x="381.634" y="639.053"/>
+      <point x="378.964" y="627.37" type="curve"/>
+      <point x="376.293" y="615.687"/>
+      <point x="372.287" y="600.833"/>
+      <point x="366.947" y="582.808" type="curve"/>
+      <point x="243.776" y="140.194" type="line"/>
+      <point x="238.436" y="120.835"/>
+      <point x="233.262" y="104.478"/>
+      <point x="228.255" y="91.126" type="curve"/>
+      <point x="223.248" y="77.775"/>
+      <point x="216.739" y="66.926"/>
+      <point x="208.728" y="58.581" type="curve"/>
+      <point x="200.717" y="50.237"/>
+      <point x="190.202" y="44.228"/>
+      <point x="177.184" y="40.556" type="curve" smooth="yes"/>
+      <point x="164.166" y="36.884"/>
+      <point x="147.309" y="35.049"/>
+      <point x="126.614" y="35.049" type="curve"/>
+      <point x="116.6" y="0" type="line"/>
+      <point x="411.008" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=T</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=T</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>T</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0422</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>T</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

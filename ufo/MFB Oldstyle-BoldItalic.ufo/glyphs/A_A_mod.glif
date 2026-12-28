@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AAmod" format="2">
+  <advance width="622"/>
+  <unicode hex="10780"/>
+  <anchor x="274.371" y="341" name="bottom"/>
+  <anchor x="248" y="241" name="center"/>
+  <anchor x="241" y="336" name="dotbelow"/>
+  <anchor x="515" y="633" name="top"/>
+  <outline>
+    <contour>
+      <point x="66.434" y="353.95"/>
+      <point x="30.684" y="349" type="curve"/>
+      <point x="24.084" y="327" type="line"/>
+      <point x="152.234" y="327" type="line"/>
+      <point x="158.834" y="349.55" type="line"/>
+      <point x="118.684" y="350.65"/>
+      <point x="113.184" y="357.8"/>
+      <point x="113.184" y="363.3" type="curve" smooth="yes"/>
+      <point x="113.184" y="366.6"/>
+      <point x="113.734" y="375.95"/>
+      <point x="117.034" y="382.55" type="curve" smooth="yes"/>
+      <point x="137.934" y="424.35" type="line"/>
+      <point x="223.184" y="424.35" type="line"/>
+      <point x="229.784" y="390.25" type="line"/>
+      <point x="230.884" y="384.75"/>
+      <point x="233.634" y="372.1"/>
+      <point x="233.634" y="362.2" type="curve" smooth="yes"/>
+      <point x="233.634" y="351.75"/>
+      <point x="225.384" y="350.65"/>
+      <point x="198.984" y="349.55" type="curve"/>
+      <point x="194.034" y="327" type="line"/>
+      <point x="404.684" y="327" type="line"/>
+      <point x="411.284" y="349.55" type="line"/>
+      <point x="371.134" y="350.65"/>
+      <point x="365.634" y="357.8"/>
+      <point x="365.634" y="363.3" type="curve" smooth="yes"/>
+      <point x="365.634" y="366.6"/>
+      <point x="366.184" y="375.95"/>
+      <point x="369.484" y="382.55" type="curve" smooth="yes"/>
+      <point x="390.384" y="424.35" type="line"/>
+      <point x="475.634" y="424.35" type="line"/>
+      <point x="482.234" y="390.25" type="line"/>
+      <point x="483.334" y="384.75"/>
+      <point x="486.084" y="372.1"/>
+      <point x="486.084" y="362.2" type="curve" smooth="yes"/>
+      <point x="486.084" y="351.75"/>
+      <point x="477.834" y="350.65"/>
+      <point x="451.434" y="349.55" type="curve"/>
+      <point x="446.484" y="327" type="line"/>
+      <point x="585.634" y="327" type="line"/>
+      <point x="592.234" y="349.55" type="line"/>
+      <point x="568.034" y="349.55"/>
+      <point x="562.534" y="349.55"/>
+      <point x="556.484" y="377.6" type="curve"/>
+      <point x="503.684" y="624" type="line"/>
+      <point x="491.584" y="620.15"/>
+      <point x="478.384" y="616.3"/>
+      <point x="455.834" y="611.9" type="curve"/>
+      <point x="339.784" y="389.15" type="line"/>
+      <point x="330.847" y="372.349"/>
+      <point x="324.698" y="362.517"/>
+      <point x="311.672" y="356.334" type="curve"/>
+      <point x="308.517" y="360.439"/>
+      <point x="306.314" y="367.027"/>
+      <point x="304.034" y="377.6" type="curve"/>
+      <point x="251.234" y="624" type="line"/>
+      <point x="239.134" y="620.15"/>
+      <point x="225.934" y="616.3"/>
+      <point x="203.384" y="611.9" type="curve"/>
+      <point x="87.334" y="389.15" type="line"/>
+      <point x="73.584" y="363.3"/>
+    </contour>
+    <contour>
+      <point x="218.784" y="449.65" type="line"/>
+      <point x="151.684" y="449.65" type="line"/>
+      <point x="200.634" y="552.5" type="line"/>
+    </contour>
+    <contour>
+      <point x="453.084" y="552.5" type="line"/>
+      <point x="471.234" y="449.65" type="line"/>
+      <point x="404.134" y="449.65" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic small-cap AA joined at its central serif and optically reduced for the modifier form.</string>
+          <key>donor</key>
+          <string>a.sc pair</string>
+          <key>status</key>
+          <string>initial independent vowel; full anatomy/curvature/stress review pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>AAmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

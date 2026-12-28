@@ -2,15 +2,17 @@
 <glyph name="aringacute" format="2">
   <advance width="636"/>
   <unicode hex="01FB"/>
+  <anchor x="130" y="-5" name="dotbelow"/>
+  <anchor x="669" y="937" name="top"/>
   <outline>
     <component base="a"/>
     <component base="ringcomb" xOffset="200"/>
-    <component base="acutecomb" xOffset="302" yOffset="211"/>
+    <component base="acutecomb" xOffset="318" yOffset="214"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

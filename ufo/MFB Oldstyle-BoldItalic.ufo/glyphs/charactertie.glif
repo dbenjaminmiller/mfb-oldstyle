@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="charactertie" format="2">
+  <advance width="328"/>
+  <unicode hex="2040"/>
+  <anchor x="-5" y="0" name="dotbelow"/>
+  <anchor x="184" y="705" name="top"/>
+  <outline>
+    <contour>
+      <point x="257.379" y="696.455"/>
+      <point x="200.064" y="696.455" type="curve" smooth="yes"/>
+      <point x="142.749" y="696.455"/>
+      <point x="81.961" y="650.241"/>
+      <point x="25" y="562.49" type="curve"/>
+      <point x="57.138" y="562.49" type="line"/>
+      <point x="87.427" y="610.235"/>
+      <point x="135.422" y="631.107"/>
+      <point x="182.554" y="631.107" type="curve" smooth="yes"/>
+      <point x="229.686" y="631.107"/>
+      <point x="266.496" y="610.235"/>
+      <point x="271.198" y="562.49" type="curve"/>
+      <point x="303.336" y="562.49" type="line"/>
+      <point x="293.4" y="650.241"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>charactertie</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Independent balanced arc with native55/62-unit crown, equal25/30-unit terminal cuts and15-degree axis; no squared terminal hook.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dblverticalbar" format="2">
+  <advance width="347"/>
+  <unicode hex="2016"/>
+  <outline>
+    <contour>
+      <point x="68.5" y="-184" type="line"/>
+      <point x="135.147" y="-184" type="line"/>
+      <point x="135.147" y="721" type="line"/>
+      <point x="68.5" y="721" type="line"/>
+    </contour>
+    <contour>
+      <point x="211.947" y="721" type="line"/>
+      <point x="211.947" y="-184" type="line"/>
+      <point x="278.594" y="-184" type="line"/>
+      <point x="278.594" y="721" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Two native vertical bars, matching baseline and extent</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>dblverticalbar</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

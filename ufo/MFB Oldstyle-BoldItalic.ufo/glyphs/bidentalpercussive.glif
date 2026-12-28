@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bidentalpercussive" format="2">
+  <advance width="646"/>
+  <unicode hex="02AD"/>
+  <anchor x="89" y="-3" name="attachcedilla"/>
+  <anchor x="264" y="0" name="bottom"/>
+  <anchor x="329" y="245" name="center"/>
+  <anchor x="264" y="0" name="commaaccentbelow"/>
+  <anchor x="204" y="0" name="dotbelow"/>
+  <anchor x="459" y="0" name="ogonek"/>
+  <anchor x="461.089" y="-0.718" name="palatalhook"/>
+  <anchor x="461.496" y="-0.718" name="retroflexhook"/>
+  <anchor x="526" y="530" name="top"/>
+  <outline>
+    <contour>
+      <point x="229.26" y="473.734" type="line"/>
+      <point x="552.305" y="473.734" type="line"/>
+      <point x="512.983" y="326.985" type="line"/>
+      <point x="559.848" y="326.985" type="line"/>
+      <point x="599.561" y="474.751" type="line"/>
+      <point x="611.089" y="517.773" type="line"/>
+      <point x="193.648" y="517.773" type="line"/>
+      <point x="182.189" y="474.751" type="line"/>
+      <point x="142.595" y="326.985" type="line"/>
+      <point x="189.938" y="326.985" type="line"/>
+    </contour>
+    <contour>
+      <point x="139.369" y="138.257" type="line"/>
+      <point x="462.414" y="138.257" type="line"/>
+      <point x="425.368" y="0" type="line"/>
+      <point x="471.201" y="0" type="line"/>
+      <point x="508.803" y="139.274" type="line"/>
+      <point x="520.657" y="183.514" type="line"/>
+      <point x="104.172" y="183.514" type="line"/>
+      <point x="55" y="0" type="line"/>
+      <point x="102.323" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Two separate downward-open bridges with matching native43-unit bars for bidental percussive.</string>
+          <key>donor</key>
+          <string>native43-unit marks</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>bidentalpercussive</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

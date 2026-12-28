@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="spalatalhook" format="2">
+  <advance width="410"/>
+  <unicode hex="1D8A"/>
+  <anchor x="129.561" y="-195" name="attachcedilla"/>
+  <anchor x="117.452" y="-178" name="bottom"/>
+  <anchor x="229.723" y="241" name="center"/>
+  <anchor x="117.452" y="-178" name="commaaccentbelow"/>
+  <anchor x="50" y="-178" name="dotbelow"/>
+  <anchor x="154.352" y="-178" name="ogonek"/>
+  <anchor x="139.6" y="-178" name="palatalhook"/>
+  <anchor x="139.6" y="-178" name="retroflexhook"/>
+  <anchor x="405" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="85" y="-14"/>
+      <point x="165" y="-14" type="curve" smooth="yes"/>
+      <point x="184.624" y="-14"/>
+      <point x="203.471" y="-11.298"/>
+      <point x="221.114" y="-6.342" type="curve"/>
+      <point x="203.055" y="-74" type="line"/>
+      <point x="199.051" y="-89"/>
+      <point x="188.573" y="-120"/>
+      <point x="177.288" y="-120" type="curve" smooth="yes"/>
+      <point x="167.615" y="-120"/>
+      <point x="154.404" y="-95"/>
+      <point x="126.996" y="-95" type="curve" smooth="yes"/>
+      <point x="102.007" y="-95"/>
+      <point x="90.488" y="-115"/>
+      <point x="89.241" y="-139" type="curve"/>
+      <point x="87.579" y="-171"/>
+      <point x="105.834" y="-192"/>
+      <point x="137.272" y="-192" type="curve" smooth="yes"/>
+      <point x="227.556" y="-192"/>
+      <point x="265.56" y="3.85"/>
+      <point x="302.483" y="40" type="curve"/>
+      <point x="330.885" y="67.808"/>
+      <point x="348" y="103.847"/>
+      <point x="348" y="142" type="curve" smooth="yes"/>
+      <point x="348" y="267"/>
+      <point x="163" y="292"/>
+      <point x="163" y="377" type="curve" smooth="yes"/>
+      <point x="163" y="409"/>
+      <point x="189" y="440"/>
+      <point x="235" y="440" type="curve" smooth="yes"/>
+      <point x="278" y="440"/>
+      <point x="282" y="412"/>
+      <point x="291" y="390" type="curve"/>
+      <point x="298" y="373"/>
+      <point x="312" y="351"/>
+      <point x="339" y="351" type="curve" smooth="yes"/>
+      <point x="364" y="351"/>
+      <point x="384" y="370"/>
+      <point x="384" y="397" type="curve" smooth="yes"/>
+      <point x="384" y="443"/>
+      <point x="328" y="482"/>
+      <point x="260" y="482" type="curve" smooth="yes"/>
+      <point x="173" y="482"/>
+      <point x="95" y="418"/>
+      <point x="95" y="340" type="curve" smooth="yes"/>
+      <point x="95" y="222"/>
+      <point x="277" y="200"/>
+      <point x="277" y="106" type="curve" smooth="yes"/>
+      <point x="277" y="62"/>
+      <point x="236" y="30"/>
+      <point x="187" y="30" type="curve" smooth="yes"/>
+      <point x="153" y="30"/>
+      <point x="138" y="45"/>
+      <point x="131" y="63" type="curve"/>
+      <point x="123" y="83"/>
+      <point x="114" y="133"/>
+      <point x="73" y="133" type="curve" smooth="yes"/>
+      <point x="47" y="133"/>
+      <point x="24" y="114"/>
+      <point x="24" y="82" type="curve" smooth="yes"/>
+      <point x="24" y="31"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with measured leftward native-j return; joined at its own lower ink. Baseline terminal overlap requires optical review.</string>
+          <key>donor</key>
+          <string>s</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Reuse bounded post-native03 source correction from cycle2-joins-04; current references/curves/context must be reviewed afresh.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

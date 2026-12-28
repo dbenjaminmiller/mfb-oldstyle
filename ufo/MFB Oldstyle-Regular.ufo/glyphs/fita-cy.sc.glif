@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fita-cy.sc" format="2">
+  <advance width="530"/>
+  <anchor x="265" y="558" name="top"/>
+  <anchor x="265" y="0" name="bottom"/>
+  <anchor x="265" y="0" name="dotbelow"/>
+  <anchor x="265" y="250.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="142" y="-14"/>
+      <point x="265" y="-14" type="curve" smooth="yes"/>
+      <point x="388" y="-14"/>
+      <point x="489" y="105"/>
+      <point x="489" y="251" type="curve" smooth="yes"/>
+      <point x="489" y="397"/>
+      <point x="388" y="515"/>
+      <point x="265" y="515" type="curve" smooth="yes"/>
+      <point x="142" y="515"/>
+      <point x="41" y="397"/>
+      <point x="41" y="251" type="curve" smooth="yes"/>
+      <point x="41" y="105"/>
+    </contour>
+    <contour>
+      <point x="338.026" y="22"/>
+      <point x="265" y="22" type="curve" smooth="yes"/>
+      <point x="192.916" y="22"/>
+      <point x="135.612" y="101.443"/>
+      <point x="131.265" y="235.47" type="curve"/>
+      <point x="398.736" y="235.47" type="line"/>
+      <point x="394.433" y="102.324"/>
+    </contour>
+    <contour>
+      <point x="392.446" y="404.147"/>
+      <point x="398.461" y="275.47" type="curve"/>
+      <point x="131.546" y="275.47" type="line"/>
+      <point x="137.598" y="403.315"/>
+      <point x="193.285" y="479"/>
+      <point x="265" y="479" type="curve" smooth="yes"/>
+      <point x="336.743" y="479"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Historical Cyrillic structure replayed on native501-height small-cap bodies.</string>
+          <key>uppercase</key>
+          <string>0472</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Historical Cyrillic structure replayed on native501-height small-cap bodies.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -2,6 +2,8 @@
 <glyph name="eth" format="2">
   <advance width="569"/>
   <unicode hex="00F0"/>
+  <anchor x="284" y="-9" name="dotbelow"/>
+  <anchor x="284" y="840" name="top"/>
   <outline>
     <contour>
       <point x="283" y="-14" type="curve" smooth="yes"/>

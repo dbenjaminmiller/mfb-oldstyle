@@ -2,6 +2,8 @@
 <glyph name="uring" format="2">
   <advance width="632"/>
   <unicode hex="016F"/>
+  <anchor x="312" y="-9" name="dotbelow"/>
+  <anchor x="316" y="811" name="top"/>
   <outline>
     <component base="u"/>
     <component base="ringcomb" xOffset="218"/>

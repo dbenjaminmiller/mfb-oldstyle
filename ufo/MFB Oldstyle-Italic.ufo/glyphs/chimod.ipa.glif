@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chimod.ipa" format="2">
+  <advance width="394"/>
+  <anchor x="105.882" y="204.082" name="dotbelow"/>
+  <anchor x="266.543" y="678.926" name="top"/>
+  <outline>
+    <contour>
+      <point x="173.5" y="664.4"/>
+      <point x="155.3" y="664.4" type="curve" smooth="yes"/>
+      <point x="122.4" y="664.4"/>
+      <point x="91.6" y="606.3"/>
+      <point x="64.3" y="552.4" type="curve"/>
+      <point x="88.8" y="537" type="line"/>
+      <point x="106.3" y="567.1"/>
+      <point x="115.4" y="607"/>
+      <point x="129.4" y="607" type="curve" smooth="yes"/>
+      <point x="136.4" y="607"/>
+      <point x="139.2" y="574.8"/>
+      <point x="142.7" y="555.2" type="curve"/>
+      <point x="167.2" y="418.7" type="line"/>
+      <point x="37" y="201" type="line"/>
+      <point x="74.8" y="192.6" type="line"/>
+      <point x="177" y="362.7" type="line"/>
+      <point x="196.6" y="253.5" type="line"/>
+      <point x="203.6" y="213.6"/>
+      <point x="213.4" y="192.6"/>
+      <point x="246.3" y="192.6" type="curve" smooth="yes"/>
+      <point x="275" y="192.6"/>
+      <point x="305.1" y="230.4"/>
+      <point x="324.7" y="265.4" type="curve"/>
+      <point x="303" y="280.8" type="line"/>
+      <point x="288.3" y="256.3"/>
+      <point x="270.1" y="236"/>
+      <point x="261.7" y="236" type="curve" smooth="yes"/>
+      <point x="254.7" y="236"/>
+      <point x="250.5" y="248.6"/>
+      <point x="247" y="269.6" type="curve"/>
+      <point x="219" y="433.4" type="line"/>
+      <point x="352" y="654.6" type="line"/>
+      <point x="314.2" y="664.4" type="line"/>
+      <point x="209.9" y="490.1" type="line"/>
+      <point x="193.1" y="588.8" type="line"/>
+      <point x="185.4" y="635"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Opt-in IPA form for U+1D61; current native chi.ipa, 0.70 reduction,5-unit optical compensation,baseline327.</string>
+          <key>donor</key>
+          <string>chi.ipa</string>
+          <key>status</key>
+          <string>source helper; native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native ordinary Greek chi skeleton, crossing, terminals and stroke balance; user permits a closer normal-chi model.</string>
+          <key>status</key>
+          <string>source proposal; five actual cycles required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

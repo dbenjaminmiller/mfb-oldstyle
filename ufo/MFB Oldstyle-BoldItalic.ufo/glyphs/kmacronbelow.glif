@@ -2,14 +2,15 @@
 <glyph name="kmacronbelow" format="2">
   <advance width="616"/>
   <unicode hex="1E35"/>
+  <anchor x="136" y="-141" name="dotbelow"/>
   <outline>
     <component base="k"/>
-    <component base="macronbelowcomb" xOffset="146"/>
+    <component base="macronbelowcomb" xOffset="113" yOffset="-5"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clickalveolarmod" format="2">
+  <advance width="262"/>
+  <unicode hex="107B8"/>
+  <anchor x="131" y="327" name="dotbelow"/>
+  <anchor x="130.5" y="917" name="top"/>
+  <outline>
+    <contour>
+      <point x="152.5" y="497.1" type="line"/>
+      <point x="224.6" y="497.1" type="line"/>
+      <point x="224.6" y="535.6" type="line"/>
+      <point x="152.5" y="535.6" type="line"/>
+      <point x="152.5" y="575.5" type="line"/>
+      <point x="224.6" y="575.5" type="line"/>
+      <point x="224.6" y="614" type="line"/>
+      <point x="152.5" y="614" type="line"/>
+      <point x="152.5" y="840.8" type="line"/>
+      <point x="109.1" y="840.8" type="line"/>
+      <point x="109.1" y="614" type="line"/>
+      <point x="37" y="614" type="line"/>
+      <point x="37" y="575.5" type="line"/>
+      <point x="109.1" y="575.5" type="line"/>
+      <point x="109.1" y="535.6" type="line"/>
+      <point x="37" y="535.6" type="line"/>
+      <point x="37" y="497.1" type="line"/>
+      <point x="109.1" y="497.1" type="line"/>
+      <point x="109.1" y="322.1" type="line"/>
+      <point x="152.5" y="322.1" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+01C2 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>clickalveolar</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yusbig-cy" format="2">
+  <advance width="720"/>
+  <unicode hex="046A"/>
+  <anchor x="360" y="813" name="top"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <anchor x="360" y="0" name="dotbelow"/>
+  <anchor x="360" y="360" name="center"/>
+  <outline>
+    <contour>
+      <point x="35" y="42" type="curve"/>
+      <point x="35" y="0" type="line"/>
+      <point x="106" y="0" type="line" smooth="yes"/>
+      <point x="123" y="0"/>
+      <point x="140" y="323.71"/>
+      <point x="276" y="323.71" type="curve" smooth="yes"/>
+      <point x="309.5" y="323.71" type="line"/>
+      <point x="309.5" y="68" type="line" smooth="yes"/>
+      <point x="309.5" y="46"/>
+      <point x="290" y="42"/>
+      <point x="256" y="42" type="curve"/>
+      <point x="256" y="0" type="line"/>
+      <point x="464" y="0" type="line"/>
+      <point x="464" y="42" type="line"/>
+      <point x="430" y="42"/>
+      <point x="410.5" y="46"/>
+      <point x="410.5" y="68" type="curve" smooth="yes"/>
+      <point x="410.5" y="323.71" type="line"/>
+      <point x="444" y="323.71" type="line" smooth="yes"/>
+      <point x="533" y="323.71"/>
+      <point x="520" y="0"/>
+      <point x="553" y="0" type="curve" smooth="yes"/>
+      <point x="685" y="0" type="line"/>
+      <point x="685" y="42" type="line"/>
+      <point x="622" y="42"/>
+      <point x="619" y="367.71"/>
+      <point x="500" y="367.71" type="curve" smooth="yes"/>
+      <point x="410.5" y="367.71" type="line"/>
+      <point x="617" y="721" type="line"/>
+      <point x="103" y="721" type="line"/>
+      <point x="309.5" y="367.71" type="line"/>
+      <point x="220" y="367.71" type="line" smooth="yes"/>
+      <point x="101" y="367.71"/>
+      <point x="98" y="42"/>
+    </contour>
+    <contour>
+      <point x="245.706" y="677" type="line"/>
+      <point x="541.475" y="677" type="line"/>
+      <point x="393.591" y="423.992" type="line"/>
+    </contour>
+  </outline>
+</glyph>

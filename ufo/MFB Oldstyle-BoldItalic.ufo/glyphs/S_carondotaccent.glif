@@ -2,15 +2,17 @@
 <glyph name="Scarondotaccent" format="2">
   <advance width="602"/>
   <unicode hex="1E66"/>
+  <anchor x="225" y="-9" name="dotbelow"/>
+  <anchor x="589" y="1157" name="top"/>
   <outline>
     <component base="S"/>
     <component base="caroncomb" xOffset="163" yOffset="247"/>
-    <component base="dotaccentcomb" xOffset="239" yOffset="364"/>
+    <component base="dotaccentcomb" xOffset="280" yOffset="410"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

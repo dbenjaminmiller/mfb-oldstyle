@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF06" format="2">
+  <advance width="636"/>
+  <unicode hex="1DF06"/>
+  <anchor x="369" y="-3" name="attachcedilla"/>
+  <anchor x="317" y="0" name="bottom"/>
+  <anchor x="317" y="238" name="center"/>
+  <anchor x="317" y="0" name="commaaccentbelow"/>
+  <anchor x="317" y="0" name="dotbelow"/>
+  <anchor x="553" y="0" name="ogonek"/>
+  <anchor x="468.775" y="-0.718" name="palatalhook"/>
+  <anchor x="468.839" y="-0.718" name="retroflexhook"/>
+  <anchor x="316" y="742" name="top"/>
+  <outline>
+    <contour>
+      <point x="537" y="70"/>
+      <point x="523" y="103" type="curve"/>
+      <point x="381" y="437" type="line"/>
+      <point x="418" y="452"/>
+      <point x="455" y="475"/>
+      <point x="496" y="501" type="curve"/>
+      <point x="457" y="542" type="line"/>
+      <point x="428" y="520"/>
+      <point x="391" y="501"/>
+      <point x="361" y="490" type="curve"/>
+      <point x="357" y="501" type="line"/>
+      <point x="370" y="532" type="line"/>
+      <point x="380" y="558"/>
+      <point x="410" y="579"/>
+      <point x="427" y="579" type="curve" smooth="yes"/>
+      <point x="446" y="579"/>
+      <point x="463" y="547"/>
+      <point x="499" y="547" type="curve" smooth="yes"/>
+      <point x="539" y="547"/>
+      <point x="561" y="578"/>
+      <point x="561" y="608" type="curve" smooth="yes"/>
+      <point x="561" y="635"/>
+      <point x="537" y="667"/>
+      <point x="473" y="667" type="curve" smooth="yes"/>
+      <point x="400" y="667"/>
+      <point x="350" y="606"/>
+      <point x="324" y="558" type="curve"/>
+      <point x="294" y="595"/>
+      <point x="243" y="629"/>
+      <point x="190" y="629" type="curve" smooth="yes"/>
+      <point x="132" y="629"/>
+      <point x="88" y="586"/>
+      <point x="88" y="529" type="curve" smooth="yes"/>
+      <point x="88" y="462"/>
+      <point x="160" y="426"/>
+      <point x="260" y="418" type="curve"/>
+      <point x="133" y="113" type="line"/>
+      <point x="116" y="73"/>
+      <point x="72" y="49"/>
+      <point x="24" y="49" type="curve"/>
+      <point x="24" y="0" type="line"/>
+      <point x="278" y="0" type="line"/>
+      <point x="278" y="50" type="line"/>
+      <point x="223" y="50"/>
+      <point x="184" y="57"/>
+      <point x="184" y="76" type="curve" smooth="yes"/>
+      <point x="184" y="90"/>
+      <point x="185" y="98"/>
+      <point x="194" y="119" type="curve"/>
+      <point x="290" y="344" type="line"/>
+      <point x="392" y="89" type="line" smooth="yes"/>
+      <point x="396" y="79"/>
+      <point x="405" y="76"/>
+      <point x="405" y="68" type="curve" smooth="yes"/>
+      <point x="405" y="55"/>
+      <point x="385" y="50"/>
+      <point x="330" y="50" type="curve"/>
+      <point x="330" y="0" type="line"/>
+      <point x="607" y="0" type="line"/>
+      <point x="607" y="50" type="line"/>
+      <point x="556" y="50"/>
+    </contour>
+    <contour>
+      <point x="241" y="528"/>
+      <point x="263" y="469" type="curve"/>
+      <point x="181" y="475"/>
+      <point x="146" y="496"/>
+      <point x="146" y="534" type="curve" smooth="yes"/>
+      <point x="146" y="561"/>
+      <point x="164" y="578"/>
+      <point x="188" y="578" type="curve" smooth="yes"/>
+      <point x="220" y="578"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native turned y with an independently fitted native looped belt; its counter remains open beside the crossing.</string>
+          <key>donor</key>
+          <string>yturned</string>
+        </dict>
+        <key>com.mfb.release22.beltEyes</key>
+        <string>Native turned y with one high belt eye and continuous rising exit above its fork; no second trapped triangle. Whole new form shifted31 for24-unit left sidebearing.</string>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>uni1DF06</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

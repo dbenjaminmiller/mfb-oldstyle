@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lbelt" format="2">
+  <advance width="366"/>
+  <unicode hex="026C"/>
+  <anchor x="183" y="813" name="top"/>
+  <anchor x="181" y="0" name="bottom"/>
+  <anchor x="181" y="0" name="dotbelow"/>
+  <anchor x="181" y="234" name="center"/>
+  <anchor x="194.5" y="0" name="palatalhook"/>
+  <anchor x="194.5" y="0" name="retroflexhook"/>
+  <anchor x="181" y="0" name="commaaccentbelow"/>
+  <anchor x="181" y="-3" name="attachcedilla"/>
+  <anchor x="269" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="151" y="40"/>
+      <point x="97" y="40" type="curve" smooth="yes"/>
+      <point x="88" y="40" type="line"/>
+      <point x="88" y="0" type="line"/>
+      <point x="301" y="0" type="line"/>
+      <point x="301" y="40" type="line"/>
+      <point x="247" y="40"/>
+      <point x="239" y="53"/>
+      <point x="239" y="98" type="curve" smooth="yes"/>
+      <point x="239" y="244.677" type="line"/>
+      <point x="275.298" y="262.468"/>
+      <point x="307.752" y="291.993"/>
+      <point x="337" y="329" type="curve"/>
+      <point x="311" y="353" type="line"/>
+      <point x="289.691" y="328.572"/>
+      <point x="265.41" y="305.765"/>
+      <point x="239" y="289.493" type="curve"/>
+      <point x="239" y="729" type="line"/>
+      <point x="88" y="681" type="line"/>
+      <point x="88" y="651" type="line"/>
+      <point x="146" y="642"/>
+      <point x="156" y="638"/>
+      <point x="156" y="576" type="curve" smooth="yes"/>
+      <point x="156" y="419.992" type="line"/>
+      <point x="74.197" y="419.37"/>
+      <point x="25" y="380.565"/>
+      <point x="25" y="327" type="curve" smooth="yes"/>
+      <point x="25" y="268.954"/>
+      <point x="75.333" y="227.362"/>
+      <point x="156" y="226.033" type="curve"/>
+      <point x="156" y="98" type="line" smooth="yes"/>
+      <point x="156" y="59"/>
+    </contour>
+    <contour>
+      <point x="112.201" y="380.313"/>
+      <point x="156" y="380.985" type="curve"/>
+      <point x="156" y="265.101" type="line"/>
+      <point x="112.909" y="266.853"/>
+      <point x="86" y="291.359"/>
+      <point x="86" y="327" type="curve" smooth="yes"/>
+      <point x="86" y="357.538"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native l with one continuous looped belt, an open left counter and native rounded stroke contrast; optical left space retained.</string>
+          <key>donor</key>
+          <string>l</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

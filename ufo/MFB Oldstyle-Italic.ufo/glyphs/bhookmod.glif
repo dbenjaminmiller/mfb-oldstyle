@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bhookmod" format="2">
+  <advance width="349"/>
+  <unicode hex="10785"/>
+  <anchor x="72" y="329" name="dotbelow"/>
+  <anchor x="397" y="848" name="top"/>
+  <outline>
+    <contour>
+      <point x="37" y="408.9"/>
+      <point x="37" y="393.5" type="curve" smooth="yes"/>
+      <point x="37" y="350.8"/>
+      <point x="73.4" y="317.2"/>
+      <point x="119.6" y="317.2" type="curve" smooth="yes"/>
+      <point x="213.4" y="317.2"/>
+      <point x="312.1" y="453.7"/>
+      <point x="312.1" y="562.2" type="curve" smooth="yes"/>
+      <point x="312.1" y="633.6"/>
+      <point x="268.7" y="665.1"/>
+      <point x="227.4" y="665.1" type="curve" smooth="yes"/>
+      <point x="198.7" y="665.1"/>
+      <point x="173.5" y="650.4"/>
+      <point x="148.3" y="622.4" type="curve"/>
+      <point x="166.5" y="691" type="line"/>
+      <point x="181.2" y="747"/>
+      <point x="200.1" y="788.3"/>
+      <point x="223.2" y="788.3" type="curve" smooth="yes"/>
+      <point x="240" y="788.3"/>
+      <point x="253.3" y="769.4"/>
+      <point x="275.7" y="769.4" type="curve" smooth="yes"/>
+      <point x="296" y="769.4"/>
+      <point x="308.6" y="785.5"/>
+      <point x="308.6" y="800.9" type="curve" smooth="yes"/>
+      <point x="308.6" y="817"/>
+      <point x="293.9" y="833.8"/>
+      <point x="265.9" y="833.8" type="curve" smooth="yes"/>
+      <point x="218.3" y="833.8"/>
+      <point x="138.5" y="789.7"/>
+      <point x="111.9" y="691" type="curve"/>
+      <point x="46.8" y="448.1" type="line"/>
+      <point x="41.9" y="429.9"/>
+    </contour>
+    <contour>
+      <point x="227.4" y="460"/>
+      <point x="215.5" y="429.2" type="curve"/>
+      <point x="195.9" y="378.1"/>
+      <point x="167.2" y="348"/>
+      <point x="134.3" y="348" type="curve" smooth="yes"/>
+      <point x="109.8" y="348"/>
+      <point x="93.7" y="364.1"/>
+      <point x="93.7" y="390.7" type="curve" smooth="yes"/>
+      <point x="93.7" y="424.3"/>
+      <point x="119.6" y="520.2"/>
+      <point x="144.1" y="570.6" type="curve"/>
+      <point x="165.1" y="614"/>
+      <point x="188.2" y="629.4"/>
+      <point x="210.6" y="629.4" type="curve" smooth="yes"/>
+      <point x="234.4" y="629.4"/>
+      <point x="247" y="611.9"/>
+      <point x="247" y="573.4" type="curve" smooth="yes"/>
+      <point x="247" y="525.8"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+0253, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>bhook</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

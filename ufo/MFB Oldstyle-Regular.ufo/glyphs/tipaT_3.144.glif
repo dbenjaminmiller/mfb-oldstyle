@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaT3.144" format="2">
+  <advance width="220"/>
+  <outline>
+    <contour>
+      <point x="209.012" y="566.811" type="line"/>
+      <point x="-26.062" y="-10.989" type="line"/>
+      <point x="10.989" y="-26.062" type="line"/>
+      <point x="246.063" y="551.737" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>T3:144</string>
+          <key>legacy_name</key>
+          <string>shortrisingtone3</string>
+          <key>native_donor</key>
+          <string>native geometric IPA stroke</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

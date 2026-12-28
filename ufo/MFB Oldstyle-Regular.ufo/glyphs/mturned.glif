@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mturned" format="2">
+  <advance width="818"/>
+  <unicode hex="026F"/>
+  <anchor x="403.5" y="558" name="top"/>
+  <anchor x="403.5" y="-8" name="dotbelow"/>
+  <anchor x="403.5" y="234" name="center"/>
+  <anchor x="657.8" y="-8" name="palatalhook"/>
+  <anchor x="657.8" y="-8" name="retroflexhook"/>
+  <anchor x="403.5" y="-8" name="commaaccentbelow"/>
+  <anchor x="638.2" y="-25" name="attachcedilla"/>
+  <anchor x="670.8" y="-8" name="ogonek"/>
+  <outline>
+    <component base="m" xScale="-1" yScale="-1" xOffset="818" yOffset="468" identifier="A3E47D1B"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Latin outline turned 180 degrees about x-height.</string>
+          <key>donor</key>
+          <string>m</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>A3E47D1B</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

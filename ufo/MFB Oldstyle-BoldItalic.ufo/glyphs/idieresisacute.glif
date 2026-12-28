@@ -2,15 +2,17 @@
 <glyph name="idieresisacute" format="2">
   <advance width="368"/>
   <unicode hex="1E2F"/>
+  <anchor x="76" y="-5" name="dotbelow"/>
+  <anchor x="500" y="924" name="top"/>
   <outline>
     <component base="idotless"/>
     <component base="dieresiscomb" xOffset="-5"/>
-    <component base="acutecomb" xOffset="133" yOffset="198"/>
+    <component base="acutecomb" xOffset="152" yOffset="200"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

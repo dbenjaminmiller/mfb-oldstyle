@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nmiddletilde" format="2">
+  <advance width="647"/>
+  <unicode hex="1D70"/>
+  <anchor x="267" y="-3" name="attachcedilla"/>
+  <anchor x="321" y="0" name="bottom"/>
+  <anchor x="321" y="238" name="center"/>
+  <anchor x="321" y="0" name="commaaccentbelow"/>
+  <anchor x="321" y="0" name="dotbelow"/>
+  <anchor x="561" y="0" name="ogonek"/>
+  <anchor x="483.098" y="-0.718" name="palatalhook"/>
+  <anchor x="483.162" y="-0.718" name="retroflexhook"/>
+  <anchor x="321" y="573" name="top"/>
+  <outline>
+    <contour>
+      <point x="32.661" y="185.344" type="curve"/>
+      <point x="111.725" y="172.64" type="line"/>
+      <point x="109.21" y="99.675" type="line" smooth="yes"/>
+      <point x="107.873" y="60.878"/>
+      <point x="104.184" y="43.081"/>
+      <point x="60.25" y="43.081" type="curve" smooth="yes"/>
+      <point x="33.228" y="43.081" type="line"/>
+      <point x="33.228" y="0" type="line"/>
+      <point x="304.346" y="0" type="line"/>
+      <point x="304.346" y="50.133" type="line"/>
+      <point x="244.15" y="50.133"/>
+      <point x="239.196" y="59.62"/>
+      <point x="239.196" y="100.692" type="curve" smooth="yes"/>
+      <point x="239.196" y="209.451" type="line"/>
+      <point x="290.031" y="198.171"/>
+      <point x="368.616" y="171.077"/>
+      <point x="415.644" y="162.732" type="curve"/>
+      <point x="415.644" y="97.641" type="line" smooth="yes"/>
+      <point x="415.644" y="58.994"/>
+      <point x="413.001" y="43.058"/>
+      <point x="367.739" y="43.058" type="curve" smooth="yes"/>
+      <point x="350.333" y="43.058" type="line"/>
+      <point x="350.333" y="0" type="line"/>
+      <point x="615.084" y="0" type="line"/>
+      <point x="615.084" y="50.14" type="line"/>
+      <point x="552.059" y="50.14"/>
+      <point x="545.512" y="58.564"/>
+      <point x="545.512" y="99.675" type="curve" smooth="yes"/>
+      <point x="545.512" y="180.066" type="line"/>
+      <point x="564.001" y="193.927"/>
+      <point x="582.69" y="232.136"/>
+      <point x="603.115" y="289.423" type="curve"/>
+      <point x="545.979" y="299.791" type="line"/>
+      <point x="545.979" y="330.556" type="line" smooth="yes"/>
+      <point x="545.979" y="448.881"/>
+      <point x="478.517" y="489.893"/>
+      <point x="390.184" y="489.893" type="curve" smooth="yes"/>
+      <point x="322.609" y="489.893"/>
+      <point x="273.188" y="467.986"/>
+      <point x="231.943" y="432.937" type="curve"/>
+      <point x="231.943" y="497.831" type="line"/>
+      <point x="29.5" y="457.633" type="line"/>
+      <point x="29.5" y="412.903" type="line"/>
+      <point x="99.178" y="402.885"/>
+      <point x="108.77" y="400.331"/>
+      <point x="108.77" y="342.761" type="curve" smooth="yes"/>
+      <point x="108.77" y="304.296" type="line"/>
+      <point x="68.748" y="285.18"/>
+      <point x="63.362" y="227.774"/>
+    </contour>
+    <contour>
+      <point x="412.709" y="399.761"/>
+      <point x="412.709" y="327.504" type="curve" smooth="yes"/>
+      <point x="412.709" y="262.832" type="line"/>
+      <point x="369.865" y="270.772"/>
+      <point x="292.106" y="298.622"/>
+      <point x="239.156" y="308.906" type="curve"/>
+      <point x="239.156" y="355.024" type="line"/>
+      <point x="274.926" y="397.972"/>
+      <point x="311.774" y="422.682"/>
+      <point x="352.028" y="422.682" type="curve" smooth="yes"/>
+      <point x="381.099" y="422.682"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native letter crossed by a full-weight native tilde, independently fitted to its stem or body.</string>
+          <key>donor</key>
+          <string>n</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>nmiddletilde</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

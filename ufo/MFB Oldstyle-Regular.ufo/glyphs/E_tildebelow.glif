@@ -2,6 +2,7 @@
 <glyph name="Etildebelow" format="2">
   <advance width="670"/>
   <unicode hex="1E1A"/>
+  <anchor x="330" y="-174" name="dotbelow"/>
   <outline>
     <component base="E"/>
     <component base="tildebelowcomb" xOffset="171"/>

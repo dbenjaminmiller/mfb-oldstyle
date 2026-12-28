@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zswashtail" format="2">
+  <advance width="445"/>
+  <unicode hex="0240"/>
+  <anchor x="220" y="558" name="top"/>
+  <anchor x="220" y="-188" name="dotbelow"/>
+  <anchor x="220" y="-188" name="bottom"/>
+  <anchor x="220" y="234" name="center"/>
+  <anchor x="220" y="-188" name="commaaccentbelow"/>
+  <anchor x="269" y="-201" name="palatalhook"/>
+  <anchor x="269" y="-201" name="retroflexhook"/>
+  <anchor x="251.388" y="-205" name="attachcedilla"/>
+  <anchor x="301.65" y="-188" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="24" y="30" type="line"/>
+      <point x="24" y="0" type="line"/>
+      <point x="81" y="-12"/>
+      <point x="107" y="-48"/>
+      <point x="139" y="-103" type="curve"/>
+      <point x="172" y="-159"/>
+      <point x="204" y="-202"/>
+      <point x="265" y="-202" type="curve" smooth="yes"/>
+      <point x="318" y="-202"/>
+      <point x="368" y="-174"/>
+      <point x="368" y="-128" type="curve" smooth="yes"/>
+      <point x="368" y="-104"/>
+      <point x="350" y="-83"/>
+      <point x="324" y="-83" type="curve" smooth="yes"/>
+      <point x="303" y="-83"/>
+      <point x="286" y="-96"/>
+      <point x="276" y="-117" type="curve" smooth="yes"/>
+      <point x="266" y="-138"/>
+      <point x="260" y="-153"/>
+      <point x="246" y="-153" type="curve" smooth="yes"/>
+      <point x="230" y="-153"/>
+      <point x="213" y="-130"/>
+      <point x="192" y="-92" type="curve"/>
+      <point x="170" y="-53"/>
+      <point x="155" y="9"/>
+      <point x="130" y="40" type="curve"/>
+      <point x="405" y="435" type="line"/>
+      <point x="395" y="468" type="line"/>
+      <point x="101" y="468" type="line"/>
+      <point x="42" y="322" type="line"/>
+      <point x="72" y="306" type="line"/>
+      <point x="135" y="395"/>
+      <point x="166" y="428"/>
+      <point x="262" y="428" type="curve" smooth="yes"/>
+      <point x="305" y="428" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native base and a continuous oblique swash with full native round terminal.</string>
+          <key>donor</key>
+          <string>z</string>
+        </dict>
+        <key>com.mfb.release22.problematic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native z head and diagonal; its lower arm is replaced by a continuous swash with native round terminal.</string>
+          <key>primary</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

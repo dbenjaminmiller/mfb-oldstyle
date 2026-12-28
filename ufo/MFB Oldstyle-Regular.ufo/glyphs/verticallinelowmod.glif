@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="verticallinelowmod" format="2">
+  <advance width="210"/>
+  <unicode hex="02CC"/>
+  <anchor x="105" y="113" name="top"/>
+  <anchor x="105" y="-190" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="129" y="-206" type="line"/>
+      <point x="129" y="47" type="line"/>
+      <point x="81" y="47" type="line"/>
+      <point x="81" y="-206" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

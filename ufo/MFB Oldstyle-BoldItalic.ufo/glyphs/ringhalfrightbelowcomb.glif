@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringhalfrightbelowcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="0339"/>
+  <anchor x="14" y="0" name="_dotbelow"/>
+  <anchor x="-51" y="-242" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="11.655" y="-136.631"/>
+      <point x="10.345" y="-142.654" type="curve"/>
+      <point x="4.686" y="-169.704"/>
+      <point x="-10.702" y="-193.516"/>
+      <point x="-46.733" y="-204.12" type="curve"/>
+      <point x="-52.5" y="-235.826" type="line"/>
+      <point x="7.791" y="-235.826"/>
+      <point x="52.844" y="-187.418"/>
+      <point x="61.336" y="-142.535" type="curve"/>
+      <point x="62.63" y="-134.996"/>
+      <point x="62.658" y="-129.836"/>
+      <point x="62.658" y="-124.107" type="curve" smooth="yes"/>
+      <point x="62.658" y="-84.57"/>
+      <point x="36.176" y="-47.314"/>
+      <point x="-19.161" y="-47.314" type="curve"/>
+      <point x="-24.174" y="-80.335" type="line"/>
+      <point x="2.668" y="-88.307"/>
+      <point x="12.311" y="-105.602"/>
+      <point x="12.311" y="-126.135" type="curve" smooth="yes"/>
+      <point x="12.311" y="-131.521"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic below accent/sign; uniform compact-sign stroke43 and explicit downward anchor.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ringhalfrightbelowcomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

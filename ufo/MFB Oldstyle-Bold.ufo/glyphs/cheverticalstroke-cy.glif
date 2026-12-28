@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cheverticalstroke-cy" format="2">
+  <advance width="626"/>
+  <unicode hex="04B9"/>
+  <anchor x="313.18" y="0" name="bottom"/>
+  <anchor x="313.18" y="238" name="center"/>
+  <anchor x="313.18" y="0" name="dotbelow"/>
+  <anchor x="313.18" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="114.252" y="432.869"/>
+      <point x="114.252" y="381.192" type="curve" smooth="yes"/>
+      <point x="114.252" y="343.44" type="line" smooth="yes"/>
+      <point x="114.252" y="238.776"/>
+      <point x="170.961" y="169"/>
+      <point x="240.272" y="169" type="curve" smooth="yes"/>
+      <point x="254.182" y="169"/>
+      <point x="269.502" y="171.072"/>
+      <point x="285.14" y="174.658" type="curve"/>
+      <point x="285.14" y="85.86" type="line"/>
+      <point x="341.14" y="85.86" type="line"/>
+      <point x="341.14" y="193.235" type="line"/>
+      <point x="358.906" y="200.935"/>
+      <point x="375.241" y="209.843"/>
+      <point x="388.266" y="219" type="curve"/>
+      <point x="388.31" y="94.258" type="line"/>
+      <point x="388.31" y="43.329"/>
+      <point x="370.564" y="40.648"/>
+      <point x="348.717" y="40.648" type="curve" smooth="yes"/>
+      <point x="325.474" y="40.648" type="line"/>
+      <point x="325.474" y="0" type="line"/>
+      <point x="587.561" y="0" type="line"/>
+      <point x="587.561" y="40.635" type="line"/>
+      <point x="560.835" y="40.635" type="line" smooth="yes"/>
+      <point x="535.067" y="40.635"/>
+      <point x="515.856" y="43.317"/>
+      <point x="515.856" y="94.258" type="curve" smooth="yes"/>
+      <point x="515.856" y="381.79" type="line" smooth="yes"/>
+      <point x="515.856" y="433.373"/>
+      <point x="535.125" y="436.366"/>
+      <point x="560.835" y="436.366" type="curve" smooth="yes"/>
+      <point x="587.561" y="436.366" type="line"/>
+      <point x="587.561" y="477" type="line"/>
+      <point x="329.816" y="477" type="line"/>
+      <point x="329.816" y="436.353" type="line"/>
+      <point x="348.717" y="436.353" type="line" smooth="yes"/>
+      <point x="370.497" y="436.353"/>
+      <point x="388.208" y="432.909"/>
+      <point x="388.208" y="381.79" type="curve"/>
+      <point x="388.247" y="274" type="line"/>
+      <point x="369.154" y="263.86"/>
+      <point x="355.576" y="256.424"/>
+      <point x="341.14" y="251.953" type="curve"/>
+      <point x="341.14" y="343.44" type="line"/>
+      <point x="285.14" y="343.44" type="line"/>
+      <point x="285.14" y="248.929" type="line"/>
+      <point x="244.876" y="257.401"/>
+      <point x="238.066" y="293.13"/>
+      <point x="238.066" y="343.44" type="curve" smooth="yes"/>
+      <point x="238.066" y="381.192" type="line" smooth="yes"/>
+      <point x="238.066" y="432.872"/>
+      <point x="255.762" y="436.365"/>
+      <point x="278.542" y="436.365" type="curve" smooth="yes"/>
+      <point x="296.532" y="436.365" type="line"/>
+      <point x="296.532" y="477" type="line"/>
+      <point x="38.8" y="477" type="line"/>
+      <point x="38.8" y="436.352" type="line"/>
+      <point x="66.615" y="436.352" type="line" smooth="yes"/>
+      <point x="92.895" y="436.352"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>che-cy</string>
+          <key>recipe</key>
+          <string>Che with a fine vertical bar through the open upper bowl.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Che with a fine vertical bar through the open upper bowl.</string>
+          <key>donor</key>
+          <string>che-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>cheverticalstroke-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

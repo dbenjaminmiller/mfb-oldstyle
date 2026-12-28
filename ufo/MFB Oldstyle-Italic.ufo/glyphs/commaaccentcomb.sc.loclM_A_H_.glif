@@ -2,14 +2,15 @@
 <glyph name="commaaccentcomb.sc.loclMAH" format="2">
   <advance width="212"/>
   <anchor x="75" y="0" name="_commaaccentbelow"/>
+  <anchor x="25.161" y="-186" name="dotbelow"/>
   <outline>
-    <component base="commaaccentcomb.loclMAH" identifier="606EB9BC"/>
+    <component base="commaaccentcomb.loclMAH" identifier="A940F46A"/>
   </outline>
   <lib>
     <dict>
       <key>public.objectLibs</key>
       <dict>
-        <key>606EB9BC</key>
+        <key>A940F46A</key>
         <dict>
           <key>com.schriftgestaltung.alignment</key>
           <integer>-1</integer>

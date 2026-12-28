@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iota-latin" format="2">
+  <advance width="479"/>
+  <unicode hex="0196"/>
+  <anchor x="278" y="-17" name="attachcedilla"/>
+  <anchor x="262" y="-7" name="bottom"/>
+  <anchor x="262" y="234" name="center"/>
+  <anchor x="262" y="-7" name="commaaccentbelow"/>
+  <anchor x="262" y="-9" name="dotbelow"/>
+  <anchor x="340" y="0" name="ogonek"/>
+  <anchor x="293.571" y="-9.718" name="palatalhook"/>
+  <anchor x="293.635" y="-9.718" name="retroflexhook"/>
+  <anchor x="262" y="797" name="top"/>
+  <outline>
+    <contour>
+      <point x="293.414" y="74.362"/>
+      <point x="293.414" y="157" type="curve" smooth="yes"/>
+      <point x="293.414" y="721" type="line"/>
+      <point x="50" y="721" type="line"/>
+      <point x="50" y="676.499" type="line"/>
+      <point x="125.731" y="676.499"/>
+      <point x="143.372" y="670.795"/>
+      <point x="143.372" y="622" type="curve" smooth="yes"/>
+      <point x="143.372" y="150" type="line" smooth="yes"/>
+      <point x="143.372" y="47.019"/>
+      <point x="191.431" y="-14"/>
+      <point x="298" y="-14" type="curve" smooth="yes"/>
+      <point x="361.07" y="-14"/>
+      <point x="414.558" y="19.505"/>
+      <point x="451.198" y="83.772" type="curve"/>
+      <point x="413.511" y="110.86" type="line"/>
+      <point x="389.004" y="73.349"/>
+      <point x="360.681" y="48.191"/>
+      <point x="324" y="48.191" type="curve" smooth="yes"/>
+      <point x="301.711" y="48.191"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Independent capital iota: native capital stem weight, bracketed head, and open lower turn.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Iota-latin</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

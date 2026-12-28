@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kabashkir-cy" format="2">
+  <advance width="539"/>
+  <unicode hex="04A1"/>
+  <anchor x="244.209" y="558" name="top"/>
+  <anchor x="244.209" y="0" name="bottom"/>
+  <anchor x="244.209" y="0" name="dotbelow"/>
+  <anchor x="244.209" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="82.614" y="38.084"/>
+      <point x="50.614" y="38.084" type="curve" smooth="yes"/>
+      <point x="41.614" y="38.084" type="line"/>
+      <point x="41.614" y="0" type="line"/>
+      <point x="260.614" y="0" type="line"/>
+      <point x="260.614" y="38.084" type="line"/>
+      <point x="252.614" y="38.084" type="line" smooth="yes"/>
+      <point x="219.614" y="38.084"/>
+      <point x="192.614" y="40.94"/>
+      <point x="192.614" y="94.257" type="curve" smooth="yes"/>
+      <point x="192.614" y="183.141" type="line"/>
+      <point x="259.563" y="246.593" type="line"/>
+      <point x="371.576" y="77.12" type="line" smooth="yes"/>
+      <point x="380.537" y="63.562"/>
+      <point x="386.85" y="53.317"/>
+      <point x="386.85" y="50.461" type="curve" smooth="yes"/>
+      <point x="386.85" y="40.94"/>
+      <point x="378.704" y="38.084"/>
+      <point x="350.192" y="38.084" type="curve" smooth="yes"/>
+      <point x="334.917" y="38.084" type="line"/>
+      <point x="334.917" y="0" type="line"/>
+      <point x="540.614" y="0" type="line"/>
+      <point x="540.614" y="38.084" type="line"/>
+      <point x="515.156" y="38.084"/>
+      <point x="487.662" y="49.509"/>
+      <point x="473.406" y="70.455" type="curve"/>
+      <point x="319.643" y="296.102" type="line"/>
+      <point x="420.454" y="390.359" type="line" smooth="yes"/>
+      <point x="463.223" y="430.347"/>
+      <point x="481.552" y="438.916"/>
+      <point x="516.174" y="438.916" type="curve"/>
+      <point x="516.174" y="477" type="line"/>
+      <point x="329.826" y="477" type="line"/>
+      <point x="329.826" y="438.916" type="line"/>
+      <point x="357.32" y="438.916" type="line" smooth="yes"/>
+      <point x="383.795" y="438.916"/>
+      <point x="397.033" y="432.251"/>
+      <point x="397.033" y="424.635" type="curve" smooth="yes"/>
+      <point x="397.033" y="414.162"/>
+      <point x="385.389" y="398.928"/>
+      <point x="375.649" y="390.359" type="curve"/>
+      <point x="192.614" y="232.852" type="line"/>
+      <point x="192.614" y="378.963" type="line" smooth="yes"/>
+      <point x="192.614" y="433.863"/>
+      <point x="219.614" y="437.785"/>
+      <point x="252.614" y="437.785" type="curve" smooth="yes"/>
+      <point x="260.614" y="437.785" type="line"/>
+      <point x="260.614" y="477" type="line"/>
+      <point x="-11.273" y="477" type="line"/>
+      <point x="-52.197" y="339.515" type="line"/>
+      <point x="-4.01" y="339.515" type="line"/>
+      <point x="25.967" y="382.751"/>
+      <point x="55.036" y="415.95"/>
+      <point x="92.069" y="428.995" type="curve"/>
+      <point x="102.845" y="421.16"/>
+      <point x="109.614" y="406.451"/>
+      <point x="109.614" y="378.963" type="curve" smooth="yes"/>
+      <point x="109.614" y="94.257" type="line" smooth="yes"/>
+      <point x="109.614" y="40.94"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>ka-cy</string>
+          <key>recipe</key>
+          <string>Bashkir ka with a native T-derived left-projecting head.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Bashkir ka with a native T-derived left-projecting head.</string>
+          <key>donor</key>
+          <string>ka-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

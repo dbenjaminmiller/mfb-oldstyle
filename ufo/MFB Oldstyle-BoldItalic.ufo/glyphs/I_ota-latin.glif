@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iota-latin" format="2">
+  <advance width="359"/>
+  <unicode hex="0196"/>
+  <anchor x="107" y="-17" name="attachcedilla"/>
+  <anchor x="89" y="-7" name="bottom"/>
+  <anchor x="155" y="241" name="center"/>
+  <anchor x="89" y="-7" name="commaaccentbelow"/>
+  <anchor x="25" y="-7" name="dotbelow"/>
+  <anchor x="133" y="0" name="ogonek"/>
+  <anchor x="109.314" y="-0.718" name="palatalhook"/>
+  <anchor x="109.72" y="-0.718" name="retroflexhook"/>
+  <anchor x="403" y="733" name="top"/>
+  <outline>
+    <contour>
+      <point x="189.387" y="179.008" type="curve" smooth="yes"/>
+      <point x="334.613" y="721" type="line"/>
+      <point x="121.905" y="721" type="line"/>
+      <point x="110.651" y="679" type="line"/>
+      <point x="184.834" y="679"/>
+      <point x="192.834" y="670"/>
+      <point x="192.834" y="645" type="curve"/>
+      <point x="192.834" y="632"/>
+      <point x="175.464" y="593.833"/>
+      <point x="164.746" y="553.833" type="curve" smooth="yes"/>
+      <point x="71.465" y="205.705" type="line"/>
+      <point x="69.296" y="197.608"/>
+      <point x="67.387" y="189.667"/>
+      <point x="65.308" y="181.906" type="curve"/>
+      <point x="49.131" y="121.535"/>
+      <point x="35.862" y="71.42"/>
+      <point x="35.862" y="42.381" type="curve" smooth="yes"/>
+      <point x="35.862" y="6.892"/>
+      <point x="72.302" y="-13.846"/>
+      <point x="114.74" y="-13.846" type="curve" smooth="yes"/>
+      <point x="174.03" y="-13.846"/>
+      <point x="219.395" y="49.604"/>
+      <point x="284.363" y="151.951" type="curve"/>
+      <point x="249.365" y="174.981" type="line"/>
+      <point x="220.547" y="131.205"/>
+      <point x="174.021" y="61.031"/>
+      <point x="157.778" y="61.031" type="curve" smooth="yes"/>
+      <point x="153.17" y="61.031"/>
+      <point x="149.891" y="65.311"/>
+      <point x="149.891" y="69.606" type="curve" smooth="yes"/>
+      <point x="149.891" y="80.732"/>
+      <point x="178.676" y="139.034"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic ascender head and curved foot for capital Latin iota; cap height adjusted without removing its serif head.</string>
+          <key>donor</key>
+          <string>l</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Iota-latin</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="middledoublegraveaccentmod" format="2">
+  <advance width="413"/>
+  <unicode hex="02F5"/>
+  <anchor x="209" y="226.131" name="dotbelow"/>
+  <anchor x="209" y="453.841" name="top"/>
+  <outline>
+    <contour>
+      <point x="210" y="359.499"/>
+      <point x="210" y="337.798" type="curve" smooth="yes"/>
+      <point x="210" y="315.949"/>
+      <point x="227.212" y="302.861"/>
+      <point x="244.838" y="289.915" type="curve"/>
+      <point x="348.509" y="212.131" type="line"/>
+      <point x="376.172" y="220.002" type="line"/>
+      <point x="288.374" y="339.876" type="line"/>
+      <point x="268.848" y="366.285"/>
+      <point x="259.077" y="377.841"/>
+      <point x="244.876" y="377.841" type="curve" smooth="yes"/>
+      <point x="225.537" y="377.841"/>
+    </contour>
+    <contour>
+      <point x="37" y="359.499"/>
+      <point x="37" y="337.798" type="curve" smooth="yes"/>
+      <point x="37" y="315.949"/>
+      <point x="54.212" y="302.861"/>
+      <point x="71.838" y="289.915" type="curve"/>
+      <point x="175.509" y="212.131" type="line"/>
+      <point x="203.172" y="220.002" type="line"/>
+      <point x="115.374" y="339.876" type="line"/>
+      <point x="95.848" y="366.285"/>
+      <point x="86.077" y="377.841"/>
+      <point x="71.876" y="377.841" type="curve" smooth="yes"/>
+      <point x="52.537" y="377.841"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>middledoublegraveaccentmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

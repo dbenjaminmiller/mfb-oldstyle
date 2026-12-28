@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="toneContour.l.start.24" format="2">
+  <advance width="277"/>
+  <anchor x="39.831" y="-12" name="bottom"/>
+  <anchor x="39.831" y="-12" name="dotbelow"/>
+  <anchor x="240.793" y="738" name="top"/>
+  <outline>
+    <contour>
+      <point x="332.733" y="178.498"/>
+      <point x="337.69" y="197" type="curve"/>
+      <point x="339.922" y="205.328"/>
+      <point x="338.924" y="212.945"/>
+      <point x="335.466" y="218.805" type="curve"/>
+      <point x="151.943" y="535.692" type="line"/>
+      <point x="201.596" y="721" type="line"/>
+      <point x="133.596" y="721" type="line"/>
+      <point x="-59.596" y="0" type="line"/>
+      <point x="8.404" y="0" type="line"/>
+      <point x="124.168" y="432.034" type="line"/>
+      <point x="272.724" y="175.524" type="line"/>
+      <point x="276.9" y="168.175"/>
+      <point x="284.885" y="163.5"/>
+      <point x="295.214" y="163.5" type="curve" smooth="yes"/>
+      <point x="313.716" y="163.5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.contour-tone</key>
+        <dict>
+          <key>construction</key>
+          <string>Native43-unit contour and44-unit staff; contextual continuous segment.</string>
+          <key>review</key>
+          <string>Source proposal; optical and native checks required.</string>
+        </dict>
+        <key>com.mfb.release22.heavyTone</key>
+        <dict>
+          <key>construction</key>
+          <string>Coherent monoline system from measured heavy native bar cross-section and plus width.</string>
+          <key>contour</key>
+          <integer>67</integer>
+          <key>kind</key>
+          <string>support</string>
+          <key>staff</key>
+          <integer>68</integer>
+          <key>status</key>
+          <string>Source regenerated; native/spacing review pending.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native15-degree geometric axis; horizontal levels, stroke area and original advance retained. Individual reading and pair clearance required.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

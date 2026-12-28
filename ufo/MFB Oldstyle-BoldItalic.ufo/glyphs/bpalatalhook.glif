@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bpalatalhook" format="2">
+  <advance width="570"/>
+  <unicode hex="1D80"/>
+  <anchor x="201" y="-198" name="attachcedilla"/>
+  <anchor x="185" y="-188" name="bottom"/>
+  <anchor x="280" y="245" name="center"/>
+  <anchor x="185" y="-188" name="commaaccentbelow"/>
+  <anchor x="88" y="-188" name="dotbelow"/>
+  <anchor x="228" y="-181" name="ogonek"/>
+  <anchor x="207.361" y="-181.718" name="palatalhook"/>
+  <anchor x="207.767" y="-181.718" name="retroflexhook"/>
+  <anchor x="513" y="747" name="top"/>
+  <outline>
+    <contour>
+      <point x="42" y="111.294"/>
+      <point x="42" y="93.111" type="curve" smooth="yes"/>
+      <point x="42" y="32.797"/>
+      <point x="128.902" y="-14.225"/>
+      <point x="214.452" y="-14.225" type="curve" smooth="yes"/>
+      <point x="234.511" y="-14.225"/>
+      <point x="256.229" y="-9"/>
+      <point x="280.933" y="0.449" type="curve"/>
+      <point x="270.631" y="-38" type="line"/>
+      <point x="259.378" y="-80"/>
+      <point x="260" y="-114.121"/>
+      <point x="251.092" y="-114.121" type="curve" smooth="yes"/>
+      <point x="242.145" y="-114.121"/>
+      <point x="230.282" y="-85.482"/>
+      <point x="200.798" y="-85.482" type="curve" smooth="yes"/>
+      <point x="168.352" y="-85.482"/>
+      <point x="148.605" y="-112.635"/>
+      <point x="142.595" y="-144.148" type="curve" smooth="yes"/>
+      <point x="136.87" y="-174.168"/>
+      <point x="162.147" y="-195"/>
+      <point x="208.342" y="-195" type="curve" smooth="yes"/>
+      <point x="322.47" y="-195"/>
+      <point x="377.069" y="-15.267"/>
+      <point x="389.017" y="29.324" type="curve"/>
+      <point x="396.821" y="58.446" type="line"/>
+      <point x="482.082" y="126.481"/>
+      <point x="544.095" y="240.061"/>
+      <point x="544.094" y="346.698" type="curve"/>
+      <point x="544.095" y="447.195"/>
+      <point x="452.972" y="490.992"/>
+      <point x="367.389" y="490.992" type="curve" smooth="yes"/>
+      <point x="309.69" y="490.992"/>
+      <point x="271.701" y="477.098"/>
+      <point x="248.976" y="453.778" type="curve"/>
+      <point x="324.33" y="735" type="line"/>
+      <point x="115.717" y="709.758" type="line"/>
+      <point x="104.431" y="664.033" type="line"/>
+      <point x="150.189" y="659.839"/>
+      <point x="181.052" y="651.697"/>
+      <point x="181.052" y="632.294" type="curve" smooth="yes"/>
+      <point x="181.052" y="621.411"/>
+      <point x="169.699" y="590.932"/>
+      <point x="163.169" y="566.564" type="curve"/>
+      <point x="58.522" y="176.015" type="line" smooth="yes"/>
+      <point x="50.265" y="145.199"/>
+    </contour>
+    <contour>
+      <point x="328.063" y="80.678"/>
+      <point x="298.474" y="62.012" type="curve"/>
+      <point x="279" y="49.729"/>
+      <point x="257" y="40.248"/>
+      <point x="232.821" y="40.248" type="curve" smooth="yes"/>
+      <point x="188.745" y="40.248"/>
+      <point x="160.019" y="60.455"/>
+      <point x="160.019" y="94.51" type="curve" smooth="yes"/>
+      <point x="160.019" y="153.397"/>
+      <point x="201.944" y="290.541"/>
+      <point x="241.647" y="349.667" type="curve"/>
+      <point x="282.348" y="410.341"/>
+      <point x="310.83" y="430.265"/>
+      <point x="338.94" y="430.265" type="curve" smooth="yes"/>
+      <point x="379.227" y="430.265"/>
+      <point x="399.482" y="406.952"/>
+      <point x="399.481" y="354.11" type="curve"/>
+      <point x="399.482" y="293.795"/>
+      <point x="375.711" y="196.686"/>
+      <point x="361.282" y="149.495" type="curve"/>
+      <point x="349.145" y="110.214"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with measured leftward native-j return; joined at its own lower ink. Baseline terminal overlap requires optical review.</string>
+          <key>donor</key>
+          <string>b</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>bpalatalhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

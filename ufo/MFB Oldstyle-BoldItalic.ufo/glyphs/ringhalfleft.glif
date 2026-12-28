@@ -2,6 +2,8 @@
 <glyph name="ringhalfleft" format="2">
   <advance width="249"/>
   <unicode hex="02BF"/>
+  <anchor x="85" y="468" name="dotbelow"/>
+  <anchor x="353" y="749" name="top"/>
   <outline>
     <contour>
       <point x="227" y="464" type="curve"/>

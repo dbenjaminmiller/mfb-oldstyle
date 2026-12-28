@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzeabkhasian-cy" format="2">
+  <advance width="533"/>
+  <unicode hex="04E1"/>
+  <anchor x="147" y="-175" name="bottom"/>
+  <anchor x="285" y="238" name="center"/>
+  <anchor x="114" y="-180" name="dotbelow"/>
+  <anchor x="466" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="448" y="349"/>
+      <point x="457" y="483" type="curve"/>
+      <point x="421" y="490" type="line"/>
+      <point x="410" y="471"/>
+      <point x="396" y="457"/>
+      <point x="372" y="457" type="curve" smooth="yes"/>
+      <point x="340" y="457"/>
+      <point x="291" y="486"/>
+      <point x="233" y="486" type="curve" smooth="yes"/>
+      <point x="162" y="486"/>
+      <point x="97" y="432"/>
+      <point x="42" y="331" type="curve"/>
+      <point x="82" y="314" type="line"/>
+      <point x="113" y="364"/>
+      <point x="142" y="386"/>
+      <point x="180" y="386" type="curve" smooth="yes"/>
+      <point x="208" y="386"/>
+      <point x="269" y="370"/>
+      <point x="310" y="370" type="curve" smooth="yes"/>
+      <point x="335" y="370"/>
+      <point x="344" y="373"/>
+      <point x="354" y="377" type="curve"/>
+      <point x="160" y="185" type="line"/>
+      <point x="195" y="151" type="line"/>
+      <point x="217" y="163"/>
+      <point x="239" y="172"/>
+      <point x="262" y="172" type="curve" smooth="yes"/>
+      <point x="328" y="172"/>
+      <point x="353" y="126"/>
+      <point x="353" y="72" type="curve" smooth="yes"/>
+      <point x="353" y="-20"/>
+      <point x="280" y="-144"/>
+      <point x="165" y="-144" type="curve" smooth="yes"/>
+      <point x="133" y="-144"/>
+      <point x="115" y="-118"/>
+      <point x="115" y="-92" type="curve" smooth="yes"/>
+      <point x="115" y="-72"/>
+      <point x="130" y="-50"/>
+      <point x="130" y="-29" type="curve" smooth="yes"/>
+      <point x="130" y="10"/>
+      <point x="102" y="36"/>
+      <point x="69" y="36" type="curve" smooth="yes"/>
+      <point x="35" y="36"/>
+      <point x="0" y="7"/>
+      <point x="0" y="-44" type="curve" smooth="yes"/>
+      <point x="0" y="-118"/>
+      <point x="70" y="-189"/>
+      <point x="178" y="-189" type="curve" smooth="yes"/>
+      <point x="342" y="-189"/>
+      <point x="477" y="-83"/>
+      <point x="477" y="49" type="curve" smooth="yes"/>
+      <point x="477" y="156"/>
+      <point x="403" y="241"/>
+      <point x="317" y="259" type="curve"/>
+      <point x="365" y="297"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>shared native Italic ezh recipe</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04E1</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>dzeabkhasian-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

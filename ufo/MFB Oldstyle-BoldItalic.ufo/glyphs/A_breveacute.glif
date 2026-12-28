@@ -2,15 +2,16 @@
 <glyph name="Abreveacute" format="2">
   <advance width="759"/>
   <unicode hex="1EAE"/>
+  <anchor x="794" y="1152" name="top"/>
   <outline>
     <component base="A"/>
     <component base="brevecomb" xOffset="245" yOffset="247"/>
-    <component base="acutecomb" xOffset="382" yOffset="426"/>
+    <component base="acutecomb" xOffset="400" yOffset="455"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:39:41 +0000</string>
+      <string>2026-12-28 18:54:07 +0000</string>
     </dict>
   </lib>
 </glyph>

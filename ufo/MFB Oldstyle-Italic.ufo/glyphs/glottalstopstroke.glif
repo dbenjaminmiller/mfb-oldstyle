@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glottalstopstroke" format="2">
+  <advance width="507"/>
+  <unicode hex="02A1"/>
+  <anchor x="154.028" y="-3" name="attachcedilla"/>
+  <anchor x="154.028" y="0" name="bottom"/>
+  <anchor x="218.604" y="241" name="center"/>
+  <anchor x="154.028" y="0" name="commaaccentbelow"/>
+  <anchor x="154.028" y="0" name="dotbelow"/>
+  <anchor x="232.94" y="0" name="ogonek"/>
+  <anchor x="144.1" y="0" name="palatalhook"/>
+  <anchor x="144.1" y="0" name="retroflexhook"/>
+  <anchor x="487" y="747" name="top"/>
+  <outline>
+    <contour>
+      <point x="182.999" y="325"/>
+      <point x="166.999" y="265" type="curve"/>
+      <point x="163.382" y="251.5" type="line"/>
+      <point x="69.144" y="251.5" type="line"/>
+      <point x="57.622" y="208.5" type="line"/>
+      <point x="151.861" y="208.5" type="line"/>
+      <point x="128.15" y="120" type="line"/>
+      <point x="126.545" y="114" type="line"/>
+      <point x="110.487" y="53"/>
+      <point x="92.55" y="43"/>
+      <point x="34.953" y="40" type="curve"/>
+      <point x="24" y="0" type="line"/>
+      <point x="263.845" y="0" type="line"/>
+      <point x="274.798" y="40" type="line"/>
+      <point x="215.67" y="40"/>
+      <point x="201.262" y="53"/>
+      <point x="202.203" y="74" type="curve"/>
+      <point x="202.561" y="82"/>
+      <point x="205.821" y="99"/>
+      <point x="209.824" y="114" type="curve"/>
+      <point x="211.443" y="120" type="line"/>
+      <point x="235.371" y="208.5" type="line"/>
+      <point x="341.184" y="208.5" type="line"/>
+      <point x="352.706" y="251.5" type="line"/>
+      <point x="246.997" y="251.5" type="line"/>
+      <point x="251.999" y="270" type="line" smooth="yes"/>
+      <point x="259.299" y="297"/>
+      <point x="272.999" y="325"/>
+      <point x="291.999" y="325" type="curve" smooth="yes"/>
+      <point x="397.999" y="325"/>
+      <point x="480.999" y="408"/>
+      <point x="480.999" y="529" type="curve" smooth="yes"/>
+      <point x="480.999" y="639"/>
+      <point x="411.999" y="735"/>
+      <point x="306.999" y="735" type="curve" smooth="yes"/>
+      <point x="243.999" y="735"/>
+      <point x="192.999" y="700"/>
+      <point x="192.999" y="657" type="curve" smooth="yes"/>
+      <point x="192.999" y="630"/>
+      <point x="212.999" y="608"/>
+      <point x="238.999" y="608" type="curve" smooth="yes"/>
+      <point x="285.999" y="608"/>
+      <point x="292.999" y="681"/>
+      <point x="342.999" y="681" type="curve" smooth="yes"/>
+      <point x="376.999" y="681"/>
+      <point x="411.999" y="648"/>
+      <point x="411.999" y="574" type="curve" smooth="yes"/>
+      <point x="411.999" y="490"/>
+      <point x="349.999" y="420"/>
+      <point x="231.999" y="385" type="curve" smooth="yes"/>
+      <point x="178.899" y="369.25"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic donor with projected horizontal diagnostic stroke; local ink controls its extent.</string>
+          <key>donor</key>
+          <string>660</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native question-derived head with smoothly aligned neck, native I-derived serif foot/entry in full forms, projected43-unit bars, and optically rebalanced shortened-staff modifiers.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

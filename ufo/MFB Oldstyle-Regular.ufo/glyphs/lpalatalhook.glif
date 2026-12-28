@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lpalatalhook" format="2">
+  <advance width="263"/>
+  <unicode hex="1D85"/>
+  <anchor x="295" y="735" name="caroncombalt"/>
+  <anchor x="133" y="0" name="commaaccentbelow"/>
+  <anchor x="131.5" y="-178" name="dotbelow"/>
+  <anchor x="274" y="292" name="ldot"/>
+  <anchor x="135" y="813" name="top"/>
+  <anchor x="131.5" y="234" name="center"/>
+  <anchor x="112.1" y="-174" name="palatalhook"/>
+  <anchor x="112.1" y="-174" name="retroflexhook"/>
+  <anchor x="120.6" y="-191" name="attachcedilla"/>
+  <anchor x="134.5" y="-174" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="96" y="638"/>
+      <point x="96" y="576" type="curve" smooth="yes"/>
+      <point x="96" y="98" type="line" smooth="yes"/>
+      <point x="96" y="59"/>
+      <point x="91" y="40"/>
+      <point x="37" y="40" type="curve" smooth="yes"/>
+      <point x="28" y="40" type="line"/>
+      <point x="28" y="0" type="line"/>
+      <point x="179" y="0" type="line"/>
+      <point x="179" y="-28" type="line" smooth="yes"/>
+      <point x="179" y="-94"/>
+      <point x="168" y="-123"/>
+      <point x="157" y="-123" type="curve" smooth="yes"/>
+      <point x="142" y="-123"/>
+      <point x="138" y="-76"/>
+      <point x="94" y="-76" type="curve" smooth="yes"/>
+      <point x="65" y="-76"/>
+      <point x="40" y="-97"/>
+      <point x="40" y="-129" type="curve" smooth="yes"/>
+      <point x="40" y="-165"/>
+      <point x="73" y="-188"/>
+      <point x="110" y="-188" type="curve" smooth="yes"/>
+      <point x="155" y="-188"/>
+      <point x="235" y="-154"/>
+      <point x="235" y="22" type="curve" smooth="yes"/>
+      <point x="235" y="40" type="line"/>
+      <point x="187" y="40"/>
+      <point x="179" y="53"/>
+      <point x="179" y="98" type="curve" smooth="yes"/>
+      <point x="179" y="729" type="line"/>
+      <point x="28" y="681" type="line"/>
+      <point x="28" y="651" type="line"/>
+      <point x="86" y="642"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native l head and left serif; its right bracket is redrawn as the start of a continuous palatal descender with a full native-j terminal.</string>
+          <key>donor</key>
+          <string>l</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

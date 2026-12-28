@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="je-cy.dotless" format="2">
+  <advance width="250"/>
+  <anchor x="82" y="558" name="top"/>
+  <anchor x="141" y="558" name="top_dot"/>
+  <anchor x="74" y="234" name="center"/>
+  <anchor x="38.6" y="-174" name="palatalhook"/>
+  <anchor x="38.6" y="-174" name="retroflexhook"/>
+  <anchor x="141" y="-174" name="dotbelow"/>
+  <anchor x="141" y="-174" name="commaaccentbelow"/>
+  <anchor x="46.3" y="-191" name="attachcedilla"/>
+  <anchor x="65.4" y="-174" name="ogonek"/>
+  <outline>
+    <component base="jdotless" identifier="FC59C04F"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=jdotless</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=jdotless</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native dotless Cyrillic accent body.</string>
+          <key>donor</key>
+          <string>jdotless</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>FC59C04F</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

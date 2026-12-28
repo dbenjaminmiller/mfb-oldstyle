@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vrighthook" format="2">
+  <advance width="731"/>
+  <unicode hex="2C71"/>
+  <anchor x="287" y="-25" name="attachcedilla"/>
+  <anchor x="361" y="-15" name="bottom"/>
+  <anchor x="361" y="238" name="center"/>
+  <anchor x="361" y="-15" name="commaaccentbelow"/>
+  <anchor x="349" y="-17" name="dotbelow"/>
+  <anchor x="289" y="-8" name="ogonek"/>
+  <anchor x="270.686" y="-8.718" name="palatalhook"/>
+  <anchor x="270.75" y="-8.718" name="retroflexhook"/>
+  <anchor x="351" y="718" name="top"/>
+  <outline>
+    <contour>
+      <point x="265" y="426.974" type="curve"/>
+      <point x="265" y="476" type="line"/>
+      <point x="-8" y="476" type="line"/>
+      <point x="-8" y="426.52" type="line"/>
+      <point x="46.277" y="425.457"/>
+      <point x="58.48" y="408.418"/>
+      <point x="81.307" y="361.322" type="curve"/>
+      <point x="244.799" y="-22.365" type="line"/>
+      <point x="295.643" y="-22.365" type="line"/>
+      <point x="489.028" y="420.965" type="line"/>
+      <point x="520.829" y="497.044"/>
+      <point x="548.381" y="547.673"/>
+      <point x="579.526" y="547.673" type="curve" smooth="yes"/>
+      <point x="598.415" y="547.673"/>
+      <point x="607.008" y="515.481"/>
+      <point x="639.526" y="515.481" type="curve" smooth="yes"/>
+      <point x="674.407" y="515.481"/>
+      <point x="702.226" y="543.042"/>
+      <point x="702.226" y="577.218" type="curve" smooth="yes"/>
+      <point x="702.226" y="618.074"/>
+      <point x="663.347" y="642.713"/>
+      <point x="614.526" y="642.713" type="curve" smooth="yes"/>
+      <point x="537.706" y="642.713"/>
+      <point x="496.629" y="550.369"/>
+      <point x="454.815" y="452.64" type="curve"/>
+      <point x="314.345" y="129.706" type="line"/>
+      <point x="207.783" y="391.043" type="line"/>
+      <point x="199.789" y="403.525"/>
+      <point x="193.792" y="412.89"/>
+      <point x="193.792" y="412.94" type="curve" smooth="yes"/>
+      <point x="193.792" y="423.884"/>
+      <point x="211.435" y="424.932"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native v left diagonal/serif; its light right stroke continues into a full round upper hook.</string>
+          <key>donor</key>
+          <string>v</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>vrighthook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

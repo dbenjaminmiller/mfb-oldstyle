@@ -2,6 +2,8 @@
 <glyph name="iogonek" format="2">
   <advance width="270"/>
   <unicode hex="012F"/>
+  <anchor x="141" y="785" name="top"/>
+  <anchor x="144" y="-183" name="dotbelow"/>
   <outline>
     <component base="idotless"/>
     <component base="dotaccentcomb" xOffset="83" yOffset="64" identifier="4DBFBE9C"/>

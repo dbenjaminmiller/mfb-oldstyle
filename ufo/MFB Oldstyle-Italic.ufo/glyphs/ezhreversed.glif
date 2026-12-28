@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ezhreversed" format="2">
+  <advance width="514"/>
+  <unicode hex="01B9"/>
+  <anchor x="185.901" y="-189" name="attachcedilla"/>
+  <anchor x="185.901" y="-172" name="bottom"/>
+  <anchor x="296.564" y="241" name="center"/>
+  <anchor x="185.901" y="-172" name="commaaccentbelow"/>
+  <anchor x="121" y="-172" name="dotbelow"/>
+  <anchor x="247.62" y="-172" name="ogonek"/>
+  <anchor x="183.8" y="-193" name="palatalhook"/>
+  <anchor x="183.8" y="-193" name="retroflexhook"/>
+  <anchor x="469" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="166.29" y="460"/>
+      <point x="150.89" y="482" type="curve"/>
+      <point x="120.29" y="475" type="line"/>
+      <point x="156.89" y="357"/>
+      <point x="242.49" y="284"/>
+      <point x="286.89" y="252" type="curve"/>
+      <point x="219.539" y="245"/>
+      <point x="116.451" y="159"/>
+      <point x="52.679" y="40" type="curve" smooth="yes"/>
+      <point x="-15.916" y="-88"/>
+      <point x="43.566" y="-186"/>
+      <point x="177.566" y="-186" type="curve" smooth="yes"/>
+      <point x="296.566" y="-186"/>
+      <point x="409.831" y="-109"/>
+      <point x="448.415" y="-37" type="curve"/>
+      <point x="471.995" y="7"/>
+      <point x="458.32" y="30"/>
+      <point x="427.32" y="30" type="curve" smooth="yes"/>
+      <point x="395.32" y="30"/>
+      <point x="355.387" y="4"/>
+      <point x="337.702" y="-29" type="curve"/>
+      <point x="324.841" y="-53"/>
+      <point x="328.731" y="-70"/>
+      <point x="318.549" y="-89" type="curve"/>
+      <point x="304.079" y="-116"/>
+      <point x="263.538" y="-145"/>
+      <point x="212.538" y="-145" type="curve" smooth="yes"/>
+      <point x="106.538" y="-145"/>
+      <point x="118.133" y="-17"/>
+      <point x="164.22" y="69" type="curve" smooth="yes"/>
+      <point x="190.479" y="118"/>
+      <point x="236.274" y="168"/>
+      <point x="289.274" y="168" type="curve" smooth="yes"/>
+      <point x="316.274" y="168"/>
+      <point x="334.987" y="160"/>
+      <point x="354.772" y="154" type="curve"/>
+      <point x="400.385" y="185" type="line"/>
+      <point x="213.89" y="387" type="line"/>
+      <point x="234.29" y="380"/>
+      <point x="245.489" y="374"/>
+      <point x="263.489" y="374" type="curve" smooth="yes"/>
+      <point x="297.489" y="374"/>
+      <point x="339.89" y="397"/>
+      <point x="363.89" y="397" type="curve" smooth="yes"/>
+      <point x="389.89" y="397"/>
+      <point x="419.89" y="372"/>
+      <point x="458.29" y="320" type="curve"/>
+      <point x="488.69" y="338" type="line"/>
+      <point x="426.69" y="428"/>
+      <point x="361.69" y="478"/>
+      <point x="304.69" y="478" type="curve" smooth="yes"/>
+      <point x="256.69" y="478"/>
+      <point x="226.689" y="443"/>
+      <point x="199.689" y="443" type="curve" smooth="yes"/>
+      <point x="181.689" y="443"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body reflected within slanted coordinates; forward inclination retained.</string>
+          <key>donor</key>
+          <string>658</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+        <key>com.mfb.release22.problematic-repair</key>
+        <dict>
+          <key>construction</key>
+          <string>Native reversed ezh lower bowl retained; the upper z diagonal is optically reflected separately to preserve its clear descending-right direction.</string>
+          <key>status</key>
+          <string>isolated source proposal; five-cycle review incomplete</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

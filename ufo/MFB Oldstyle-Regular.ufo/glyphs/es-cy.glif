@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="es-cy" format="2">
+  <advance width="462"/>
+  <unicode hex="0441"/>
+  <anchor x="242" y="558" name="top"/>
+  <anchor x="242" y="0" name="bottom"/>
+  <anchor x="242" y="0" name="dotbelow"/>
+  <anchor x="242" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="347.145" y="58.581" type="curve"/>
+      <point x="323.78" y="44.228"/>
+      <point x="299.079" y="37.051"/>
+      <point x="273.043" y="37.051" type="curve" smooth="yes"/>
+      <point x="228.982" y="37.051"/>
+      <point x="194.1" y="55.577"/>
+      <point x="168.398" y="92.628" type="curve" smooth="yes"/>
+      <point x="142.695" y="129.68"/>
+      <point x="129.844" y="182.921"/>
+      <point x="129.844" y="252.35" type="curve" smooth="yes"/>
+      <point x="129.844" y="315.771"/>
+      <point x="141.027" y="364.839"/>
+      <point x="163.391" y="399.554" type="curve" smooth="yes"/>
+      <point x="185.755" y="434.269"/>
+      <point x="212.959" y="451.626"/>
+      <point x="245.004" y="451.626" type="curve" smooth="yes"/>
+      <point x="257.688" y="451.626"/>
+      <point x="268.203" y="450.124"/>
+      <point x="276.548" y="447.12" type="curve"/>
+      <point x="284.892" y="444.116"/>
+      <point x="292.069" y="439.777"/>
+      <point x="298.077" y="434.102" type="curve"/>
+      <point x="304.086" y="428.427"/>
+      <point x="309.26" y="421.752"/>
+      <point x="313.599" y="414.074" type="curve"/>
+      <point x="317.938" y="406.397"/>
+      <point x="322.444" y="397.885"/>
+      <point x="327.118" y="388.539" type="curve"/>
+      <point x="334.461" y="373.852"/>
+      <point x="341.805" y="362.67"/>
+      <point x="349.148" y="354.992" type="curve"/>
+      <point x="356.491" y="347.315"/>
+      <point x="367.841" y="343.476"/>
+      <point x="383.195" y="343.476" type="curve" smooth="yes"/>
+      <point x="396.547" y="343.476"/>
+      <point x="407.229" y="347.649"/>
+      <point x="415.24" y="355.994" type="curve"/>
+      <point x="423.251" y="364.338"/>
+      <point x="427.257" y="375.187"/>
+      <point x="427.257" y="388.539" type="curve" smooth="yes"/>
+      <point x="427.257" y="400.556"/>
+      <point x="423.251" y="412.405"/>
+      <point x="415.24" y="424.088" type="curve" smooth="yes"/>
+      <point x="407.229" y="435.771"/>
+      <point x="396.214" y="446.286"/>
+      <point x="382.194" y="455.632" type="curve"/>
+      <point x="368.175" y="464.978"/>
+      <point x="351.485" y="472.656"/>
+      <point x="332.125" y="478.664" type="curve" smooth="yes"/>
+      <point x="312.765" y="484.672"/>
+      <point x="291.736" y="487.676"/>
+      <point x="269.037" y="487.676" type="curve" smooth="yes"/>
+      <point x="204.28" y="487.676"/>
+      <point x="147.869" y="456.967"/>
+      <point x="99.802" y="395.549" type="curve"/>
+      <point x="80.443" y="370.18"/>
+      <point x="65.422" y="342.475"/>
+      <point x="54.74" y="312.433" type="curve"/>
+      <point x="44.058" y="282.392"/>
+      <point x="38.718" y="251.015"/>
+      <point x="38.718" y="218.303" type="curve" smooth="yes"/>
+      <point x="38.718" y="184.256"/>
+      <point x="44.893" y="152.211"/>
+      <point x="57.243" y="122.169" type="curve"/>
+      <point x="69.594" y="92.128"/>
+      <point x="87.452" y="65.424"/>
+      <point x="110.818" y="42.058" type="curve"/>
+      <point x="130.845" y="21.363"/>
+      <point x="151.707" y="6.676"/>
+      <point x="173.405" y="-2.003" type="curve"/>
+      <point x="195.102" y="-10.682"/>
+      <point x="220.97" y="-15.021"/>
+      <point x="251.012" y="-15.021" type="curve" smooth="yes"/>
+      <point x="327.118" y="-15.021"/>
+      <point x="391.875" y="25.368"/>
+      <point x="445.282" y="106.147" type="curve"/>
+      <point x="417.243" y="125.174" type="line"/>
+      <point x="393.877" y="95.132"/>
+      <point x="370.511" y="72.934"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=c</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=c</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string>c</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

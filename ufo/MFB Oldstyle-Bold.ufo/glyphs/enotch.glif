@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="enotch" format="2">
+  <advance width="780"/>
+  <unicode hex="2C78"/>
+  <anchor x="321" y="-17" name="attachcedilla"/>
+  <anchor x="321" y="-7" name="bottom"/>
+  <anchor x="307" y="238" name="center"/>
+  <anchor x="321" y="-7" name="commaaccentbelow"/>
+  <anchor x="387" y="-9" name="dotbelow"/>
+  <anchor x="623" y="0" name="ogonek"/>
+  <anchor x="581.3" y="-3.718" name="palatalhook"/>
+  <anchor x="581.364" y="-3.718" name="retroflexhook"/>
+  <anchor x="387" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="41" y="362.628"/>
+      <point x="41" y="220.709" type="curve" smooth="yes"/>
+      <point x="41" y="73.665"/>
+      <point x="163.754" y="-14.232"/>
+      <point x="316.272" y="-14.232" type="curve" smooth="yes"/>
+      <point x="389.496" y="-14.232"/>
+      <point x="440.805" y="5.433"/>
+      <point x="477.695" y="32.955" type="curve"/>
+      <point x="494.458" y="0.854"/>
+      <point x="527.499" y="-14.232"/>
+      <point x="582.239" y="-14.232" type="curve" smooth="yes"/>
+      <point x="655.744" y="-14.232"/>
+      <point x="711.999" y="27.189"/>
+      <point x="750.308" y="106.149" type="curve"/>
+      <point x="716.702" y="129.839" type="line"/>
+      <point x="677.926" y="82.449"/>
+      <point x="638.668" y="53.275"/>
+      <point x="612.539" y="53.275" type="curve" smooth="yes"/>
+      <point x="601.271" y="53.275"/>
+      <point x="553.093" y="115.925"/>
+      <point x="521.626" y="157.039" type="curve"/>
+      <point x="430.81" y="90.997"/>
+      <point x="371.872" y="52.98"/>
+      <point x="345.45" y="52.98" type="curve" smooth="yes"/>
+      <point x="303.785" y="52.98"/>
+      <point x="264.346" y="72.353"/>
+      <point x="233.868" y="109.897" type="curve"/>
+      <point x="204.783" y="145.372"/>
+      <point x="189.348" y="189.957"/>
+      <point x="189.348" y="260.376" type="curve"/>
+      <point x="563.949" y="260.376" type="line"/>
+      <point x="573.149" y="376.705"/>
+      <point x="494.636" y="489.893"/>
+      <point x="323.005" y="489.893" type="curve" smooth="yes"/>
+      <point x="160.125" y="489.893"/>
+    </contour>
+    <contour>
+      <point x="251.107" y="443.489"/>
+      <point x="316.272" y="443.489" type="curve" smooth="yes"/>
+      <point x="370.158" y="443.489"/>
+      <point x="414.943" y="411.798"/>
+      <point x="417.302" y="307.162" type="curve"/>
+      <point x="190.453" y="307.162" type="line"/>
+      <point x="201.712" y="402.574"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native e upper bowl/counter and a rounded notch in the lower exit.</string>
+          <key>donor</key>
+          <string>e</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>enotch</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.openCups</key>
+        <string>Native e counter/head/left bowl; the notched lower exit has a full rounded second cup and continuous curved return instead of a tiny vertical-ledged appendage.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

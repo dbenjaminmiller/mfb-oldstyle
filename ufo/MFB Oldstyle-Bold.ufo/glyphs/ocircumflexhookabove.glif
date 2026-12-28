@@ -2,6 +2,8 @@
 <glyph name="ocircumflexhookabove" format="2">
   <advance width="569"/>
   <unicode hex="1ED5"/>
+  <anchor x="270" y="-9" name="dotbelow"/>
+  <anchor x="283" y="926" name="top"/>
   <outline>
     <component base="o"/>
     <component base="circumflexcomb_hookabovecomb" xOffset="135"/>

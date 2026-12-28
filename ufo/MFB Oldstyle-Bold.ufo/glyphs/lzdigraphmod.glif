@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lzdigraphmod" format="2">
+  <advance width="601"/>
+  <unicode hex="1079A"/>
+  <anchor x="301" y="332" name="dotbelow"/>
+  <anchor x="300.5" y="918" name="top"/>
+  <outline>
+    <contour>
+      <point x="88.1" y="762.4"/>
+      <point x="88.1" y="719" type="curve" smooth="yes"/>
+      <point x="88.1" y="399.1" type="line" smooth="yes"/>
+      <point x="88.1" y="366.9"/>
+      <point x="83.9" y="355"/>
+      <point x="40.5" y="355" type="curve"/>
+      <point x="40.5" y="327" type="line"/>
+      <point x="221.8" y="327" type="line"/>
+      <point x="221.8" y="355" type="line"/>
+      <point x="181.9" y="355"/>
+      <point x="178.4" y="366.9"/>
+      <point x="178.4" y="399.1" type="curve" smooth="yes"/>
+      <point x="178.4" y="631.5" type="line"/>
+      <point x="445.1" y="631.5" type="line"/>
+      <point x="258.2" y="351.5" type="line"/>
+      <point x="258.2" y="327" type="line"/>
+      <point x="529.8" y="327" type="line"/>
+      <point x="564.1" y="446.7" type="line"/>
+      <point x="543.1" y="457.9" type="line"/>
+      <point x="478.7" y="378.8"/>
+      <point x="459.8" y="357.8"/>
+      <point x="369.5" y="357.8" type="curve"/>
+      <point x="556.4" y="636.4" type="line"/>
+      <point x="556.4" y="660.2" type="line"/>
+      <point x="178.4" y="660.2" type="line"/>
+      <point x="178.4" y="841.5" type="line"/>
+      <point x="37" y="798.8" type="line"/>
+      <point x="37" y="772.2" type="line"/>
+      <point x="78.3" y="768.7"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+02AB body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.compoundJoins</key>
+        <string>Regenerated from its live corrected compound parent with native modifier compensation.</string>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>lzdigraph</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -2,6 +2,7 @@
 <glyph name="Gcircumflex" format="2">
   <advance width="730"/>
   <unicode hex="011C"/>
+  <anchor x="347" y="1000" name="top"/>
   <outline>
     <component base="G"/>
     <component base="circumflexcomb" xOffset="210" yOffset="255"/>

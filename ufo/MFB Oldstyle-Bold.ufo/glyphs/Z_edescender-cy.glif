@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zedescender-cy" format="2">
+  <advance width="631"/>
+  <unicode hex="0498"/>
+  <anchor x="312" y="-230" name="bottom"/>
+  <anchor x="312" y="360" name="center"/>
+  <anchor x="312" y="-239" name="dotbelow"/>
+  <anchor x="312" y="812" name="top"/>
+  <outline>
+    <contour>
+      <point x="217.34" y="-244"/>
+      <point x="266.34" y="-244" type="curve" smooth="yes"/>
+      <point x="343.34" y="-244"/>
+      <point x="394.34" y="-207"/>
+      <point x="394.34" y="-157" type="curve" smooth="yes"/>
+      <point x="394.34" y="-116"/>
+      <point x="361.34" y="-84"/>
+      <point x="320.34" y="-84" type="curve" smooth="yes"/>
+      <point x="306.34" y="-84"/>
+      <point x="296.34" y="-88"/>
+      <point x="290.34" y="-91" type="curve"/>
+      <point x="318.551" y="-12.95" type="line"/>
+      <point x="515.902" y="-1.813"/>
+      <point x="595.778" y="96.15"/>
+      <point x="595.778" y="195" type="curve" smooth="yes"/>
+      <point x="595.778" y="295"/>
+      <point x="507.656" y="366"/>
+      <point x="380.479" y="383" type="curve"/>
+      <point x="502.649" y="399"/>
+      <point x="562.732" y="470"/>
+      <point x="562.732" y="565" type="curve" smooth="yes"/>
+      <point x="562.732" y="665"/>
+      <point x="440.562" y="734"/>
+      <point x="320.396" y="734" type="curve" smooth="yes"/>
+      <point x="250.299" y="734"/>
+      <point x="213.247" y="708"/>
+      <point x="173.192" y="708" type="curve"/>
+      <point x="128.129" y="733.071" type="line"/>
+      <point x="55.028" y="525" type="line"/>
+      <point x="87.072" y="509" type="line"/>
+      <point x="149.158" y="622"/>
+      <point x="246.293" y="695"/>
+      <point x="300.368" y="695" type="curve" smooth="yes"/>
+      <point x="377.623" y="695"/>
+      <point x="410.732" y="640"/>
+      <point x="410.732" y="560" type="curve" smooth="yes"/>
+      <point x="410.732" y="464"/>
+      <point x="341.425" y="405"/>
+      <point x="263.317" y="405" type="curve" smooth="yes"/>
+      <point x="178.199" y="405" type="line"/>
+      <point x="178.199" y="361" type="line"/>
+      <point x="267.322" y="361" type="line" smooth="yes"/>
+      <point x="400.718" y="361"/>
+      <point x="443.778" y="279"/>
+      <point x="443.778" y="194" type="curve" smooth="yes"/>
+      <point x="443.778" y="80"/>
+      <point x="350.438" y="39"/>
+      <point x="270.326" y="39" type="curve" smooth="yes"/>
+      <point x="180.201" y="39"/>
+      <point x="107.1" y="110"/>
+      <point x="66.043" y="213" type="curve"/>
+      <point x="35" y="192" type="line"/>
+      <point x="83.686" y="66.981"/>
+      <point x="172.792" y="-12.751"/>
+      <point x="277.863" y="-13.985" type="curve"/>
+      <point x="232.34" y="-124" type="line"/>
+      <point x="239.34" y="-130" type="line"/>
+      <point x="252.34" y="-128"/>
+      <point x="259.34" y="-126"/>
+      <point x="268.34" y="-126" type="curve" smooth="yes"/>
+      <point x="293.34" y="-126"/>
+      <point x="309.34" y="-140"/>
+      <point x="309.34" y="-164" type="curve" smooth="yes"/>
+      <point x="309.34" y="-187"/>
+      <point x="293.34" y="-201"/>
+      <point x="262.34" y="-201" type="curve" smooth="yes"/>
+      <point x="230.34" y="-201"/>
+      <point x="199.34" y="-187"/>
+      <point x="181.34" y="-180" type="curve"/>
+      <point x="162.34" y="-219" type="line"/>
+      <point x="183.34" y="-229"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>Ze-cy</string>
+          <key>recipe</key>
+          <string>Native base and native right-facing cedilla, joined under the lower bowl.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native base and native right-facing cedilla, joined under the lower bowl.</string>
+          <key>donor</key>
+          <string>Ze-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Zedescender-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

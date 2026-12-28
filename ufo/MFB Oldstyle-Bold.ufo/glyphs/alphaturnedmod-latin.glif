@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphaturnedmod-latin" format="2">
+  <advance width="473"/>
+  <unicode hex="1D9B"/>
+  <anchor x="237" y="315" name="dotbelow"/>
+  <anchor x="237" y="737" name="top"/>
+  <outline>
+    <contour>
+      <point x="435.884" y="386.919"/>
+      <point x="435.884" y="485.864" type="curve" smooth="yes"/>
+      <point x="435.884" y="576.59"/>
+      <point x="374.558" y="664.562"/>
+      <point x="271.279" y="664.562" type="curve" smooth="yes"/>
+      <point x="221.818" y="664.562"/>
+      <point x="189.794" y="647.441"/>
+      <point x="171.296" y="626.9" type="curve"/>
+      <point x="171.296" y="661.004" type="line"/>
+      <point x="37.117" y="654.6" type="line"/>
+      <point x="37.117" y="622.875" type="line"/>
+      <point x="78.95" y="622.287"/>
+      <point x="87.931" y="620.581"/>
+      <point x="87.931" y="576.996" type="curve" smooth="yes"/>
+      <point x="87.931" y="315.171" type="line"/>
+      <point x="135.378" y="310.286" type="line"/>
+      <point x="174.652" y="343.322" type="line"/>
+      <point x="190.643" y="332.639"/>
+      <point x="223.073" y="311.675"/>
+      <point x="271.279" y="311.675" type="curve" smooth="yes"/>
+      <point x="364.452" y="311.675"/>
+    </contour>
+    <contour>
+      <point x="192.146" y="385.856"/>
+      <point x="179.419" y="402.235" type="curve"/>
+      <point x="179.419" y="565.476" type="line"/>
+      <point x="199.138" y="601.697"/>
+      <point x="229.038" y="620.463"/>
+      <point x="256.721" y="620.463" type="curve" smooth="yes"/>
+      <point x="290.308" y="620.463"/>
+      <point x="330.089" y="592.965"/>
+      <point x="330.089" y="495.12" type="curve" smooth="yes"/>
+      <point x="330.089" y="413.918"/>
+      <point x="301.494" y="358.524"/>
+      <point x="251.869" y="358.524" type="curve" smooth="yes"/>
+      <point x="214.153" y="358.524"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native alphaturned-latin reduced to 70 percent and optically strengthened; baseline 327 like native superior figures</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>alphaturned-latin</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

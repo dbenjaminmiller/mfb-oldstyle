@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.114" format="2">
+  <advance width="483"/>
+  <anchor x="239.746" y="558.946" name="top"/>
+  <anchor x="239.746" y="0" name="dotbelow"/>
+  <anchor x="239.746" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="33.976" y="0" type="line"/>
+      <point x="445.517" y="0" type="line"/>
+      <point x="274" y="482.946" type="line"/>
+      <point x="203" y="462.395" type="line"/>
+    </contour>
+    <contour>
+      <point x="341.167" y="37.365" type="line"/>
+      <point x="98.667" y="37.365" type="line"/>
+      <point x="228" y="399.808" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>TS3:114</string>
+          <key>legacy_name</key>
+          <string>delta.sc.ipa</string>
+          <key>native_donor</key>
+          <string>delta.sc</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

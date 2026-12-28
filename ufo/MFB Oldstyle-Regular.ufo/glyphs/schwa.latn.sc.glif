@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwa.latn.sc" format="2">
+  <advance width="459"/>
+  <anchor x="226.8" y="558" name="top"/>
+  <anchor x="226.8" y="0" name="bottom"/>
+  <anchor x="226.8" y="0" name="dotbelow"/>
+  <anchor x="226.8" y="250.5" name="center"/>
+  <outline>
+    <component base="schwa-cy.sc" identifier="62D96CED"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=schwa-cy.sc</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=schwa-cy.sc</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.transliteration.regular</key>
+        <dict>
+          <key>donor</key>
+          <string>schwa-cy.sc</string>
+          <key>role</key>
+          <string>native optical smallcap</string>
+          <key>status</key>
+          <string>source draft; native/context review pending</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>62D96CED</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

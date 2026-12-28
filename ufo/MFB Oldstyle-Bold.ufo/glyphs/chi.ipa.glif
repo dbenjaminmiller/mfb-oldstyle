@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chi.ipa" format="2">
+  <advance width="541"/>
+  <anchor x="337" y="-187" name="attachcedilla"/>
+  <anchor x="270" y="-170" name="bottom"/>
+  <anchor x="270" y="152" name="center"/>
+  <anchor x="270" y="-170" name="commaaccentbelow"/>
+  <anchor x="270" y="-170" name="dotbelow"/>
+  <anchor x="505" y="-170" name="ogonek"/>
+  <anchor x="409.89" y="-170.718" name="palatalhook"/>
+  <anchor x="409.954" y="-170.718" name="retroflexhook"/>
+  <anchor x="270" y="566" name="top"/>
+  <outline>
+    <contour>
+      <point x="94" y="374" type="curve" smooth="yes"/>
+      <point x="216" y="109.9" type="line"/>
+      <point x="128" y="-65" type="line" smooth="yes"/>
+      <point x="106.365" y="-108"/>
+      <point x="57" y="-144"/>
+      <point x="8" y="-144" type="curve"/>
+      <point x="8" y="-184" type="line"/>
+      <point x="218" y="-184" type="line"/>
+      <point x="218" y="-144" type="line"/>
+      <point x="177" y="-144"/>
+      <point x="164" y="-128"/>
+      <point x="164" y="-112" type="curve" smooth="yes"/>
+      <point x="164" y="-99"/>
+      <point x="178.627" y="-92"/>
+      <point x="190" y="-68" type="curve" smooth="yes"/>
+      <point x="245" y="48.067" type="line"/>
+      <point x="307" y="-89" type="line" smooth="yes"/>
+      <point x="316.499" y="-110"/>
+      <point x="325" y="-116"/>
+      <point x="325" y="-125" type="curve" smooth="yes"/>
+      <point x="325" y="-133"/>
+      <point x="315" y="-143"/>
+      <point x="282" y="-143" type="curve"/>
+      <point x="282" y="-184" type="line"/>
+      <point x="537" y="-184" type="line"/>
+      <point x="537" y="-144" type="line"/>
+      <point x="497" y="-144"/>
+      <point x="476.885" y="-117"/>
+      <point x="461" y="-82" type="curve" smooth="yes"/>
+      <point x="329" y="208.833" type="line"/>
+      <point x="400" y="359" type="line" smooth="yes"/>
+      <point x="419.858" y="401"/>
+      <point x="477" y="436"/>
+      <point x="526" y="436" type="curve"/>
+      <point x="526" y="476" type="line"/>
+      <point x="322" y="476" type="line"/>
+      <point x="322" y="436" type="line"/>
+      <point x="360" y="434"/>
+      <point x="372" y="422"/>
+      <point x="372" y="409" type="curve" smooth="yes"/>
+      <point x="372" y="393"/>
+      <point x="351.604" y="383"/>
+      <point x="340" y="359" type="curve" smooth="yes"/>
+      <point x="299" y="274.2" type="line"/>
+      <point x="244" y="388" type="line" smooth="yes"/>
+      <point x="234.334" y="408"/>
+      <point x="229" y="412"/>
+      <point x="229" y="421" type="curve" smooth="yes"/>
+      <point x="229" y="431"/>
+      <point x="240" y="435"/>
+      <point x="270" y="435" type="curve"/>
+      <point x="270" y="476" type="line"/>
+      <point x="8" y="476" type="line"/>
+      <point x="8" y="436" type="line"/>
+      <point x="53" y="436"/>
+      <point x="78.294" y="408"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Optional IPA chi from native Latin x: unchanged serif and bracket shapes, extended central diagonals, and native -181 flat descender; Greek chi unchanged.</string>
+          <key>donor</key>
+          <string>x</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>chi.ipa</string>
+          <key>method</key>
+          <string>Native heavy x terminals; extended straight central diagonals</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

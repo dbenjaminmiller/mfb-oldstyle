@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chineseToneYinPingmod" format="2">
+  <advance width="318"/>
+  <unicode hex="A700"/>
+  <anchor x="145" y="-72" name="dotbelow"/>
+  <anchor x="145" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="62.421" y="-88.126"/>
+      <point x="127.001" y="-88.126" type="curve" smooth="yes"/>
+      <point x="281.001" y="-88.126" type="line"/>
+      <point x="281.001" y="-45.997" type="line"/>
+      <point x="128.001" y="-45.997" type="line" smooth="yes"/>
+      <point x="96.735" y="-45.997"/>
+      <point x="86.076" y="-29.977"/>
+      <point x="86.076" y="0" type="curve" smooth="yes"/>
+      <point x="86.076" y="30.35"/>
+      <point x="96.561" y="46.333"/>
+      <point x="128.001" y="46.333" type="curve" smooth="yes"/>
+      <point x="281.001" y="46.333" type="line"/>
+      <point x="281.001" y="88.171" type="line"/>
+      <point x="127.001" y="88.171" type="line" smooth="yes"/>
+      <point x="62.417" y="88.171"/>
+      <point x="37" y="56.468"/>
+      <point x="37" y="0" type="curve" smooth="yes"/>
+      <point x="37" y="-57.478"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>chineseToneYinPingmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

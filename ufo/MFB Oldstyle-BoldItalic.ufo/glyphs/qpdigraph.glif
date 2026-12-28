@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="qpdigraph" format="2">
+  <advance width="857"/>
+  <unicode hex="0239"/>
+  <anchor x="345" y="-193" name="attachcedilla"/>
+  <anchor x="343" y="-183" name="bottom"/>
+  <anchor x="460" y="245" name="center"/>
+  <anchor x="343" y="-183" name="commaaccentbelow"/>
+  <anchor x="261" y="-183" name="dotbelow"/>
+  <anchor x="425" y="-176" name="ogonek"/>
+  <anchor x="337.659" y="-176.718" name="palatalhook"/>
+  <anchor x="338.066" y="-176.718" name="retroflexhook"/>
+  <anchor x="629" y="514" name="top"/>
+  <outline>
+    <contour>
+      <point x="273" y="-145"/>
+      <point x="194" y="-150" type="curve"/>
+      <point x="183" y="-190" type="line"/>
+      <point x="470" y="-190" type="line"/>
+      <point x="482" y="-150" type="line"/>
+      <point x="430" y="-144.5"/>
+      <point x="408" y="-140"/>
+      <point x="408" y="-118" type="curve" smooth="yes"/>
+      <point x="408" y="-107"/>
+      <point x="413" y="-89"/>
+      <point x="418" y="-72" type="curve"/>
+      <point x="447" y="26" type="line"/>
+      <point x="469" y="0"/>
+      <point x="510" y="-15"/>
+      <point x="545" y="-15" type="curve" smooth="yes"/>
+      <point x="622" y="-15"/>
+      <point x="703" y="53"/>
+      <point x="751" y="116" type="curve"/>
+      <point x="806" y="188"/>
+      <point x="831" y="270"/>
+      <point x="831" y="327" type="curve" smooth="yes"/>
+      <point x="831" y="434"/>
+      <point x="744" y="490"/>
+      <point x="648" y="490" type="curve" smooth="yes"/>
+      <point x="611" y="490"/>
+      <point x="594" y="481"/>
+      <point x="574" y="479" type="curve"/>
+      <point x="573.471" y="479.056"/>
+      <point x="572.942" y="479.117"/>
+      <point x="572.412" y="479.183" type="curve"/>
+      <point x="581" y="513" type="line"/>
+      <point x="477" y="488" type="line"/>
+      <point x="464.337" y="455.922" type="line"/>
+      <point x="452.63" y="469.138"/>
+      <point x="428.095" y="490"/>
+      <point x="370" y="490" type="curve" smooth="yes"/>
+      <point x="217" y="490"/>
+      <point x="24" y="292"/>
+      <point x="24" y="125" type="curve" smooth="yes"/>
+      <point x="24" y="51"/>
+      <point x="95" y="-14"/>
+      <point x="194" y="-14" type="curve" smooth="yes"/>
+      <point x="256" y="-14"/>
+      <point x="289" y="12"/>
+      <point x="332" y="69" type="curve"/>
+      <point x="291" y="-92" type="line"/>
+      <point x="278" y="-142"/>
+    </contour>
+    <contour>
+      <point x="265" y="44"/>
+      <point x="202" y="44" type="curve" smooth="yes"/>
+      <point x="164" y="44"/>
+      <point x="158" y="82"/>
+      <point x="158" y="109" type="curve" smooth="yes"/>
+      <point x="158" y="179"/>
+      <point x="201" y="272"/>
+      <point x="233" y="332" type="curve"/>
+      <point x="250" y="364"/>
+      <point x="295" y="445"/>
+      <point x="361" y="445" type="curve" smooth="yes"/>
+      <point x="394" y="445"/>
+      <point x="407" y="424"/>
+      <point x="407" y="384" type="curve" smooth="yes"/>
+      <point x="407" y="333"/>
+      <point x="385" y="282"/>
+      <point x="361" y="223" type="curve"/>
+      <point x="330" y="147"/>
+    </contour>
+    <contour>
+      <point x="602.993" y="428"/>
+      <point x="644" y="428" type="curve" smooth="yes"/>
+      <point x="692" y="428"/>
+      <point x="702" y="386"/>
+      <point x="702" y="364" type="curve" smooth="yes"/>
+      <point x="702" y="330"/>
+      <point x="680" y="235"/>
+      <point x="656" y="166" type="curve"/>
+      <point x="636" y="109"/>
+      <point x="603" y="35"/>
+      <point x="543" y="35" type="curve" smooth="yes"/>
+      <point x="515" y="35"/>
+      <point x="472" y="51"/>
+      <point x="472" y="103" type="curve" smooth="yes"/>
+      <point x="472" y="109.721"/>
+      <point x="472.738" y="117.881"/>
+      <point x="474.071" y="127.081" type="curve"/>
+      <point x="474.071" y="127.084" type="line"/>
+      <point x="527.83" y="310.458" type="line"/>
+      <point x="564.27" y="396.789"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native adjacent bowls with their central inclined stems aligned at y300; exact upper and lower joins require individual visual refinement.</string>
+          <key>donor</key>
+          <string>('q', 'p')</string>
+          <key>status</key>
+          <string>initial shared-body construction; anatomy/counter/joins and context review pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>qpdigraph</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.problematic-repair</key>
+        <dict>
+          <key>construction</key>
+          <string>Native q and p bowls share one stem; the p entry spur and competing ascender caps are removed before union.</string>
+          <key>status</key>
+          <string>isolated source proposal; five-cycle review incomplete</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.047" format="2">
+  <advance width="622"/>
+  <anchor x="310" y="808" name="top"/>
+  <anchor x="310" y="-174" name="dotbelow"/>
+  <anchor x="310" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="91" y="40"/>
+      <point x="37" y="40" type="curve" smooth="yes"/>
+      <point x="28" y="40" type="line"/>
+      <point x="28" y="0" type="line"/>
+      <point x="241" y="0" type="line"/>
+      <point x="241" y="40" type="line"/>
+      <point x="187" y="40"/>
+      <point x="179" y="53"/>
+      <point x="179" y="98" type="curve" smooth="yes"/>
+      <point x="179" y="357" type="line"/>
+      <point x="215" y="400"/>
+      <point x="256" y="426"/>
+      <point x="300" y="426" type="curve" smooth="yes"/>
+      <point x="342" y="426"/>
+      <point x="370" y="403"/>
+      <point x="370" y="323" type="curve" smooth="yes"/>
+      <point x="370" y="22" type="line" smooth="yes"/>
+      <point x="370" y="-154"/>
+      <point x="477" y="-188"/>
+      <point x="522" y="-188" type="curve" smooth="yes"/>
+      <point x="559" y="-188"/>
+      <point x="592" y="-165"/>
+      <point x="592" y="-129" type="curve" smooth="yes"/>
+      <point x="592" y="-97"/>
+      <point x="567" y="-76"/>
+      <point x="538" y="-76" type="curve" smooth="yes"/>
+      <point x="494" y="-76"/>
+      <point x="490" y="-123"/>
+      <point x="475" y="-123" type="curve" smooth="yes"/>
+      <point x="464" y="-123"/>
+      <point x="453" y="-94"/>
+      <point x="453" y="-28" type="curve" smooth="yes"/>
+      <point x="453" y="329" type="line" smooth="yes"/>
+      <point x="453" y="440"/>
+      <point x="398" y="483"/>
+      <point x="330" y="483" type="curve" smooth="yes"/>
+      <point x="277" y="483"/>
+      <point x="232" y="457"/>
+      <point x="179" y="404" type="curve"/>
+      <point x="179" y="572" type="line" smooth="yes"/>
+      <point x="179" y="638"/>
+      <point x="190" y="667"/>
+      <point x="201" y="667" type="curve" smooth="yes"/>
+      <point x="216" y="667"/>
+      <point x="220" y="620"/>
+      <point x="264" y="620" type="curve" smooth="yes"/>
+      <point x="293" y="620"/>
+      <point x="318" y="641"/>
+      <point x="318" y="673" type="curve" smooth="yes"/>
+      <point x="318" y="709"/>
+      <point x="285" y="732"/>
+      <point x="248" y="732" type="curve" smooth="yes"/>
+      <point x="205.496" y="732"/>
+      <point x="107.681" y="701.668"/>
+      <point x="96.959" y="550" type="curve"/>
+      <point x="96" y="550" type="line"/>
+      <point x="96" y="98" type="line" smooth="yes"/>
+      <point x="96" y="59"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>TS3</string>
+          <key>legacy_name</key>
+          <string>hhookrtail</string>
+          <key>native_donor</key>
+          <string>native h + matched native j upper/lower returns</string>
+          <key>slot</key>
+          <integer>47</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

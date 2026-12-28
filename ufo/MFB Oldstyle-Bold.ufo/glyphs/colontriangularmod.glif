@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colontriangularmod" format="2">
+  <advance width="325"/>
+  <unicode hex="02D0"/>
+  <anchor x="163" y="8" name="dotbelow"/>
+  <anchor x="163" y="540" name="top"/>
+  <outline>
+    <contour>
+      <point x="76.5" y="468" type="line"/>
+      <point x="162.5" y="304" type="line"/>
+      <point x="248.5" y="468" type="line"/>
+    </contour>
+    <contour>
+      <point x="76.5" y="8" type="line"/>
+      <point x="248.5" y="8" type="line"/>
+      <point x="162.5" y="172" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>colontriangularmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

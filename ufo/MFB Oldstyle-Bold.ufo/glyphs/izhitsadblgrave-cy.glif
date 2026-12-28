@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="izhitsadblgrave-cy" format="2">
+  <advance width="644"/>
+  <unicode hex="0477"/>
+  <anchor x="309" y="0" name="bottom"/>
+  <anchor x="309" y="238" name="center"/>
+  <anchor x="309" y="-8" name="dotbelow"/>
+  <anchor x="303" y="787" name="top"/>
+  <outline>
+    <component base="izhitsa-cy" identifier="CADD75A4"/>
+    <component base="dblgravecomb" xOffset="53" yOffset="9" identifier="1AE1477B"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>1AE1477B</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>CADD75A4</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

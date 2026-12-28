@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dleftmidhook" format="2">
+  <advance width="668"/>
+  <unicode hex="1DF25"/>
+  <anchor x="343" y="805" name="top"/>
+  <anchor x="343" y="0" name="dotbelow"/>
+  <anchor x="343" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="107" y="391"/>
+      <point x="113" y="411" type="curve"/>
+      <point x="120" y="434"/>
+      <point x="158" y="370"/>
+      <point x="188" y="291" type="curve"/>
+      <point x="185" y="273"/>
+      <point x="184" y="256"/>
+      <point x="184" y="237" type="curve" smooth="yes"/>
+      <point x="184" y="111"/>
+      <point x="255" y="-14"/>
+      <point x="371" y="-14" type="curve" smooth="yes"/>
+      <point x="428" y="-14"/>
+      <point x="471" y="16"/>
+      <point x="501" y="53" type="curve"/>
+      <point x="501" y="-9" type="line"/>
+      <point x="646" y="0" type="line"/>
+      <point x="646" y="36" type="line"/>
+      <point x="597" y="37"/>
+      <point x="584" y="42"/>
+      <point x="584" y="109" type="curve" smooth="yes"/>
+      <point x="584" y="729" type="line"/>
+      <point x="433" y="681" type="line"/>
+      <point x="433" y="651" type="line"/>
+      <point x="491" y="642"/>
+      <point x="501" y="638"/>
+      <point x="501" y="576" type="curve" smooth="yes"/>
+      <point x="501" y="423" type="line"/>
+      <point x="477" y="443"/>
+      <point x="433" y="482"/>
+      <point x="371" y="482" type="curve" smooth="yes"/>
+      <point x="298" y="482"/>
+      <point x="236" y="430"/>
+      <point x="205" y="351" type="curve"/>
+      <point x="178" y="413"/>
+      <point x="142" y="468"/>
+      <point x="106" y="468" type="curve" smooth="yes"/>
+      <point x="65" y="468"/>
+      <point x="40" y="442"/>
+      <point x="40" y="408" type="curve" smooth="yes"/>
+      <point x="40" y="381"/>
+      <point x="57" y="367"/>
+      <point x="78" y="367" type="curve" smooth="yes"/>
+      <point x="103" y="367"/>
+    </contour>
+    <contour>
+      <point x="480" y="392"/>
+      <point x="501" y="373" type="curve"/>
+      <point x="501" y="104" type="line"/>
+      <point x="470" y="62"/>
+      <point x="425" y="39"/>
+      <point x="389" y="39" type="curve" smooth="yes"/>
+      <point x="339" y="39"/>
+      <point x="278" y="80"/>
+      <point x="278" y="224" type="curve" smooth="yes"/>
+      <point x="278" y="344"/>
+      <point x="320" y="425"/>
+      <point x="395" y="425" type="curve" smooth="yes"/>
+      <point x="443" y="425"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.initial</key>
+        <dict>
+          <key>donor</key>
+          <string>d</string>
+          <key>status</key>
+          <string>initial review drawing; native export and refinement pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

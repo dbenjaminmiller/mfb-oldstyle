@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Reversedze-cy" format="2">
+  <advance width="584"/>
+  <unicode hex="0510"/>
+  <anchor x="261" y="0" name="bottom"/>
+  <anchor x="358" y="360" name="center"/>
+  <anchor x="198" y="-5" name="dotbelow"/>
+  <anchor x="578" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="140.545" y="312.172"/>
+      <point x="91.346" y="227.05" type="curve"/>
+      <point x="14.723" y="88.682"/>
+      <point x="83.116" y="-14"/>
+      <point x="236.523" y="-14" type="curve" smooth="yes"/>
+      <point x="380.012" y="-14"/>
+      <point x="501.261" y="63.366"/>
+      <point x="531.732" y="134.465" type="curve"/>
+      <point x="552.548" y="192.26"/>
+      <point x="529.972" y="224.241"/>
+      <point x="492.235" y="224.241" type="curve" smooth="yes"/>
+      <point x="450.394" y="224.241"/>
+      <point x="401.286" y="194.879"/>
+      <point x="377.509" y="154.856" type="curve" smooth="yes"/>
+      <point x="364.583" y="133.098"/>
+      <point x="363.56" y="122.319"/>
+      <point x="362.888" y="112.621" type="curve"/>
+      <point x="362.686" y="108.971"/>
+      <point x="362.887" y="105.572"/>
+      <point x="363.089" y="102.159" type="curve"/>
+      <point x="363.302" y="98.557"/>
+      <point x="363.516" y="94.939"/>
+      <point x="363.258" y="90.994" type="curve"/>
+      <point x="361.157" y="63.254"/>
+      <point x="330.479" y="33.094"/>
+      <point x="273.127" y="33.094" type="curve" smooth="yes"/>
+      <point x="200.163" y="33.094"/>
+      <point x="210.69" y="159.906"/>
+      <point x="242.461" y="246.295" type="curve"/>
+      <point x="261.217" y="297.297"/>
+      <point x="297.85" y="348.452"/>
+      <point x="350.494" y="348.452" type="curve" smooth="yes"/>
+      <point x="370.61" y="348.452"/>
+      <point x="378.84" y="340.909"/>
+      <point x="398.865" y="340.909" type="curve" smooth="yes"/>
+      <point x="429.236" y="340.909"/>
+      <point x="453.846" y="351.528"/>
+      <point x="466.914" y="378.597" type="curve"/>
+      <point x="478.381" y="403.765"/>
+      <point x="471.959" y="417.336"/>
+      <point x="443.69" y="417.336" type="curve" smooth="yes"/>
+      <point x="422.536" y="417.336"/>
+      <point x="401.437" y="406.792"/>
+      <point x="378.454" y="406.792" type="curve" smooth="yes"/>
+      <point x="327.054" y="406.792"/>
+      <point x="316.687" y="493.485"/>
+      <point x="354.167" y="594.39" type="curve" smooth="yes"/>
+      <point x="375.19" y="650.989"/>
+      <point x="407.388" y="687.884"/>
+      <point x="464.796" y="687.884" type="curve" smooth="yes"/>
+      <point x="497.419" y="687.884"/>
+      <point x="490.728" y="646.788"/>
+      <point x="483.529" y="606.567" type="curve"/>
+      <point x="478.061" y="567.48"/>
+      <point x="476.313" y="528.906"/>
+      <point x="531.614" y="528.906" type="curve" smooth="yes"/>
+      <point x="580.804" y="528.906"/>
+      <point x="623.88" y="561.727"/>
+      <point x="641.967" y="597.82" type="curve"/>
+      <point x="677.741" y="672.918"/>
+      <point x="605.269" y="735"/>
+      <point x="493.408" y="735" type="curve" smooth="yes"/>
+      <point x="377.671" y="735"/>
+      <point x="258.12" y="669.418"/>
+      <point x="207.846" y="580.045" type="curve" smooth="yes"/>
+      <point x="142.227" y="463.395"/>
+      <point x="197.544" y="373.353"/>
+      <point x="291.838" y="373.298" type="curve"/>
+      <point x="213.71" y="349.419"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>Ze-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0510</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>Ze-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Reversedze-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

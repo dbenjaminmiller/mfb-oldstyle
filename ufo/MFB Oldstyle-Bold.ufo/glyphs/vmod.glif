@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vmod" format="2">
+  <advance width="446"/>
+  <unicode hex="1D5B"/>
+  <anchor x="223" y="326" name="dotbelow"/>
+  <anchor x="223" y="736" name="top"/>
+  <outline>
+    <contour>
+      <point x="69.7" y="627.3"/>
+      <point x="86.5" y="588.8" type="curve"/>
+      <point x="202" y="321.4" type="line"/>
+      <point x="246.8" y="321.4" type="line"/>
+      <point x="351.1" y="576.9" type="line"/>
+      <point x="360.9" y="601.4"/>
+      <point x="377" y="628"/>
+      <point x="409.2" y="632.2" type="curve"/>
+      <point x="409.2" y="660.2" type="line"/>
+      <point x="273.4" y="660.2" type="line"/>
+      <point x="273.4" y="632.2" type="line"/>
+      <point x="299.3" y="630.8"/>
+      <point x="317.5" y="622.4"/>
+      <point x="317.5" y="601.4" type="curve" smooth="yes"/>
+      <point x="317.5" y="595.1"/>
+      <point x="316.1" y="585.3"/>
+      <point x="313.3" y="577.6" type="curve"/>
+      <point x="254.5" y="424.3" type="line"/>
+      <point x="180.3" y="598.6" type="line"/>
+      <point x="176.8" y="607"/>
+      <point x="175.4" y="611.2"/>
+      <point x="175.4" y="614.7" type="curve" smooth="yes"/>
+      <point x="175.4" y="625.9"/>
+      <point x="187.3" y="631.5"/>
+      <point x="209.7" y="631.5" type="curve"/>
+      <point x="209.7" y="660.2" type="line"/>
+      <point x="36.8" y="660.2" type="line"/>
+      <point x="36.8" y="632.2" type="line"/>
+      <point x="63.4" y="628"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0076 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>v</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

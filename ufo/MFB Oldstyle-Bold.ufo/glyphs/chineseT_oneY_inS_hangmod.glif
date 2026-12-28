@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chineseToneYinShangmod" format="2">
+  <advance width="318"/>
+  <unicode hex="A702"/>
+  <anchor x="145" y="565.834" name="dotbelow"/>
+  <anchor x="145" y="794" name="top"/>
+  <outline>
+    <contour>
+      <point x="62.452" y="551.834"/>
+      <point x="127.001" y="551.834" type="curve" smooth="yes"/>
+      <point x="281.001" y="551.834" type="line"/>
+      <point x="281.001" y="591.967" type="line"/>
+      <point x="128.001" y="591.967" type="line" smooth="yes"/>
+      <point x="96.712" y="591.967"/>
+      <point x="86.076" y="607.237"/>
+      <point x="86.076" y="635.783" type="curve" smooth="yes"/>
+      <point x="86.076" y="664.328"/>
+      <point x="96.712" y="679.599"/>
+      <point x="128.001" y="679.599" type="curve" smooth="yes"/>
+      <point x="281.001" y="679.599" type="line"/>
+      <point x="281.001" y="718.095" type="line"/>
+      <point x="127.001" y="718.095" type="line" smooth="yes"/>
+      <point x="62.684" y="718.095"/>
+      <point x="37" y="688.282"/>
+      <point x="37" y="635.783" type="curve" smooth="yes"/>
+      <point x="37" y="581.012"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>chineseToneYinShangmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

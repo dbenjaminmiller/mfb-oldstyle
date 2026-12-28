@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breveinverteddoublecomb.spanup370" format="2">
+  <advance width="0"/>
+  <anchor x="0" y="494" name="_top"/>
+  <anchor x="157.822" y="1083" name="top"/>
+  <outline>
+    <contour>
+      <point x="82.463" y="1005.1"/>
+      <point x="-15.859" y="905" type="curve"/>
+      <point x="14.141" y="905" type="line"/>
+      <point x="105.397" y="969.4"/>
+      <point x="216.792" y="997"/>
+      <point x="333.792" y="997" type="curve" smooth="yes"/>
+      <point x="450.792" y="997"/>
+      <point x="547.397" y="969.4"/>
+      <point x="604.141" y="905" type="curve"/>
+      <point x="634.141" y="905" type="line"/>
+      <point x="589.463" y="1005.1"/>
+      <point x="486.905" y="1059"/>
+      <point x="350.405" y="1059" type="curve" smooth="yes"/>
+      <point x="213.905" y="1059"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Above-spanning mark raised by an additional 370 units to clear both letters, including the following dot or ascender.</string>
+          <key>donor</key>
+          <string>breveinverteddoublecomb</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

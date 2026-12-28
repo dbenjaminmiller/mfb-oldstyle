@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="xabovecomb" format="2">
+  <advance width="0"/>
+  <unicode hex="033D"/>
+  <anchor x="8" y="558" name="_top"/>
+  <anchor x="8" y="803" name="top"/>
+  <outline>
+    <contour>
+      <point x="39.899" y="628.807" type="line"/>
+      <point x="113.011" y="701.918" type="line"/>
+      <point x="80.424" y="734.505" type="line"/>
+      <point x="7.312" y="661.394" type="line"/>
+      <point x="-65.558" y="734.264" type="line"/>
+      <point x="-97.759" y="702.063" type="line"/>
+      <point x="-24.889" y="629.193" type="line"/>
+      <point x="-98" y="556.082" type="line"/>
+      <point x="-65.413" y="523.495" type="line"/>
+      <point x="7.698" y="596.606" type="line"/>
+      <point x="80.569" y="523.736" type="line"/>
+      <point x="112.77" y="555.937" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB above mark; zero advance; explicit top stack anchors</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>xabovecomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

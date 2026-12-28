@@ -2,14 +2,16 @@
 <glyph name="gacute" format="2">
   <advance width="594"/>
   <unicode hex="01F5"/>
+  <anchor x="160" y="-181" name="dotbelow"/>
+  <anchor x="608" y="726" name="top"/>
   <outline>
     <component base="g"/>
-    <component base="acutecomb" xOffset="241"/>
+    <component base="acutecomb" xOffset="306" yOffset="11"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

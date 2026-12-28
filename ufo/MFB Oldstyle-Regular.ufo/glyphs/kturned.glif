@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kturned" format="2">
+  <advance width="509"/>
+  <unicode hex="029E"/>
+  <anchor x="241.5" y="558" name="top"/>
+  <anchor x="241.5" y="-247" name="dotbelow"/>
+  <anchor x="241.5" y="234" name="center"/>
+  <anchor x="356.8" y="-247" name="palatalhook"/>
+  <anchor x="356.8" y="-247" name="retroflexhook"/>
+  <anchor x="241.5" y="-247" name="commaaccentbelow"/>
+  <anchor x="337.2" y="-264" name="attachcedilla"/>
+  <anchor x="369.8" y="-247" name="ogonek"/>
+  <outline>
+    <component base="k" xScale="-1" yScale="-1" xOffset="509" yOffset="468" identifier="A7B412C8"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Latin outline turned 180 degrees about x-height.</string>
+          <key>donor</key>
+          <string>k</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>A7B412C8</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

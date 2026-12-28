@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.060" format="2">
+  <advance width="652"/>
+  <anchor x="99.538" y="-195" name="attachcedilla"/>
+  <anchor x="445.118" y="234" name="center"/>
+  <anchor x="338.608" y="-178" name="commaaccentbelow"/>
+  <anchor x="338.608" y="-178" name="dotbelow"/>
+  <anchor x="115.593" y="-178" name="ogonek"/>
+  <anchor x="91.4" y="-178" name="palatalhook"/>
+  <anchor x="91.4" y="-178" name="retroflexhook"/>
+  <anchor x="558.594" y="643" name="top"/>
+  <outline>
+    <contour>
+      <point x="253.309" y="369"/>
+      <point x="285.309" y="387" type="curve"/>
+      <point x="175.699" y="-20" type="line"/>
+      <point x="173.787" y="-27.099"/>
+      <point x="172" y="-34.198"/>
+      <point x="170.213" y="-41.297" type="curve"/>
+      <point x="170.2" y="-41.349" type="line"/>
+      <point x="166.955" y="-54.233"/>
+      <point x="163.71" y="-67.116"/>
+      <point x="159.721" y="-80" type="curve"/>
+      <point x="154.771" y="-95.984"/>
+      <point x="144.76" y="-120"/>
+      <point x="132.391" y="-120" type="curve" smooth="yes"/>
+      <point x="120.345" y="-120"/>
+      <point x="102.251" y="-95"/>
+      <point x="68.122" y="-95" type="curve" smooth="yes"/>
+      <point x="37.004" y="-95"/>
+      <point x="23.975" y="-115"/>
+      <point x="24" y="-139" type="curve"/>
+      <point x="24.032" y="-171"/>
+      <point x="48.145" y="-192"/>
+      <point x="87.293" y="-192" type="curve" smooth="yes"/>
+      <point x="150.222" y="-192"/>
+      <point x="197.684" y="-136.546"/>
+      <point x="229.382" y="-80" type="curve" smooth="yes"/>
+      <point x="232.866" y="-73.785"/>
+      <point x="236.815" y="-67.569"/>
+      <point x="240.763" y="-61.354" type="curve"/>
+      <point x="240.77" y="-61.343" type="line"/>
+      <point x="249.525" y="-47.562"/>
+      <point x="258.278" y="-33.781"/>
+      <point x="261.969" y="-20" type="curve"/>
+      <point x="263.309" y="-15" type="line"/>
+      <point x="414.309" y="-15"/>
+      <point x="484.309" y="60"/>
+      <point x="526.309" y="122" type="curve"/>
+      <point x="579.309" y="200"/>
+      <point x="594.309" y="266"/>
+      <point x="594.309" y="318" type="curve" smooth="yes"/>
+      <point x="594.309" y="429"/>
+      <point x="527.309" y="482"/>
+      <point x="445.309" y="482" type="curve" smooth="yes"/>
+      <point x="423.309" y="482"/>
+      <point x="408.309" y="478"/>
+      <point x="394.309" y="474" type="curve"/>
+      <point x="436.309" y="631" type="line"/>
+      <point x="350.309" y="631" type="line"/>
+      <point x="300.309" y="445" type="line"/>
+      <point x="245.309" y="416"/>
+      <point x="204.309" y="386"/>
+      <point x="162.309" y="347" type="curve"/>
+      <point x="187.309" y="320" type="line"/>
+      <point x="219.309" y="346"/>
+    </contour>
+    <contour>
+      <point x="344.309" y="27"/>
+      <point x="274.309" y="25" type="curve"/>
+      <point x="381.309" y="426" type="line"/>
+      <point x="393.309" y="428"/>
+      <point x="403.309" y="430"/>
+      <point x="417.309" y="430" type="curve" smooth="yes"/>
+      <point x="459.309" y="430"/>
+      <point x="502.309" y="410"/>
+      <point x="502.309" y="314" type="curve" smooth="yes"/>
+      <point x="502.309" y="232"/>
+      <point x="470.309" y="143"/>
+      <point x="415.309" y="82" type="curve"/>
+      <point x="378.309" y="42"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.texRefinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Entire native p bowl retained above -20; a smooth tangent-matched bridge flows into the complete native j return, with the old p foot removed.</string>
+          <key>status</key>
+          <string>body proposal; source context and native gates open</string>
+        </dict>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>TS3</string>
+          <key>legacy_name</key>
+          <string>plhook</string>
+          <key>native_donor</key>
+          <string>native p bowl and native j lower-left return</string>
+          <key>slot</key>
+          <integer>60</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

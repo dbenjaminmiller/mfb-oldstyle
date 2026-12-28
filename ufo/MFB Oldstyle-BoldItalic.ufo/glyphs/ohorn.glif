@@ -2,6 +2,8 @@
 <glyph name="ohorn" format="2">
   <advance width="653"/>
   <unicode hex="01A1"/>
+  <anchor x="162" y="-5" name="dotbelow"/>
+  <anchor x="577" y="597" name="top"/>
   <outline>
     <contour>
       <point x="443" y="293" type="line"/>

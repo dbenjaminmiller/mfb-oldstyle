@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zedescender-cy" format="2">
+  <advance width="598"/>
+  <unicode hex="0498"/>
+  <anchor x="299" y="812" name="top"/>
+  <anchor x="299" y="-194" name="bottom"/>
+  <anchor x="299" y="-194" name="dotbelow"/>
+  <anchor x="299" y="360" name="center"/>
+  <outline>
+    <contour>
+      <point x="232.876" y="-208"/>
+      <point x="270.876" y="-208" type="curve" smooth="yes"/>
+      <point x="340.876" y="-208"/>
+      <point x="393.876" y="-177"/>
+      <point x="393.876" y="-123" type="curve" smooth="yes"/>
+      <point x="393.876" y="-83"/>
+      <point x="363.876" y="-54"/>
+      <point x="323.876" y="-54" type="curve" smooth="yes"/>
+      <point x="307.876" y="-54"/>
+      <point x="290.876" y="-59"/>
+      <point x="290.876" y="-59" type="curve"/>
+      <point x="306.632" y="-13.309" type="line"/>
+      <point x="481.109" y="-4.132"/>
+      <point x="562.732" y="94.98"/>
+      <point x="562.732" y="195" type="curve" smooth="yes"/>
+      <point x="562.732" y="295"/>
+      <point x="474.777" y="366"/>
+      <point x="348.841" y="383" type="curve"/>
+      <point x="469.779" y="399"/>
+      <point x="529.749" y="470"/>
+      <point x="529.749" y="565" type="curve" smooth="yes"/>
+      <point x="529.749" y="665"/>
+      <point x="419.805" y="734"/>
+      <point x="299.865" y="734" type="curve" smooth="yes"/>
+      <point x="229.901" y="734"/>
+      <point x="189.921" y="708"/>
+      <point x="151.941" y="708" type="curve" smooth="yes"/>
+      <point x="138.947" y="708"/>
+      <point x="123.955" y="721"/>
+      <point x="113.96" y="733.071" type="curve"/>
+      <point x="41.996" y="545" type="line"/>
+      <point x="72.981" y="529" type="line"/>
+      <point x="148.942" y="622"/>
+      <point x="225.903" y="689"/>
+      <point x="279.876" y="689" type="curve" smooth="yes"/>
+      <point x="379.187" y="689"/>
+      <point x="421.749" y="640"/>
+      <point x="421.749" y="560" type="curve" smooth="yes"/>
+      <point x="421.749" y="464"/>
+      <point x="340.845" y="405"/>
+      <point x="262.884" y="405" type="curve" smooth="yes"/>
+      <point x="187.922" y="405" type="line"/>
+      <point x="187.922" y="365" type="line"/>
+      <point x="266.882" y="365" type="line" smooth="yes"/>
+      <point x="411.754" y="365"/>
+      <point x="454.732" y="279"/>
+      <point x="454.732" y="194" type="curve" smooth="yes"/>
+      <point x="454.732" y="80"/>
+      <point x="349.84" y="45"/>
+      <point x="269.881" y="45" type="curve" smooth="yes"/>
+      <point x="179.926" y="45"/>
+      <point x="106.963" y="110"/>
+      <point x="65.984" y="213" type="curve"/>
+      <point x="35" y="192" type="line"/>
+      <point x="83.286" y="67.773"/>
+      <point x="171.406" y="-11.74"/>
+      <point x="275.414" y="-13.953" type="curve"/>
+      <point x="245.876" y="-84" type="line"/>
+      <point x="256.876" y="-90" type="line"/>
+      <point x="262.876" y="-89"/>
+      <point x="274.876" y="-87"/>
+      <point x="284.876" y="-87" type="curve" smooth="yes"/>
+      <point x="316.876" y="-87"/>
+      <point x="325.876" y="-106"/>
+      <point x="325.876" y="-124" type="curve" smooth="yes"/>
+      <point x="325.876" y="-157"/>
+      <point x="297.876" y="-174"/>
+      <point x="265.876" y="-174" type="curve" smooth="yes"/>
+      <point x="238.876" y="-174"/>
+      <point x="210.876" y="-162"/>
+      <point x="195.876" y="-155" type="curve"/>
+      <point x="178.876" y="-188" type="line"/>
+      <point x="202.876" y="-199"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>Ze-cy</string>
+          <key>recipe</key>
+          <string>Native base and native right-facing cedilla, joined under the lower bowl.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native base and native right-facing cedilla, joined under the lower bowl.</string>
+          <key>donor</key>
+          <string>Ze-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

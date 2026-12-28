@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.040" format="2">
+  <advance width="707"/>
+  <anchor x="240" y="-17" name="attachcedilla"/>
+  <anchor x="364" y="238" name="center"/>
+  <anchor x="259" y="0" name="commaaccentbelow"/>
+  <anchor x="259" y="0" name="dotbelow"/>
+  <anchor x="489" y="0" name="ogonek"/>
+  <anchor x="460.51" y="-0.718" name="palatalhook"/>
+  <anchor x="460.916" y="-0.718" name="retroflexhook"/>
+  <anchor x="490" y="747" name="top"/>
+  <outline>
+    <contour>
+      <point x="52.175" y="231.461"/>
+      <point x="52.175" y="124.776" type="curve"/>
+      <point x="52.174" y="42.718"/>
+      <point x="118.545" y="-14.225"/>
+      <point x="221.154" y="-14.225" type="curve" smooth="yes"/>
+      <point x="306.97" y="-14.225"/>
+      <point x="358.789" y="35.593"/>
+      <point x="391.301" y="84.003" type="curve"/>
+      <point x="391.1" y="75.543"/>
+      <point x="390.394" y="61.515"/>
+      <point x="390.393" y="53.422" type="curve"/>
+      <point x="390.394" y="20.533"/>
+      <point x="423.281" y="-8.128"/>
+      <point x="471.589" y="-8.128" type="curve" smooth="yes"/>
+      <point x="507.186" y="-8.128"/>
+      <point x="610.959" y="97.772"/>
+      <point x="660.877" y="149.072" type="curve"/>
+      <point x="618.307" y="172.104" type="line"/>
+      <point x="590.287" y="137"/>
+      <point x="530.262" y="63.546"/>
+      <point x="505.985" y="63.546" type="curve" smooth="yes"/>
+      <point x="501.718" y="63.546"/>
+      <point x="500.011" y="67.312"/>
+      <point x="500.012" y="72.576" type="curve"/>
+      <point x="500.011" y="77.635"/>
+      <point x="502.475" y="84.762"/>
+      <point x="505.846" y="94.515" type="curve" smooth="yes"/>
+      <point x="508.532" y="102.286"/>
+      <point x="511.794" y="111.724"/>
+      <point x="514.845" y="123.11" type="curve" smooth="yes"/>
+      <point x="678.801" y="735" type="line"/>
+      <point x="455.967" y="711.432" type="line"/>
+      <point x="442.493" y="664.93" type="line"/>
+      <point x="516.139" y="656.512"/>
+      <point x="522.66" y="650.523"/>
+      <point x="522.66" y="625.004" type="curve" smooth="yes"/>
+      <point x="522.66" y="623.771"/>
+      <point x="521.812" y="620.209"/>
+      <point x="506.811" y="564.227" type="curve" smooth="yes"/>
+      <point x="480.612" y="466.452" type="line"/>
+      <point x="460.149" y="477.419"/>
+      <point x="433.934" y="490"/>
+      <point x="391.734" y="490" type="curve" smooth="yes"/>
+      <point x="346.379" y="490"/>
+      <point x="306.102" y="479.172"/>
+      <point x="273.421" y="461.703" type="curve"/>
+      <point x="220" y="520"/>
+      <point x="180" y="530"/>
+      <point x="140" y="530" type="curve"/>
+      <point x="78" y="530"/>
+      <point x="30" y="505"/>
+      <point x="30" y="465" type="curve"/>
+      <point x="30" y="430"/>
+      <point x="55" y="410"/>
+      <point x="85" y="410" type="curve"/>
+      <point x="115" y="410"/>
+      <point x="139" y="435"/>
+      <point x="139" y="460" type="curve"/>
+      <point x="139" y="477"/>
+      <point x="130" y="488"/>
+      <point x="119" y="495" type="curve"/>
+      <point x="155" y="495"/>
+      <point x="181" y="458"/>
+      <point x="205.857" y="421.339" type="curve"/>
+      <point x="117.839" y="352.867"/>
+    </contour>
+    <contour>
+      <point x="428.124" y="269.599"/>
+      <point x="404.559" y="224.934" type="curve"/>
+      <point x="366.578" y="152.958"/>
+      <point x="309.15" y="46.446"/>
+      <point x="249.196" y="46.446" type="curve" smooth="yes"/>
+      <point x="203.256" y="46.446"/>
+      <point x="196.914" y="83.62"/>
+      <point x="196.914" y="111.213" type="curve" smooth="yes"/>
+      <point x="196.914" y="176.369"/>
+      <point x="228.228" y="275.393"/>
+      <point x="256.402" y="333.802" type="curve"/>
+      <point x="272.955" y="368.12"/>
+      <point x="316.733" y="439.352"/>
+      <point x="393.295" y="439.352" type="curve" smooth="yes"/>
+      <point x="425.957" y="439.352"/>
+      <point x="441.139" y="421.963"/>
+      <point x="441.138" y="380.901" type="curve"/>
+      <point x="441.139" y="332.342"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.040</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>TS3</string>
+          <key>legacy_name</key>
+          <string>dfronthook.var</string>
+          <key>native_donor</key>
+          <string>native d with an attached left-facing shoulder hook</string>
+          <key>slot</key>
+          <integer>40</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

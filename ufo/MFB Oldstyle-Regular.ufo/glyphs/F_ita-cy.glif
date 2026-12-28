@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Fita-cy" format="2">
+  <advance width="707"/>
+  <unicode hex="0472"/>
+  <anchor x="353.5" y="813" name="top"/>
+  <anchor x="353.5" y="0" name="bottom"/>
+  <anchor x="353.5" y="0" name="dotbelow"/>
+  <anchor x="353.5" y="360" name="center"/>
+  <outline>
+    <contour>
+      <point x="183" y="-14"/>
+      <point x="354" y="-14" type="curve" smooth="yes"/>
+      <point x="525" y="-14"/>
+      <point x="664" y="155"/>
+      <point x="664" y="361" type="curve" smooth="yes"/>
+      <point x="664" y="568"/>
+      <point x="524" y="735"/>
+      <point x="354" y="735" type="curve" smooth="yes"/>
+      <point x="183" y="735"/>
+      <point x="43" y="568"/>
+      <point x="43" y="361" type="curve" smooth="yes"/>
+      <point x="43" y="154"/>
+    </contour>
+    <contour>
+      <point x="461.769" y="26"/>
+      <point x="353" y="26" type="curve" smooth="yes"/>
+      <point x="245.175" y="26"/>
+      <point x="161.447" y="142.782"/>
+      <point x="155.355" y="338.87" type="curve"/>
+      <point x="551.641" y="338.87" type="line"/>
+      <point x="545.522" y="143.667"/>
+    </contour>
+    <contour>
+      <point x="544.698" y="580.321"/>
+      <point x="551.546" y="387.87" type="curve"/>
+      <point x="155.45" y="387.87" type="line"/>
+      <point x="162.267" y="581.193"/>
+      <point x="245.702" y="695"/>
+      <point x="353" y="695" type="curve" smooth="yes"/>
+      <point x="461.234" y="695"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB historical Cyrillic; visual reference only to Unicode, Noto, Old Standard, Monomakh.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

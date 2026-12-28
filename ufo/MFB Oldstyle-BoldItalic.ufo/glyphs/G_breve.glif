@@ -2,6 +2,8 @@
 <glyph name="Gbreve" format="2">
   <advance width="790"/>
   <unicode hex="011E"/>
+  <anchor x="286" y="-9" name="dotbelow"/>
+  <anchor x="703" y="944" name="top"/>
   <outline>
     <component base="G"/>
     <component base="brevecomb" xOffset="256" yOffset="247"/>

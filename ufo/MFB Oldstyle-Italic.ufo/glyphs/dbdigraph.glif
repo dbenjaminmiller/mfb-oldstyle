@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dbdigraph" format="2">
+  <advance width="707"/>
+  <unicode hex="0238"/>
+  <anchor x="153.753" y="-17" name="attachcedilla"/>
+  <anchor x="256.941" y="0" name="bottom"/>
+  <anchor x="321.516" y="241" name="center"/>
+  <anchor x="256.941" y="0" name="commaaccentbelow"/>
+  <anchor x="256.941" y="0" name="dotbelow"/>
+  <anchor x="447.514" y="0" name="ogonek"/>
+  <anchor x="408.6" y="-18" name="palatalhook"/>
+  <anchor x="408.6" y="-18" name="retroflexhook"/>
+  <anchor x="600" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="69" y="-14"/>
+      <point x="139" y="-14" type="curve" smooth="yes"/>
+      <point x="207" y="-14"/>
+      <point x="255" y="41"/>
+      <point x="287" y="94" type="curve"/>
+      <point x="284" y="61"/>
+      <point x="317" y="-14"/>
+      <point x="406.465" y="-14" type="curve" smooth="yes"/>
+      <point x="540.465" y="-14"/>
+      <point x="681.465" y="181"/>
+      <point x="681.465" y="336" type="curve" smooth="yes"/>
+      <point x="681.465" y="438"/>
+      <point x="619.465" y="483"/>
+      <point x="560.465" y="483" type="curve" smooth="yes"/>
+      <point x="519.465" y="483"/>
+      <point x="483.464" y="462"/>
+      <point x="454.696" y="422" type="curve"/>
+      <point x="537" y="729" type="line"/>
+      <point x="361" y="692" type="line"/>
+      <point x="353" y="664" type="line"/>
+      <point x="413" y="657"/>
+      <point x="419" y="649"/>
+      <point x="419" y="623" type="curve" smooth="yes"/>
+      <point x="419" y="613"/>
+      <point x="418" y="609"/>
+      <point x="404" y="556" type="curve"/>
+      <point x="376" y="452" type="line"/>
+      <point x="359" y="466"/>
+      <point x="337" y="482"/>
+      <point x="300" y="482" type="curve" smooth="yes"/>
+      <point x="166" y="482"/>
+      <point x="24" y="277"/>
+      <point x="24" y="128" type="curve" smooth="yes"/>
+      <point x="24" y="44"/>
+    </contour>
+    <contour>
+      <point x="474.464" y="30"/>
+      <point x="427.464" y="30" type="curve" smooth="yes"/>
+      <point x="392.464" y="30"/>
+      <point x="369.464" y="53"/>
+      <point x="369.464" y="91" type="curve" smooth="yes"/>
+      <point x="369.464" y="139"/>
+      <point x="406.464" y="276"/>
+      <point x="441.464" y="348" type="curve"/>
+      <point x="471.464" y="410"/>
+      <point x="504.464" y="432"/>
+      <point x="536.465" y="432" type="curve" smooth="yes"/>
+      <point x="570.465" y="432"/>
+      <point x="588.465" y="407"/>
+      <point x="588.465" y="352" type="curve" smooth="yes"/>
+      <point x="588.465" y="284"/>
+      <point x="560.465" y="190"/>
+      <point x="543.465" y="146" type="curve"/>
+      <point x="515.465" y="73"/>
+    </contour>
+    <contour>
+      <point x="227" y="37"/>
+      <point x="162" y="37" type="curve" smooth="yes"/>
+      <point x="123" y="37"/>
+      <point x="117" y="77"/>
+      <point x="117" y="106" type="curve" smooth="yes"/>
+      <point x="117" y="174"/>
+      <point x="149" y="273"/>
+      <point x="178" y="331" type="curve" smooth="yes"/>
+      <point x="196" y="367"/>
+      <point x="240" y="441"/>
+      <point x="301" y="441" type="curve" smooth="yes"/>
+      <point x="332" y="441"/>
+      <point x="348" y="422"/>
+      <point x="348" y="380" type="curve" smooth="yes"/>
+      <point x="348" y="340"/>
+      <point x="333" y="275"/>
+      <point x="307" y="218" type="curve"/>
+      <point x="274" y="146"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native adjacent bowls with their central inclined stems aligned at y300; exact upper and lower joins require individual visual refinement.</string>
+          <key>donor</key>
+          <string>('d', 'b')</string>
+          <key>status</key>
+          <string>initial shared-body construction; anatomy/counter/joins and context review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

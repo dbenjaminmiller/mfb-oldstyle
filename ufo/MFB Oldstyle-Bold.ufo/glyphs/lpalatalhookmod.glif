@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lpalatalhookmod" format="2">
+  <advance width="263"/>
+  <unicode hex="1DAA"/>
+  <anchor x="132" y="198" name="dotbelow"/>
+  <anchor x="132" y="918" name="top"/>
+  <outline>
+    <contour>
+      <point x="178.124" y="374.974"/>
+      <point x="178.124" y="396.821" type="curve" smooth="yes"/>
+      <point x="178.124" y="841.5" type="line"/>
+      <point x="37.744" y="821.447" type="line"/>
+      <point x="37.744" y="784.26" type="line"/>
+      <point x="85.503" y="776.292"/>
+      <point x="92.223" y="774.373"/>
+      <point x="92.223" y="735.295" type="curve" smooth="yes"/>
+      <point x="92.223" y="396.838" type="line" smooth="yes"/>
+      <point x="92.223" y="369.9"/>
+      <point x="89.845" y="357.162"/>
+      <point x="57.145" y="357.162" type="curve" smooth="yes"/>
+      <point x="37.227" y="357.162" type="line"/>
+      <point x="37.227" y="327" type="line"/>
+      <point x="166.534" y="327" type="line"/>
+      <point x="166.534" y="306.902" type="line" smooth="yes"/>
+      <point x="166.534" y="263.417"/>
+      <point x="161.197" y="244.368"/>
+      <point x="155.567" y="244.368" type="curve" smooth="yes"/>
+      <point x="145.506" y="244.368"/>
+      <point x="144.808" y="282.498"/>
+      <point x="111.468" y="282.498" type="curve" smooth="yes"/>
+      <point x="86.109" y="282.498"/>
+      <point x="64.024" y="263.621"/>
+      <point x="64.024" y="235.203" type="curve" smooth="yes"/>
+      <point x="64.024" y="209.269"/>
+      <point x="91.45" y="193.3"/>
+      <point x="122.668" y="193.3" type="curve" smooth="yes"/>
+      <point x="159.558" y="193.3"/>
+      <point x="225.774" y="218.106"/>
+      <point x="225.774" y="342.63" type="curve" smooth="yes"/>
+      <point x="225.774" y="372.671" type="line"/>
+      <point x="183.399" y="372.671"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+1D85 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>lpalatalhook</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

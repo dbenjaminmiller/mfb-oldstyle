@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.114" format="2">
+  <advance width="633"/>
+  <anchor x="226" y="-3" name="attachcedilla"/>
+  <anchor x="294" y="238" name="center"/>
+  <anchor x="226" y="0" name="commaaccentbelow"/>
+  <anchor x="226" y="0" name="dotbelow"/>
+  <anchor x="534" y="0" name="ogonek"/>
+  <anchor x="312.357" y="-18.718" name="palatalhook"/>
+  <anchor x="312.764" y="-18.718" name="retroflexhook"/>
+  <anchor x="364" y="515" name="top"/>
+  <outline>
+    <contour>
+      <point x="329.265" y="483.637" type="curve"/>
+      <point x="43.862" y="0" type="line"/>
+      <point x="584.292" y="0" type="line"/>
+      <point x="401.767" y="502.972" type="line"/>
+      <point x="384.211" y="498.466"/>
+      <point x="354.086" y="487.01"/>
+    </contour>
+    <contour>
+      <point x="442.068" y="39.95" type="line"/>
+      <point x="134.834" y="39.95" type="line"/>
+      <point x="329.55" y="413.682" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.114</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>TS3:114</string>
+          <key>legacy_name</key>
+          <string>delta.sc.ipa</string>
+          <key>native_donor</key>
+          <string>delta.sc</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

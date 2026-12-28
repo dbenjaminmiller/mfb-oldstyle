@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildeoverlaycomb" format="2">
+  <advance width="0"/>
+  <unicode hex="0334"/>
+  <anchor x="0" y="234" name="_center"/>
+  <anchor x="0" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="31.5" y="176"/>
+      <point x="66.5" y="176" type="curve" smooth="yes"/>
+      <point x="98.5" y="176"/>
+      <point x="123.5" y="217"/>
+      <point x="140.5" y="276" type="curve"/>
+      <point x="105.5" y="288" type="line"/>
+      <point x="100.5" y="269"/>
+      <point x="89.5" y="241"/>
+      <point x="70.5" y="241" type="curve" smooth="yes"/>
+      <point x="44.5" y="241"/>
+      <point x="-32.5" y="293"/>
+      <point x="-67.5" y="293" type="curve" smooth="yes"/>
+      <point x="-99.5" y="293"/>
+      <point x="-123.5" y="252"/>
+      <point x="-140.5" y="193" type="curve"/>
+      <point x="-105.5" y="182" type="line"/>
+      <point x="-100.5" y="200"/>
+      <point x="-90.5" y="228"/>
+      <point x="-71.5" y="228" type="curve" smooth="yes"/>
+      <point x="-45.5" y="228"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB overlay; requires base center anchor at ink midpoint and y=234</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

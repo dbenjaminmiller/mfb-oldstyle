@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="toneContour.r.end.3" format="2">
+  <advance width="118"/>
+  <anchor x="59" y="738" name="top"/>
+  <anchor x="59" y="-12" name="bottom"/>
+  <anchor x="59" y="-12" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="81" y="0" type="line"/>
+      <point x="81" y="721" type="line"/>
+      <point x="37" y="721" type="line"/>
+      <point x="37" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Five native-weight Chao level-tone letters; common baseline and staff height721</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.contour-tone</key>
+        <dict>
+          <key>construction</key>
+          <string>Native43-unit contour and44-unit staff; contextual continuous segment.</string>
+          <key>review</key>
+          <string>Source proposal; optical and native checks required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vcurl" format="2">
+  <advance width="494"/>
+  <unicode hex="2C74"/>
+  <anchor x="262.622" y="-17" name="attachcedilla"/>
+  <anchor x="270.92" y="-1.857" name="bottom"/>
+  <anchor x="271.366" y="241" name="center"/>
+  <anchor x="270.92" y="-1.857" name="commaaccentbelow"/>
+  <anchor x="115" y="-2" name="dotbelow"/>
+  <anchor x="265.806" y="-1.857" name="ogonek"/>
+  <anchor x="257.43" y="-1.857" name="palatalhook"/>
+  <anchor x="257.43" y="-1.857" name="retroflexhook"/>
+  <anchor x="417" y="503" name="top"/>
+  <outline>
+    <contour>
+      <point x="187" y="64"/>
+      <point x="187" y="82" type="curve" smooth="yes"/>
+      <point x="187" y="116"/>
+      <point x="192" y="181"/>
+      <point x="202" y="247" type="curve"/>
+      <point x="280" y="276"/>
+      <point x="340" y="325"/>
+      <point x="340" y="396" type="curve" smooth="yes"/>
+      <point x="340" y="455"/>
+      <point x="313" y="490"/>
+      <point x="248" y="490" type="curve" smooth="yes"/>
+      <point x="191" y="490"/>
+      <point x="152" y="382"/>
+      <point x="129" y="273" type="curve"/>
+      <point x="91" y="263"/>
+      <point x="52" y="258"/>
+      <point x="17" y="258" type="curve"/>
+      <point x="13" y="214" type="line"/>
+      <point x="47" y="214"/>
+      <point x="83" y="217"/>
+      <point x="119" y="224" type="curve"/>
+      <point x="109" y="164"/>
+      <point x="104" y="108"/>
+      <point x="104" y="77" type="curve" smooth="yes"/>
+      <point x="104" y="26"/>
+      <point x="146" y="-14"/>
+      <point x="199" y="-14" type="curve" smooth="yes"/>
+      <point x="275" y="-14"/>
+      <point x="369" y="67"/>
+      <point x="429" y="216" type="curve"/>
+      <point x="449" y="266"/>
+      <point x="474" y="346"/>
+      <point x="474" y="401" type="curve" smooth="yes"/>
+      <point x="474" y="450"/>
+      <point x="454" y="482"/>
+      <point x="420" y="482" type="curve" smooth="yes"/>
+      <point x="395" y="482"/>
+      <point x="373" y="464"/>
+      <point x="373" y="432" type="curve" smooth="yes"/>
+      <point x="373" y="391"/>
+      <point x="409" y="366"/>
+      <point x="409" y="322" type="curve" smooth="yes"/>
+      <point x="409" y="286"/>
+      <point x="385" y="217"/>
+      <point x="353" y="165" type="curve"/>
+      <point x="323" y="116"/>
+      <point x="276" y="39"/>
+      <point x="222" y="39" type="curve" smooth="yes"/>
+      <point x="192" y="39"/>
+    </contour>
+    <contour>
+      <point x="261" y="328"/>
+      <point x="211" y="303" type="curve"/>
+      <point x="226" y="381"/>
+      <point x="246" y="448"/>
+      <point x="269" y="448" type="curve" smooth="yes"/>
+      <point x="285" y="448"/>
+      <point x="296" y="427"/>
+      <point x="296" y="396" type="curve" smooth="yes"/>
+      <point x="296" y="360"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native optical V body with a complete high curled left stroke and an exposed continuous eye; the old serif and stem cap are removed before the counter is cut.</string>
+          <key>donor</key>
+          <string>v.sc</string>
+          <key>status</key>
+          <string>complete-scope initial drawing; all refinement and native review remain pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF09" format="2">
+  <advance width="403"/>
+  <unicode hex="1DF09"/>
+  <anchor x="204" y="813" name="top"/>
+  <anchor x="204" y="-174" name="dotbelow"/>
+  <anchor x="204" y="-174" name="bottom"/>
+  <anchor x="204" y="234" name="center"/>
+  <anchor x="246.3" y="-174" name="palatalhook"/>
+  <anchor x="246.3" y="-174" name="retroflexhook"/>
+  <anchor x="204" y="-174" name="commaaccentbelow"/>
+  <anchor x="238.611" y="-191" name="attachcedilla"/>
+  <anchor x="271.263" y="-174" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="183" y="-94"/>
+      <point x="183" y="-28" type="curve" smooth="yes"/>
+      <point x="183" y="425" type="line"/>
+      <point x="315" y="425" type="line"/>
+      <point x="315" y="468" type="line"/>
+      <point x="182" y="468" type="line"/>
+      <point x="182" y="470" type="line"/>
+      <point x="182.001" y="470" type="line"/>
+      <point x="182.097" y="579.996"/>
+      <point x="230.162" y="662"/>
+      <point x="257" y="662" type="curve" smooth="yes"/>
+      <point x="274" y="662"/>
+      <point x="286" y="627"/>
+      <point x="319" y="627" type="curve" smooth="yes"/>
+      <point x="347" y="627"/>
+      <point x="374" y="651"/>
+      <point x="374" y="680" type="curve" smooth="yes"/>
+      <point x="374" y="710"/>
+      <point x="346" y="732"/>
+      <point x="307" y="732" type="curve" smooth="yes"/>
+      <point x="242.439" y="732"/>
+      <point x="100.664" y="666.89"/>
+      <point x="99.016" y="472" type="curve"/>
+      <point x="99" y="472" type="line"/>
+      <point x="99" y="468" type="line"/>
+      <point x="56.68" y="468" type="line"/>
+      <point x="48.986" y="463.688"/>
+      <point x="41.34" y="460.447"/>
+      <point x="34" y="458" type="curve"/>
+      <point x="34" y="425" type="line"/>
+      <point x="99" y="425" type="line"/>
+      <point x="99" y="22" type="line" smooth="yes"/>
+      <point x="99" y="-154"/>
+      <point x="207" y="-188"/>
+      <point x="252" y="-188" type="curve" smooth="yes"/>
+      <point x="289" y="-188"/>
+      <point x="322" y="-165"/>
+      <point x="322" y="-129" type="curve" smooth="yes"/>
+      <point x="322" y="-97"/>
+      <point x="297" y="-76"/>
+      <point x="268" y="-76" type="curve" smooth="yes"/>
+      <point x="224" y="-76"/>
+      <point x="220" y="-123"/>
+      <point x="205" y="-123" type="curve" smooth="yes"/>
+      <point x="194" y="-123"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native hooked t upper head/crossbar and a continuous lower retroflex return joined at the true upright.</string>
+          <key>donor</key>
+          <string>thook</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

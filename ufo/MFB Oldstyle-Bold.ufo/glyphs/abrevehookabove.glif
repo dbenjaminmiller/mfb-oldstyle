@@ -2,6 +2,8 @@
 <glyph name="abrevehookabove" format="2">
   <advance width="550"/>
   <unicode hex="1EB3"/>
+  <anchor x="263" y="-9" name="dotbelow"/>
+  <anchor x="274" y="986" name="top"/>
   <outline>
     <component base="a"/>
     <component base="brevecomb_hookabovecomb" xOffset="130" yOffset="17"/>

@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rmiddletildeturned" format="2">
+  <advance width="578"/>
+  <unicode hex="AB68"/>
+  <anchor x="96" y="-10" name="attachcedilla"/>
+  <anchor x="204" y="-8" name="bottom"/>
+  <anchor x="272" y="245" name="center"/>
+  <anchor x="204" y="-8" name="commaaccentbelow"/>
+  <anchor x="184" y="-8" name="dotbelow"/>
+  <anchor x="342" y="0" name="ogonek"/>
+  <anchor x="323.788" y="-0.718" name="palatalhook"/>
+  <anchor x="324.195" y="-0.718" name="retroflexhook"/>
+  <anchor x="499" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="490.356" y="428.307"/>
+      <point x="512" y="482" type="curve"/>
+      <point x="394" y="482" type="line"/>
+      <point x="376.712" y="448.088"/>
+      <point x="350.525" y="397.375"/>
+      <point x="319.868" y="344.596" type="curve"/>
+      <point x="303.133" y="349.276"/>
+      <point x="287.282" y="352.5"/>
+      <point x="273.911" y="352.5" type="curve" smooth="yes"/>
+      <point x="223.74" y="352.5"/>
+      <point x="163.535" y="294.54"/>
+      <point x="132" y="265.14" type="curve"/>
+      <point x="182.17" y="253.38" type="line"/>
+      <point x="206.539" y="273.54"/>
+      <point x="225.174" y="290.34"/>
+      <point x="243.808" y="290.34" type="curve" smooth="yes"/>
+      <point x="253.262" y="290.34"/>
+      <point x="266.614" y="287.105"/>
+      <point x="281.989" y="282.412" type="curve"/>
+      <point x="227.9" y="198.199"/>
+      <point x="166.681" y="123.685"/>
+      <point x="117" y="121" type="curve" smooth="yes"/>
+      <point x="80" y="119"/>
+      <point x="24" y="99"/>
+      <point x="24" y="34" type="curve" smooth="yes"/>
+      <point x="24" y="5"/>
+      <point x="50" y="-15"/>
+      <point x="85" y="-15" type="curve" smooth="yes"/>
+      <point x="137" y="-15"/>
+      <point x="159" y="7"/>
+      <point x="176" y="24" type="curve" smooth="yes"/>
+      <point x="232" y="80"/>
+      <point x="248" y="146"/>
+      <point x="291" y="212" type="curve"/>
+      <point x="275" y="161"/>
+      <point x="254" y="98"/>
+      <point x="254" y="48" type="curve" smooth="yes"/>
+      <point x="254" y="8"/>
+      <point x="289" y="-8"/>
+      <point x="328" y="-8" type="curve" smooth="yes"/>
+      <point x="401" y="-8"/>
+      <point x="481" y="88"/>
+      <point x="534" y="158" type="curve"/>
+      <point x="489" y="182" type="line"/>
+      <point x="457" y="141"/>
+      <point x="394" y="59"/>
+      <point x="375" y="59" type="curve" smooth="yes"/>
+      <point x="372" y="59"/>
+      <point x="368" y="62"/>
+      <point x="368" y="64" type="curve" smooth="yes"/>
+      <point x="368" y="67"/>
+      <point x="369" y="73"/>
+      <point x="371" y="80" type="curve"/>
+      <point x="384.612" y="129.179"/>
+      <point x="403.43" y="187.805"/>
+      <point x="424.66" y="249.022" type="curve"/>
+      <point x="474.412" y="259.832"/>
+      <point x="541.491" y="324.854"/>
+      <point x="552" y="334.86" type="curve"/>
+      <point x="501.829" y="346.62" type="line"/>
+      <point x="484.837" y="332.067"/>
+      <point x="463.076" y="313.323"/>
+      <point x="446.331" y="310.132" type="curve"/>
+      <point x="467.673" y="369.071"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic tilde through measured body ink at full accent weight; authored body remains exact outside crossing.</string>
+          <key>donor</key>
+          <string>633</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>rmiddletildeturned</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native rturned body; native tilde at285, span380.0, height100. Projection and crossing voids receive individual optical review.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

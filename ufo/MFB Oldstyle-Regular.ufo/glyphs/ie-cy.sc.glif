@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ie-cy.sc" format="2">
+  <advance width="514"/>
+  <anchor x="226" y="-17" name="attachcedilla"/>
+  <anchor x="240" y="0" name="dotbelow"/>
+  <anchor x="305" y="0" name="ogonek"/>
+  <anchor x="234" y="558" name="top"/>
+  <anchor x="233.2" y="-8" name="palatalhook"/>
+  <anchor x="233.2" y="-8" name="retroflexhook"/>
+  <anchor x="240" y="0" name="bottom"/>
+  <anchor x="257" y="250.5" name="center"/>
+  <outline>
+    <component base="e.sc" identifier="A9A7C7A0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=e.sc</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=e.sc</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>uppercase</key>
+          <string>0415</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>donor</key>
+          <string>e.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>A9A7C7A0</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

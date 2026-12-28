@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Glottalstopsmall" format="2">
+  <advance width="507"/>
+  <unicode hex="0241"/>
+  <anchor x="154.028" y="-3" name="attachcedilla"/>
+  <anchor x="154.028" y="0" name="bottom"/>
+  <anchor x="218.604" y="241" name="center"/>
+  <anchor x="154.028" y="0" name="commaaccentbelow"/>
+  <anchor x="154.028" y="0" name="dotbelow"/>
+  <anchor x="232.94" y="0" name="ogonek"/>
+  <anchor x="144.1" y="0" name="palatalhook"/>
+  <anchor x="144.1" y="0" name="retroflexhook"/>
+  <anchor x="493" y="747" name="top"/>
+  <outline>
+    <component base="glottalstop" identifier="6208336F"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=glottalstop</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=glottalstop</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>6208336F</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

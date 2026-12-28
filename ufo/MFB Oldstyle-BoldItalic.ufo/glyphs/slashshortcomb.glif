@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slashshortcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="0337"/>
+  <anchor x="15" y="241" name="_center"/>
+  <anchor x="15" y="241" name="center"/>
+  <outline>
+    <contour>
+      <point x="-193.968" y="-67.094" type="curve"/>
+      <point x="-185.104" y="-64.71" type="line"/>
+      <point x="-145.842" y="-64.71" type="line" smooth="yes"/>
+      <point x="-142.077" y="-64.71"/>
+      <point x="-138.486" y="-61.679"/>
+      <point x="-134.805" y="-55.561" type="curve"/>
+      <point x="223.59" y="518.483" type="line"/>
+      <point x="223.59" y="518.483"/>
+      <point x="230.518" y="529.779"/>
+      <point x="230.389" y="530.342" type="curve"/>
+      <point x="229.576" y="533.779"/>
+      <point x="227.707" y="536.413"/>
+      <point x="224.788" y="538.248" type="curve"/>
+      <point x="215.829" y="535.856" type="line"/>
+      <point x="175.3" y="535.856" type="line" smooth="yes"/>
+      <point x="171.57" y="535.856"/>
+      <point x="167.925" y="532.76"/>
+      <point x="164.193" y="526.547" type="curve"/>
+      <point x="-192.836" y="-47.524" type="line"/>
+      <point x="-192.836" y="-47.524"/>
+      <point x="-199.664" y="-58.664"/>
+      <point x="-199.523" y="-59.276" type="curve"/>
+      <point x="-198.714" y="-62.686"/>
+      <point x="-196.859" y="-65.289"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic overlay sign; projected bars retain the native15-degree end slope and horizontal axis.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>slashshortcomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Uniform native slash angle and terminal cuts; reduced short overlay receives4-unit optical expansion. Zero advance preserved.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

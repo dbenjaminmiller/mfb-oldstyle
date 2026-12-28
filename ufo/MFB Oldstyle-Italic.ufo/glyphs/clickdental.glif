@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clickdental" format="2">
+  <advance width="331"/>
+  <unicode hex="01C0"/>
+  <anchor x="71.6" y="0" name="attachcedilla"/>
+  <anchor x="71.5" y="0" name="bottom"/>
+  <anchor x="136.076" y="241" name="center"/>
+  <anchor x="71.5" y="0" name="commaaccentbelow"/>
+  <anchor x="11" y="0" name="dotbelow"/>
+  <anchor x="82.983" y="0" name="ogonek"/>
+  <anchor x="71" y="-21" name="palatalhook"/>
+  <anchor x="71" y="-21" name="retroflexhook"/>
+  <anchor x="382" y="733" name="top"/>
+  <outline>
+    <contour>
+      <point x="40" y="0" type="line"/>
+      <point x="103" y="0" type="line"/>
+      <point x="296.191" y="721" type="line"/>
+      <point x="233.191" y="721" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Inclined dental-click rule with flat ends, shared compact-mark weight and no serifs.</string>
+          <key>donor</key>
+          <string>native43-unit rule</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native63-unit full-size bar weight at15degrees; clear diagnostic crossbar projection, without capital serifs.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

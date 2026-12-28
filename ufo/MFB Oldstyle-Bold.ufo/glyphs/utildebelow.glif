@@ -2,9 +2,10 @@
 <glyph name="utildebelow" format="2">
   <advance width="632"/>
   <unicode hex="1E75"/>
+  <anchor x="325" y="-211" name="dotbelow"/>
   <outline>
     <component base="u"/>
-    <component base="tildebelowcomb" xOffset="164"/>
+    <component base="tildebelowcomb" xOffset="164" yOffset="-9"/>
   </outline>
   <lib>
     <dict>

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildedoublecomb.spanup550" format="2">
+  <advance width="0"/>
+  <anchor x="0" y="494" name="_top"/>
+  <anchor x="206.321" y="1264" name="top"/>
+  <outline>
+    <contour>
+      <point x="410.966" y="1117"/>
+      <point x="490.682" y="1117" type="curve" smooth="yes"/>
+      <point x="592.817" y="1117"/>
+      <point x="699.934" y="1207.865"/>
+      <point x="717.372" y="1221.162" type="curve"/>
+      <point x="645.13" y="1233.351" type="line"/>
+      <point x="612.746" y="1212.297"/>
+      <point x="582.852" y="1185.703"/>
+      <point x="538.013" y="1185.703" type="curve" smooth="yes"/>
+      <point x="473.244" y="1185.703"/>
+      <point x="328.76" y="1240"/>
+      <point x="246.553" y="1240" type="curve" smooth="yes"/>
+      <point x="151.892" y="1240"/>
+      <point x="64.703" y="1171.297"/>
+      <point x="17.372" y="1135.838" type="curve"/>
+      <point x="89.614" y="1123.649" type="line"/>
+      <point x="129.472" y="1150.243"/>
+      <point x="161.856" y="1171.297"/>
+      <point x="199.223" y="1171.297" type="curve" smooth="yes"/>
+      <point x="259.009" y="1171.297"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Above-spanning mark raised by an additional 550 units to clear both letters, including the following dot or ascender.</string>
+          <key>donor</key>
+          <string>tildedoublecomb</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

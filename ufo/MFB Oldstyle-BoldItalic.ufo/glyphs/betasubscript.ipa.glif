@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="betasubscript.ipa" format="2">
+  <advance width="564"/>
+  <anchor x="316.035" y="-272.6" name="dotbelow"/>
+  <anchor x="231.035" y="380.7" name="top"/>
+  <outline>
+    <contour>
+      <point x="488.827" y="368.7"/>
+      <point x="376.587" y="368.7" type="curve" smooth="yes"/>
+      <point x="267.742" y="368.7"/>
+      <point x="233.132" y="281.254"/>
+      <point x="195.796" y="141.912" type="curve" smooth="yes"/>
+      <point x="89.373" y="-255.262" type="line"/>
+      <point x="44.559" y="-255.262" type="line"/>
+      <point x="36.825" y="-286.5" type="line"/>
+      <point x="216.681" y="-286.5" type="line"/>
+      <point x="224.407" y="-255.262" type="line"/>
+      <point x="172.745" y="-255.262" type="line"/>
+      <point x="186.53" y="-217.631"/>
+      <point x="190.572" y="-172.081"/>
+      <point x="213.171" y="-124.448" type="curve"/>
+      <point x="226.091" y="-147.014"/>
+      <point x="254.082" y="-159.958"/>
+      <point x="291.661" y="-159.958" type="curve" smooth="yes"/>
+      <point x="389.034" y="-159.958"/>
+      <point x="522.456" y="-73.483"/>
+      <point x="522.456" y="30.993" type="curve" smooth="yes"/>
+      <point x="522.456" y="87.422"/>
+      <point x="487.615" y="120.157"/>
+      <point x="423.587" y="136.171" type="curve"/>
+      <point x="486.866" y="165.674"/>
+      <point x="527.176" y="228.701"/>
+      <point x="527.176" y="284.342" type="curve" smooth="yes"/>
+      <point x="527.176" y="336.49"/>
+    </contour>
+    <contour>
+      <point x="214.493" y="-99.6"/>
+      <point x="219.744" y="-80" type="curve"/>
+      <point x="279.311" y="142.305" type="line" smooth="yes"/>
+      <point x="308.839" y="252.504"/>
+      <point x="331.279" y="329.679"/>
+      <point x="364.758" y="329.679" type="curve" smooth="yes"/>
+      <point x="427.836" y="329.679"/>
+      <point x="437.263" y="311.684"/>
+      <point x="437.263" y="279.916" type="curve" smooth="yes"/>
+      <point x="437.263" y="236.516"/>
+      <point x="404.065" y="185.968"/>
+      <point x="362.649" y="163.837" type="curve" smooth="yes"/>
+      <point x="345.739" y="154.801"/>
+      <point x="328.115" y="148.012"/>
+      <point x="313.153" y="148.012" type="curve" smooth="yes"/>
+      <point x="295.962" y="148.012"/>
+      <point x="282.943" y="135.192"/>
+      <point x="282.943" y="120.033" type="curve" smooth="yes"/>
+      <point x="282.943" y="105.508"/>
+      <point x="292.945" y="94.504"/>
+      <point x="309.125" y="94.504" type="curve" smooth="yes"/>
+      <point x="328.894" y="94.504"/>
+      <point x="343.635" y="97.124"/>
+      <point x="365.293" y="97.124" type="curve" smooth="yes"/>
+      <point x="406.179" y="97.124"/>
+      <point x="428.812" y="76.559"/>
+      <point x="428.813" y="37.872" type="curve"/>
+      <point x="428.813" y="-33.694"/>
+      <point x="382.462" y="-120.825"/>
+      <point x="309.714" y="-120.825" type="curve" smooth="yes"/>
+      <point x="280.784" y="-120.825"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Opt-in IPA form for U+1D66; current native beta-latin, 0.70 reduction,5-unit optical compensation,baseline-150.</string>
+          <key>donor</key>
+          <string>beta-latin</string>
+          <key>status</key>
+          <string>source helper; native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>betasubscript.ipa</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

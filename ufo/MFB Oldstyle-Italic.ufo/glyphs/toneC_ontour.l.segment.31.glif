@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="toneContour.l.segment.31" format="2">
+  <advance width="277"/>
+  <anchor x="100.904" y="0" name="bottom"/>
+  <anchor x="100.904" y="0" name="dotbelow"/>
+  <anchor x="298.651" y="738" name="top"/>
+  <outline>
+    <contour>
+      <point x="446.952" y="694.338"/>
+      <point x="448.335" y="699.5" type="curve"/>
+      <point x="451.516" y="711.374"/>
+      <point x="444.47" y="721"/>
+      <point x="432.596" y="721" type="curve" smooth="yes"/>
+      <point x="425.883" y="721"/>
+      <point x="419.064" y="717.924"/>
+      <point x="413.831" y="713.104" type="curve"/>
+      <point x="413.677" y="712.962" type="line"/>
+      <point x="46.127" y="374.224" type="line"/>
+      <point x="42.038" y="370.501"/>
+      <point x="38.898" y="365.717"/>
+      <point x="37.5" y="360.5" type="curve" smooth="yes"/>
+      <point x="34.318" y="348.626"/>
+      <point x="41.365" y="339"/>
+      <point x="53.239" y="339" type="curve" smooth="yes"/>
+      <point x="60.016" y="339"/>
+      <point x="66.901" y="342.136"/>
+      <point x="72.155" y="347.036" type="curve"/>
+      <point x="439.706" y="685.773" type="line"/>
+      <point x="439.839" y="685.896" type="line"/>
+      <point x="443.864" y="689.602"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.contour-tone</key>
+        <dict>
+          <key>construction</key>
+          <string>Native43-unit contour and44-unit staff; contextual continuous segment.</string>
+          <key>review</key>
+          <string>Source proposal; optical and native checks required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native15-degree geometric axis; horizontal levels, stroke area and original advance retained. Individual reading and pair clearance required.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ushort-cy" format="2">
+  <advance width="704"/>
+  <unicode hex="040E"/>
+  <anchor x="242" y="-3" name="bottom"/>
+  <anchor x="338" y="360" name="center"/>
+  <anchor x="208" y="-8" name="dotbelow"/>
+  <anchor x="498.413" y="959" name="top"/>
+  <outline>
+    <contour>
+      <point x="385" y="721" type="line"/>
+      <point x="60" y="721" type="line"/>
+      <point x="48" y="676" type="line"/>
+      <point x="97" y="676"/>
+      <point x="129" y="668"/>
+      <point x="144" y="607" type="curve"/>
+      <point x="253" y="174" type="line"/>
+      <point x="207" y="110"/>
+      <point x="141" y="45"/>
+      <point x="117" y="45" type="curve" smooth="yes"/>
+      <point x="89" y="45"/>
+      <point x="92" y="125"/>
+      <point x="52" y="125" type="curve" smooth="yes"/>
+      <point x="7" y="125"/>
+      <point x="-10" y="85"/>
+      <point x="-10" y="55" type="curve" smooth="yes"/>
+      <point x="-10" y="15"/>
+      <point x="31" y="-17"/>
+      <point x="79" y="-17" type="curve" smooth="yes"/>
+      <point x="154" y="-17"/>
+      <point x="231" y="71"/>
+      <point x="292" y="150" type="curve"/>
+      <point x="626" y="583" type="line"/>
+      <point x="685" y="660"/>
+      <point x="732" y="664"/>
+      <point x="779" y="677" type="curve"/>
+      <point x="789" y="721" type="line"/>
+      <point x="498" y="721" type="line"/>
+      <point x="486" y="676" type="line"/>
+      <point x="572" y="676"/>
+      <point x="583" y="662"/>
+      <point x="583" y="649" type="curve" smooth="yes"/>
+      <point x="583" y="624"/>
+      <point x="573" y="619"/>
+      <point x="548" y="584" type="curve"/>
+      <point x="364" y="328" type="line"/>
+      <point x="294" y="608" type="line" smooth="yes"/>
+      <point x="281" y="660"/>
+      <point x="279" y="676"/>
+      <point x="375" y="676" type="curve"/>
+    </contour>
+    <contour>
+      <point x="599" y="845"/>
+      <point x="641" y="929" type="curve"/>
+      <point x="605" y="929" type="line"/>
+      <point x="578" y="882"/>
+      <point x="537" y="860"/>
+      <point x="472" y="860" type="curve" smooth="yes"/>
+      <point x="407" y="860"/>
+      <point x="377" y="882"/>
+      <point x="375" y="929" type="curve"/>
+      <point x="339" y="929" type="line"/>
+      <point x="337" y="845"/>
+      <point x="373" y="789"/>
+      <point x="453" y="789" type="curve" smooth="yes"/>
+      <point x="533" y="789"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>U-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>040E</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>U-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Ushort-cy</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

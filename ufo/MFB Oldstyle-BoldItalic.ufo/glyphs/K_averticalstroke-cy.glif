@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kaverticalstroke-cy" format="2">
+  <advance width="779"/>
+  <unicode hex="049C"/>
+  <anchor x="357.493" y="0" name="bottom"/>
+  <anchor x="453.954" y="360" name="center"/>
+  <anchor x="297" y="0" name="dotbelow"/>
+  <anchor x="676" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="70" y="45"/>
+      <point x="-4" y="42" type="curve"/>
+      <point x="-16" y="0" type="line"/>
+      <point x="341.937" y="0" type="line"/>
+      <point x="354.065" y="45.262" type="line"/>
+      <point x="274.907" y="45.262"/>
+      <point x="264.049" y="56.089"/>
+      <point x="264.049" y="78.599" type="curve" smooth="yes"/>
+      <point x="264.049" y="85.68"/>
+      <point x="266.704" y="100.728"/>
+      <point x="270.245" y="114.006" type="curve"/>
+      <point x="320.32" y="300.889" type="line"/>
+      <point x="397.197" y="367.199" type="line"/>
+      <point x="398.155" y="364.752" type="line"/>
+      <point x="339.058" y="144.2" type="line"/>
+      <point x="387.058" y="144.2" type="line"/>
+      <point x="426.654" y="291.972" type="line"/>
+      <point x="497.014" y="112.284" type="line"/>
+      <point x="502.478" y="97.391"/>
+      <point x="513.643" y="82.324"/>
+      <point x="513.643" y="70.714" type="curve" smooth="yes"/>
+      <point x="513.643" y="68.273"/>
+      <point x="492.839" y="46.184"/>
+      <point x="416.758" y="43.924" type="curve"/>
+      <point x="406.318" y="0" type="line"/>
+      <point x="740.923" y="0" type="line"/>
+      <point x="752.605" y="43.599" type="line"/>
+      <point x="694.568" y="45.605"/>
+      <point x="671.677" y="71.113"/>
+      <point x="636.883" y="128.543" type="curve"/>
+      <point x="513.396" y="447.697" type="line"/>
+      <point x="564.6" y="507.331"/>
+      <point x="607.602" y="651.011"/>
+      <point x="640.646" y="651.011" type="curve" smooth="yes"/>
+      <point x="661.36" y="651.011"/>
+      <point x="677.72" y="620.436"/>
+      <point x="709.688" y="620.436" type="curve" smooth="yes"/>
+      <point x="744.653" y="620.436"/>
+      <point x="769.776" y="650.188"/>
+      <point x="769.776" y="679.323" type="curve" smooth="yes"/>
+      <point x="769.776" y="702.329"/>
+      <point x="746.846" y="724"/>
+      <point x="700.786" y="724" type="curve" smooth="yes"/>
+      <point x="647.504" y="724"/>
+      <point x="588.79" y="678.552"/>
+      <point x="505.993" y="588.071" type="curve"/>
+      <point x="510.701" y="605.64" type="line"/>
+      <point x="462.701" y="605.64" type="line"/>
+      <point x="436.839" y="509.124" type="line"/>
+      <point x="405.688" y="472.412"/>
+      <point x="371.525" y="431.015"/>
+      <point x="333.72" y="384.946" type="curve"/>
+      <point x="387" y="582" type="line"/>
+      <point x="410" y="668"/>
+      <point x="421" y="675"/>
+      <point x="506" y="679" type="curve"/>
+      <point x="518" y="721" type="line"/>
+      <point x="168" y="721" type="line"/>
+      <point x="156" y="679" type="line"/>
+      <point x="234" y="679"/>
+      <point x="247" y="666"/>
+      <point x="247" y="637" type="curve" smooth="yes"/>
+      <point x="247" y="628"/>
+      <point x="246" y="624"/>
+      <point x="239" y="598" type="curve"/>
+      <point x="109" y="116" type="line"/>
+      <point x="93" y="55"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>Ka-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>049C</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>Ka-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Kaverticalstroke-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

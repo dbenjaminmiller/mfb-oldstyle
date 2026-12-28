@@ -2,9 +2,10 @@
 <glyph name="pdotaccent" format="2">
   <advance width="501"/>
   <unicode hex="1E57"/>
+  <anchor x="512" y="662" name="top"/>
   <outline>
     <component base="p"/>
-    <component base="dotaccentcomb" xOffset="209" yOffset="-64"/>
+    <component base="dotaccentcomb" xOffset="305" yOffset="73"/>
   </outline>
   <lib>
     <dict>

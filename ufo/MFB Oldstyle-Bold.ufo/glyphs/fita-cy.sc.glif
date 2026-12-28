@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fita-cy.sc" format="2">
+  <advance width="604"/>
+  <anchor x="302" y="0" name="bottom"/>
+  <anchor x="302" y="250" name="center"/>
+  <anchor x="302" y="0" name="dotbelow"/>
+  <anchor x="302" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="41" y="394.945"/>
+      <point x="41" y="251" type="curve" smooth="yes"/>
+      <point x="41" y="107.127"/>
+      <point x="160.723" y="-14"/>
+      <point x="301.891" y="-14" type="curve" smooth="yes"/>
+      <point x="443.047" y="-14"/>
+      <point x="562.781" y="107.138"/>
+      <point x="562.781" y="251" type="curve" smooth="yes"/>
+      <point x="562.781" y="394.924"/>
+      <point x="443.147" y="515"/>
+      <point x="301.891" y="515" type="curve" smooth="yes"/>
+      <point x="160.613" y="515"/>
+    </contour>
+    <contour>
+      <point x="196.547" y="102.736"/>
+      <point x="192.86" y="234.47" type="curve"/>
+      <point x="410.923" y="234.47" type="line"/>
+      <point x="407.279" y="103.59"/>
+      <point x="363.945" y="26.5"/>
+      <point x="301.891" y="26.5" type="curve" smooth="yes"/>
+      <point x="240.631" y="26.5"/>
+    </contour>
+    <contour>
+      <point x="240.716" y="474.5"/>
+      <point x="301.891" y="474.5" type="curve" smooth="yes"/>
+      <point x="363.144" y="474.5"/>
+      <point x="405.883" y="402.908"/>
+      <point x="410.732" y="276.47" type="curve"/>
+      <point x="193.059" y="276.47" type="line"/>
+      <point x="197.974" y="402.081"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Historical Cyrillic structure replayed on native501-height small-cap bodies.</string>
+          <key>uppercase</key>
+          <string>0472</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Historical Cyrillic structure replayed on native501-height small-cap bodies.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>fita-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

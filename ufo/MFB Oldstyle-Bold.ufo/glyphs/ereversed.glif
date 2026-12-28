@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ereversed" format="2">
+  <advance width="561"/>
+  <unicode hex="0258"/>
+  <anchor x="240" y="-17" name="attachcedilla"/>
+  <anchor x="252" y="234" name="center"/>
+  <anchor x="240" y="-7" name="commaaccentbelow"/>
+  <anchor x="273" y="-9" name="dotbelow"/>
+  <anchor x="303.7" y="0" name="ogonek"/>
+  <anchor x="267.45" y="-0.718" name="palatalhook"/>
+  <anchor x="267.514" y="-0.718" name="retroflexhook"/>
+  <anchor x="273" y="558" name="top"/>
+  <outline>
+    <component base="e" xScale="-1" xOffset="556" identifier="4BC5B1B0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Reversed native e, preserving x-height and round weight.</string>
+          <key>donor</key>
+          <string>e</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ereversed</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>4BC5B1B0</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

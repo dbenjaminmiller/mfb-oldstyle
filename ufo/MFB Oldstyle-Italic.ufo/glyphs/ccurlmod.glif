@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ccurlmod" format="2">
+  <advance width="330"/>
+  <unicode hex="1D9D"/>
+  <anchor x="41" y="248" name="dotbelow"/>
+  <anchor x="343" y="679" name="top"/>
+  <outline>
+    <contour>
+      <point x="37" y="489"/>
+      <point x="37" y="431" type="curve" smooth="yes"/>
+      <point x="37" y="380"/>
+      <point x="61" y="338"/>
+      <point x="96" y="324" type="curve"/>
+      <point x="103" y="321"/>
+      <point x="109" y="320"/>
+      <point x="119" y="319" type="curve"/>
+      <point x="108" y="291"/>
+      <point x="99" y="264"/>
+      <point x="92" y="240" type="curve"/>
+      <point x="119" y="232" type="line"/>
+      <point x="128" y="259"/>
+      <point x="138" y="290"/>
+      <point x="149" y="320" type="curve"/>
+      <point x="206" y="329"/>
+      <point x="273" y="368"/>
+      <point x="273" y="422" type="curve" smooth="yes"/>
+      <point x="273" y="449"/>
+      <point x="259" y="468"/>
+      <point x="229" y="468" type="curve" smooth="yes"/>
+      <point x="194" y="468"/>
+      <point x="160" y="414"/>
+      <point x="133" y="352" type="curve"/>
+      <point x="124" y="353"/>
+      <point x="116" y="357"/>
+      <point x="111" y="363" type="curve"/>
+      <point x="103" y="373"/>
+      <point x="98" y="387"/>
+      <point x="98" y="405" type="curve" smooth="yes"/>
+      <point x="98" y="438"/>
+      <point x="112" y="495"/>
+      <point x="132" y="545" type="curve"/>
+      <point x="152" y="594"/>
+      <point x="177" y="636"/>
+      <point x="213" y="636" type="curve" smooth="yes"/>
+      <point x="220" y="636"/>
+      <point x="226" y="634"/>
+      <point x="226" y="625" type="curve" smooth="yes"/>
+      <point x="226" y="619"/>
+      <point x="224" y="613"/>
+      <point x="224" y="606" type="curve" smooth="yes"/>
+      <point x="224" y="590"/>
+      <point x="234" y="571"/>
+      <point x="257" y="571" type="curve" smooth="yes"/>
+      <point x="275" y="571"/>
+      <point x="290" y="585"/>
+      <point x="290" y="607" type="curve" smooth="yes"/>
+      <point x="290" y="634"/>
+      <point x="266" y="664"/>
+      <point x="221" y="664" type="curve" smooth="yes"/>
+      <point x="176" y="664"/>
+      <point x="139" y="635"/>
+      <point x="110" y="601" type="curve"/>
+      <point x="67" y="552"/>
+    </contour>
+    <contour>
+      <point x="203" y="440"/>
+      <point x="224" y="440" type="curve" smooth="yes"/>
+      <point x="238" y="440"/>
+      <point x="244" y="431"/>
+      <point x="244" y="416" type="curve" smooth="yes"/>
+      <point x="244" y="387"/>
+      <point x="200" y="361"/>
+      <point x="162" y="354" type="curve"/>
+      <point x="182" y="402"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+0255, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>ccurl</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Live repaired U+0255 body at.70 with5-unit optical compensation,baseline327; obsolete first-draft topology removed.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

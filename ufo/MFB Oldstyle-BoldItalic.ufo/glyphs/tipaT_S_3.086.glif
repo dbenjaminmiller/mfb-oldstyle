@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.086" format="2">
+  <advance width="544"/>
+  <anchor x="115" y="-3" name="attachcedilla"/>
+  <anchor x="299" y="238" name="center"/>
+  <anchor x="191" y="0" name="commaaccentbelow"/>
+  <anchor x="191" y="0" name="dotbelow"/>
+  <anchor x="114" y="0" name="ogonek"/>
+  <anchor x="115.42" y="-18.718" name="palatalhook"/>
+  <anchor x="116.63" y="-15.718" name="retroflexhook"/>
+  <anchor x="417" y="753" name="top"/>
+  <outline>
+    <contour>
+      <point x="366.179" y="446.222"/>
+      <point x="260.17" y="446.222" type="curve" smooth="yes"/>
+      <point x="239" y="446.222"/>
+      <point x="209.392" y="440"/>
+      <point x="204.033" y="420" type="curve"/>
+      <point x="91.494" y="0" type="line"/>
+      <point x="145.494" y="0" type="line"/>
+      <point x="228.558" y="310" type="line"/>
+      <point x="231.238" y="320"/>
+      <point x="235" y="320"/>
+      <point x="250" y="320" type="curve"/>
+      <point x="405" y="320"/>
+      <point x="516.259" y="415.132"/>
+      <point x="516.259" y="542.898" type="curve" smooth="yes"/>
+      <point x="516.259" y="647.162"/>
+      <point x="437.352" y="741"/>
+      <point x="321.281" y="741" type="curve" smooth="yes"/>
+      <point x="248.999" y="741"/>
+      <point x="191.772" y="705.639"/>
+      <point x="191.773" y="659.696" type="curve"/>
+      <point x="191.772" y="627.833"/>
+      <point x="216.637" y="602.889"/>
+      <point x="250.305" y="602.889" type="curve" smooth="yes"/>
+      <point x="303.298" y="602.889"/>
+      <point x="310.771" y="678.079"/>
+      <point x="354.891" y="678.079" type="curve" smooth="yes"/>
+      <point x="386.794" y="678.079"/>
+      <point x="418.33" y="648.002"/>
+      <point x="418.329" y="579.395" type="curve"/>
+      <point x="418.329" y="507.267"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.086</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>TS3</string>
+          <key>legacy_name</key>
+          <string>uni0294.var3</string>
+          <key>native_donor</key>
+          <string>native question/glottal body; exact named terminal variant</string>
+          <key>slot</key>
+          <integer>86</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

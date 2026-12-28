@@ -2,14 +2,16 @@
 <glyph name="Uhorngrave" format="2">
   <advance width="938"/>
   <unicode hex="1EEA"/>
+  <anchor x="318" y="-9" name="dotbelow"/>
+  <anchor x="788" y="972" name="top"/>
   <outline>
     <component base="Uhorn"/>
-    <component base="gravecomb" xOffset="272" yOffset="247"/>
+    <component base="gravecomb" xOffset="426" yOffset="321"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:39:41 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

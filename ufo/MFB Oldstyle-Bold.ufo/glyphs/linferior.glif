@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="linferior" format="2">
+  <advance width="259"/>
+  <unicode hex="2097"/>
+  <anchor x="130" y="-145" name="dotbelow"/>
+  <anchor x="130" y="440.5" name="top"/>
+  <outline>
+    <contour>
+      <point x="84" y="-122"/>
+      <point x="40.6" y="-122" type="curve"/>
+      <point x="40.6" y="-150" type="line"/>
+      <point x="221.9" y="-150" type="line"/>
+      <point x="221.9" y="-122" type="line"/>
+      <point x="182" y="-122"/>
+      <point x="178.5" y="-110.1"/>
+      <point x="178.5" y="-77.9" type="curve" smooth="yes"/>
+      <point x="178.5" y="364.5" type="line"/>
+      <point x="37.1" y="321.8" type="line"/>
+      <point x="37.1" y="295.2" type="line"/>
+      <point x="78.4" y="291.7"/>
+      <point x="88.2" y="285.4"/>
+      <point x="88.2" y="242" type="curve" smooth="yes"/>
+      <point x="88.2" y="-77.9" type="line" smooth="yes"/>
+      <point x="88.2" y="-110.1"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+006C body, 0.70 scale, 5-unit optical compensation, baseline-150</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>l</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

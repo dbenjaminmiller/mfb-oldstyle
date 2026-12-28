@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breveinverteddoublecomb.spanstate76" format="2">
+  <advance width="0"/>
+  <anchor x="9" y="558" name="_top"/>
+  <anchor x="9" y="765" name="top"/>
+  <outline>
+    <contour>
+      <point x="346.771" y="700.696"/>
+      <point x="218.699" y="700.696" type="curve" smooth="yes"/>
+      <point x="90.627" y="700.696"/>
+      <point x="-40.635" y="652.279"/>
+      <point x="-115" y="551.793" type="curve"/>
+      <point x="-75.955" y="528.366" type="line"/>
+      <point x="-3.05" y="594.773"/>
+      <point x="101.623" y="628.318"/>
+      <point x="218.699" y="628.318" type="curve" smooth="yes"/>
+      <point x="335.775" y="628.318"/>
+      <point x="440.448" y="594.773"/>
+      <point x="513.353" y="528.366" type="curve"/>
+      <point x="552.398" y="551.793" type="line"/>
+      <point x="478.033" y="652.279"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Intermediate contextual span state; resolved before positioning.</string>
+          <key>donor</key>
+          <string>breveinverteddoublecomb</string>
+        </dict>
+        <key>com.mfb.release22.heavySupport</key>
+        <string>Fresh profile measured from heavy source and current attachment anchors.</string>
+        <key>com.mfb.release22.heavySupportPending</key>
+        <integer>0</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

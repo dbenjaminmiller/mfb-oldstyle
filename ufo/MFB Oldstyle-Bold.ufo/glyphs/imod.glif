@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="imod" format="2">
+  <advance width="258"/>
+  <unicode hex="2071"/>
+  <anchor x="129" y="332" name="dotbelow"/>
+  <anchor x="129" y="910" name="top"/>
+  <outline>
+    <contour>
+      <point x="83.85" y="355"/>
+      <point x="39.75" y="355" type="curve"/>
+      <point x="39.75" y="327" type="line"/>
+      <point x="221.05" y="327" type="line"/>
+      <point x="221.05" y="355" type="line"/>
+      <point x="181.15" y="355"/>
+      <point x="178.35" y="366.9"/>
+      <point x="178.35" y="399.1" type="curve" smooth="yes"/>
+      <point x="178.35" y="670" type="line"/>
+      <point x="36.95" y="630.8" type="line"/>
+      <point x="36.95" y="604.2" type="line"/>
+      <point x="77.55" y="600.7"/>
+      <point x="87.35" y="594.4"/>
+      <point x="87.35" y="551" type="curve" smooth="yes"/>
+      <point x="87.35" y="399.1" type="line" smooth="yes"/>
+      <point x="87.35" y="366.9"/>
+    </contour>
+    <contour>
+      <point x="101.35" y="728.8"/>
+      <point x="129.35" y="728.8" type="curve" smooth="yes"/>
+      <point x="157.35" y="728.8"/>
+      <point x="181.15" y="751.9"/>
+      <point x="181.15" y="782" type="curve" smooth="yes"/>
+      <point x="181.15" y="812.8"/>
+      <point x="156.65" y="834.5"/>
+      <point x="129.35" y="834.5" type="curve" smooth="yes"/>
+      <point x="101.35" y="834.5"/>
+      <point x="75.45" y="812.8"/>
+      <point x="75.45" y="782" type="curve" smooth="yes"/>
+      <point x="75.45" y="751.2"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0069 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>i</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

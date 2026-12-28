@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dleftmidhook" format="2">
+  <advance width="606"/>
+  <unicode hex="1DF25"/>
+  <anchor x="235.543" y="-17" name="attachcedilla"/>
+  <anchor x="331.335" y="234" name="center"/>
+  <anchor x="235.543" y="0" name="commaaccentbelow"/>
+  <anchor x="176" y="0" name="dotbelow"/>
+  <anchor x="439.993" y="0" name="ogonek"/>
+  <anchor x="427.5" y="0" name="palatalhook"/>
+  <anchor x="427.5" y="0" name="retroflexhook"/>
+  <anchor x="550" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="154.67" y="-14"/>
+      <point x="224.67" y="-14" type="curve" smooth="yes"/>
+      <point x="292.67" y="-14"/>
+      <point x="340.67" y="41"/>
+      <point x="372.67" y="94" type="curve"/>
+      <point x="371.67" y="83"/>
+      <point x="369.67" y="65"/>
+      <point x="369.67" y="55" type="curve" smooth="yes"/>
+      <point x="369.67" y="22"/>
+      <point x="392.67" y="-8"/>
+      <point x="425.67" y="-8" type="curve" smooth="yes"/>
+      <point x="486.67" y="-8"/>
+      <point x="547.67" y="94"/>
+      <point x="578.67" y="142" type="curve"/>
+      <point x="547.67" y="163" type="line"/>
+      <point x="523.67" y="129"/>
+      <point x="472.67" y="58"/>
+      <point x="455.67" y="58" type="curve" smooth="yes"/>
+      <point x="450.67" y="58"/>
+      <point x="448.67" y="63"/>
+      <point x="448.67" y="70" type="curve" smooth="yes"/>
+      <point x="448.67" y="79"/>
+      <point x="452.67" y="95"/>
+      <point x="459.67" y="121" type="curve"/>
+      <point x="622.67" y="729" type="line"/>
+      <point x="446.67" y="692" type="line"/>
+      <point x="438.67" y="664" type="line"/>
+      <point x="498.67" y="657"/>
+      <point x="504.67" y="649"/>
+      <point x="504.67" y="623" type="curve" smooth="yes"/>
+      <point x="504.67" y="613"/>
+      <point x="503.67" y="609"/>
+      <point x="489.67" y="556" type="curve"/>
+      <point x="461.67" y="452" type="line"/>
+      <point x="444.67" y="466"/>
+      <point x="422.67" y="482"/>
+      <point x="385.67" y="482" type="curve" smooth="yes"/>
+      <point x="315.95" y="482"/>
+      <point x="244.063" y="426.504"/>
+      <point x="191.14" y="352.274" type="curve"/>
+      <point x="180.434" y="414.689"/>
+      <point x="159.708" y="468"/>
+      <point x="124.07" y="468" type="curve" smooth="yes"/>
+      <point x="83.07" y="468"/>
+      <point x="51.104" y="442"/>
+      <point x="41.993" y="408" type="curve"/>
+      <point x="34.759" y="381"/>
+      <point x="48.007" y="367"/>
+      <point x="69.007" y="367" type="curve" smooth="yes"/>
+      <point x="94.007" y="367"/>
+      <point x="104.438" y="391"/>
+      <point x="115.797" y="411" type="curve"/>
+      <point x="130.655" y="433.538"/>
+      <point x="147.838" y="371.574"/>
+      <point x="155.892" y="294.74" type="curve"/>
+      <point x="127.256" y="239.808"/>
+      <point x="109.671" y="180.436"/>
+      <point x="109.67" y="128" type="curve"/>
+      <point x="109.67" y="44"/>
+    </contour>
+    <contour>
+      <point x="312.67" y="37"/>
+      <point x="247.67" y="37" type="curve" smooth="yes"/>
+      <point x="208.67" y="37"/>
+      <point x="202.67" y="77"/>
+      <point x="202.67" y="106" type="curve" smooth="yes"/>
+      <point x="202.67" y="174"/>
+      <point x="234.67" y="273"/>
+      <point x="263.67" y="331" type="curve" smooth="yes"/>
+      <point x="281.67" y="367"/>
+      <point x="325.67" y="441"/>
+      <point x="386.67" y="441" type="curve" smooth="yes"/>
+      <point x="417.67" y="441"/>
+      <point x="433.67" y="422"/>
+      <point x="433.67" y="380" type="curve" smooth="yes"/>
+      <point x="433.67" y="340"/>
+      <point x="418.67" y="275"/>
+      <point x="392.67" y="218" type="curve"/>
+      <point x="359.67" y="146"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.initial</key>
+        <dict>
+          <key>donor</key>
+          <string>d</string>
+          <key>status</key>
+          <string>initial review drawing; native export and refinement pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

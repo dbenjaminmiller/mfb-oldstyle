@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oTophalfmod" format="2">
+  <advance width="456"/>
+  <unicode hex="1D54"/>
+  <anchor x="228" y="499" name="dotbelow"/>
+  <anchor x="228" y="746" name="top"/>
+  <outline>
+    <contour>
+      <point x="316.09" y="571.769"/>
+      <point x="316.09" y="494.312" type="curve"/>
+      <point x="316.027" y="493.6" type="line"/>
+      <point x="418.816" y="493.6" type="line"/>
+      <point x="418.816" y="494.065"/>
+      <point x="419.004" y="494.536"/>
+      <point x="419.004" y="495.024" type="curve" smooth="yes"/>
+      <point x="419.004" y="598.503"/>
+      <point x="328.654" y="669.925"/>
+      <point x="229.577" y="669.925" type="curve" smooth="yes"/>
+      <point x="132.44" y="669.925"/>
+      <point x="36.997" y="602.059"/>
+      <point x="36.997" y="495.736" type="curve" smooth="yes"/>
+      <point x="36.997" y="495.008"/>
+      <point x="37.251" y="494.301"/>
+      <point x="37.251" y="493.6" type="curve"/>
+      <point x="142.803" y="493.6" type="line"/>
+      <point x="142.803" y="571.498"/>
+      <point x="170.118" y="637.449"/>
+      <point x="227.966" y="637.449" type="curve" smooth="yes"/>
+      <point x="286.256" y="637.449"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+1D16 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>oTophalf</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

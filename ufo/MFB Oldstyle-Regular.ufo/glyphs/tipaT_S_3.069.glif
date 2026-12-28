@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.069" format="2">
+  <advance width="450"/>
+  <anchor x="227" y="797" name="top"/>
+  <anchor x="227" y="0" name="dotbelow"/>
+  <anchor x="227" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="276" y="382"/>
+      <point x="276" y="439" type="curve" smooth="yes"/>
+      <point x="276" y="623" type="line" smooth="yes"/>
+      <point x="276" y="662"/>
+      <point x="281" y="681"/>
+      <point x="335" y="681" type="curve" smooth="yes"/>
+      <point x="344" y="681" type="line"/>
+      <point x="344" y="721" type="line"/>
+      <point x="131" y="721" type="line"/>
+      <point x="131" y="681" type="line"/>
+      <point x="185" y="681"/>
+      <point x="193" y="668"/>
+      <point x="193" y="623" type="curve" smooth="yes"/>
+      <point x="193" y="432" type="line" smooth="yes"/>
+      <point x="193" y="374"/>
+      <point x="173" y="339"/>
+      <point x="129" y="298" type="curve"/>
+      <point x="88" y="259"/>
+      <point x="56" y="214"/>
+      <point x="56" y="155" type="curve" smooth="yes"/>
+      <point x="56" y="56"/>
+      <point x="140" y="-14"/>
+      <point x="243" y="-14" type="curve" smooth="yes"/>
+      <point x="337" y="-14"/>
+      <point x="398" y="25"/>
+      <point x="398" y="71" type="curve" smooth="yes"/>
+      <point x="398" y="96"/>
+      <point x="380" y="116"/>
+      <point x="355" y="116" type="curve" smooth="yes"/>
+      <point x="324" y="116"/>
+      <point x="308" y="95"/>
+      <point x="305" y="67" type="curve"/>
+      <point x="302" y="36"/>
+      <point x="286" y="26"/>
+      <point x="253" y="26" type="curve" smooth="yes"/>
+      <point x="190" y="26"/>
+      <point x="146" y="80"/>
+      <point x="146" y="150" type="curve" smooth="yes"/>
+      <point x="146" y="204"/>
+      <point x="168" y="248"/>
+      <point x="205" y="290" type="curve"/>
+      <point x="252" y="341"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>TS3</string>
+          <key>legacy_name</key>
+          <string>glotstopturned</string>
+          <key>native_donor</key>
+          <string>native glottal stop rotated180degrees</string>
+          <key>slot</key>
+          <integer>69</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

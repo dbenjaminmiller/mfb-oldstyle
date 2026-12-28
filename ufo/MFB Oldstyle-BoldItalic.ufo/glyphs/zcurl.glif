@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zcurl" format="2">
+  <advance width="582"/>
+  <unicode hex="0291"/>
+  <anchor x="193.052" y="-138.647" name="attachcedilla"/>
+  <anchor x="165" y="-131" name="bottom"/>
+  <anchor x="290" y="245" name="center"/>
+  <anchor x="165" y="-131" name="commaaccentbelow"/>
+  <anchor x="152" y="-131" name="dotbelow"/>
+  <anchor x="194.052" y="-121.647" name="ogonek"/>
+  <anchor x="226" y="-129" name="palatalhook"/>
+  <anchor x="226" y="-129" name="retroflexhook"/>
+  <anchor x="503" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="84" y="32"/>
+      <point x="109" y="32" type="curve" smooth="yes"/>
+      <point x="145" y="32"/>
+      <point x="196" y="16"/>
+      <point x="251" y="3" type="curve"/>
+      <point x="228" y="-42"/>
+      <point x="209" y="-88"/>
+      <point x="198" y="-123" type="curve"/>
+      <point x="253" y="-138" type="line"/>
+      <point x="265" y="-99"/>
+      <point x="284" y="-53"/>
+      <point x="307" y="-8" type="curve"/>
+      <point x="331" y="-12"/>
+      <point x="350" y="-14"/>
+      <point x="372" y="-14" type="curve" smooth="yes"/>
+      <point x="486" y="-14"/>
+      <point x="557" y="42"/>
+      <point x="557" y="123" type="curve" smooth="yes"/>
+      <point x="557" y="177"/>
+      <point x="521" y="211"/>
+      <point x="466" y="211" type="curve" smooth="yes"/>
+      <point x="400" y="211"/>
+      <point x="337" y="145"/>
+      <point x="287" y="66" type="curve"/>
+      <point x="245" y="82"/>
+      <point x="207" y="101"/>
+      <point x="176" y="101" type="curve" smooth="yes"/>
+      <point x="162" y="101"/>
+      <point x="146" y="98"/>
+      <point x="137" y="94" type="curve"/>
+      <point x="144" y="125"/>
+      <point x="216" y="164"/>
+      <point x="262" y="189" type="curve"/>
+      <point x="350" y="237"/>
+      <point x="480" y="354"/>
+      <point x="484" y="483" type="curve"/>
+      <point x="449" y="490" type="line"/>
+      <point x="437" y="470"/>
+      <point x="423" y="456"/>
+      <point x="400" y="456" type="curve" smooth="yes"/>
+      <point x="367" y="456"/>
+      <point x="317" y="486"/>
+      <point x="258" y="486" type="curve" smooth="yes"/>
+      <point x="187" y="486"/>
+      <point x="123" y="432"/>
+      <point x="68" y="330" type="curve"/>
+      <point x="109" y="312" type="line"/>
+      <point x="147" y="364"/>
+      <point x="175" y="389"/>
+      <point x="206" y="389" type="curve" smooth="yes"/>
+      <point x="235" y="389"/>
+      <point x="296" y="371"/>
+      <point x="338" y="371" type="curve" smooth="yes"/>
+      <point x="354" y="371"/>
+      <point x="369" y="375"/>
+      <point x="387" y="381" type="curve"/>
+      <point x="372" y="365"/>
+      <point x="282" y="312"/>
+      <point x="231" y="282" type="curve"/>
+      <point x="132" y="220"/>
+      <point x="20" y="102"/>
+      <point x="24" y="-14" type="curve"/>
+      <point x="62" y="-14" type="line"/>
+      <point x="68" y="24"/>
+    </contour>
+    <contour>
+      <point x="420" y="157"/>
+      <point x="458" y="157" type="curve" smooth="yes"/>
+      <point x="483" y="157"/>
+      <point x="499" y="143"/>
+      <point x="499" y="117" type="curve" smooth="yes"/>
+      <point x="499" y="76"/>
+      <point x="452" y="44"/>
+      <point x="385" y="44" type="curve" smooth="yes"/>
+      <point x="370" y="44"/>
+      <point x="356" y="46"/>
+      <point x="339" y="50" type="curve"/>
+      <point x="377" y="110"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native z head, diagonal and baseline wave; the baseline continues through a broad curl with a short inclined descender instead of an added upright.</string>
+          <key>donor</key>
+          <string>z</string>
+          <key>status</key>
+          <string>initial continuous curl; complete five-pass visual review pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native upper body preserved; lower curl redrawn with a broader lower eye and more diagonal through-tail, replacing the former steep pinched crossing. Live c-curl supplies the TC right body.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>zcurl</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

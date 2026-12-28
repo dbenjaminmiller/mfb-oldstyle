@@ -2,6 +2,8 @@
 <glyph name="Uhungarumlaut" format="2">
   <advance width="794"/>
   <unicode hex="0170"/>
+  <anchor x="318" y="-9" name="dotbelow"/>
+  <anchor x="716" y="977" name="top"/>
   <outline>
     <component base="U"/>
     <component base="hungarumlautcomb" xOffset="351" yOffset="247"/>

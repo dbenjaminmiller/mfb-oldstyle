@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="shhadescender-cy.sc" format="2">
+  <advance width="666"/>
+  <anchor x="275" y="-98" name="bottom"/>
+  <anchor x="370" y="258" name="center"/>
+  <anchor x="275" y="-98" name="dotbelow"/>
+  <anchor x="440" y="518" name="top"/>
+  <outline>
+    <contour>
+      <point x="183.77" y="423" type="curve" smooth="yes"/>
+      <point x="94.006" y="88" type="line" smooth="yes"/>
+      <point x="81.012" y="41"/>
+      <point x="55.399" y="43"/>
+      <point x="13.017" y="41" type="curve"/>
+      <point x="1.031" y="0" type="line"/>
+      <point x="273.014" y="0" type="line"/>
+      <point x="284.999" y="41" type="line"/>
+      <point x="217.003" y="41"/>
+      <point x="217.046" y="52"/>
+      <point x="217.081" y="61" type="curve" smooth="yes"/>
+      <point x="217.097" y="65"/>
+      <point x="219.115" y="77"/>
+      <point x="222.114" y="88" type="curve" smooth="yes"/>
+      <point x="266.133" y="252.282" type="line"/>
+      <point x="311.736" y="252.282" type="line" smooth="yes"/>
+      <point x="345.519" y="252.282"/>
+      <point x="416.324" y="250.792"/>
+      <point x="416.324" y="177.788" type="curve" smooth="yes"/>
+      <point x="416.324" y="155"/>
+      <point x="398.556" y="118"/>
+      <point x="390.517" y="88" type="curve" smooth="yes"/>
+      <point x="377.6" y="40"/>
+      <point x="359" y="43"/>
+      <point x="317.933" y="43" type="curve"/>
+      <point x="305.224" y="0" type="line"/>
+      <point x="447.678" y="0" type="line" smooth="yes"/>
+      <point x="499.568" y="0"/>
+      <point x="509.145" y="-35.573"/>
+      <point x="488.667" y="-112" type="curve"/>
+      <point x="530.41" y="-112" type="line"/>
+      <point x="542.111" y="-74.854"/>
+      <point x="581.315" y="-34.051"/>
+      <point x="590.439" y="0" type="curve"/>
+      <point x="613.841" y="63.752" type="line"/>
+      <point x="555" y="63.752"/>
+      <point x="522" y="59"/>
+      <point x="522" y="70" type="curve" smooth="yes"/>
+      <point x="522" y="75"/>
+      <point x="526.445" y="77"/>
+      <point x="529.392" y="88" type="curve" smooth="yes"/>
+      <point x="536.091" y="113"/>
+      <point x="544.912" y="140"/>
+      <point x="544.912" y="162.934" type="curve" smooth="yes"/>
+      <point x="544.912" y="230.424"/>
+      <point x="472.644" y="265.13"/>
+      <point x="417.3" y="278.415" type="curve"/>
+      <point x="369.694" y="288.45"/>
+      <point x="320.291" y="316.862"/>
+      <point x="275.175" y="316.862" type="curve"/>
+      <point x="309.912" y="411" type="line" smooth="yes"/>
+      <point x="327.061" y="475"/>
+      <point x="345.784" y="473"/>
+      <point x="395.459" y="475" type="curve"/>
+      <point x="407.452" y="516" type="line"/>
+      <point x="131.283" y="516" type="line"/>
+      <point x="119.29" y="475" type="line"/>
+      <point x="188.829" y="475"/>
+      <point x="188.804" y="461"/>
+      <point x="188.783" y="449" type="curve" smooth="yes"/>
+      <point x="188.776" y="445"/>
+      <point x="188.593" y="441"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>i.sc / native B bowl</string>
+          <key>smallcap</key>
+          <integer>1</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0527</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>shhadescender-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

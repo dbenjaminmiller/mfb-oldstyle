@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF06" format="2">
+  <advance width="537"/>
+  <unicode hex="1DF06"/>
+  <anchor x="266" y="736" name="top"/>
+  <anchor x="266" y="0" name="dotbelow"/>
+  <anchor x="266" y="0" name="bottom"/>
+  <anchor x="266" y="234" name="center"/>
+  <anchor x="266" y="0" name="commaaccentbelow"/>
+  <anchor x="400" y="0" name="palatalhook"/>
+  <anchor x="400" y="0" name="retroflexhook"/>
+  <anchor x="312" y="-3" name="attachcedilla"/>
+  <anchor x="476" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="462" y="660"/>
+      <point x="408" y="660" type="curve" smooth="yes"/>
+      <point x="322.227" y="660"/>
+      <point x="284.429" y="575.601"/>
+      <point x="261.11" y="515.662" type="curve"/>
+      <point x="239.258" y="555.563"/>
+      <point x="212.899" y="585"/>
+      <point x="173" y="585" type="curve" smooth="yes"/>
+      <point x="127" y="585"/>
+      <point x="96" y="553"/>
+      <point x="96" y="507" type="curve" smooth="yes"/>
+      <point x="96" y="459.261"/>
+      <point x="146.872" y="426.783"/>
+      <point x="223.833" y="418.24" type="curve"/>
+      <point x="106" y="110" type="line"/>
+      <point x="86" y="57"/>
+      <point x="74" y="41"/>
+      <point x="24" y="40" type="curve"/>
+      <point x="24" y="0" type="line"/>
+      <point x="218" y="0" type="line"/>
+      <point x="218" y="40" type="line"/>
+      <point x="177" y="40"/>
+      <point x="148" y="50"/>
+      <point x="148" y="75" type="curve" smooth="yes"/>
+      <point x="148" y="85"/>
+      <point x="153" y="103"/>
+      <point x="158" y="117" type="curve"/>
+      <point x="247" y="370" type="line"/>
+      <point x="346" y="94" type="line"/>
+      <point x="350" y="83"/>
+      <point x="353" y="74"/>
+      <point x="353" y="67" type="curve" smooth="yes"/>
+      <point x="353" y="49"/>
+      <point x="336" y="40"/>
+      <point x="292" y="40" type="curve"/>
+      <point x="292" y="0" type="line"/>
+      <point x="508" y="0" type="line"/>
+      <point x="508" y="40" type="line"/>
+      <point x="450" y="40"/>
+      <point x="450" y="49"/>
+      <point x="433" y="94" type="curve"/>
+      <point x="307.907" y="425.808" type="line"/>
+      <point x="346.39" y="439.546"/>
+      <point x="381.428" y="464.906"/>
+      <point x="411" y="493" type="curve"/>
+      <point x="384" y="521" type="line"/>
+      <point x="356.375" y="495.965"/>
+      <point x="328.005" y="482.109"/>
+      <point x="295.673" y="478.144" type="curve"/>
+      <point x="313" y="526" type="line"/>
+      <point x="324" y="556"/>
+      <point x="343" y="583"/>
+      <point x="362" y="583" type="curve" smooth="yes"/>
+      <point x="382" y="583"/>
+      <point x="399" y="552"/>
+      <point x="434" y="552" type="curve" smooth="yes"/>
+      <point x="465" y="552"/>
+      <point x="482" y="577"/>
+      <point x="482" y="601" type="curve" smooth="yes"/>
+      <point x="482" y="627"/>
+    </contour>
+    <contour>
+      <point x="218" y="513"/>
+      <point x="235" y="460" type="curve"/>
+      <point x="176" y="464"/>
+      <point x="141" y="480"/>
+      <point x="141" y="512" type="curve" smooth="yes"/>
+      <point x="141" y="536"/>
+      <point x="154" y="551"/>
+      <point x="178" y="551" type="curve" smooth="yes"/>
+      <point x="202" y="551"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native turned y with an independently fitted native looped belt; its counter remains open beside the crossing.</string>
+          <key>donor</key>
+          <string>yturned</string>
+        </dict>
+        <key>com.mfb.release22.beltEyes</key>
+        <string>Native turned y with one high belt eye and continuous rising exit above its fork; no second trapped triangle. Whole new form shifted31 for24-unit left sidebearing.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

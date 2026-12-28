@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tedescender-cy.sc" format="2">
+  <advance width="503"/>
+  <anchor x="252" y="-66" name="bottom"/>
+  <anchor x="252" y="250" name="center"/>
+  <anchor x="252" y="-66" name="dotbelow"/>
+  <anchor x="252" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="188.998" y="435.512"/>
+      <point x="188.998" y="426" type="curve" smooth="yes"/>
+      <point x="188.998" y="99" type="line" smooth="yes"/>
+      <point x="188.998" y="44.573"/>
+      <point x="172.801" y="41.708"/>
+      <point x="150.053" y="41.708" type="curve" smooth="yes"/>
+      <point x="103.053" y="41.708" type="line"/>
+      <point x="103.053" y="0" type="line"/>
+      <point x="278.053" y="0" type="line" smooth="yes"/>
+      <point x="327.367" y="0"/>
+      <point x="347.242" y="-30.649"/>
+      <point x="370.053" y="-80" type="curve"/>
+      <point x="403.017" y="-80" type="line"/>
+      <point x="371.207" y="61.446" type="line"/>
+      <point x="327.539" y="61.446" type="line"/>
+      <point x="316.742" y="64.94"/>
+      <point x="314.106" y="70.772"/>
+      <point x="314.106" y="99" type="curve" smooth="yes"/>
+      <point x="314.106" y="426" type="line" smooth="yes"/>
+      <point x="314.106" y="435.51"/>
+      <point x="311.092" y="442.374"/>
+      <point x="309.023" y="447.083" type="curve"/>
+      <point x="306.374" y="453.116"/>
+      <point x="305.277" y="455.615"/>
+      <point x="314.053" y="455.615" type="curve" smooth="yes"/>
+      <point x="365.708" y="455.615"/>
+      <point x="408.72" y="409.241"/>
+      <point x="453.247" y="347.427" type="curve"/>
+      <point x="503.106" y="368.201" type="line"/>
+      <point x="453.47" y="501" type="line"/>
+      <point x="49.636" y="501" type="line"/>
+      <point x="0" y="368.201" type="line"/>
+      <point x="49.859" y="347.427" type="line"/>
+      <point x="94.383" y="409.238"/>
+      <point x="137.393" y="455.608"/>
+      <point x="189.053" y="455.608" type="curve" smooth="yes"/>
+      <point x="197.431" y="455.608"/>
+      <point x="196.383" y="453.112"/>
+      <point x="193.854" y="447.083" type="curve"/>
+      <point x="191.878" y="442.375"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>uppercase</key>
+          <string>04AC</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tedescender-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

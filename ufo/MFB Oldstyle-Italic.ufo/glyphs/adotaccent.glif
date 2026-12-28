@@ -2,6 +2,7 @@
 <glyph name="adotaccent" format="2">
   <advance width="511"/>
   <unicode hex="0227"/>
+  <anchor x="476" y="662" name="top"/>
   <outline>
     <component base="a"/>
     <component base="dotaccentcomb" xOffset="173" yOffset="-64"/>

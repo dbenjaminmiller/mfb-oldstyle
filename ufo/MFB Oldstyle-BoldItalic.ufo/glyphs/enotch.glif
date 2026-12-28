@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="enotch" format="2">
+  <advance width="587"/>
+  <unicode hex="2C78"/>
+  <anchor x="225" y="-17" name="attachcedilla"/>
+  <anchor x="223" y="-7" name="bottom"/>
+  <anchor x="290" y="245" name="center"/>
+  <anchor x="223" y="-7" name="commaaccentbelow"/>
+  <anchor x="223" y="-7" name="dotbelow"/>
+  <anchor x="466" y="0" name="ogonek"/>
+  <anchor x="445.78" y="-12.718" name="palatalhook"/>
+  <anchor x="446.187" y="-12.718" name="retroflexhook"/>
+  <anchor x="508" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="25" y="312.638"/>
+      <point x="25" y="144.785" type="curve" smooth="yes"/>
+      <point x="25" y="69.054"/>
+      <point x="72.387" y="-14.225"/>
+      <point x="197.54" y="-14.225" type="curve" smooth="yes"/>
+      <point x="293.831" y="-14.225"/>
+      <point x="341.255" y="26.821"/>
+      <point x="370.622" y="53.415" type="curve"/>
+      <point x="382.437" y="12.07"/>
+      <point x="407.85" y="-14.225"/>
+      <point x="447.937" y="-14.225" type="curve" smooth="yes"/>
+      <point x="484.568" y="-14.225"/>
+      <point x="520.495" y="16.586"/>
+      <point x="560.815" y="75.856" type="curve"/>
+      <point x="524.923" y="94.656" type="line"/>
+      <point x="500.861" y="63.637"/>
+      <point x="475.077" y="43.42"/>
+      <point x="450.888" y="43.42" type="curve" smooth="yes"/>
+      <point x="425.096" y="43.42"/>
+      <point x="409.697" y="110.572"/>
+      <point x="401.343" y="148.459" type="curve"/>
+      <point x="345.62" y="97.947"/>
+      <point x="283.821" y="44.521"/>
+      <point x="224.222" y="44.521" type="curve" smooth="yes"/>
+      <point x="188.478" y="44.521"/>
+      <point x="161.081" y="63.148"/>
+      <point x="161.081" y="124.32" type="curve" smooth="yes"/>
+      <point x="161.081" y="126.081"/>
+      <point x="161.014" y="127.487"/>
+      <point x="160.949" y="128.871" type="curve"/>
+      <point x="160.845" y="131.059"/>
+      <point x="160.744" y="133.195"/>
+      <point x="160.912" y="136.593" type="curve"/>
+      <point x="235.777" y="187.043"/>
+      <point x="328.208" y="228.62"/>
+      <point x="391.086" y="283.12" type="curve"/>
+      <point x="422.755" y="310.816"/>
+      <point x="464.801" y="359.514"/>
+      <point x="464.801" y="413.4" type="curve" smooth="yes"/>
+      <point x="464.801" y="463.373"/>
+      <point x="413.636" y="490"/>
+      <point x="348.802" y="490" type="curve" smooth="yes"/>
+      <point x="197.732" y="490"/>
+    </contour>
+    <contour>
+      <point x="320.205" y="289.607"/>
+      <point x="260.467" y="253.192" type="curve"/>
+      <point x="229.328" y="234.01"/>
+      <point x="196.013" y="220.67"/>
+      <point x="165.698" y="203.679" type="curve"/>
+      <point x="171.293" y="309.942"/>
+      <point x="248.219" y="444.916"/>
+      <point x="335.052" y="444.916" type="curve" smooth="yes"/>
+      <point x="365.631" y="444.916"/>
+      <point x="374.859" y="432.924"/>
+      <point x="374.859" y="414.254" type="curve" smooth="yes"/>
+      <point x="374.859" y="346.617"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native cursive e head/counter with one continuous notched lower-right return. The original free outgoing tip is replaced, not retained beside a pasted second foot.</string>
+          <key>donor</key>
+          <string>e</string>
+          <key>status</key>
+          <string>complete-scope initial drawing; all refinement and native review remain pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>enotch</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

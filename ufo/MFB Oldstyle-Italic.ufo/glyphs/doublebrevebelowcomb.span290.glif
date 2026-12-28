@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="doublebrevebelowcomb.span290" format="2">
+  <advance width="0"/>
+  <anchor x="0" y="0" name="_dotbelow"/>
+  <anchor x="-132.635" y="-495" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="358.973" y="-455.1"/>
+      <point x="457.295" y="-355" type="curve"/>
+      <point x="427.295" y="-355" type="line"/>
+      <point x="336.039" y="-419.4"/>
+      <point x="224.644" y="-447"/>
+      <point x="107.644" y="-447" type="curve" smooth="yes"/>
+      <point x="-9.356" y="-447"/>
+      <point x="-105.961" y="-419.4"/>
+      <point x="-162.705" y="-355" type="curve"/>
+      <point x="-192.705" y="-355" type="line"/>
+      <point x="-148.027" y="-455.1"/>
+      <point x="-45.469" y="-509"/>
+      <point x="91.031" y="-509" type="curve" smooth="yes"/>
+      <point x="227.531" y="-509"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Below-spanning mark lowered by an additional 290 units for the actual native anchor/ink depths of both letters.</string>
+          <key>donor</key>
+          <string>doublebrevebelowcomb</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

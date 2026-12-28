@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ghook" format="2">
+  <advance width="771"/>
+  <unicode hex="0260"/>
+  <anchor x="312.159" y="-246" name="attachcedilla"/>
+  <anchor x="399" y="-236" name="bottom"/>
+  <anchor x="414" y="238" name="center"/>
+  <anchor x="399" y="-236" name="commaaccentbelow"/>
+  <anchor x="399" y="-238" name="dotbelow"/>
+  <anchor x="342.159" y="-229" name="ogonek"/>
+  <anchor x="276.298" y="-247.718" name="palatalhook"/>
+  <anchor x="276.363" y="-247.718" name="retroflexhook"/>
+  <anchor x="384" y="819" name="top"/>
+  <outline>
+    <contour>
+      <point x="437.037" y="675.413"/>
+      <point x="437.037" y="479.969" type="curve" smooth="yes"/>
+      <point x="437.037" y="465"/>
+      <point x="440" y="452"/>
+      <point x="443.664" y="446.577" type="curve"/>
+      <point x="414.132" y="465.869"/>
+      <point x="373.514" y="489.893"/>
+      <point x="306.562" y="489.893" type="curve" smooth="yes"/>
+      <point x="175.945" y="489.893"/>
+      <point x="41" y="375.812"/>
+      <point x="41" y="233.932" type="curve" smooth="yes"/>
+      <point x="41" y="99.8"/>
+      <point x="118.658" y="-14.232"/>
+      <point x="255.777" y="-14.232" type="curve" smooth="yes"/>
+      <point x="312.659" y="-14.232"/>
+      <point x="393.999" y="2.401"/>
+      <point x="433.507" y="26.336" type="curve"/>
+      <point x="433.507" y="-58.428" type="line" smooth="yes"/>
+      <point x="433.507" y="-152.651"/>
+      <point x="350.729" y="-190"/>
+      <point x="285.585" y="-190" type="curve" smooth="yes"/>
+      <point x="243.434" y="-190"/>
+      <point x="216.177" y="-177.052"/>
+      <point x="203.77" y="-144.758" type="curve"/>
+      <point x="196.528" y="-126.613"/>
+      <point x="183.27" y="-97.864"/>
+      <point x="137.037" y="-97.864" type="curve" smooth="yes"/>
+      <point x="100.614" y="-97.864"/>
+      <point x="75.285" y="-125.705"/>
+      <point x="75.285" y="-159.602" type="curve" smooth="yes"/>
+      <point x="75.285" y="-208.662"/>
+      <point x="167.48" y="-243"/>
+      <point x="260.949" y="-243" type="curve" smooth="yes"/>
+      <point x="447.851" y="-243"/>
+      <point x="561.085" y="-145.695"/>
+      <point x="561.085" y="20.282" type="curve" smooth="yes"/>
+      <point x="561.085" y="476.992" type="line" smooth="yes"/>
+      <point x="561.085" y="579.86"/>
+      <point x="595.481" y="656.507"/>
+      <point x="612.583" y="656.507" type="curve" smooth="yes"/>
+      <point x="626.574" y="656.507"/>
+      <point x="638.931" y="620.676"/>
+      <point x="674.583" y="620.676" type="curve" smooth="yes"/>
+      <point x="709.12" y="620.676"/>
+      <point x="741.632" y="650.009"/>
+      <point x="741.632" y="686.375" type="curve" smooth="yes"/>
+      <point x="741.632" y="716.62"/>
+      <point x="708.855" y="738"/>
+      <point x="662.583" y="738" type="curve" smooth="yes"/>
+      <point x="589.492" y="738"/>
+    </contour>
+    <contour>
+      <point x="409.344" y="390.625"/>
+      <point x="430.982" y="361.34" type="curve"/>
+      <point x="430.982" y="116.56" type="line"/>
+      <point x="394.978" y="69.563"/>
+      <point x="354.419" y="49.797"/>
+      <point x="319.665" y="49.797" type="curve" smooth="yes"/>
+      <point x="264.421" y="49.797"/>
+      <point x="192.138" y="92.965"/>
+      <point x="192.138" y="235.966" type="curve" smooth="yes"/>
+      <point x="192.138" y="351.406"/>
+      <point x="241.093" y="427.221"/>
+      <point x="317.361" y="427.221" type="curve" smooth="yes"/>
+      <point x="366.955" y="427.221"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>The rebuilt native single-storey g and native f upper turn form one continuous full-width stem.</string>
+          <key>donor</key>
+          <string>gsingle</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ghook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

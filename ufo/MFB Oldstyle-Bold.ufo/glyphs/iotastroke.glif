@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotastroke" format="2">
+  <advance width="382"/>
+  <unicode hex="1D7C"/>
+  <anchor x="234" y="-17" name="attachcedilla"/>
+  <anchor x="191" y="-7" name="bottom"/>
+  <anchor x="191" y="238" name="center"/>
+  <anchor x="191" y="-7" name="commaaccentbelow"/>
+  <anchor x="191" y="-9" name="dotbelow"/>
+  <anchor x="268" y="0" name="ogonek"/>
+  <anchor x="240.475" y="-3.718" name="palatalhook"/>
+  <anchor x="240.539" y="-3.718" name="retroflexhook"/>
+  <anchor x="191" y="573" name="top"/>
+  <outline>
+    <contour>
+      <point x="252.529" y="259.359" type="line"/>
+      <point x="252.529" y="497.831" type="line"/>
+      <point x="42.578" y="457.633" type="line"/>
+      <point x="42.578" y="412.903" type="line"/>
+      <point x="112.043" y="402.915"/>
+      <point x="121.804" y="400.336"/>
+      <point x="121.804" y="342.761" type="curve" smooth="yes"/>
+      <point x="121.804" y="259.359" type="line"/>
+      <point x="25" y="259.359" type="line"/>
+      <point x="25" y="217.658" type="line"/>
+      <point x="121.952" y="217.658" type="line"/>
+      <point x="121.952" y="130.188" type="line" smooth="yes"/>
+      <point x="121.952" y="73.691"/>
+      <point x="128.499" y="-14.232"/>
+      <point x="252.884" y="-14.232" type="curve" smooth="yes"/>
+      <point x="295.279" y="-14.232"/>
+      <point x="326.062" y="17.268"/>
+      <point x="350.062" y="53.762" type="curve"/>
+      <point x="315.254" y="82.882" type="line"/>
+      <point x="294.503" y="63.292"/>
+      <point x="278.559" y="52.299"/>
+      <point x="267.472" y="52.299" type="curve" smooth="yes"/>
+      <point x="257.818" y="52.299"/>
+      <point x="252.673" y="68.933"/>
+      <point x="252.673" y="150.53" type="curve" smooth="yes"/>
+      <point x="252.673" y="217.658" type="line"/>
+      <point x="336" y="217.658" type="line"/>
+      <point x="336" y="259.359" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Latin phonetic base with a projecting39-unit transverse stroke and optical end bearings.</string>
+          <key>donor</key>
+          <string>iota-latin</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>iotastroke</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

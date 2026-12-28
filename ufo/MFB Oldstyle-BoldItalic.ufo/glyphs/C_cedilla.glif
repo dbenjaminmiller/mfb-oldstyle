@@ -2,6 +2,7 @@
 <glyph name="Ccedilla" format="2">
   <advance width="712"/>
   <unicode hex="00C7"/>
+  <anchor x="245" y="-195" name="dotbelow"/>
   <outline>
     <component base="C"/>
     <component base="cedillacomb" xOffset="249"/>

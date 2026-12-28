@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF04" format="2">
+  <advance width="531"/>
+  <unicode hex="1DF04"/>
+  <anchor x="287" y="-3" name="attachcedilla"/>
+  <anchor x="305" y="234" name="center"/>
+  <anchor x="287" y="0" name="commaaccentbelow"/>
+  <anchor x="287" y="0" name="dotbelow"/>
+  <anchor x="433" y="0" name="ogonek"/>
+  <anchor x="268.137" y="-15.718" name="palatalhook"/>
+  <anchor x="268.202" y="-15.718" name="retroflexhook"/>
+  <anchor x="287" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="69.697" y="170.888"/>
+      <point x="139.244" y="146.657" type="curve"/>
+      <point x="139.244" y="92.466" type="line" smooth="yes"/>
+      <point x="139.244" y="41.728"/>
+      <point x="123.18" y="39.057"/>
+      <point x="100.527" y="39.057" type="curve" smooth="yes"/>
+      <point x="60.697" y="39.057" type="line"/>
+      <point x="60.697" y="0" type="line"/>
+      <point x="474.416" y="0" type="line"/>
+      <point x="523.728" y="129.099" type="line"/>
+      <point x="476.934" y="150.376" type="line"/>
+      <point x="443.786" y="103.867"/>
+      <point x="399.704" y="82.605"/>
+      <point x="383.543" y="64.032" type="curve"/>
+      <point x="369.477" y="47.865"/>
+      <point x="346.352" y="41.872"/>
+      <point x="299.819" y="41.872" type="curve" smooth="yes"/>
+      <point x="265.363" y="41.872"/>
+      <point x="263.55" y="46.729"/>
+      <point x="263.55" y="86.862" type="curve" smooth="yes"/>
+      <point x="263.55" y="143.807" type="line"/>
+      <point x="321.145" y="172.374"/>
+      <point x="370.19" y="212.768"/>
+      <point x="405.922" y="255.684" type="curve"/>
+      <point x="373.34" y="285.76" type="line"/>
+      <point x="339.751" y="245.602"/>
+      <point x="301.537" y="213.557"/>
+      <point x="263.694" y="204.088" type="curve"/>
+      <point x="263.694" y="374.534" type="line" smooth="yes"/>
+      <point x="263.694" y="426.166"/>
+      <point x="280.318" y="428.883"/>
+      <point x="304.108" y="428.883" type="curve" smooth="yes"/>
+      <point x="344.761" y="428.883" type="line"/>
+      <point x="344.761" y="467.934" type="line"/>
+      <point x="60.697" y="467.934" type="line"/>
+      <point x="60.697" y="428.876" type="line"/>
+      <point x="100.527" y="428.876" type="line" smooth="yes"/>
+      <point x="123.075" y="428.876"/>
+      <point x="139.147" y="426.159"/>
+      <point x="139.147" y="374.534" type="curve" smooth="yes"/>
+      <point x="139.147" y="352.388" type="line"/>
+      <point x="68.507" y="336.258"/>
+      <point x="25" y="297.236"/>
+      <point x="25" y="252" type="curve" smooth="yes"/>
+      <point x="25" y="210.354"/>
+    </contour>
+    <contour>
+      <point x="97.255" y="226.246"/>
+      <point x="97.255" y="252" type="curve" smooth="yes"/>
+      <point x="97.255" y="276.256"/>
+      <point x="116.455" y="294.49"/>
+      <point x="148.299" y="300.526" type="curve"/>
+      <point x="148.299" y="201.376" type="line"/>
+      <point x="116.286" y="207.867"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; l.sc with native IPA belt fitted to its stem at mid-height</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.beltEyes</key>
+        <string>Native phonetic L body with a broader single left belt eye; native upright weight and rising exit retained. Whole new form shifted45 for positive optical sidebearing.</string>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>uni1DF04</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

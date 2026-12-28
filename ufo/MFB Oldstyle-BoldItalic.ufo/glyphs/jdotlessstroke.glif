@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jdotlessstroke" format="2">
+  <advance width="527"/>
+  <unicode hex="025F"/>
+  <anchor x="115" y="-198" name="attachcedilla"/>
+  <anchor x="164" y="-188" name="bottom"/>
+  <anchor x="228" y="245" name="center"/>
+  <anchor x="126" y="-188" name="commaaccentbelow"/>
+  <anchor x="116" y="-188" name="dotbelow"/>
+  <anchor x="131" y="-181" name="ogonek"/>
+  <anchor x="104.47" y="-181.718" name="palatalhook"/>
+  <anchor x="104.876" y="-181.718" name="retroflexhook"/>
+  <anchor x="488" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="24" y="-111.832"/>
+      <point x="24" y="-144.716" type="curve" smooth="yes"/>
+      <point x="24" y="-175.223"/>
+      <point x="54.025" y="-195"/>
+      <point x="102.905" y="-195" type="curve" smooth="yes"/>
+      <point x="242.742" y="-195"/>
+      <point x="298.599" y="-15.311"/>
+      <point x="310.552" y="29.298" type="curve" smooth="yes"/>
+      <point x="363.388" y="226.485" type="line"/>
+      <point x="488.969" y="226.485" type="line"/>
+      <point x="501.071" y="271.648" type="line"/>
+      <point x="378.093" y="271.648" type="line"/>
+      <point x="401.172" y="357.779" type="line"/>
+      <point x="408.782" y="386.181"/>
+      <point x="416.409" y="416.386"/>
+      <point x="416.408" y="428.292" type="curve"/>
+      <point x="416.409" y="463.591"/>
+      <point x="379.726" y="490"/>
+      <point x="330.61" y="490" type="curve" smooth="yes"/>
+      <point x="257.857" y="490"/>
+      <point x="164.702" y="373.933"/>
+      <point x="122.465" y="314.806" type="curve"/>
+      <point x="163.347" y="289.936" type="line"/>
+      <point x="194.025" y="331.458"/>
+      <point x="262.244" y="412.492"/>
+      <point x="289.233" y="412.492" type="curve" smooth="yes"/>
+      <point x="291.157" y="412.492"/>
+      <point x="291.196" y="410.104"/>
+      <point x="291.197" y="408.292" type="curve"/>
+      <point x="291.196" y="401.057"/>
+      <point x="280.41" y="381.669"/>
+      <point x="276.473" y="366.977" type="curve"/>
+      <point x="250.93" y="271.648" type="line"/>
+      <point x="126.923" y="271.648" type="line"/>
+      <point x="114.821" y="226.485" type="line"/>
+      <point x="244.274" y="226.485" type="line"/>
+      <point x="163.394" y="-75.366" type="line"/>
+      <point x="160.19" y="-87.322"/>
+      <point x="153.464" y="-111.915"/>
+      <point x="150.875" y="-111.915" type="curve" smooth="yes"/>
+      <point x="139.853" y="-111.915"/>
+      <point x="124.945" y="-80.734"/>
+      <point x="88.531" y="-80.734" type="curve" smooth="yes"/>
+      <point x="45.898" y="-80.734"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with native-weight diagnostic cross-stroke; projection measured from its local ink, clear of the entering head, and bearings retained.</string>
+          <key>donor</key>
+          <string>jdotless</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>jdotlessstroke</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native jdotless body;43-unit horizontal diagnostic stroke at245, projecting110units past local ink, with native inclined ends.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

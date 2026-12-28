@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zpalatalhook" format="2">
+  <advance width="559"/>
+  <unicode hex="1D8E"/>
+  <anchor x="344" y="-194" name="attachcedilla"/>
+  <anchor x="293" y="-184" name="bottom"/>
+  <anchor x="270" y="238" name="center"/>
+  <anchor x="293" y="-184" name="commaaccentbelow"/>
+  <anchor x="279" y="-186" name="dotbelow"/>
+  <anchor x="385" y="-177" name="ogonek"/>
+  <anchor x="358.752" y="-177.718" name="palatalhook"/>
+  <anchor x="358.816" y="-177.718" name="retroflexhook"/>
+  <anchor x="271" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="193.41" y="432.897"/>
+      <point x="295.898" y="432.897" type="curve" smooth="yes"/>
+      <point x="319.858" y="432.897" type="line"/>
+      <point x="24" y="54.511" type="line"/>
+      <point x="24" y="0" type="line"/>
+      <point x="397.716" y="0" type="line"/>
+      <point x="397.716" y="-30.042" type="line" smooth="yes"/>
+      <point x="397.716" y="-57.365"/>
+      <point x="400.441" y="-78.053"/>
+      <point x="402.331" y="-92.4" type="curve"/>
+      <point x="404.527" y="-109.08"/>
+      <point x="405.595" y="-117.188"/>
+      <point x="399.94" y="-117.188" type="curve" smooth="yes"/>
+      <point x="385.572" y="-117.188"/>
+      <point x="384.19" y="-63.576"/>
+      <point x="336.94" y="-63.576" type="curve" smooth="yes"/>
+      <point x="300.711" y="-63.576"/>
+      <point x="269.162" y="-90.54"/>
+      <point x="269.162" y="-131.138" type="curve" smooth="yes"/>
+      <point x="269.162" y="-168.187"/>
+      <point x="308.342" y="-191"/>
+      <point x="352.94" y="-191" type="curve" smooth="yes"/>
+      <point x="405.682" y="-191"/>
+      <point x="529.511" y="-156.359"/>
+      <point x="529.511" y="22.312" type="curve" smooth="yes"/>
+      <point x="529.511" y="154.926" type="line"/>
+      <point x="467.578" y="180.586" type="line"/>
+      <point x="424.311" y="141.541"/>
+      <point x="374.961" y="117.129"/>
+      <point x="358.85" y="94.492" type="curve"/>
+      <point x="332.514" y="54.745"/>
+      <point x="311.806" y="43.301"/>
+      <point x="254.376" y="43.301" type="curve" smooth="yes"/>
+      <point x="171.477" y="43.301" type="line"/>
+      <point x="480.055" y="442.923" type="line"/>
+      <point x="468.818" y="476" type="line"/>
+      <point x="111.689" y="476" type="line"/>
+      <point x="43.618" y="324.351" type="line"/>
+      <point x="82.374" y="305.618" type="line"/>
+      <point x="154.264" y="397.13"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native z with its lower-right stroke redrawn directly into the full native-j return; original right foot reworked.</string>
+          <key>donor</key>
+          <string>z</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>zpalatalhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

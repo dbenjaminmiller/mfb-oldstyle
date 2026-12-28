@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="qa-cy" format="2">
+  <advance width="524"/>
+  <unicode hex="051B"/>
+  <anchor x="259" y="558" name="top"/>
+  <anchor x="272.5" y="234" name="center"/>
+  <anchor x="397.5" y="-167" name="palatalhook"/>
+  <anchor x="397.5" y="-167" name="retroflexhook"/>
+  <anchor x="259" y="-167" name="dotbelow"/>
+  <anchor x="259" y="-167" name="commaaccentbelow"/>
+  <anchor x="311" y="-184" name="attachcedilla"/>
+  <anchor x="472" y="-167" name="ogonek"/>
+  <anchor x="259" y="-167" name="bottom"/>
+  <outline>
+    <component base="q" identifier="FAC40A86"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=q</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=q</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>q</string>
+          <key>recipe</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+          <key>donor</key>
+          <string>q</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>FAC40A86</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

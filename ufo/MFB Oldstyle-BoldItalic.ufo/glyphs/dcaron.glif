@@ -2,6 +2,8 @@
 <glyph name="dcaron" format="2">
   <advance width="736"/>
   <unicode hex="010F"/>
+  <anchor x="145" y="-5" name="dotbelow"/>
+  <anchor x="613" y="758" name="top"/>
   <outline>
     <component base="d" identifier="8B4818A7"/>
     <component base="caroncomb.alt" xOffset="545" yOffset="6" identifier="89FA4A31"/>

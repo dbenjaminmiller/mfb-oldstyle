@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ccedilla.sc" format="2">
   <advance width="502"/>
+  <anchor x="229.3" y="-231" name="palatalhook"/>
+  <anchor x="229.3" y="-231" name="retroflexhook"/>
   <outline>
     <component base="c.sc"/>
     <component base="cedillacomb" xOffset="140"/>

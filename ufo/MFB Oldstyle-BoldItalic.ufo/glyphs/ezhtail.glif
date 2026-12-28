@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ezhtail" format="2">
+  <advance width="573"/>
+  <unicode hex="01BA"/>
+  <anchor x="188.98" y="-252" name="attachcedilla"/>
+  <anchor x="170" y="-242" name="bottom"/>
+  <anchor x="305" y="245" name="center"/>
+  <anchor x="170" y="-242" name="commaaccentbelow"/>
+  <anchor x="104" y="-242" name="dotbelow"/>
+  <anchor x="239.98" y="-235" name="ogonek"/>
+  <anchor x="200.474" y="-244.718" name="palatalhook"/>
+  <anchor x="200.881" y="-244.718" name="retroflexhook"/>
+  <anchor x="486" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="442.535" y="247"/>
+      <point x="338.351" y="259" type="curve"/>
+      <point x="386.351" y="297"/>
+      <point x="469.351" y="349"/>
+      <point x="478.351" y="483" type="curve"/>
+      <point x="442.351" y="490" type="line"/>
+      <point x="431.351" y="471"/>
+      <point x="417.351" y="457"/>
+      <point x="393.351" y="457" type="curve" smooth="yes"/>
+      <point x="361.351" y="457"/>
+      <point x="312.351" y="486"/>
+      <point x="254.351" y="486" type="curve" smooth="yes"/>
+      <point x="183.351" y="486"/>
+      <point x="118.351" y="432"/>
+      <point x="63.351" y="331" type="curve"/>
+      <point x="103.351" y="314" type="line"/>
+      <point x="134.351" y="364"/>
+      <point x="163.351" y="386"/>
+      <point x="201.351" y="386" type="curve" smooth="yes"/>
+      <point x="229.351" y="386"/>
+      <point x="290.351" y="370"/>
+      <point x="331.351" y="370" type="curve" smooth="yes"/>
+      <point x="356.351" y="370"/>
+      <point x="365.351" y="373"/>
+      <point x="375.351" y="377" type="curve"/>
+      <point x="181.351" y="185" type="line"/>
+      <point x="216.351" y="151" type="line"/>
+      <point x="238.351" y="163"/>
+      <point x="260.351" y="172"/>
+      <point x="283.351" y="172" type="curve" smooth="yes"/>
+      <point x="349.439" y="172"/>
+      <point x="397.669" y="143"/>
+      <point x="388.826" y="110" type="curve"/>
+      <point x="372.214" y="48"/>
+      <point x="294.299" y="11"/>
+      <point x="200.51" y="-33" type="curve"/>
+      <point x="105.72" y="-77"/>
+      <point x="47.342" y="-112"/>
+      <point x="36.624" y="-152" type="curve" smooth="yes"/>
+      <point x="20.279" y="-213"/>
+      <point x="81.633" y="-249"/>
+      <point x="182.633" y="-249" type="curve" smooth="yes"/>
+      <point x="284.633" y="-249"/>
+      <point x="362.351" y="-209"/>
+      <point x="375.212" y="-161" type="curve" smooth="yes"/>
+      <point x="384.322" y="-127"/>
+      <point x="366.217" y="-105"/>
+      <point x="335.217" y="-105" type="curve" smooth="yes"/>
+      <point x="296.217" y="-105"/>
+      <point x="274.107" y="-139"/>
+      <point x="264.604" y="-167" type="curve"/>
+      <point x="257.781" y="-185"/>
+      <point x="240.834" y="-196"/>
+      <point x="215.834" y="-196" type="curve" smooth="yes"/>
+      <point x="166.834" y="-196"/>
+      <point x="132.389" y="-179"/>
+      <point x="140.16" y="-150" type="curve"/>
+      <point x="149.27" y="-116"/>
+      <point x="210.04" y="-87"/>
+      <point x="285.151" y="-53" type="curve"/>
+      <point x="397.548" y="-3"/>
+      <point x="494.338" y="41"/>
+      <point x="514.434" y="116" type="curve" smooth="yes"/>
+      <point x="535.334" y="194"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native ezh upper letter and an open continuing lower tail; terminal moves through one continuous curve, pending optical-depth review.</string>
+          <key>donor</key>
+          <string>658</string>
+          <key>status</key>
+          <string>complete-scope initial drawing; all refinement and native review remain pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact upper ezh body with a shorter connecting neck and broader open lower return; the eye keeps its own curved depth instead of being vertically flattened.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ezhtail</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwa-cy.sc" format="2">
+  <advance width="508"/>
+  <anchor x="252" y="0" name="bottom"/>
+  <anchor x="252" y="250" name="center"/>
+  <anchor x="252" y="0" name="dotbelow"/>
+  <anchor x="252" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="471.367" y="108.256"/>
+      <point x="471.367" y="251" type="curve" smooth="yes"/>
+      <point x="471.367" y="394.018"/>
+      <point x="367.969" y="515"/>
+      <point x="245.275" y="515" type="curve" smooth="yes"/>
+      <point x="156.309" y="515"/>
+      <point x="92.293" y="458.418"/>
+      <point x="52.039" y="390.527" type="curve"/>
+      <point x="82.743" y="362.123" type="line"/>
+      <point x="118.65" y="429.653"/>
+      <point x="180.029" y="474.5"/>
+      <point x="245.275" y="474.5" type="curve" smooth="yes"/>
+      <point x="305.172" y="474.5"/>
+      <point x="341.559" y="394.703"/>
+      <point x="341.559" y="251" type="curve" smooth="yes"/>
+      <point x="341.559" y="226.878" type="line"/>
+      <point x="31.5" y="226.878" type="line"/>
+      <point x="39.34" y="103.991"/>
+      <point x="112.971" y="-14"/>
+      <point x="239.875" y="-14" type="curve" smooth="yes"/>
+      <point x="372.431" y="-14"/>
+    </contour>
+    <contour>
+      <point x="294.251" y="26.499"/>
+      <point x="245.275" y="26.499" type="curve" smooth="yes"/>
+      <point x="202.351" y="26.499"/>
+      <point x="167.731" y="64.46"/>
+      <point x="168.002" y="184.878" type="curve"/>
+      <point x="341.074" y="184.878" type="line"/>
+      <point x="330.505" y="73.766"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>uppercase</key>
+          <string>04D8</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>schwa-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

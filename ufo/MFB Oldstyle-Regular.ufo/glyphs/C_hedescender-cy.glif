@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Chedescender-cy" format="2">
+  <advance width="771"/>
+  <unicode hex="04B6"/>
+  <anchor x="385.966" y="813" name="top"/>
+  <anchor x="385.966" y="-86" name="bottom"/>
+  <anchor x="385.966" y="-86" name="dotbelow"/>
+  <anchor x="385.966" y="360.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="126" y="662"/>
+      <point x="126" y="599" type="curve" smooth="yes"/>
+      <point x="126" y="483.07" type="line" smooth="yes"/>
+      <point x="126" y="357.628"/>
+      <point x="195.48" y="274"/>
+      <point x="280.013" y="274" type="curve" smooth="yes"/>
+      <point x="353.587" y="274"/>
+      <point x="452.453" y="308.08"/>
+      <point x="509.933" y="345" type="curve"/>
+      <point x="509.933" y="131" type="line" smooth="yes"/>
+      <point x="509.933" y="53"/>
+      <point x="492.933" y="42"/>
+      <point x="438.933" y="42" type="curve" smooth="yes"/>
+      <point x="415.933" y="42" type="line"/>
+      <point x="415.933" y="0" type="line"/>
+      <point x="599.933" y="0" type="line" smooth="yes"/>
+      <point x="659.933" y="0"/>
+      <point x="677.933" y="-30"/>
+      <point x="705.933" y="-100" type="curve"/>
+      <point x="739.933" y="-100" type="line"/>
+      <point x="709.933" y="42" type="line"/>
+      <point x="681.933" y="42" type="line" smooth="yes"/>
+      <point x="627.933" y="42"/>
+      <point x="610.933" y="53"/>
+      <point x="610.933" y="131" type="curve" smooth="yes"/>
+      <point x="610.933" y="599" type="line" smooth="yes"/>
+      <point x="610.933" y="662"/>
+      <point x="625.933" y="679"/>
+      <point x="680.933" y="679" type="curve" smooth="yes"/>
+      <point x="704.933" y="679" type="line"/>
+      <point x="704.933" y="721" type="line"/>
+      <point x="416.615" y="721" type="line"/>
+      <point x="416.615" y="679" type="line"/>
+      <point x="440.441" y="679" type="line" smooth="yes"/>
+      <point x="495.042" y="679"/>
+      <point x="509.933" y="662"/>
+      <point x="509.933" y="599" type="curve" smooth="yes"/>
+      <point x="509.933" y="395" type="line"/>
+      <point x="430.712" y="354.05"/>
+      <point x="419.395" y="332"/>
+      <point x="331.685" y="332" type="curve" smooth="yes"/>
+      <point x="243.976" y="332"/>
+      <point x="227" y="392.428"/>
+      <point x="227" y="483.07" type="curve" smooth="yes"/>
+      <point x="227" y="599" type="line" smooth="yes"/>
+      <point x="227" y="662"/>
+      <point x="241.891" y="679"/>
+      <point x="296.492" y="679" type="curve" smooth="yes"/>
+      <point x="320.318" y="679" type="line"/>
+      <point x="320.318" y="721" type="line"/>
+      <point x="32" y="721" type="line"/>
+      <point x="32" y="679" type="line"/>
+      <point x="56" y="679" type="line" smooth="yes"/>
+      <point x="111" y="679"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>Che-cy</string>
+          <key>recipe</key>
+          <string>Native Cyrillic base with a bracketed short right descender; native baseline serif retained.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Cyrillic base with a bracketed short right descender; native baseline serif retained.</string>
+          <key>donor</key>
+          <string>Che-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

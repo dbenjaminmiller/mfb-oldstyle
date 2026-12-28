@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gestroke-cy" format="2">
+  <advance width="690"/>
+  <unicode hex="0492"/>
+  <anchor x="293.695" y="0" name="bottom"/>
+  <anchor x="390.156" y="360" name="center"/>
+  <anchor x="233" y="0" name="dotbelow"/>
+  <anchor x="612" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="70" y="45"/>
+      <point x="-4" y="42" type="curve"/>
+      <point x="-16" y="0" type="line"/>
+      <point x="344" y="0" type="line"/>
+      <point x="356" y="42" type="line"/>
+      <point x="281" y="42"/>
+      <point x="255" y="55"/>
+      <point x="255" y="76" type="curve" smooth="yes"/>
+      <point x="255" y="85"/>
+      <point x="259" y="105"/>
+      <point x="262" y="116" type="curve"/>
+      <point x="322.366" y="337.5" type="line"/>
+      <point x="477.472" y="337.5" type="line"/>
+      <point x="489.798" y="383.5" type="line"/>
+      <point x="334.903" y="383.5" type="line"/>
+      <point x="389" y="582" type="line"/>
+      <point x="409" y="657"/>
+      <point x="418.215" y="683"/>
+      <point x="472.215" y="683" type="curve" smooth="yes"/>
+      <point x="601.215" y="683"/>
+      <point x="658.93" y="627.2"/>
+      <point x="705.215" y="522" type="curve"/>
+      <point x="757.216" y="537" type="line"/>
+      <point x="726" y="721" type="line"/>
+      <point x="168" y="721" type="line"/>
+      <point x="156" y="679" type="line"/>
+      <point x="234" y="679"/>
+      <point x="247" y="666"/>
+      <point x="247" y="637" type="curve" smooth="yes"/>
+      <point x="247" y="628"/>
+      <point x="246" y="624"/>
+      <point x="239" y="598" type="curve"/>
+      <point x="181.148" y="383.5" type="line"/>
+      <point x="101.107" y="383.5" type="line"/>
+      <point x="88.781" y="337.5" type="line"/>
+      <point x="168.741" y="337.5" type="line"/>
+      <point x="109" y="116" type="line"/>
+      <point x="93" y="55"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>Ge-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0492</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>Ge-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Gestroke-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

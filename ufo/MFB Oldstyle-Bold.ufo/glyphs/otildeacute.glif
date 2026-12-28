@@ -2,10 +2,12 @@
 <glyph name="otildeacute" format="2">
   <advance width="569"/>
   <unicode hex="1E4D"/>
+  <anchor x="270" y="-9" name="dotbelow"/>
+  <anchor x="283" y="941" name="top"/>
   <outline>
     <component base="o"/>
     <component base="tildecomb" xOffset="133"/>
-    <component base="acutecomb" xOffset="205" yOffset="168"/>
+    <component base="acutecomb" xOffset="205" yOffset="205"/>
   </outline>
   <lib>
     <dict>

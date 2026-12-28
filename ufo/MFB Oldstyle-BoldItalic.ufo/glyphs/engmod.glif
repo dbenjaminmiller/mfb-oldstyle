@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="engmod" format="2">
+  <advance width="507"/>
+  <unicode hex="1D51"/>
+  <anchor x="87" y="200" name="dotbelow"/>
+  <anchor x="408" y="682" name="top"/>
+  <outline>
+    <contour>
+      <point x="384.409" y="615.83"/>
+      <point x="384.408" y="611.374" type="curve"/>
+      <point x="384.408" y="574.8"/>
+      <point x="347.176" y="492.9"/>
+      <point x="329.92" y="428.5" type="curve" smooth="yes"/>
+      <point x="288.582" y="274.224" type="line"/>
+      <point x="286.363" y="265.944"/>
+      <point x="280.574" y="248.63"/>
+      <point x="277.041" y="248.63" type="curve" smooth="yes"/>
+      <point x="269.284" y="248.63"/>
+      <point x="258.706" y="270.431"/>
+      <point x="233.128" y="270.431" type="curve" smooth="yes"/>
+      <point x="203.055" y="270.431"/>
+      <point x="187.734" y="248.685"/>
+      <point x="187.734" y="225.701" type="curve"/>
+      <point x="187.735" y="204.35"/>
+      <point x="208.911" y="190.5"/>
+      <point x="243.373" y="190.5" type="curve" smooth="yes"/>
+      <point x="341.131" y="190.5"/>
+      <point x="380.215" y="316.279"/>
+      <point x="388.584" y="347.509" type="curve"/>
+      <point x="416.374" y="451.225" type="line" smooth="yes"/>
+      <point x="433.254" y="514.225"/>
+      <point x="470.044" y="597.284"/>
+      <point x="470.043" y="623.114" type="curve"/>
+      <point x="470.043" y="650.581"/>
+      <point x="444.934" y="670"/>
+      <point x="405.03" y="670" type="curve" smooth="yes"/>
+      <point x="355.288" y="670"/>
+      <point x="305.344" y="619.807"/>
+      <point x="276.692" y="583.574" type="curve"/>
+      <point x="254.265" y="555.211"/>
+      <point x="217.631" y="508.747"/>
+      <point x="209.414" y="494.651" type="curve"/>
+      <point x="222.741" y="528.526"/>
+      <point x="240.18" y="581.603"/>
+      <point x="240.18" y="626.592" type="curve" smooth="yes"/>
+      <point x="240.18" y="656.7"/>
+      <point x="220.223" y="670"/>
+      <point x="189.201" y="670" type="curve" smooth="yes"/>
+      <point x="135.251" y="670"/>
+      <point x="76.129" y="600.399"/>
+      <point x="36.957" y="549.648" type="curve"/>
+      <point x="67.411" y="532.64" type="line"/>
+      <point x="97.932" y="572.287"/>
+      <point x="138.092" y="619.155"/>
+      <point x="155.447" y="619.155" type="curve" smooth="yes"/>
+      <point x="159.071" y="619.155"/>
+      <point x="162.723" y="617.074"/>
+      <point x="162.722" y="611.432" type="curve"/>
+      <point x="162.723" y="578.172"/>
+      <point x="137.63" y="521.253"/>
+      <point x="112.692" y="465.84" type="curve"/>
+      <point x="91.45" y="412.732"/>
+      <point x="76.692" y="372.663"/>
+      <point x="65.145" y="327" type="curve"/>
+      <point x="147.553" y="327" type="line"/>
+      <point x="205.322" y="420.121"/>
+      <point x="275.568" y="533.294"/>
+      <point x="283.382" y="542.945" type="curve"/>
+      <point x="302.416" y="566.308"/>
+      <point x="346.255" y="619.195"/>
+      <point x="372.725" y="619.195" type="curve" smooth="yes"/>
+      <point x="379.772" y="619.195"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+014B, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>eng</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>eng</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

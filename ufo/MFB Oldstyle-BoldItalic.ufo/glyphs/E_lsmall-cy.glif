@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Elsmall-cy" format="2">
+  <advance width="704"/>
+  <unicode hex="1D2B"/>
+  <anchor x="317.042" y="-0.563" name="bottom"/>
+  <anchor x="386.173" y="258" name="center"/>
+  <anchor x="255" y="-6" name="dotbelow"/>
+  <anchor x="578" y="523" name="top"/>
+  <outline>
+    <component base="el-cy.sc" identifier="A03298A5"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>el-cy.sc</string>
+          <key>kind</key>
+          <string>smallcap</string>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial Italic Cyrillic phonetic review draft; native Cyrillic donor and optical reduction, not acceptance.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Elsmall-cy</string>
+          <key>method</key>
+          <string>exact heavy-native alias</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>A03298A5</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

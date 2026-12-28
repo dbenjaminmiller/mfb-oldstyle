@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="graveacutegravecomb" format="2">
+  <advance width="0"/>
+  <unicode hex="1DC8"/>
+  <anchor x="9" y="494" name="_top"/>
+  <anchor x="68" y="713" name="top"/>
+  <outline>
+    <contour>
+      <point x="206.802" y="522.636" type="line"/>
+      <point x="123.95" y="697.289" type="line"/>
+      <point x="80.086" y="697.289" type="line"/>
+      <point x="-69.298" y="594.312" type="line"/>
+      <point x="-134.828" y="692.895" type="line"/>
+      <point x="-189.162" y="692.895" type="line"/>
+      <point x="-114.609" y="517.601" type="line"/>
+      <point x="-69.383" y="517.601" type="line"/>
+      <point x="79.85" y="621.97" type="line"/>
+      <point x="155.406" y="522.636" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>graveacutegravecomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.initial</key>
+        <dict>
+          <key>donor</key>
+          <string>circumflexcomb</string>
+          <key>status</key>
+          <string>initial review drawing; native export and refinement pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

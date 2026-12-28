@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ezhreversed" format="2">
+  <advance width="469"/>
+  <unicode hex="01B9"/>
+  <anchor x="245" y="558" name="top"/>
+  <anchor x="245" y="-176" name="dotbelow"/>
+  <anchor x="245" y="-176" name="bottom"/>
+  <anchor x="245" y="234" name="center"/>
+  <anchor x="265.3" y="-201" name="palatalhook"/>
+  <anchor x="265.3" y="-201" name="retroflexhook"/>
+  <anchor x="245" y="-176" name="commaaccentbelow"/>
+  <anchor x="245" y="-193" name="attachcedilla"/>
+  <anchor x="344.987" y="-176" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="133" y="41" type="curve" smooth="yes"/>
+      <point x="133" y="133"/>
+      <point x="155" y="196"/>
+      <point x="217" y="196" type="curve" smooth="yes"/>
+      <point x="254" y="196"/>
+      <point x="284" y="185"/>
+      <point x="315.623" y="165" type="curve"/>
+      <point x="330.623" y="192" type="line"/>
+      <point x="164" y="428" type="line"/>
+      <point x="207" y="428" type="line" smooth="yes"/>
+      <point x="303" y="428"/>
+      <point x="334" y="395"/>
+      <point x="397" y="306" type="curve"/>
+      <point x="427" y="322" type="line"/>
+      <point x="368" y="468" type="line"/>
+      <point x="74" y="468" type="line"/>
+      <point x="64" y="435" type="line"/>
+      <point x="210.203" y="225" type="line"/>
+      <point x="206" y="230"/>
+      <point x="201" y="233"/>
+      <point x="193" y="233" type="curve" smooth="yes"/>
+      <point x="112" y="233"/>
+      <point x="39" y="164"/>
+      <point x="39" y="40" type="curve" smooth="yes"/>
+      <point x="39" y="-92"/>
+      <point x="123" y="-190"/>
+      <point x="239" y="-190" type="curve" smooth="yes"/>
+      <point x="313.697" y="-190"/>
+      <point x="427" y="-147"/>
+      <point x="427" y="-57" type="curve" smooth="yes"/>
+      <point x="427" y="-16"/>
+      <point x="403.955" y="9"/>
+      <point x="369.388" y="9" type="curve" smooth="yes"/>
+      <point x="329.06" y="9"/>
+      <point x="314.657" y="-24"/>
+      <point x="314.657" y="-54" type="curve" smooth="yes"/>
+      <point x="314.657" y="-71"/>
+      <point x="319.458" y="-81"/>
+      <point x="319.458" y="-92" type="curve" smooth="yes"/>
+      <point x="319.458" y="-120"/>
+      <point x="289.692" y="-147"/>
+      <point x="234" y="-147" type="curve" smooth="yes"/>
+      <point x="167" y="-147"/>
+      <point x="133" y="-69"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Horizontally reversed native phonetic ezh.</string>
+          <key>donor</key>
+          <string>ezh</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

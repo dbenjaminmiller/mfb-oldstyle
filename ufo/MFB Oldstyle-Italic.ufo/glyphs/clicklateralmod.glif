@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clicklateralmod" format="2">
+  <advance width="365"/>
+  <unicode hex="107B7"/>
+  <anchor x="54" y="341" name="dotbelow"/>
+  <anchor x="376" y="846" name="top"/>
+  <outline>
+    <contour>
+      <point x="216.161" y="831.7" type="line"/>
+      <point x="172.061" y="831.7" type="line"/>
+      <point x="36.827" y="327" type="line"/>
+      <point x="80.927" y="327" type="line"/>
+    </contour>
+    <contour>
+      <point x="192.927" y="327" type="line"/>
+      <point x="328.161" y="831.7" type="line"/>
+      <point x="284.061" y="831.7" type="line"/>
+      <point x="148.827" y="327" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+01C1, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>clicklateral</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

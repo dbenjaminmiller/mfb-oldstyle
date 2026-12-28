@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vhook" format="2">
+  <advance width="573"/>
+  <unicode hex="028B"/>
+  <anchor x="296" y="-17" name="attachcedilla"/>
+  <anchor x="296" y="-7" name="bottom"/>
+  <anchor x="296" y="238" name="center"/>
+  <anchor x="296" y="-7" name="commaaccentbelow"/>
+  <anchor x="296" y="-9" name="dotbelow"/>
+  <anchor x="338" y="0" name="ogonek"/>
+  <anchor x="286.414" y="-6.718" name="palatalhook"/>
+  <anchor x="286.478" y="-6.718" name="retroflexhook"/>
+  <anchor x="289" y="573" name="top"/>
+  <outline>
+    <contour>
+      <point x="403.905" y="48.822"/>
+      <point x="324.299" y="48.822" type="curve" smooth="yes"/>
+      <point x="275.875" y="48.822"/>
+      <point x="246.853" y="84.364"/>
+      <point x="246.853" y="167.821" type="curve" smooth="yes"/>
+      <point x="246.853" y="497.831" type="line"/>
+      <point x="42" y="456.734" type="line"/>
+      <point x="42" y="412.109" type="line"/>
+      <point x="106.879" y="401.55"/>
+      <point x="115.391" y="392.691"/>
+      <point x="115.391" y="338.692" type="curve" smooth="yes"/>
+      <point x="115.391" y="153.581" type="line" smooth="yes"/>
+      <point x="115.391" y="43.133"/>
+      <point x="178.439" y="-14.232"/>
+      <point x="291.334" y="-14.232" type="curve" smooth="yes"/>
+      <point x="435.098" y="-14.232"/>
+      <point x="531.986" y="133.019"/>
+      <point x="531.986" y="305.128" type="curve" smooth="yes"/>
+      <point x="531.986" y="410.63"/>
+      <point x="501.11" y="489.893"/>
+      <point x="433.425" y="489.893" type="curve" smooth="yes"/>
+      <point x="397.805" y="489.893"/>
+      <point x="371.516" y="469.032"/>
+      <point x="371.516" y="443.453" type="curve" smooth="yes"/>
+      <point x="371.516" y="392.964"/>
+      <point x="393.238" y="376.575"/>
+      <point x="411.509" y="363.662" type="curve"/>
+      <point x="451.537" y="335.973"/>
+      <point x="471.112" y="310.193"/>
+      <point x="471.112" y="273.598" type="curve" smooth="yes"/>
+      <point x="471.112" y="141.371"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Authored curved v using native u bowl proportions,83-unit stem and native round terminal.</string>
+          <key>donor</key>
+          <string>u</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>vhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

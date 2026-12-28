@@ -2,6 +2,8 @@
 <glyph name="ecircumflextilde" format="2">
   <advance width="476"/>
   <unicode hex="1EC5"/>
+  <anchor x="133" y="-5" name="dotbelow"/>
+  <anchor x="556" y="899" name="top"/>
   <outline>
     <component base="e"/>
     <component base="circumflexcomb_tildecomb" xOffset="95"/>

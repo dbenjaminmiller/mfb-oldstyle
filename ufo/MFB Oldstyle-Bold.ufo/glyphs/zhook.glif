@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zhook" format="2">
+  <advance width="518"/>
+  <unicode hex="0225"/>
+  <anchor x="310.692" y="-165.652" name="attachcedilla"/>
+  <anchor x="246" y="238" name="center"/>
+  <anchor x="264" y="-156" name="commaaccentbelow"/>
+  <anchor x="264" y="-158" name="dotbelow"/>
+  <anchor x="321.219" y="-148.652" name="ogonek"/>
+  <anchor x="366.745" y="-148.718" name="palatalhook"/>
+  <anchor x="366.809" y="-148.718" name="retroflexhook"/>
+  <anchor x="246" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="196.705" y="432.897"/>
+      <point x="299.193" y="432.897" type="curve" smooth="yes"/>
+      <point x="323.153" y="432.897" type="line"/>
+      <point x="24" y="50.281" type="line"/>
+      <point x="24" y="0" type="line"/>
+      <point x="339.593" y="0" type="line" smooth="yes"/>
+      <point x="358.306" y="0"/>
+      <point x="367.481" y="-6.976"/>
+      <point x="367.481" y="-25.414" type="curve" smooth="yes"/>
+      <point x="367.481" y="-61.732"/>
+      <point x="328.943" y="-108.579"/>
+      <point x="284.767" y="-144.582" type="curve"/>
+      <point x="313.574" y="-162.652" type="line"/>
+      <point x="416.486" y="-92.565"/>
+      <point x="463.149" y="-42.961"/>
+      <point x="463.149" y="3.051" type="curve" smooth="yes"/>
+      <point x="463.149" y="31.923"/>
+      <point x="446.267" y="46.662"/>
+      <point x="403.56" y="46.662" type="curve" smooth="yes"/>
+      <point x="174.772" y="46.662" type="line"/>
+      <point x="483.35" y="442.923" type="line"/>
+      <point x="472.113" y="476" type="line"/>
+      <point x="114.984" y="476" type="line"/>
+      <point x="46.913" y="324.351" type="line"/>
+      <point x="85.669" y="305.618" type="line"/>
+      <point x="157.559" y="397.13"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>zhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.initial</key>
+        <dict>
+          <key>donor</key>
+          <string>z</string>
+          <key>status</key>
+          <string>initial review drawing; native export and refinement pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

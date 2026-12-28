@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="downArrow" format="2">
+  <advance width="470"/>
+  <unicode hex="2193"/>
+  <outline>
+    <contour>
+      <point x="235" y="-110" type="line"/>
+      <point x="425" y="129.225" type="line"/>
+      <point x="400.3" y="162.606" type="line"/>
+      <point x="257.8" y="14.62" type="line"/>
+      <point x="257.8" y="680" type="line"/>
+      <point x="212.2" y="680" type="line"/>
+      <point x="212.2" y="14.62" type="line"/>
+      <point x="69.7" y="162.606" type="line"/>
+      <point x="45" y="129.225" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Authored arrow using native bar and accent stroke proportions</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

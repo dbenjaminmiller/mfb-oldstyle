@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="LstrokeSmall" format="2">
+  <advance width="499"/>
+  <unicode hex="1D0C"/>
+  <anchor x="263" y="-3" name="attachcedilla"/>
+  <anchor x="263" y="234" name="center"/>
+  <anchor x="263" y="0" name="commaaccentbelow"/>
+  <anchor x="263" y="0" name="dotbelow"/>
+  <anchor x="401" y="0" name="ogonek"/>
+  <anchor x="241.425" y="-15.718" name="palatalhook"/>
+  <anchor x="241.489" y="-15.718" name="retroflexhook"/>
+  <anchor x="263" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="492.199" y="129.116" type="line"/>
+      <point x="445.404" y="150.396" type="line"/>
+      <point x="398" y="84"/>
+      <point x="342" y="41.877"/>
+      <point x="270.59" y="41.877" type="curve" smooth="yes"/>
+      <point x="239.412" y="41.877"/>
+      <point x="237.772" y="46.891"/>
+      <point x="237.772" y="86.874" type="curve" smooth="yes"/>
+      <point x="237.772" y="223.776" type="line"/>
+      <point x="387.717" y="300.85" type="line"/>
+      <point x="387.717" y="357.714" type="line"/>
+      <point x="236.879" y="277.732" type="line"/>
+      <point x="236.879" y="374.587" type="line" smooth="yes"/>
+      <point x="236.879" y="426.21"/>
+      <point x="252.495" y="428.944"/>
+      <point x="274.47" y="428.944" type="curve" smooth="yes"/>
+      <point x="313.23" y="428.944" type="line"/>
+      <point x="313.23" y="468" type="line"/>
+      <point x="38.8" y="468" type="line"/>
+      <point x="38.8" y="428.937" type="line"/>
+      <point x="78.53" y="428.937" type="line" smooth="yes"/>
+      <point x="99.347" y="428.937"/>
+      <point x="114.109" y="426.22"/>
+      <point x="114.109" y="374.587" type="curve" smooth="yes"/>
+      <point x="114.109" y="212.427" type="line"/>
+      <point x="67.8" y="188.029" type="line"/>
+      <point x="67.8" y="135.905" type="line"/>
+      <point x="114.182" y="159.621" type="line"/>
+      <point x="114.182" y="92.479" type="line" smooth="yes"/>
+      <point x="114.182" y="41.733"/>
+      <point x="99.434" y="39.062"/>
+      <point x="78.53" y="39.062" type="curve" smooth="yes"/>
+      <point x="38.8" y="39.062" type="line"/>
+      <point x="38.8" y="0" type="line"/>
+      <point x="442.888" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; l.sc with native diagonal stroke</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>LstrokeSmall</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.retroflexMouths</key>
+        <string>Native lslash.sc body and full diagnostic rising stroke at the existing phonetic-smallcap scale; ordinary native donor untouched.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

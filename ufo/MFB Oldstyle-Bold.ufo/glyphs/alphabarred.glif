@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphabarred" format="2">
+  <advance width="634"/>
+  <unicode hex="AB30"/>
+  <anchor x="296" y="-17" name="attachcedilla"/>
+  <anchor x="306" y="-7" name="bottom"/>
+  <anchor x="306" y="238" name="center"/>
+  <anchor x="306" y="-7" name="commaaccentbelow"/>
+  <anchor x="306" y="-9" name="dotbelow"/>
+  <anchor x="547" y="0" name="ogonek"/>
+  <anchor x="509.937" y="-0.718" name="palatalhook"/>
+  <anchor x="510.001" y="-0.718" name="retroflexhook"/>
+  <anchor x="306" y="567" name="top"/>
+  <outline>
+    <contour>
+      <point x="46.355" y="258.342" type="curve"/>
+      <point x="12" y="258.342" type="line"/>
+      <point x="12" y="216.641" type="line"/>
+      <point x="47.346" y="216.641" type="line"/>
+      <point x="41.592" y="97.871"/>
+      <point x="123.019" y="-14.232"/>
+      <point x="274.639" y="-14.232" type="curve" smooth="yes"/>
+      <point x="342.488" y="-14.232"/>
+      <point x="387.257" y="10.202"/>
+      <point x="413.705" y="39.572" type="curve"/>
+      <point x="413.705" y="-9.149" type="line"/>
+      <point x="605.389" y="0" type="line"/>
+      <point x="605.389" y="45.321" type="line"/>
+      <point x="545.627" y="46.161"/>
+      <point x="532.798" y="48.598"/>
+      <point x="532.798" y="110.863" type="curve" smooth="yes"/>
+      <point x="532.798" y="216.641" type="line"/>
+      <point x="599" y="216.641" type="line"/>
+      <point x="599" y="258.342" type="line"/>
+      <point x="532.1" y="258.342" type="line"/>
+      <point x="532.1" y="484.899" type="line"/>
+      <point x="465.016" y="491.877" type="line"/>
+      <point x="408.91" y="444.683" type="line"/>
+      <point x="386.043" y="459.96"/>
+      <point x="339.861" y="489.893"/>
+      <point x="274.639" y="489.893" type="curve" smooth="yes"/>
+      <point x="136.525" y="489.893"/>
+      <point x="38.484" y="389.532"/>
+    </contour>
+    <contour>
+      <point x="195.444" y="85.946"/>
+      <point x="193.001" y="216.641" type="curve"/>
+      <point x="402.1" y="216.641" type="line"/>
+      <point x="402.1" y="127.32" type="line"/>
+      <point x="374.746" y="75.589"/>
+      <point x="333.305" y="48.768"/>
+      <point x="294.839" y="48.768" type="curve" smooth="yes"/>
+      <point x="249.293" y="48.768"/>
+    </contour>
+    <contour>
+      <point x="239.647" y="422.95"/>
+      <point x="301.572" y="422.95" type="curve" smooth="yes"/>
+      <point x="352.551" y="422.95"/>
+      <point x="383.907" y="383.935"/>
+      <point x="402.1" y="360.521" type="curve"/>
+      <point x="402.1" y="258.342" type="line"/>
+      <point x="194.245" y="258.342" type="line"/>
+      <point x="201.113" y="357.373"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Independent Latin alpha/single-storey a with a 39-unit horizontal stroke projecting clearly beyond both sides of the bowl; bearings rebalanced.</string>
+          <key>donor</key>
+          <string>alpha-latin</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>alphabarred</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

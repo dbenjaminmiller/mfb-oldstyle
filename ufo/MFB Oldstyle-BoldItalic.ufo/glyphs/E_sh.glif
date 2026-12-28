@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Esh" format="2">
+  <advance width="748"/>
+  <unicode hex="01A9"/>
+  <anchor x="708" y="0" name="adscript"/>
+  <anchor x="300" y="0" name="bottom"/>
+  <anchor x="300" y="0" name="dotbelow"/>
+  <anchor x="517" y="741" name="top"/>
+  <anchor x="139" y="685" name="topleft"/>
+  <outline>
+    <component base="Sigma" identifier="32C5CBE2"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=Sigma</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=Sigma</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>32C5CBE2</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

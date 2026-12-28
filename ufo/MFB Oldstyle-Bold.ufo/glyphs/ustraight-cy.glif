@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ustraight-cy" format="2">
+  <advance width="568"/>
+  <unicode hex="04AF"/>
+  <anchor x="282" y="-177" name="bottom"/>
+  <anchor x="282" y="238" name="center"/>
+  <anchor x="282" y="-186" name="dotbelow"/>
+  <anchor x="282" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="351.93" y="71.819"/>
+      <point x="353.998" y="77.094" type="curve"/>
+      <point x="466.127" y="363.03" type="line"/>
+      <point x="477.891" y="393.03"/>
+      <point x="535" y="426.545"/>
+      <point x="574.781" y="426.545" type="curve"/>
+      <point x="574.781" y="476" type="line"/>
+      <point x="320.299" y="476" type="line"/>
+      <point x="320.299" y="425.892" type="line"/>
+      <point x="375.463" y="425.892"/>
+      <point x="414.283" y="419.103"/>
+      <point x="414.283" y="399.718" type="curve" smooth="yes"/>
+      <point x="414.283" y="386.222"/>
+      <point x="409.725" y="368.94"/>
+      <point x="405.162" y="357.039" type="curve"/>
+      <point x="313.172" y="122.439" type="line"/>
+      <point x="206.845" y="386.678" type="line"/>
+      <point x="202.016" y="398.678"/>
+      <point x="193.448" y="402"/>
+      <point x="193.448" y="407.855" type="curve" smooth="yes"/>
+      <point x="193.448" y="421.204"/>
+      <point x="214.152" y="425.9"/>
+      <point x="268.792" y="425.9" type="curve"/>
+      <point x="268.792" y="476" type="line"/>
+      <point x="-8" y="476" type="line"/>
+      <point x="-8" y="426.182" type="line"/>
+      <point x="55.102" y="426.182"/>
+      <point x="59.151" y="418.722"/>
+      <point x="76.174" y="372.729" type="curve"/>
+      <point x="200.393" y="73.639" type="line"/>
+      <point x="209.174" y="52.495"/>
+      <point x="213.285" y="19.089"/>
+      <point x="213.285" y="-5.083" type="curve" smooth="yes"/>
+      <point x="213.285" y="-91.133" type="line" smooth="yes"/>
+      <point x="213.285" y="-139.191"/>
+      <point x="211.586" y="-147.994"/>
+      <point x="179.317" y="-147.994" type="curve" smooth="yes"/>
+      <point x="140.317" y="-147.994" type="line"/>
+      <point x="140.317" y="-191" type="line"/>
+      <point x="423.997" y="-191" type="line"/>
+      <point x="423.997" y="-147.988" type="line"/>
+      <point x="385.997" y="-147.988" type="line" smooth="yes"/>
+      <point x="354.084" y="-147.988"/>
+      <point x="350.763" y="-139.19"/>
+      <point x="350.763" y="-91.132" type="curve" smooth="yes"/>
+      <point x="350.763" y="-5.083" type="line" smooth="yes"/>
+      <point x="350.763" y="29.31"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>y</string>
+          <key>recipe</key>
+          <string>Straight u uses a native Y skeleton, with a straight descending lower-case stem.</string>
+        </dict>
+        <key>com.mfb.cyrillic.regular.release22refinement</key>
+        <dict>
+          <key>recipe</key>
+          <string>Native y arms continue into a baseline fork and straight descending staff.</string>
+          <key>review</key>
+          <string>root-focus-01</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Straight u uses a native Y skeleton, with a straight descending lower-case stem.</string>
+          <key>donor</key>
+          <string>y</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ustraight-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

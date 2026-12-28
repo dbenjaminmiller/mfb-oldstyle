@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mSidewaysTurned" format="2">
+  <advance width="675"/>
+  <unicode hex="1D1F"/>
+  <anchor x="106" y="-152" name="attachcedilla"/>
+  <anchor x="325" y="-142" name="bottom"/>
+  <anchor x="326" y="238" name="center"/>
+  <anchor x="325" y="-142" name="commaaccentbelow"/>
+  <anchor x="325" y="-144" name="dotbelow"/>
+  <anchor x="107" y="-135" name="ogonek"/>
+  <anchor x="79.26" y="-135.718" name="palatalhook"/>
+  <anchor x="79.325" y="-135.718" name="retroflexhook"/>
+  <anchor x="325" y="696" name="top"/>
+  <outline>
+    <contour>
+      <point x="474.418" y="577.729"/>
+      <point x="417.448" y="577.729" type="curve" smooth="yes"/>
+      <point x="178.448" y="577.729" type="line" smooth="yes"/>
+      <point x="139.889" y="577.729"/>
+      <point x="122.723" y="579.514"/>
+      <point x="122.723" y="613.439" type="curve" smooth="yes"/>
+      <point x="122.723" y="621.377" type="line"/>
+      <point x="34.464" y="621.377" type="line"/>
+      <point x="34.464" y="402.189" type="line"/>
+      <point x="96.791" y="402.189" type="line"/>
+      <point x="96.791" y="444.744"/>
+      <point x="115.053" y="446.983"/>
+      <point x="167.885" y="446.983" type="curve" smooth="yes"/>
+      <point x="437.034" y="446.983" type="line"/>
+      <point x="490.888" y="414.301"/>
+      <point x="524.21" y="384.418"/>
+      <point x="524.21" y="349.372" type="curve" smooth="yes"/>
+      <point x="524.21" y="324.783"/>
+      <point x="497.682" y="301.973"/>
+      <point x="412.53" y="301.973" type="curve" smooth="yes"/>
+      <point x="161.152" y="301.973" type="line" smooth="yes"/>
+      <point x="115.876" y="301.973"/>
+      <point x="95.819" y="303.732"/>
+      <point x="95.819" y="337.167" type="curve" smooth="yes"/>
+      <point x="95.819" y="346.392" type="line"/>
+      <point x="47.628" y="346.392" type="line"/>
+      <point x="47.628" y="122.489" type="line"/>
+      <point x="96.702" y="122.489" type="line"/>
+      <point x="96.702" y="165.893"/>
+      <point x="109.422" y="168.477"/>
+      <point x="161.152" y="168.477" type="curve" smooth="yes"/>
+      <point x="440.864" y="168.477" type="line"/>
+      <point x="489.169" y="145.128"/>
+      <point x="524.567" y="119.216"/>
+      <point x="524.567" y="71.705" type="curve" smooth="yes"/>
+      <point x="524.567" y="45.547"/>
+      <point x="498.947" y="23.257"/>
+      <point x="408.764" y="23.257" type="curve" smooth="yes"/>
+      <point x="161.765" y="23.257" type="line" smooth="yes"/>
+      <point x="116.62" y="23.257"/>
+      <point x="95.832" y="25.069"/>
+      <point x="95.832" y="59.5" type="curve" smooth="yes"/>
+      <point x="95.832" y="68.725" type="line"/>
+      <point x="34" y="68.725" type="line"/>
+      <point x="34" y="-148.928" type="line"/>
+      <point x="122.814" y="-148.928" type="line"/>
+      <point x="122.814" y="-112.452"/>
+      <point x="133.714" y="-110.382"/>
+      <point x="177.51" y="-110.382" type="curve" smooth="yes"/>
+      <point x="413.51" y="-110.382" type="line" smooth="yes"/>
+      <point x="556.089" y="-110.382"/>
+      <point x="599.483" y="-41.004"/>
+      <point x="599.483" y="39.384" type="curve" smooth="yes"/>
+      <point x="599.483" y="97.766"/>
+      <point x="573.811" y="148.236"/>
+      <point x="525.555" y="186.327" type="curve"/>
+      <point x="557.503" y="202.109"/>
+      <point x="600.197" y="238.381"/>
+      <point x="600.197" y="320.893" type="curve" smooth="yes"/>
+      <point x="600.197" y="373.768"/>
+      <point x="573.698" y="426.17"/>
+      <point x="526.678" y="462.097" type="curve"/>
+      <point x="640.787" y="462.097" type="line"/>
+      <point x="554.938" y="621.377" type="line"/>
+      <point x="488.357" y="621.377" type="line"/>
+      <point x="476.932" y="582.345"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native donor rotated sideways; its original stem widths and characteristic stress are retained.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>mSidewaysTurned</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

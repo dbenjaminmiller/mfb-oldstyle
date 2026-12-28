@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zswashtail" format="2">
+  <advance width="538"/>
+  <unicode hex="0240"/>
+  <anchor x="286" y="-208" name="attachcedilla"/>
+  <anchor x="255" y="-198" name="bottom"/>
+  <anchor x="267" y="238" name="center"/>
+  <anchor x="255" y="-198" name="commaaccentbelow"/>
+  <anchor x="255" y="-200" name="dotbelow"/>
+  <anchor x="337" y="-191" name="ogonek"/>
+  <anchor x="308.707" y="-203.718" name="palatalhook"/>
+  <anchor x="308.771" y="-203.718" name="retroflexhook"/>
+  <anchor x="267" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="211.191" y="432.897"/>
+      <point x="313.68" y="432.897" type="curve" smooth="yes"/>
+      <point x="337.639" y="432.897" type="line"/>
+      <point x="24" y="31.686" type="line"/>
+      <point x="24" y="0" type="line"/>
+      <point x="94.915" y="-15.831"/>
+      <point x="131.147" y="-53.155"/>
+      <point x="169.179" y="-107.536" type="curve"/>
+      <point x="206.061" y="-162.893"/>
+      <point x="239.847" y="-205"/>
+      <point x="299.932" y="-205" type="curve" smooth="yes"/>
+      <point x="360.713" y="-205"/>
+      <point x="416.698" y="-178.018"/>
+      <point x="416.698" y="-130.122" type="curve" smooth="yes"/>
+      <point x="416.698" y="-99.888"/>
+      <point x="392.587" y="-72.555"/>
+      <point x="358.932" y="-72.555" type="curve" smooth="yes"/>
+      <point x="326.185" y="-72.555"/>
+      <point x="303.416" y="-87.377"/>
+      <point x="294.404" y="-110.939" type="curve" smooth="yes"/>
+      <point x="286.611" y="-131.314"/>
+      <point x="281.068" y="-145.799"/>
+      <point x="280.932" y="-145.799" type="curve" smooth="yes"/>
+      <point x="263.459" y="-145.799"/>
+      <point x="247.787" y="-125.074"/>
+      <point x="230.813" y="-91.322" type="curve"/>
+      <point x="211.659" y="-51.949"/>
+      <point x="215.482" y="12.795"/>
+      <point x="191.057" y="44.042" type="curve"/>
+      <point x="497.837" y="442.923" type="line"/>
+      <point x="486.6" y="476" type="line"/>
+      <point x="129.47" y="476" type="line"/>
+      <point x="61.399" y="324.351" type="line"/>
+      <point x="100.155" y="305.618" type="line"/>
+      <point x="172.046" y="397.13"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native base and a continuous oblique swash with full native round terminal.</string>
+          <key>donor</key>
+          <string>z</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>zswashtail</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.problematic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native z head and diagonal; its lower arm is replaced by a continuous swash with native round terminal.</string>
+          <key>primary</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hastroke-cy" format="2">
+  <advance width="519"/>
+  <unicode hex="04FF"/>
+  <anchor x="201" y="0" name="bottom"/>
+  <anchor x="264" y="238" name="center"/>
+  <anchor x="139" y="-5" name="dotbelow"/>
+  <anchor x="453" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="246.587" y="59.126"/>
+      <point x="256.912" y="33.934" type="curve"/>
+      <point x="264.504" y="16.514"/>
+      <point x="279.498" y="-14.225"/>
+      <point x="332.812" y="-14.225" type="curve" smooth="yes"/>
+      <point x="411.506" y="-14.225"/>
+      <point x="470.378" y="43.433"/>
+      <point x="502.928" y="150.434" type="curve"/>
+      <point x="456.244" y="169.229" type="line"/>
+      <point x="445.375" y="142.162"/>
+      <point x="388.443" y="61.222"/>
+      <point x="366.324" y="61.222" type="curve" smooth="yes"/>
+      <point x="358.072" y="61.222"/>
+      <point x="350.259" y="98.441"/>
+      <point x="347.116" y="113.748" type="curve"/>
+      <point x="323.82" y="216.535" type="line"/>
+      <point x="415.075" y="216.535" type="line"/>
+      <point x="426.516" y="259.232" type="line"/>
+      <point x="320.333" y="259.232" type="line"/>
+      <point x="316.91" y="274.446" type="line"/>
+      <point x="387.741" y="360.778"/>
+      <point x="393.463" y="362.336"/>
+      <point x="435.31" y="360.348" type="curve"/>
+      <point x="442.733" y="360.182"/>
+      <point x="451.443" y="360.049"/>
+      <point x="466.178" y="362.338" type="curve"/>
+      <point x="525.189" y="373.661"/>
+      <point x="541.384" y="398.943"/>
+      <point x="541.384" y="434.767" type="curve"/>
+      <point x="541.385" y="468.531"/>
+      <point x="515.952" y="487.967"/>
+      <point x="470.621" y="487.967" type="curve" smooth="yes"/>
+      <point x="413.212" y="487.967"/>
+      <point x="373.22" y="451.138"/>
+      <point x="296.665" y="343.768" type="curve"/>
+      <point x="277.281" y="445.426"/>
+      <point x="267.535" y="490"/>
+      <point x="206.54" y="490" type="curve" smooth="yes"/>
+      <point x="143.353" y="490"/>
+      <point x="82.831" y="415.577"/>
+      <point x="36.003" y="315.151" type="curve"/>
+      <point x="79.108" y="297.797" type="line"/>
+      <point x="94.041" y="333.172"/>
+      <point x="140.866" y="405.768"/>
+      <point x="162.547" y="405.768" type="curve" smooth="yes"/>
+      <point x="166.814" y="405.768"/>
+      <point x="169.254" y="393.273"/>
+      <point x="170.406" y="387.041" type="curve"/>
+      <point x="201.166" y="259.232" type="line"/>
+      <point x="113.756" y="259.232" type="line"/>
+      <point x="102.315" y="216.535" type="line"/>
+      <point x="197.39" y="216.535" type="line"/>
+      <point x="185.349" y="182.541"/>
+      <point x="162.427" y="155.984"/>
+      <point x="149.269" y="140.978" type="curve"/>
+      <point x="128.799" y="118.537"/>
+      <point x="99.647" y="110.109"/>
+      <point x="49.098" y="113.04" type="curve"/>
+      <point x="-9.56" y="113.282"/>
+      <point x="-49" y="84.505"/>
+      <point x="-49" y="41.886" type="curve" smooth="yes"/>
+      <point x="-49" y="10.691"/>
+      <point x="-17.303" y="-12.193"/>
+      <point x="26.792" y="-12.193" type="curve" smooth="yes"/>
+      <point x="96.166" y="-12.193"/>
+      <point x="164.219" y="62.272"/>
+      <point x="225.313" y="161.158" type="curve"/>
+      <point x="234.591" y="107.405"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>ha-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04FF</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>ha-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>hastroke-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

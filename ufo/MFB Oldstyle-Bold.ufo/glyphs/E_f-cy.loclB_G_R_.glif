@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ef-cy.loclBGR" format="2">
+  <advance width="783"/>
+  <anchor x="392" y="0" name="bottom"/>
+  <anchor x="392" y="360" name="center"/>
+  <anchor x="392" y="0" name="dotbelow"/>
+  <anchor x="392" y="813" name="top"/>
+  <outline>
+    <contour>
+      <point x="152.676" y="81.605"/>
+      <point x="302.111" y="48.393" type="curve"/>
+      <point x="295.455" y="44.976"/>
+      <point x="282.229" y="43.762"/>
+      <point x="264.488" y="43.762" type="curve" smooth="yes"/>
+      <point x="206.641" y="43.762" type="line"/>
+      <point x="206.641" y="0" type="line"/>
+      <point x="576.789" y="0" type="line"/>
+      <point x="576.789" y="43.76" type="line"/>
+      <point x="518.94" y="43.76" type="line" smooth="yes"/>
+      <point x="501.372" y="43.76"/>
+      <point x="488.259" y="44.945"/>
+      <point x="481.652" y="48.274" type="curve"/>
+      <point x="631.219" y="81.359"/>
+      <point x="740.43" y="207.012"/>
+      <point x="740.43" y="360.427" type="curve" smooth="yes"/>
+      <point x="740.43" y="514.54"/>
+      <point x="630.259" y="639.172"/>
+      <point x="481.023" y="671.942" type="curve"/>
+      <point x="487.785" y="675.508"/>
+      <point x="500.457" y="677.23"/>
+      <point x="517.827" y="677.23" type="curve" smooth="yes"/>
+      <point x="576.789" y="677.23" type="line"/>
+      <point x="576.789" y="721" type="line"/>
+      <point x="206.641" y="721" type="line"/>
+      <point x="206.641" y="677.238" type="line"/>
+      <point x="265.6" y="677.238" type="line" smooth="yes"/>
+      <point x="283.104" y="677.238"/>
+      <point x="295.854" y="675.483"/>
+      <point x="302.648" y="671.843" type="curve"/>
+      <point x="152.977" y="638.898"/>
+      <point x="43" y="514.338"/>
+      <point x="43" y="360.427" type="curve" smooth="yes"/>
+      <point x="43" y="206.588"/>
+    </contour>
+    <contour>
+      <point x="321.256" y="602.738"/>
+      <point x="321.256" y="599" type="curve" smooth="yes"/>
+      <point x="321.256" y="131" type="line" smooth="yes"/>
+      <point x="321.256" y="125.219"/>
+      <point x="323.095" y="119.99"/>
+      <point x="324.781" y="115.196" type="curve" smooth="yes"/>
+      <point x="326.768" y="109.546"/>
+      <point x="328.543" y="104.5"/>
+      <point x="326.844" y="99.867" type="curve"/>
+      <point x="260.82" y="103.698"/>
+      <point x="212.237" y="195.468"/>
+      <point x="212.237" y="361.282" type="curve" smooth="yes"/>
+      <point x="212.237" y="527.206"/>
+      <point x="261.569" y="617.879"/>
+      <point x="329.045" y="621.114" type="curve"/>
+      <point x="330.268" y="617.111"/>
+      <point x="327.913" y="613.355"/>
+      <point x="325.48" y="609.475" type="curve"/>
+      <point x="323.397" y="606.152"/>
+    </contour>
+    <contour>
+      <point x="462.096" y="125.302"/>
+      <point x="462.096" y="131" type="curve" smooth="yes"/>
+      <point x="462.096" y="599" type="line" smooth="yes"/>
+      <point x="462.096" y="602.66"/>
+      <point x="459.962" y="606.001"/>
+      <point x="457.879" y="609.263" type="curve"/>
+      <point x="455.439" y="613.083"/>
+      <point x="453.069" y="616.794"/>
+      <point x="454.279" y="620.779" type="curve"/>
+      <point x="521.936" y="617.417"/>
+      <point x="571.193" y="526.232"/>
+      <point x="571.193" y="361.282" type="curve" smooth="yes"/>
+      <point x="571.193" y="196.447"/>
+      <point x="522.68" y="104.173"/>
+      <point x="456.506" y="100.222" type="curve"/>
+      <point x="454.82" y="104.825"/>
+      <point x="456.596" y="109.823"/>
+      <point x="458.58" y="115.409" type="curve"/>
+      <point x="460.263" y="120.144"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Ef-cy.loclBGR</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mSidewaysTurned" format="2">
+  <advance width="564"/>
+  <unicode hex="1D1F"/>
+  <anchor x="186.492" y="-131.5" name="attachcedilla"/>
+  <anchor x="186.744" y="-114.5" name="bottom"/>
+  <anchor x="282" y="241" name="center"/>
+  <anchor x="186.744" y="-114.5" name="commaaccentbelow"/>
+  <anchor x="124" y="-114" name="dotbelow"/>
+  <anchor x="185.48" y="-114.5" name="ogonek"/>
+  <anchor x="179.9" y="-142" name="palatalhook"/>
+  <anchor x="179.9" y="-142" name="retroflexhook"/>
+  <anchor x="496" y="623" name="top"/>
+  <outline>
+    <contour>
+      <point x="34" y="63.5"/>
+      <point x="34" y="31.5" type="curve" smooth="yes"/>
+      <point x="34" y="-13.5"/>
+      <point x="85" y="-68.5"/>
+      <point x="187" y="-128.5" type="curve"/>
+      <point x="209" y="-96.5" type="line"/>
+      <point x="169" y="-68.5"/>
+      <point x="98" y="-18.5"/>
+      <point x="98" y="-2.5" type="curve" smooth="yes"/>
+      <point x="98" y="2.5"/>
+      <point x="104" y="4.5"/>
+      <point x="109" y="4.5" type="curve" smooth="yes"/>
+      <point x="123" y="4.5"/>
+      <point x="172" y="-12.5"/>
+      <point x="223" y="-29.5" type="curve" smooth="yes"/>
+      <point x="322" y="-62.5"/>
+      <point x="408" y="-97.5"/>
+      <point x="460" y="-97.5" type="curve" smooth="yes"/>
+      <point x="499" y="-97.5"/>
+      <point x="530" y="-77.5"/>
+      <point x="530" y="-37.5" type="curve" smooth="yes"/>
+      <point x="530" y="18.5"/>
+      <point x="467" y="71.5"/>
+      <point x="409" y="109.5" type="curve"/>
+      <point x="371" y="134.5"/>
+      <point x="295" y="179.5"/>
+      <point x="247" y="201.5" type="curve"/>
+      <point x="314" y="183.5"/>
+      <point x="395" y="154.5"/>
+      <point x="455" y="154.5" type="curve" smooth="yes"/>
+      <point x="509" y="154.5"/>
+      <point x="530" y="177.5"/>
+      <point x="530" y="208.5" type="curve" smooth="yes"/>
+      <point x="530" y="265.5"/>
+      <point x="457" y="322.5"/>
+      <point x="395" y="361.5" type="curve"/>
+      <point x="353" y="387.5"/>
+      <point x="310" y="411.5"/>
+      <point x="267" y="435.5" type="curve"/>
+      <point x="324" y="418.5"/>
+      <point x="420" y="386.5"/>
+      <point x="466" y="386.5" type="curve" smooth="yes"/>
+      <point x="505" y="386.5"/>
+      <point x="530" y="409.5"/>
+      <point x="530" y="437.5" type="curve" smooth="yes"/>
+      <point x="530" y="494.5"/>
+      <point x="424" y="572.5"/>
+      <point x="366" y="610.5" type="curve"/>
+      <point x="344" y="578.5" type="line"/>
+      <point x="403" y="533.5"/>
+      <point x="464" y="490.5"/>
+      <point x="464" y="472.5" type="curve" smooth="yes"/>
+      <point x="464" y="468.5"/>
+      <point x="460" y="464.5"/>
+      <point x="451" y="464.5" type="curve" smooth="yes"/>
+      <point x="424" y="464.5"/>
+      <point x="310" y="502.5"/>
+      <point x="244" y="524.5" type="curve" smooth="yes"/>
+      <point x="184" y="544.5"/>
+      <point x="115" y="570.5"/>
+      <point x="48" y="600.5" type="curve"/>
+      <point x="48" y="508.5" type="line"/>
+      <point x="160" y="460.5"/>
+      <point x="291" y="391.5"/>
+      <point x="368" y="342.5" type="curve"/>
+      <point x="417" y="311.5"/>
+      <point x="471" y="271.5"/>
+      <point x="471" y="247.5" type="curve" smooth="yes"/>
+      <point x="471" y="237.5"/>
+      <point x="461" y="234.5"/>
+      <point x="449" y="234.5" type="curve" smooth="yes"/>
+      <point x="412" y="234.5"/>
+      <point x="316" y="260.5"/>
+      <point x="253" y="280.5" type="curve"/>
+      <point x="48" y="345.5" type="line"/>
+      <point x="48" y="265.5" type="line"/>
+      <point x="147" y="215.5"/>
+      <point x="258" y="161.5"/>
+      <point x="351" y="103.5" type="curve"/>
+      <point x="391" y="78.5"/>
+      <point x="470" y="26.5"/>
+      <point x="470" y="-3.5" type="curve" smooth="yes"/>
+      <point x="470" y="-12.5"/>
+      <point x="462" y="-14.5"/>
+      <point x="453" y="-14.5" type="curve" smooth="yes"/>
+      <point x="423" y="-14.5"/>
+      <point x="364" y="6.5"/>
+      <point x="266" y="40.5" type="curve"/>
+      <point x="174" y="72.5"/>
+      <point x="119" y="91.5"/>
+      <point x="93" y="91.5" type="curve" smooth="yes"/>
+      <point x="61" y="91.5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Actual native Italic donor quarter-turned without deskewing; bowl axis, terminal inclination and stroke stress rotate together. Independent bearings.</string>
+          <key>donor</key>
+          <string>m</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

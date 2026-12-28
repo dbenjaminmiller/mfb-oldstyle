@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rpalatalhook" format="2">
+  <advance width="570"/>
+  <unicode hex="1D89"/>
+  <anchor x="197" y="-198" name="attachcedilla"/>
+  <anchor x="226" y="-188" name="bottom"/>
+  <anchor x="335" y="245" name="center"/>
+  <anchor x="226" y="-188" name="commaaccentbelow"/>
+  <anchor x="87" y="-188" name="dotbelow"/>
+  <anchor x="207" y="-181" name="ogonek"/>
+  <anchor x="185.927" y="-181.718" name="palatalhook"/>
+  <anchor x="186.334" y="-181.718" name="retroflexhook"/>
+  <anchor x="454" y="509" name="top"/>
+  <outline>
+    <contour>
+      <point x="108.001" y="129"/>
+      <point x="56.001" y="0" type="curve"/>
+      <point x="220.943" y="0" type="line"/>
+      <point x="200.847" y="-75" type="line"/>
+      <point x="196.828" y="-90"/>
+      <point x="190.943" y="-114"/>
+      <point x="185.943" y="-114" type="curve" smooth="yes"/>
+      <point x="176.943" y="-114"/>
+      <point x="165.943" y="-85"/>
+      <point x="136.943" y="-85" type="curve" smooth="yes"/>
+      <point x="105.943" y="-85"/>
+      <point x="85.943" y="-112"/>
+      <point x="78.943" y="-144" type="curve"/>
+      <point x="73.943" y="-174"/>
+      <point x="98.943" y="-195"/>
+      <point x="143.943" y="-195" type="curve" smooth="yes"/>
+      <point x="252.943" y="-195"/>
+      <point x="306.656" y="-16"/>
+      <point x="318.714" y="29" type="curve"/>
+      <point x="323.001" y="45" type="line"/>
+      <point x="199.469" y="45" type="line"/>
+      <point x="262.672" y="156.8"/>
+      <point x="333.001" y="282"/>
+      <point x="333.001" y="282" type="curve"/>
+      <point x="358.001" y="317"/>
+      <point x="387.001" y="357"/>
+      <point x="451.001" y="361" type="curve"/>
+      <point x="488.001" y="363"/>
+      <point x="544.001" y="383"/>
+      <point x="544.001" y="448" type="curve" smooth="yes"/>
+      <point x="544.001" y="477"/>
+      <point x="518.001" y="497"/>
+      <point x="483.001" y="497" type="curve" smooth="yes"/>
+      <point x="431.001" y="497"/>
+      <point x="409.001" y="475"/>
+      <point x="392.001" y="458" type="curve" smooth="yes"/>
+      <point x="336.001" y="402"/>
+      <point x="320.001" y="336"/>
+      <point x="277.001" y="270" type="curve"/>
+      <point x="293.001" y="321"/>
+      <point x="314.001" y="384"/>
+      <point x="314.001" y="434" type="curve" smooth="yes"/>
+      <point x="314.001" y="474"/>
+      <point x="279.001" y="490"/>
+      <point x="240.001" y="490" type="curve" smooth="yes"/>
+      <point x="167.001" y="490"/>
+      <point x="87.001" y="394"/>
+      <point x="34.001" y="324" type="curve"/>
+      <point x="79.001" y="300" type="line"/>
+      <point x="111.001" y="341"/>
+      <point x="174.001" y="423"/>
+      <point x="193.001" y="423" type="curve" smooth="yes"/>
+      <point x="196.001" y="423"/>
+      <point x="200.001" y="420"/>
+      <point x="200.001" y="418" type="curve" smooth="yes"/>
+      <point x="200.001" y="415"/>
+      <point x="199.001" y="409"/>
+      <point x="197.001" y="402" type="curve"/>
+      <point x="166.001" y="290"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with measured leftward native-j return; joined at its own lower ink. Baseline terminal overlap requires optical review.</string>
+          <key>donor</key>
+          <string>r</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>rpalatalhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

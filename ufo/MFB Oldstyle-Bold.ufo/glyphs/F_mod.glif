@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Fmod" format="2">
+  <advance width="413"/>
+  <unicode hex="A7F3"/>
+  <anchor x="207" y="332" name="dotbelow"/>
+  <anchor x="207" y="800" name="top"/>
+  <outline>
+    <contour>
+      <point x="84.95" y="352.3"/>
+      <point x="37.1" y="350.65" type="curve"/>
+      <point x="37.1" y="327" type="line"/>
+      <point x="229.05" y="327" type="line"/>
+      <point x="229.05" y="350.65" type="line"/>
+      <point x="179" y="350.65"/>
+      <point x="171.3" y="356.7"/>
+      <point x="171.3" y="399.05" type="curve" smooth="yes"/>
+      <point x="171.3" y="515.65" type="line"/>
+      <point x="234" y="515.65"/>
+      <point x="264.8" y="506.3"/>
+      <point x="271.4" y="447.45" type="curve"/>
+      <point x="295.6" y="447.45" type="line"/>
+      <point x="295.6" y="605.85" type="line"/>
+      <point x="271.4" y="605.85" type="line"/>
+      <point x="253.8" y="547.55"/>
+      <point x="234" y="543.7"/>
+      <point x="171.3" y="543.7" type="curve"/>
+      <point x="171.3" y="649.85" type="line" smooth="yes"/>
+      <point x="171.3" y="686.15"/>
+      <point x="179" y="696.05"/>
+      <point x="210.35" y="696.05" type="curve" smooth="yes"/>
+      <point x="281.3" y="696.05"/>
+      <point x="325.85" y="644.9"/>
+      <point x="356.1" y="602.55" type="curve"/>
+      <point x="375.9" y="614.1" type="line"/>
+      <point x="344" y="723.55" type="line"/>
+      <point x="37.1" y="723.55" type="line"/>
+      <point x="37.1" y="699.9" type="line"/>
+      <point x="84.4" y="698.25"/>
+      <point x="86.05" y="692.75"/>
+      <point x="86.05" y="656.45" type="curve" smooth="yes"/>
+      <point x="86.05" y="399.05" type="line" smooth="yes"/>
+      <point x="86.05" y="362.75"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0046 body, 0.55 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>F</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

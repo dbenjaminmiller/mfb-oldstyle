@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eturned" format="2">
+  <advance width="476"/>
+  <unicode hex="01DD"/>
+  <anchor x="162" y="-14" name="attachcedilla"/>
+  <anchor x="82" y="-25" name="bottom"/>
+  <anchor x="235" y="231" name="center"/>
+  <anchor x="166" y="0" name="commaaccentbelow"/>
+  <anchor x="91" y="0" name="dotbelow"/>
+  <anchor x="132" y="-25" name="palatalhook"/>
+  <anchor x="132" y="-25" name="retroflexhook"/>
+  <anchor x="416" y="494" name="top"/>
+  <outline>
+    <component base="schwa" identifier="31518229"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>eturned</string>
+          <key>method</key>
+          <string>exact heavy-native alias</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.transliteration.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native Italic schwa drawing as distinct turned-e encoding, with case pair018E.</string>
+          <key>donor</key>
+          <string>schwa</string>
+          <key>status</key>
+          <string>initial baseline; five review rounds pending</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>31518229</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

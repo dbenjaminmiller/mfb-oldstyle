@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowDottedLeftStemToneBarmod" format="2">
+  <advance width="373"/>
+  <unicode hex="A710"/>
+  <anchor x="89.904" y="0" name="dotbelow"/>
+  <anchor x="286.311" y="733" name="top"/>
+  <outline>
+    <contour>
+      <point x="259.669" y="721" type="line"/>
+      <point x="66.477" y="0" type="line"/>
+      <point x="110.477" y="0" type="line"/>
+      <point x="303.669" y="721" type="line"/>
+    </contour>
+    <contour>
+      <point x="256.523" y="158"/>
+      <point x="274.023" y="158" type="curve" smooth="yes"/>
+      <point x="290.898" y="158"/>
+      <point x="306.523" y="171.252"/>
+      <point x="306.523" y="190.816" type="curve" smooth="yes"/>
+      <point x="306.523" y="209.748"/>
+      <point x="290.898" y="223"/>
+      <point x="274.023" y="223" type="curve" smooth="yes"/>
+      <point x="256.523" y="223"/>
+      <point x="241.523" y="209.748"/>
+      <point x="241.523" y="190.816" type="curve" smooth="yes"/>
+      <point x="241.523" y="171.252"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native15-degree geometric axis; horizontal levels, stroke area and original advance retained. Individual reading and pair clearance required.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

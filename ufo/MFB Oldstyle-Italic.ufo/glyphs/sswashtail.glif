@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sswashtail" format="2">
+  <advance width="410"/>
+  <unicode hex="023F"/>
+  <anchor x="203.44" y="-220" name="attachcedilla"/>
+  <anchor x="117.43" y="-203" name="bottom"/>
+  <anchor x="233.072" y="241" name="center"/>
+  <anchor x="117.43" y="-203" name="commaaccentbelow"/>
+  <anchor x="59" y="-203" name="dotbelow"/>
+  <anchor x="230.778" y="-203" name="ogonek"/>
+  <anchor x="213.127" y="-219" name="palatalhook"/>
+  <anchor x="213.127" y="-219" name="retroflexhook"/>
+  <anchor x="420" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="144" y="-14"/>
+      <point x="165" y="-14" type="curve" smooth="yes"/>
+      <point x="267" y="-14"/>
+      <point x="348" y="59"/>
+      <point x="348" y="142" type="curve" smooth="yes"/>
+      <point x="348" y="267"/>
+      <point x="163" y="292"/>
+      <point x="163" y="377" type="curve" smooth="yes"/>
+      <point x="163" y="409"/>
+      <point x="189" y="440"/>
+      <point x="235" y="440" type="curve" smooth="yes"/>
+      <point x="278" y="440"/>
+      <point x="282" y="412"/>
+      <point x="291" y="390" type="curve"/>
+      <point x="298" y="373"/>
+      <point x="312" y="351"/>
+      <point x="339" y="351" type="curve" smooth="yes"/>
+      <point x="364" y="351"/>
+      <point x="384" y="370"/>
+      <point x="384" y="397" type="curve" smooth="yes"/>
+      <point x="384" y="443"/>
+      <point x="328" y="482"/>
+      <point x="260" y="482" type="curve" smooth="yes"/>
+      <point x="173" y="482"/>
+      <point x="95" y="418"/>
+      <point x="95" y="340" type="curve" smooth="yes"/>
+      <point x="95" y="222"/>
+      <point x="277" y="200"/>
+      <point x="277" y="106" type="curve" smooth="yes"/>
+      <point x="277" y="62"/>
+      <point x="236" y="30"/>
+      <point x="187" y="30" type="curve" smooth="yes"/>
+      <point x="153" y="30"/>
+      <point x="138" y="45"/>
+      <point x="131" y="63" type="curve"/>
+      <point x="123" y="83"/>
+      <point x="114" y="133"/>
+      <point x="73" y="133" type="curve" smooth="yes"/>
+      <point x="47" y="133"/>
+      <point x="24" y="114"/>
+      <point x="24" y="82" type="curve" smooth="yes"/>
+      <point x="24" y="38"/>
+      <point x="70" y="-49"/>
+      <point x="106" y="-119" type="curve"/>
+      <point x="138.965" y="-183"/>
+      <point x="163.855" y="-217"/>
+      <point x="208.855" y="-217" type="curve" smooth="yes"/>
+      <point x="252.855" y="-217"/>
+      <point x="297.09" y="-190"/>
+      <point x="307.272" y="-152" type="curve"/>
+      <point x="314.774" y="-124"/>
+      <point x="304.061" y="-108"/>
+      <point x="282.061" y="-108" type="curve" smooth="yes"/>
+      <point x="257.061" y="-108"/>
+      <point x="242.615" y="-127.331"/>
+      <point x="231.879" y="-146" type="curve"/>
+      <point x="224.637" y="-158.593"/>
+      <point x="216.181" y="-171"/>
+      <point x="205.181" y="-171" type="curve" smooth="yes"/>
+      <point x="184.181" y="-171"/>
+      <point x="169.219" y="-141"/>
+      <point x="151" y="-100" type="curve"/>
+      <point x="131" y="-59"/>
+      <point x="119" y="-20"/>
+      <point x="108" y="-2" type="curve"/>
+      <point x="126" y="-10"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic lower letter with a rightward swash leaving the lower-left stroke. The original lower terminal remains a named refinement item.</string>
+          <key>donor</key>
+          <string>s</string>
+          <key>status</key>
+          <string>complete-scope initial drawing; all refinement and native review remain pending</string>
+        </dict>
+        <key>com.mfb.release22.problematic-repair</key>
+        <dict>
+          <key>construction</key>
+          <string>Reuse the isolated post-native03 repair at proofs/ipa/italic-20261017/swash-tail-review/candidate-03/MFB Oldstyle-Italic.glyphs</string>
+          <key>status</key>
+          <string>isolated source proposal; five-cycle review incomplete</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -2,9 +2,10 @@
 <glyph name="oslashacute" format="2">
   <advance width="522"/>
   <unicode hex="01FF"/>
+  <anchor x="262" y="747" name="top"/>
   <outline>
     <component base="oslash"/>
-    <component base="acutecomb" xOffset="192"/>
+    <component base="acutecomb" xOffset="192" yOffset="20"/>
   </outline>
   <lib>
     <dict>

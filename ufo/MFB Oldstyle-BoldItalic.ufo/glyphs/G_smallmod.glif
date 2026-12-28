@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gsmallmod" format="2">
+  <advance width="438"/>
+  <unicode hex="10792"/>
+  <anchor x="116" y="324" name="dotbelow"/>
+  <anchor x="407" y="694" name="top"/>
+  <outline>
+    <contour>
+      <point x="231.025" y="472.6" type="line"/>
+      <point x="223.225" y="445.95" type="line"/>
+      <point x="266.125" y="445.95"/>
+      <point x="262.875" y="429.7"/>
+      <point x="258.325" y="411.5" type="curve" smooth="yes"/>
+      <point x="251.175" y="382.9"/>
+      <point x="233.625" y="347.15"/>
+      <point x="193.325" y="347.15" type="curve" smooth="yes"/>
+      <point x="140.025" y="347.15"/>
+      <point x="132.875" y="403.7"/>
+      <point x="132.875" y="438.8" type="curve" smooth="yes"/>
+      <point x="132.875" y="549.3"/>
+      <point x="194.625" y="648.1"/>
+      <point x="252.475" y="648.1" type="curve" smooth="yes"/>
+      <point x="302.525" y="648.1"/>
+      <point x="328.525" y="588.3"/>
+      <point x="339.575" y="561.65" type="curve"/>
+      <point x="377.925" y="564.9" type="line"/>
+      <point x="359.725" y="672.15" type="line"/>
+      <point x="349.975" y="668.9"/>
+      <point x="328.525" y="661.1"/>
+      <point x="321.375" y="661.1" type="curve" smooth="yes"/>
+      <point x="301.875" y="661.1"/>
+      <point x="295.375" y="679.95"/>
+      <point x="247.925" y="679.95" type="curve" smooth="yes"/>
+      <point x="110.125" y="679.95"/>
+      <point x="44.475" y="516.8"/>
+      <point x="44.475" y="449.2" type="curve" smooth="yes"/>
+      <point x="44.475" y="406.95"/>
+      <point x="72.425" y="315.3"/>
+      <point x="184.875" y="315.3" type="curve" smooth="yes"/>
+      <point x="228.425" y="315.3"/>
+      <point x="230.375" y="328.95"/>
+      <point x="261.575" y="332.85" type="curve" smooth="yes"/>
+      <point x="266.775" y="333.5"/>
+      <point x="304.475" y="334.15"/>
+      <point x="316.175" y="334.15" type="curve"/>
+      <point x="336.325" y="405" type="line"/>
+      <point x="348.025" y="445.95"/>
+      <point x="354.525" y="444.65"/>
+      <point x="385.725" y="445.95" type="curve"/>
+      <point x="393.525" y="472.6" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+0262, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>Gsmall</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>Gsmall</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

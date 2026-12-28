@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="smiddletilde" format="2">
+  <advance width="534"/>
+  <unicode hex="1D74"/>
+  <anchor x="299" y="-21" name="attachcedilla"/>
+  <anchor x="257" y="-11" name="bottom"/>
+  <anchor x="257" y="238" name="center"/>
+  <anchor x="257" y="-11" name="commaaccentbelow"/>
+  <anchor x="257" y="-13" name="dotbelow"/>
+  <anchor x="339" y="-4" name="ogonek"/>
+  <anchor x="303.322" y="-19.718" name="palatalhook"/>
+  <anchor x="303.386" y="-19.718" name="retroflexhook"/>
+  <anchor x="257" y="569" name="top"/>
+  <outline>
+    <contour>
+      <point x="355.811" y="37.587"/>
+      <point x="297.687" y="37.587" type="curve" smooth="yes"/>
+      <point x="212.256" y="37.587"/>
+      <point x="115.576" y="122.078"/>
+      <point x="86.685" y="168.491" type="curve"/>
+      <point x="41.099" y="148.46" type="line"/>
+      <point x="123.229" y="-18.298" type="line"/>
+      <point x="153.988" y="-4.094"/>
+      <point x="173.908" y="5.038"/>
+      <point x="180.976" y="5.038" type="curve" smooth="yes"/>
+      <point x="220.252" y="5.038"/>
+      <point x="257.261" y="-14.232"/>
+      <point x="305.543" y="-14.232" type="curve" smooth="yes"/>
+      <point x="402.691" y="-14.232"/>
+      <point x="478.4" y="51.957"/>
+      <point x="478.4" y="138.325" type="curve" smooth="yes"/>
+      <point x="478.4" y="178.194"/>
+      <point x="471.813" y="204.5"/>
+      <point x="460.278" y="221.88" type="curve"/>
+      <point x="477.939" y="239.532"/>
+      <point x="486.126" y="268.02"/>
+      <point x="501.741" y="294.498" type="curve"/>
+      <point x="436.26" y="308.276" type="line"/>
+      <point x="427.847" y="290.377"/>
+      <point x="416.402" y="268.636"/>
+      <point x="410.065" y="266.547" type="curve"/>
+      <point x="305.43" y="308.285"/>
+      <point x="137.559" y="304.241"/>
+      <point x="137.559" y="379.376" type="curve" smooth="yes"/>
+      <point x="137.559" y="413.352"/>
+      <point x="170.583" y="438.413"/>
+      <point x="221.376" y="438.413" type="curve" smooth="yes"/>
+      <point x="301.865" y="438.413"/>
+      <point x="375.949" y="364.363"/>
+      <point x="409.494" y="320.54" type="curve"/>
+      <point x="453.693" y="346.828" type="line"/>
+      <point x="376.186" y="493.862" type="line"/>
+      <point x="353.74" y="482.927"/>
+      <point x="328.879" y="470.959"/>
+      <point x="324.62" y="470.959" type="curve" smooth="yes"/>
+      <point x="302.187" y="470.959"/>
+      <point x="271.853" y="489.893"/>
+      <point x="221.376" y="489.893" type="curve" smooth="yes"/>
+      <point x="127.39" y="489.893"/>
+      <point x="58.466" y="431.248"/>
+      <point x="58.466" y="352.932" type="curve" smooth="yes"/>
+      <point x="58.466" y="314.084"/>
+      <point x="64.28" y="290.921"/>
+      <point x="74.13" y="278.261" type="curve"/>
+      <point x="72.177" y="276.871"/>
+      <point x="49.113" y="240.602"/>
+      <point x="12.5" y="182.372" type="curve"/>
+      <point x="78.139" y="169.713" type="line"/>
+      <point x="86.675" y="187.133"/>
+      <point x="101.075" y="211.582"/>
+      <point x="138.784" y="211.582" type="curve" smooth="yes"/>
+      <point x="143.998" y="211.582"/>
+      <point x="150.19" y="207.127"/>
+      <point x="158.082" y="204.713" type="curve"/>
+      <point x="168.204" y="199.773"/>
+      <point x="252.83" y="174.927"/>
+      <point x="293.632" y="162.967" type="curve"/>
+      <point x="325.6" y="153.679"/>
+      <point x="382.417" y="136.457"/>
+      <point x="382.417" y="109.846" type="curve" smooth="yes"/>
+      <point x="382.417" y="74.446"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native letter crossed by a full-weight native tilde, independently fitted to its stem or body.</string>
+          <key>donor</key>
+          <string>s</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>smiddletilde</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

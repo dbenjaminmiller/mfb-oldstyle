@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zretroflexhookmod" format="2">
+  <advance width="450"/>
+  <unicode hex="1DBC"/>
+  <anchor x="227" y="198" name="dotbelow"/>
+  <anchor x="225" y="736.2" name="top"/>
+  <outline>
+    <contour>
+      <point x="247.7" y="630.1" type="line"/>
+      <point x="37" y="360.6" type="line"/>
+      <point x="37" y="327" type="line"/>
+      <point x="256.8" y="327" type="line" smooth="yes"/>
+      <point x="268" y="327"/>
+      <point x="273.6" y="319.3"/>
+      <point x="273.6" y="305.3" type="curve" smooth="yes"/>
+      <point x="273.6" y="226.2"/>
+      <point x="312.1" y="193.3"/>
+      <point x="354.1" y="193.3" type="curve" smooth="yes"/>
+      <point x="385.6" y="193.3"/>
+      <point x="412.9" y="209.4"/>
+      <point x="412.9" y="235.3" type="curve" smooth="yes"/>
+      <point x="412.9" y="264"/>
+      <point x="390.5" y="282.9"/>
+      <point x="365.3" y="282.9" type="curve" smooth="yes"/>
+      <point x="331.7" y="282.9"/>
+      <point x="331" y="244.4"/>
+      <point x="321.2" y="244.4" type="curve" smooth="yes"/>
+      <point x="314.9" y="244.4"/>
+      <point x="308.6" y="263.3"/>
+      <point x="308.6" y="306.7" type="curve" smooth="yes"/>
+      <point x="308.6" y="343.8"/>
+      <point x="341.5" y="400.5"/>
+      <point x="358.3" y="438.3" type="curve"/>
+      <point x="327.5" y="452.3" type="line"/>
+      <point x="271.5" y="378.1"/>
+      <point x="254.7" y="357.1"/>
+      <point x="176.3" y="357.1" type="curve" smooth="yes"/>
+      <point x="144.1" y="357.1" type="line"/>
+      <point x="359.7" y="637.1" type="line"/>
+      <point x="352" y="660.2" type="line"/>
+      <point x="102.1" y="660.2" type="line"/>
+      <point x="54.5" y="553.8" type="line"/>
+      <point x="81.8" y="541.2" type="line"/>
+      <point x="132.2" y="605.6"/>
+      <point x="159.5" y="630.1"/>
+      <point x="230.9" y="630.1" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0290 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>zretroflexhook</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Elsmall-cy" format="2">
+  <advance width="618"/>
+  <unicode hex="1D2B"/>
+  <anchor x="279.888" y="-1.745" name="bottom"/>
+  <anchor x="349.019" y="258" name="center"/>
+  <anchor x="221" y="0" name="dotbelow"/>
+  <anchor x="534" y="518" name="top"/>
+  <outline>
+    <component base="el-cy.sc" identifier="F9A3F067"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>el-cy.sc</string>
+          <key>kind</key>
+          <string>smallcap</string>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial Italic Cyrillic phonetic review draft; native Cyrillic donor and optical reduction, not acceptance.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>F9A3F067</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

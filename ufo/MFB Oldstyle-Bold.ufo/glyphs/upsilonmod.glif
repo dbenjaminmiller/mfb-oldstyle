@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilonmod" format="2">
+  <advance width="456"/>
+  <unicode hex="1DB7"/>
+  <anchor x="228" y="322" name="dotbelow"/>
+  <anchor x="228" y="736" name="top"/>
+  <outline>
+    <contour>
+      <point x="36.769" y="544.304"/>
+      <point x="36.769" y="495.736" type="curve" smooth="yes"/>
+      <point x="36.769" y="403.621"/>
+      <point x="108.028" y="317.038"/>
+      <point x="228.003" y="317.038" type="curve" smooth="yes"/>
+      <point x="346.255" y="317.038"/>
+      <point x="419.231" y="402.164"/>
+      <point x="419.231" y="495.024" type="curve" smooth="yes"/>
+      <point x="419.231" y="544.229"/>
+      <point x="377.159" y="589.5"/>
+      <point x="353.466" y="614.43" type="curve"/>
+      <point x="345.886" y="622.406"/>
+      <point x="357.923" y="625.069"/>
+      <point x="409.88" y="625.069" type="curve"/>
+      <point x="409.88" y="660.2" type="line"/>
+      <point x="252.549" y="660.2" type="line"/>
+      <point x="285.835" y="599.985"/>
+      <point x="313.425" y="546.419"/>
+      <point x="313.425" y="494.312" type="curve" smooth="yes"/>
+      <point x="313.425" y="415.791"/>
+      <point x="285.199" y="349.751"/>
+      <point x="228.003" y="349.751" type="curve" smooth="yes"/>
+      <point x="170.776" y="349.751"/>
+      <point x="142.578" y="415.072"/>
+      <point x="142.578" y="493.6" type="curve" smooth="yes"/>
+      <point x="142.578" y="546.37"/>
+      <point x="170.169" y="599.964"/>
+      <point x="203.456" y="660.2" type="curve"/>
+      <point x="46.124" y="660.2" type="line"/>
+      <point x="46.124" y="625.322" type="line"/>
+      <point x="98.239" y="625.322"/>
+      <point x="110.217" y="622.507"/>
+      <point x="102.535" y="614.432" type="curve"/>
+      <point x="78.842" y="589.524"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+028A body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>upsilon-latin</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

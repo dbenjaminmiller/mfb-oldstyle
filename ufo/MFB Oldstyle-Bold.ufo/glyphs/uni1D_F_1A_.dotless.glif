@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF1A.dotless" format="2">
+  <advance width="398"/>
+  <anchor x="272" y="-194" name="attachcedilla"/>
+  <anchor x="201" y="-177" name="bottom"/>
+  <anchor x="204" y="238" name="center"/>
+  <anchor x="201" y="-177" name="commaaccentbelow"/>
+  <anchor x="201" y="-177" name="dotbelow"/>
+  <anchor x="305" y="-177" name="ogonek"/>
+  <anchor x="280.84" y="-177.718" name="palatalhook"/>
+  <anchor x="280.904" y="-177.718" name="retroflexhook"/>
+  <anchor x="204" y="560" name="top"/>
+  <outline>
+    <contour>
+      <point x="253.124" y="-117.188"/>
+      <point x="238.72" y="-117.188" type="curve" smooth="yes"/>
+      <point x="232.898" y="-117.188"/>
+      <point x="233.75" y="-108.075"/>
+      <point x="235.542" y="-88.912" type="curve"/>
+      <point x="236.879" y="-74.61"/>
+      <point x="238.74" y="-54.709"/>
+      <point x="238.74" y="-28.822" type="curve" smooth="yes"/>
+      <point x="238.74" y="237.491" type="line"/>
+      <point x="326" y="237.491" type="line"/>
+      <point x="326" y="277.158" type="line"/>
+      <point x="240.57" y="277.158" type="line"/>
+      <point x="240.57" y="497.831" type="line"/>
+      <point x="30.333" y="457.66" type="line"/>
+      <point x="30.333" y="412.903" type="line"/>
+      <point x="99.799" y="402.915"/>
+      <point x="109.56" y="400.336"/>
+      <point x="109.56" y="342.761" type="curve" smooth="yes"/>
+      <point x="109.56" y="277.158" type="line"/>
+      <point x="15" y="277.158" type="line"/>
+      <point x="15" y="237.491" type="line"/>
+      <point x="110.381" y="237.491" type="line"/>
+      <point x="110.381" y="22.309" type="line" smooth="yes"/>
+      <point x="110.381" y="-156.558"/>
+      <point x="233.185" y="-191"/>
+      <point x="285.72" y="-191" type="curve" smooth="yes"/>
+      <point x="330.318" y="-191"/>
+      <point x="369.498" y="-168.187"/>
+      <point x="369.498" y="-131.138" type="curve" smooth="yes"/>
+      <point x="369.498" y="-90.45"/>
+      <point x="337.926" y="-63.387"/>
+      <point x="301.72" y="-63.387" type="curve" smooth="yes"/>
+      <point x="254.421" y="-63.387"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native uni1DF1A body with only its separate dot contour removed.</string>
+          <key>donor</key>
+          <string>uni1DF1A</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>uni1DF1A.dotless</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.heavySupport</key>
+        <string>Exact current heavy parent; separate dot only removed.</string>
+        <key>com.mfb.release22.heavySupportPending</key>
+        <integer>0</integer>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sswashtail" format="2">
+  <advance width="504"/>
+  <unicode hex="023F"/>
+  <anchor x="269" y="-208" name="attachcedilla"/>
+  <anchor x="237" y="-198" name="bottom"/>
+  <anchor x="259" y="238" name="center"/>
+  <anchor x="237" y="-198" name="commaaccentbelow"/>
+  <anchor x="257" y="-200" name="dotbelow"/>
+  <anchor x="319" y="-191" name="ogonek"/>
+  <anchor x="290.112" y="-203.718" name="palatalhook"/>
+  <anchor x="290.176" y="-203.718" name="retroflexhook"/>
+  <anchor x="250" y="569" name="top"/>
+  <outline>
+    <contour>
+      <point x="171.213" y="-14.945"/>
+      <point x="156.388" y="-6.759" type="curve"/>
+      <point x="164.689" y="2.215"/>
+      <point x="167.97" y="5.06"/>
+      <point x="173.482" y="5.06" type="curve" smooth="yes"/>
+      <point x="212.744" y="5.06"/>
+      <point x="245.428" y="-14.232"/>
+      <point x="291.89" y="-14.232" type="curve" smooth="yes"/>
+      <point x="383.853" y="-14.232"/>
+      <point x="467.735" y="51.361"/>
+      <point x="467.735" y="138.325" type="curve" smooth="yes"/>
+      <point x="467.735" y="337.746"/>
+      <point x="129.725" y="268.766"/>
+      <point x="129.725" y="379.376" type="curve" smooth="yes"/>
+      <point x="129.725" y="413.296"/>
+      <point x="162.924" y="438.413"/>
+      <point x="213.882" y="438.413" type="curve" smooth="yes"/>
+      <point x="294.371" y="438.413"/>
+      <point x="368.455" y="364.363"/>
+      <point x="402" y="320.54" type="curve"/>
+      <point x="446.199" y="346.828" type="line"/>
+      <point x="368.692" y="493.862" type="line"/>
+      <point x="346.246" y="482.927"/>
+      <point x="321.385" y="470.959"/>
+      <point x="317.126" y="470.959" type="curve" smooth="yes"/>
+      <point x="294.693" y="470.959"/>
+      <point x="264.359" y="489.893"/>
+      <point x="213.882" y="489.893" type="curve" smooth="yes"/>
+      <point x="120.341" y="489.893"/>
+      <point x="52" y="431.446"/>
+      <point x="52" y="352.932" type="curve" smooth="yes"/>
+      <point x="52" y="232.681"/>
+      <point x="209.166" y="184.915"/>
+      <point x="286.084" y="162.74" type="curve"/>
+      <point x="318.005" y="153.875"/>
+      <point x="375.243" y="136.254"/>
+      <point x="375.243" y="109.846" type="curve" smooth="yes"/>
+      <point x="375.243" y="74.387"/>
+      <point x="348.581" y="37.596"/>
+      <point x="290.193" y="37.596" type="curve" smooth="yes"/>
+      <point x="250.562" y="37.596"/>
+      <point x="172.787" y="76.998"/>
+      <point x="112.587" y="111.542" type="curve"/>
+      <point x="56.182" y="105.346" type="line"/>
+      <point x="60.137" y="21.845" type="line" smooth="yes"/>
+      <point x="62.462" y="-27.239"/>
+      <point x="117.055" y="-47.919"/>
+      <point x="152.62" y="-107.003" type="curve" smooth="yes"/>
+      <point x="186.06" y="-162.556"/>
+      <point x="218.232" y="-205"/>
+      <point x="282.452" y="-205" type="curve" smooth="yes"/>
+      <point x="343.233" y="-205"/>
+      <point x="399.218" y="-178.018"/>
+      <point x="399.218" y="-130.122" type="curve" smooth="yes"/>
+      <point x="399.218" y="-99.888"/>
+      <point x="375.107" y="-72.554"/>
+      <point x="341.452" y="-72.554" type="curve" smooth="yes"/>
+      <point x="308.52" y="-72.554"/>
+      <point x="285.679" y="-87.352"/>
+      <point x="276.739" y="-110.848" type="curve"/>
+      <point x="270.135" y="-128.203"/>
+      <point x="273.987" y="-145.796"/>
+      <point x="263.452" y="-145.796" type="curve" smooth="yes"/>
+      <point x="246.873" y="-145.796"/>
+      <point x="230.976" y="-125.2"/>
+      <point x="212.931" y="-91.551" type="curve"/>
+      <point x="190.585" y="-50.074"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native base and a continuous oblique swash with full native round terminal.</string>
+          <key>donor</key>
+          <string>s</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>sswashtail</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.loopSwash</key>
+        <string>Native s head and bowls; lower left entry and continuous curved swash launch.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

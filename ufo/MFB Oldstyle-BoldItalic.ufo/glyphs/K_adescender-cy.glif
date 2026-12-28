@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kadescender-cy" format="2">
+  <advance width="873"/>
+  <unicode hex="049A"/>
+  <anchor x="318.303" y="-131" name="bottom"/>
+  <anchor x="449.866" y="360" name="center"/>
+  <anchor x="257" y="-136" name="dotbelow"/>
+  <anchor x="672" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="70" y="45"/>
+      <point x="-4" y="42" type="curve"/>
+      <point x="-16" y="0" type="line"/>
+      <point x="333" y="0" type="line"/>
+      <point x="345" y="42" type="line"/>
+      <point x="273" y="42"/>
+      <point x="255" y="55"/>
+      <point x="255" y="76" type="curve" smooth="yes"/>
+      <point x="255" y="84"/>
+      <point x="258" y="101"/>
+      <point x="262" y="116" type="curve"/>
+      <point x="313" y="302" type="line"/>
+      <point x="385" y="363" type="line"/>
+      <point x="479" y="124" type="line"/>
+      <point x="485" y="109"/>
+      <point x="493" y="89"/>
+      <point x="493" y="76" type="curve" smooth="yes"/>
+      <point x="493" y="52"/>
+      <point x="474" y="44"/>
+      <point x="408" y="42" type="curve"/>
+      <point x="397" y="0" type="line"/>
+      <point x="581.792" y="0" type="line" smooth="yes"/>
+      <point x="652.39" y="0"/>
+      <point x="669.886" y="-44.95"/>
+      <point x="643.078" y="-145" type="curve"/>
+      <point x="689.078" y="-145" type="line"/>
+      <point x="701.122" y="-100.05"/>
+      <point x="719.956" y="-44.95"/>
+      <point x="732" y="0" type="curve"/>
+      <point x="744" y="42" type="line"/>
+      <point x="679" y="44"/>
+      <point x="658" y="67"/>
+      <point x="638" y="119" type="curve"/>
+      <point x="507" y="462" type="line"/>
+      <point x="610" y="554" type="line"/>
+      <point x="667" y="605"/>
+      <point x="735" y="662"/>
+      <point x="844" y="681" type="curve"/>
+      <point x="856" y="721" type="line"/>
+      <point x="565" y="721" type="line"/>
+      <point x="550" y="675" type="line"/>
+      <point x="623" y="675"/>
+      <point x="631" y="667"/>
+      <point x="631" y="658" type="curve" smooth="yes"/>
+      <point x="631" y="640"/>
+      <point x="614" y="623"/>
+      <point x="599" y="610" type="curve"/>
+      <point x="327" y="378" type="line"/>
+      <point x="386" y="582" type="line"/>
+      <point x="411" y="668"/>
+      <point x="421" y="675"/>
+      <point x="503" y="679" type="curve"/>
+      <point x="515" y="721" type="line"/>
+      <point x="168" y="721" type="line"/>
+      <point x="156" y="679" type="line"/>
+      <point x="234" y="679"/>
+      <point x="247" y="666"/>
+      <point x="247" y="637" type="curve" smooth="yes"/>
+      <point x="247" y="628"/>
+      <point x="246" y="624"/>
+      <point x="239" y="598" type="curve"/>
+      <point x="109" y="116" type="line"/>
+      <point x="93" y="55"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>Ka-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>049A</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>Ka-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Kadescender-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

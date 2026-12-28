@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oSidewaysOpen" format="2">
+  <advance width="564"/>
+  <unicode hex="1D12"/>
+  <anchor x="440.731" y="57" name="attachcedilla"/>
+  <anchor x="217.424" y="0" name="bottom"/>
+  <anchor x="282" y="241" name="center"/>
+  <anchor x="217.424" y="0" name="commaaccentbelow"/>
+  <anchor x="161" y="0" name="dotbelow"/>
+  <anchor x="217.424" y="0" name="ogonek"/>
+  <anchor x="450.9" y="74" name="palatalhook"/>
+  <anchor x="450.9" y="74" name="retroflexhook"/>
+  <anchor x="468" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="34" y="367"/>
+      <point x="34" y="293" type="curve" smooth="yes"/>
+      <point x="34" y="211"/>
+      <point x="117" y="142"/>
+      <point x="169" y="100" type="curve"/>
+      <point x="191" y="127" type="line"/>
+      <point x="149" y="167"/>
+      <point x="82" y="222"/>
+      <point x="82" y="277" type="curve" smooth="yes"/>
+      <point x="82" y="316"/>
+      <point x="115" y="334"/>
+      <point x="160" y="334" type="curve" smooth="yes"/>
+      <point x="207" y="334"/>
+      <point x="288" y="315"/>
+      <point x="360" y="286" type="curve"/>
+      <point x="429" y="258"/>
+      <point x="490" y="222"/>
+      <point x="490" y="171" type="curve" smooth="yes"/>
+      <point x="490" y="160"/>
+      <point x="487" y="152"/>
+      <point x="473" y="152" type="curve" smooth="yes"/>
+      <point x="465" y="152"/>
+      <point x="457" y="155"/>
+      <point x="446" y="155" type="curve" smooth="yes"/>
+      <point x="423" y="155"/>
+      <point x="396" y="141"/>
+      <point x="396" y="108" type="curve" smooth="yes"/>
+      <point x="396" y="82"/>
+      <point x="417" y="60"/>
+      <point x="448" y="60" type="curve" smooth="yes"/>
+      <point x="487" y="60"/>
+      <point x="530" y="94"/>
+      <point x="530" y="159" type="curve" smooth="yes"/>
+      <point x="530" y="223"/>
+      <point x="488" y="276"/>
+      <point x="440" y="318" type="curve"/>
+      <point x="370" y="379"/>
+      <point x="280" y="422"/>
+      <point x="197" y="422" type="curve" smooth="yes"/>
+      <point x="103" y="422"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Actual native Italic donor quarter-turned without deskewing; bowl axis, terminal inclination and stroke stress rotate together. Independent bearings.</string>
+          <key>donor</key>
+          <string>596</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

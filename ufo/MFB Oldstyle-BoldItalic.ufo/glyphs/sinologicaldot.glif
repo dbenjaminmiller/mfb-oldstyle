@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sinologicaldot" format="2">
+  <advance width="289"/>
+  <unicode hex="A78F"/>
+  <anchor x="124" y="181" name="attachcedilla"/>
+  <anchor x="63" y="0" name="bottom"/>
+  <anchor x="129" y="245" name="center"/>
+  <anchor x="63" y="0" name="commaaccentbelow"/>
+  <anchor x="3" y="0" name="dotbelow"/>
+  <anchor x="63" y="0" name="ogonek"/>
+  <anchor x="132.66" y="197.282" name="palatalhook"/>
+  <anchor x="133.066" y="197.282" name="retroflexhook"/>
+  <anchor x="316" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="54" y="311.724"/>
+      <point x="54" y="264.604" type="curve" smooth="yes"/>
+      <point x="54" y="217.484"/>
+      <point x="91.2" y="184.004"/>
+      <point x="134.6" y="184.004" type="curve" smooth="yes"/>
+      <point x="178" y="184.004"/>
+      <point x="213.96" y="217.484"/>
+      <point x="213.96" y="264.604" type="curve" smooth="yes"/>
+      <point x="213.96" y="311.724"/>
+      <point x="178" y="343.964"/>
+      <point x="134.6" y="343.964" type="curve" smooth="yes"/>
+      <point x="91.2" y="343.964"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native sinological spacing dot.</string>
+          <key>donor</key>
+          <string>periodcentered</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>sinologicaldot</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

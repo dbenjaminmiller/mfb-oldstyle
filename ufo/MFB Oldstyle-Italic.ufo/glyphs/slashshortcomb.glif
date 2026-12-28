@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slashshortcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="0337"/>
+  <anchor x="0" y="241" name="_center"/>
+  <anchor x="0" y="241" name="center"/>
+  <outline>
+    <contour>
+      <point x="-157.005" y="-53.684"/>
+      <point x="-156.614" y="-53.053" type="curve"/>
+      <point x="199.278" y="521.947" type="line"/>
+      <point x="199.568" y="522.417"/>
+      <point x="199.65" y="522.921"/>
+      <point x="199.524" y="523.458" type="curve"/>
+      <point x="199.397" y="523.996"/>
+      <point x="199.099" y="524.41"/>
+      <point x="198.63" y="524.701" type="curve"/>
+      <point x="198.307" y="524.9"/>
+      <point x="197.956" y="525"/>
+      <point x="197.577" y="525" type="curve" smooth="yes"/>
+      <point x="157.048" y="525" type="line" smooth="yes"/>
+      <point x="156.304" y="525"/>
+      <point x="155.736" y="524.683"/>
+      <point x="155.346" y="524.05" type="curve"/>
+      <point x="-199.279" y="-50.95" type="line"/>
+      <point x="-199.569" y="-51.42"/>
+      <point x="-199.65" y="-51.924"/>
+      <point x="-199.523" y="-52.461" type="curve"/>
+      <point x="-199.396" y="-52.999"/>
+      <point x="-199.097" y="-53.412"/>
+      <point x="-198.627" y="-53.702" type="curve"/>
+      <point x="-198.305" y="-53.901"/>
+      <point x="-197.955" y="-54"/>
+      <point x="-197.577" y="-54" type="curve" smooth="yes"/>
+      <point x="-158.315" y="-54" type="line" smooth="yes"/>
+      <point x="-157.572" y="-54"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic overlay sign; projected bars retain the native15-degree end slope and horizontal axis.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Uniform native slash angle and terminal cuts; reduced short overlay receives4-unit optical expansion. Zero advance preserved.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

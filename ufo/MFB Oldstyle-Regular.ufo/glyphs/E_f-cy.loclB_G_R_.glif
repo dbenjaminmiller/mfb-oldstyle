@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ef-cy.loclBGR" format="2">
+  <advance width="707"/>
+  <anchor x="353.5" y="813" name="top"/>
+  <anchor x="353.5" y="0" name="bottom"/>
+  <anchor x="353.5" y="0" name="dotbelow"/>
+  <anchor x="353.5" y="360" name="center"/>
+  <outline>
+    <contour>
+      <point x="252.297" y="42"/>
+      <point x="232" y="42" type="curve" smooth="yes"/>
+      <point x="209" y="42" type="line"/>
+      <point x="209" y="0" type="line"/>
+      <point x="498" y="0" type="line"/>
+      <point x="498" y="42" type="line"/>
+      <point x="475" y="42" type="line" smooth="yes"/>
+      <point x="454.849" y="42"/>
+      <point x="439.851" y="43.532"/>
+      <point x="428.966" y="49.505" type="curve"/>
+      <point x="563.838" y="84.369"/>
+      <point x="664" y="211.007"/>
+      <point x="664" y="360.427" type="curve" smooth="yes"/>
+      <point x="664" y="510.686"/>
+      <point x="562.965" y="636.279"/>
+      <point x="428.333" y="670.676" type="curve"/>
+      <point x="438.982" y="676.705"/>
+      <point x="453.791" y="679"/>
+      <point x="474" y="679" type="curve" smooth="yes"/>
+      <point x="498" y="679" type="line"/>
+      <point x="498" y="721" type="line"/>
+      <point x="209" y="721" type="line"/>
+      <point x="209" y="679" type="line"/>
+      <point x="233" y="679" type="line" smooth="yes"/>
+      <point x="253.33" y="679"/>
+      <point x="268.194" y="676.677"/>
+      <point x="278.856" y="670.568" type="curve"/>
+      <point x="143.824" y="636.017"/>
+      <point x="43" y="510.529"/>
+      <point x="43" y="360.427" type="curve" smooth="yes"/>
+      <point x="43" y="210.541"/>
+      <point x="143.533" y="84.586"/>
+      <point x="278.272" y="49.636" type="curve"/>
+      <point x="267.367" y="43.554"/>
+    </contour>
+    <contour>
+      <point x="301.869" y="95.213"/>
+      <point x="299.262" y="83.047" type="curve"/>
+      <point x="214.637" y="112.204"/>
+      <point x="155" y="211.856"/>
+      <point x="155" y="361.282" type="curve" smooth="yes"/>
+      <point x="155" y="510.403"/>
+      <point x="214.964" y="608.883"/>
+      <point x="299.958" y="637.319" type="curve"/>
+      <point x="302.107" y="627.003"/>
+      <point x="303" y="614.371"/>
+      <point x="303" y="599" type="curve" smooth="yes"/>
+      <point x="303" y="131" type="line" smooth="yes"/>
+      <point x="303" y="110.877"/>
+    </contour>
+    <contour>
+      <point x="404.879" y="626.809"/>
+      <point x="406.993" y="637.081" type="curve"/>
+      <point x="492.285" y="608.236"/>
+      <point x="552" y="509.381"/>
+      <point x="552" y="361.282" type="curve" smooth="yes"/>
+      <point x="552" y="212.874"/>
+      <point x="492.609" y="112.854"/>
+      <point x="407.686" y="83.289" type="curve"/>
+      <point x="405.117" y="95.421"/>
+      <point x="404" y="111.01"/>
+      <point x="404" y="131" type="curve" smooth="yes"/>
+      <point x="404" y="599" type="line" smooth="yes"/>
+      <point x="404" y="614.253"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rhookturnedmod" format="2">
+  <advance width="417"/>
+  <unicode hex="02B5"/>
+  <anchor x="208" y="198" name="dotbelow"/>
+  <anchor x="208" y="732" name="top"/>
+  <outline>
+    <contour>
+      <point x="288.649" y="288.677"/>
+      <point x="288.637" y="306.857" type="curve"/>
+      <point x="288.439" y="593.275" type="line"/>
+      <point x="283.222" y="617.847"/>
+      <point x="290.256" y="629.986"/>
+      <point x="323.745" y="629.986" type="curve" smooth="yes"/>
+      <point x="346.721" y="629.986" type="line"/>
+      <point x="346.721" y="660.2" type="line"/>
+      <point x="118.521" y="660.2" type="line"/>
+      <point x="118.521" y="629.878" type="line"/>
+      <point x="163.491" y="629.878" type="line" smooth="yes"/>
+      <point x="195.642" y="629.878"/>
+      <point x="198.771" y="621.462"/>
+      <point x="198.771" y="590.428" type="curve" smooth="yes"/>
+      <point x="198.771" y="446.421" type="line"/>
+      <point x="170.603" y="408.442"/>
+      <point x="154.204" y="386.897"/>
+      <point x="133.64" y="386.897" type="curve" smooth="yes"/>
+      <point x="115.049" y="386.897"/>
+      <point x="104.689" y="404.906"/>
+      <point x="80.222" y="404.906" type="curve" smooth="yes"/>
+      <point x="59.292" y="404.906"/>
+      <point x="36.832" y="387.868"/>
+      <point x="36.832" y="351.919" type="curve" smooth="yes"/>
+      <point x="36.832" y="330.074"/>
+      <point x="59.585" y="317.038"/>
+      <point x="95.589" y="317.038" type="curve" smooth="yes"/>
+      <point x="142.844" y="317.038"/>
+      <point x="168.26" y="338.883"/>
+      <point x="205.925" y="387.918" type="curve"/>
+      <point x="205.925" y="342.639" type="line" smooth="yes"/>
+      <point x="205.925" y="216.361"/>
+      <point x="285.942" y="193.3"/>
+      <point x="321.524" y="193.3" type="curve" smooth="yes"/>
+      <point x="352.741" y="193.3"/>
+      <point x="380.168" y="209.269"/>
+      <point x="380.168" y="235.203" type="curve" smooth="yes"/>
+      <point x="380.168" y="263.685"/>
+      <point x="358.067" y="282.629"/>
+      <point x="332.723" y="282.629" type="curve" smooth="yes"/>
+      <point x="299.613" y="282.629"/>
+      <point x="298.707" y="244.968"/>
+      <point x="288.623" y="244.968" type="curve" smooth="yes"/>
+      <point x="284.551" y="244.968"/>
+      <point x="285.147" y="251.326"/>
+      <point x="286.4" y="264.691" type="curve"/>
+      <point x="287.341" y="274.714"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native rhookturned reduced to 70 percent and optically strengthened; baseline 327 like native superior figures</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>rhookturned</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zedieresis-cy" format="2">
+  <advance width="488"/>
+  <unicode hex="04DF"/>
+  <anchor x="210.026" y="-4.019" name="bottom"/>
+  <anchor x="231.441" y="238" name="center"/>
+  <anchor x="177" y="-9" name="dotbelow"/>
+  <anchor x="377.645" y="687.668" name="top"/>
+  <outline>
+    <contour>
+      <point x="97" y="-18"/>
+      <point x="176" y="-18" type="curve" smooth="yes"/>
+      <point x="307" y="-18"/>
+      <point x="426" y="57"/>
+      <point x="426" y="146" type="curve" smooth="yes"/>
+      <point x="426" y="197"/>
+      <point x="390" y="231"/>
+      <point x="330" y="247" type="curve"/>
+      <point x="405" y="266"/>
+      <point x="450" y="322"/>
+      <point x="450" y="380" type="curve" smooth="yes"/>
+      <point x="450" y="440"/>
+      <point x="394" y="488"/>
+      <point x="294" y="488" type="curve" smooth="yes"/>
+      <point x="200" y="488"/>
+      <point x="105" y="421"/>
+      <point x="105" y="373" type="curve" smooth="yes"/>
+      <point x="105" y="355"/>
+      <point x="120" y="345"/>
+      <point x="146" y="345" type="curve" smooth="yes"/>
+      <point x="237" y="345"/>
+      <point x="243" y="445"/>
+      <point x="281" y="445" type="curve" smooth="yes"/>
+      <point x="310" y="445"/>
+      <point x="329" y="424"/>
+      <point x="329" y="384" type="curve" smooth="yes"/>
+      <point x="329" y="315"/>
+      <point x="284" y="267"/>
+      <point x="226" y="267" type="curve" smooth="yes"/>
+      <point x="147" y="267" type="line"/>
+      <point x="131" y="219" type="line"/>
+      <point x="220" y="219" type="line" smooth="yes"/>
+      <point x="266" y="219"/>
+      <point x="296" y="194"/>
+      <point x="296" y="152" type="curve" smooth="yes"/>
+      <point x="296" y="87"/>
+      <point x="243" y="28"/>
+      <point x="181" y="28" type="curve" smooth="yes"/>
+      <point x="123" y="28"/>
+      <point x="81" y="65"/>
+      <point x="49" y="142" type="curve"/>
+      <point x="-2" y="113" type="line"/>
+      <point x="31" y="27"/>
+    </contour>
+    <contour>
+      <point x="170" y="662"/>
+      <point x="170" y="624" type="curve" smooth="yes"/>
+      <point x="170" y="585"/>
+      <point x="201" y="559"/>
+      <point x="236" y="559" type="curve" smooth="yes"/>
+      <point x="270" y="559"/>
+      <point x="300" y="585"/>
+      <point x="300" y="624" type="curve" smooth="yes"/>
+      <point x="300" y="662"/>
+      <point x="270" y="688"/>
+      <point x="236" y="688" type="curve" smooth="yes"/>
+      <point x="201" y="688"/>
+    </contour>
+    <contour>
+      <point x="339" y="662"/>
+      <point x="339" y="625" type="curve" smooth="yes"/>
+      <point x="339" y="586"/>
+      <point x="369" y="560"/>
+      <point x="404" y="560" type="curve" smooth="yes"/>
+      <point x="439" y="560"/>
+      <point x="468" y="586"/>
+      <point x="468" y="625" type="curve" smooth="yes"/>
+      <point x="468" y="662"/>
+      <point x="439" y="689"/>
+      <point x="404" y="689" type="curve" smooth="yes"/>
+      <point x="369" y="689"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>ze-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04DF</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>ze-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>zedieresis-cy</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

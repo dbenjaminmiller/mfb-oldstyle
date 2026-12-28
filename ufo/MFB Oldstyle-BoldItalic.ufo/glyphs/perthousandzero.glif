@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="perthousandzero" format="2">
+  <advance width="333"/>
+  <outline>
+    <contour>
+      <point x="-15" y="219.278"/>
+      <point x="-15" y="122.244" type="curve" smooth="yes"/>
+      <point x="-15" y="47.271"/>
+      <point x="16.99" y="-14.225"/>
+      <point x="79.861" y="-14.225" type="curve" smooth="yes"/>
+      <point x="177.98" y="-14.225"/>
+      <point x="287.511" y="142.868"/>
+      <point x="287.511" y="284.384" type="curve" smooth="yes"/>
+      <point x="287.511" y="377.408"/>
+      <point x="239.872" y="420.363"/>
+      <point x="192.883" y="420.363" type="curve" smooth="yes"/>
+      <point x="156.746" y="420.363"/>
+      <point x="116.059" y="393.885"/>
+      <point x="81.673" y="355.649" type="curve"/>
+      <point x="36.47" y="305.208"/>
+    </contour>
+    <contour>
+      <point x="190.58" y="153.908"/>
+      <point x="158.396" y="84.155" type="curve"/>
+      <point x="137.225" y="38.268"/>
+      <point x="113.567" y="20.785"/>
+      <point x="88.177" y="20.785" type="curve" smooth="yes"/>
+      <point x="61.929" y="20.785"/>
+      <point x="51.201" y="40.934"/>
+      <point x="51.201" y="80.117" type="curve" smooth="yes"/>
+      <point x="51.201" y="151.53"/>
+      <point x="97.802" y="281.347"/>
+      <point x="128.363" y="336.24" type="curve"/>
+      <point x="145.087" y="368.235"/>
+      <point x="164.092" y="379.748"/>
+      <point x="184.364" y="379.748" type="curve" smooth="yes"/>
+      <point x="208.477" y="379.748"/>
+      <point x="219.22" y="361.607"/>
+      <point x="219.221" y="324.982" type="curve"/>
+      <point x="219.22" y="269.412"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>perthousandzero</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex-shared</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact last zero from native perthousand, translated by minus percent advance; percent+helper reproduces native perthousand geometry and width.</string>
+          <key>status</key>
+          <string>source refinement candidate; native review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

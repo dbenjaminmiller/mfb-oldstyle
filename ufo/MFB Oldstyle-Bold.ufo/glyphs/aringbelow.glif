@@ -2,9 +2,10 @@
 <glyph name="aringbelow" format="2">
   <advance width="550"/>
   <unicode hex="1E01"/>
+  <anchor x="293" y="-216" name="dotbelow"/>
   <outline>
     <component base="a"/>
-    <component base="ringbelowcomb" xOffset="165"/>
+    <component base="ringbelowcomb" xOffset="165" yOffset="-9"/>
   </outline>
   <lib>
     <dict>

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iota-latin" format="2">
+  <advance width="361"/>
+  <unicode hex="0269"/>
+  <anchor x="225" y="-17" name="attachcedilla"/>
+  <anchor x="214" y="-7" name="bottom"/>
+  <anchor x="179" y="238" name="center"/>
+  <anchor x="214" y="-7" name="commaaccentbelow"/>
+  <anchor x="191" y="-9" name="dotbelow"/>
+  <anchor x="259" y="0" name="ogonek"/>
+  <anchor x="231.786" y="-3.718" name="palatalhook"/>
+  <anchor x="231.85" y="-3.718" name="retroflexhook"/>
+  <anchor x="176" y="560" name="top"/>
+  <outline>
+    <contour>
+      <point x="244.095" y="150.53" type="curve" smooth="yes"/>
+      <point x="244.095" y="497.831" type="line"/>
+      <point x="34" y="457.633" type="line"/>
+      <point x="34" y="412.903" type="line"/>
+      <point x="103.28" y="402.941"/>
+      <point x="112.946" y="400.376"/>
+      <point x="112.946" y="342.761" type="curve" smooth="yes"/>
+      <point x="112.946" y="130.188" type="line" smooth="yes"/>
+      <point x="112.946" y="73.759"/>
+      <point x="119.514" y="-14.232"/>
+      <point x="244.306" y="-14.232" type="curve" smooth="yes"/>
+      <point x="286.701" y="-14.232"/>
+      <point x="317.484" y="17.268"/>
+      <point x="341.484" y="53.762" type="curve"/>
+      <point x="306.677" y="82.882" type="line"/>
+      <point x="285.926" y="63.292"/>
+      <point x="269.981" y="52.299"/>
+      <point x="258.895" y="52.299" type="curve" smooth="yes"/>
+      <point x="249.24" y="52.299"/>
+      <point x="244.095" y="68.933"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Independent Latin iota: native dotless-i head and 83-unit stem, with a compact rounded t-like return; Greek iota unchanged.</string>
+          <key>donor</key>
+          <string>idotless</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>iota-latin</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

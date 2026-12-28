@@ -2,6 +2,8 @@
 <glyph name="wacute" format="2">
   <advance width="799"/>
   <unicode hex="1E83"/>
+  <anchor x="302" y="-5" name="dotbelow"/>
+  <anchor x="657" y="726" name="top"/>
   <outline>
     <component base="w"/>
     <component base="acutecomb" xOffset="351"/>

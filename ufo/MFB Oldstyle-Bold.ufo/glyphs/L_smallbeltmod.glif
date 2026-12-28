@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lsmallbeltmod" format="2">
+  <advance width="423"/>
+  <unicode hex="1079C"/>
+  <anchor x="212" y="332" name="dotbelow"/>
+  <anchor x="212" y="731" name="top"/>
+  <outline>
+    <contour>
+      <point x="68.233" y="446.622"/>
+      <point x="116.916" y="429.66" type="curve"/>
+      <point x="116.916" y="391.726" type="line" smooth="yes"/>
+      <point x="116.916" y="356.21"/>
+      <point x="105.671" y="354.34"/>
+      <point x="89.814" y="354.34" type="curve" smooth="yes"/>
+      <point x="61.933" y="354.34" type="line"/>
+      <point x="61.933" y="327" type="line"/>
+      <point x="351.536" y="327" type="line"/>
+      <point x="386.055" y="417.369" type="line"/>
+      <point x="353.299" y="432.263" type="line"/>
+      <point x="330.095" y="399.707"/>
+      <point x="299.238" y="384.823"/>
+      <point x="287.925" y="371.822" type="curve"/>
+      <point x="278.079" y="360.505"/>
+      <point x="261.891" y="356.31"/>
+      <point x="229.318" y="356.31" type="curve" smooth="yes"/>
+      <point x="205.199" y="356.31"/>
+      <point x="203.93" y="359.71"/>
+      <point x="203.93" y="387.803" type="curve" smooth="yes"/>
+      <point x="203.93" y="427.665" type="line"/>
+      <point x="244.246" y="447.662"/>
+      <point x="278.578" y="475.938"/>
+      <point x="303.59" y="505.979" type="curve"/>
+      <point x="280.783" y="527.032" type="line"/>
+      <point x="257.271" y="498.921"/>
+      <point x="230.521" y="476.49"/>
+      <point x="204.031" y="469.862" type="curve"/>
+      <point x="204.031" y="589.174" type="line" smooth="yes"/>
+      <point x="204.031" y="625.316"/>
+      <point x="215.668" y="627.218"/>
+      <point x="232.321" y="627.218" type="curve" smooth="yes"/>
+      <point x="260.778" y="627.218" type="line"/>
+      <point x="260.778" y="654.554" type="line"/>
+      <point x="61.933" y="654.554" type="line"/>
+      <point x="61.933" y="627.213" type="line"/>
+      <point x="89.814" y="627.213" type="line" smooth="yes"/>
+      <point x="105.598" y="627.213"/>
+      <point x="116.848" y="625.311"/>
+      <point x="116.848" y="589.174" type="curve" smooth="yes"/>
+      <point x="116.848" y="573.672" type="line"/>
+      <point x="67.4" y="562.381"/>
+      <point x="36.945" y="535.065"/>
+      <point x="36.945" y="503.4" type="curve" smooth="yes"/>
+      <point x="36.945" y="474.248"/>
+    </contour>
+    <contour>
+      <point x="87.523" y="485.372"/>
+      <point x="87.523" y="503.4" type="curve" smooth="yes"/>
+      <point x="87.523" y="520.379"/>
+      <point x="100.963" y="533.143"/>
+      <point x="123.254" y="537.368" type="curve"/>
+      <point x="123.254" y="467.963" type="line"/>
+      <point x="100.845" y="472.507"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+1DF04 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.beltEyes</key>
+        <string>Regenerated from its live corrected compound parent with native modifier compensation.</string>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>uni1DF04</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

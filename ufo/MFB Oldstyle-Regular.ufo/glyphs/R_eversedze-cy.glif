@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Reversedze-cy" format="2">
+  <advance width="572"/>
+  <unicode hex="0510"/>
+  <anchor x="286" y="813" name="top"/>
+  <anchor x="286" y="0" name="bottom"/>
+  <anchor x="286" y="0" name="dotbelow"/>
+  <anchor x="286" y="360.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="123.919" y="-14"/>
+      <point x="291.628" y="-14" type="curve" smooth="yes"/>
+      <point x="398.556" y="-14"/>
+      <point x="485.224" y="26.515"/>
+      <point x="537" y="123.126" type="curve"/>
+      <point x="500.982" y="141.825" type="line"/>
+      <point x="454.834" y="68.068"/>
+      <point x="391.803" y="30.67"/>
+      <point x="307.386" y="30.67" type="curve" smooth="yes"/>
+      <point x="221.843" y="30.67"/>
+      <point x="147.556" y="79.495"/>
+      <point x="147.556" y="193.767" type="curve" smooth="yes"/>
+      <point x="147.556" y="278.951"/>
+      <point x="190.327" y="359.981"/>
+      <point x="304.009" y="359.981" type="curve" smooth="yes"/>
+      <point x="383.924" y="359.981" type="line"/>
+      <point x="383.924" y="405.689" type="line"/>
+      <point x="309.637" y="405.689" type="line" smooth="yes"/>
+      <point x="231.973" y="405.689"/>
+      <point x="170.067" y="462.825"/>
+      <point x="170.067" y="560.476" type="curve" smooth="yes"/>
+      <point x="170.067" y="639.427"/>
+      <point x="210.587" y="689.291"/>
+      <point x="292.753" y="689.291" type="curve" smooth="yes"/>
+      <point x="367.04" y="689.291"/>
+      <point x="424.444" y="647.738"/>
+      <point x="462.713" y="561.515" type="curve"/>
+      <point x="503.233" y="575.019" type="line"/>
+      <point x="458.211" y="733.961" type="line"/>
+      <point x="450.332" y="717.34"/>
+      <point x="440.202" y="710.068"/>
+      <point x="419.942" y="710.068" type="curve" smooth="yes"/>
+      <point x="382.798" y="710.068"/>
+      <point x="345.655" y="735"/>
+      <point x="273.619" y="735" type="curve" smooth="yes"/>
+      <point x="147.556" y="735"/>
+      <point x="56.386" y="663.32"/>
+      <point x="56.386" y="564.631" type="curve" smooth="yes"/>
+      <point x="56.386" y="470.097"/>
+      <point x="138.552" y="402.573"/>
+      <point x="233.099" y="384.913" type="curve"/>
+      <point x="173.444" y="377.641"/>
+      <point x="138.552" y="365.175"/>
+      <point x="105.91" y="339.204" type="curve"/>
+      <point x="66.516" y="308.039"/>
+      <point x="35" y="255.058"/>
+      <point x="35" y="191.689" type="curve" smooth="yes"/>
+      <point x="35" y="89.883"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>Ze-cy</string>
+          <key>recipe</key>
+          <string>Native ze reflected, preserving its open terminals and stroke contrast.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native ze reflected, preserving its open terminals and stroke contrast.</string>
+          <key>donor</key>
+          <string>Ze-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

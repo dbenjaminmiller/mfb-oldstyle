@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vpalatalhook" format="2">
+  <advance width="556"/>
+  <unicode hex="1D8C"/>
+  <anchor x="221" y="-194" name="attachcedilla"/>
+  <anchor x="262" y="-208" name="bottom"/>
+  <anchor x="257" y="238" name="center"/>
+  <anchor x="262" y="-196" name="commaaccentbelow"/>
+  <anchor x="262" y="-198" name="dotbelow"/>
+  <anchor x="234" y="-177" name="ogonek"/>
+  <anchor x="212.912" y="-177.718" name="palatalhook"/>
+  <anchor x="212.976" y="-177.718" name="retroflexhook"/>
+  <anchor x="257" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="228" y="-8" type="line"/>
+      <point x="292" y="-8" type="line"/>
+      <point x="371.908" y="-8" type="line"/>
+      <point x="371.908" y="-28" type="line" smooth="yes"/>
+      <point x="371.908" y="-89.568"/>
+      <point x="364.131" y="-116.636"/>
+      <point x="356.388" y="-116.636" type="curve" smooth="yes"/>
+      <point x="341.921" y="-116.636"/>
+      <point x="341.599" y="-60.974"/>
+      <point x="293.388" y="-60.974" type="curve" smooth="yes"/>
+      <point x="254.296" y="-60.974"/>
+      <point x="220.844" y="-87.776"/>
+      <point x="220.844" y="-129" type="curve" smooth="yes"/>
+      <point x="220.844" y="-173.328"/>
+      <point x="263.113" y="-202.773"/>
+      <point x="309.388" y="-202.773" type="curve" smooth="yes"/>
+      <point x="357.225" y="-202.773"/>
+      <point x="434" y="-166.37"/>
+      <point x="434" y="22" type="curve" smooth="yes"/>
+      <point x="434" y="55.718" type="line"/>
+      <point x="318.011" y="55.718" type="line"/>
+      <point x="441" y="357" type="line"/>
+      <point x="455" y="392"/>
+      <point x="478" y="430"/>
+      <point x="524" y="436" type="curve"/>
+      <point x="524" y="476" type="line"/>
+      <point x="330" y="476" type="line"/>
+      <point x="330" y="436" type="line"/>
+      <point x="367" y="434"/>
+      <point x="393" y="422"/>
+      <point x="393" y="392" type="curve" smooth="yes"/>
+      <point x="393" y="383"/>
+      <point x="391" y="369"/>
+      <point x="387" y="358" type="curve"/>
+      <point x="303" y="139" type="line"/>
+      <point x="197" y="388" type="line"/>
+      <point x="192" y="400"/>
+      <point x="190" y="406"/>
+      <point x="190" y="411" type="curve" smooth="yes"/>
+      <point x="190" y="427"/>
+      <point x="207" y="435"/>
+      <point x="239" y="435" type="curve"/>
+      <point x="239" y="476" type="line"/>
+      <point x="-8" y="476" type="line"/>
+      <point x="-8" y="436" type="line"/>
+      <point x="30" y="430"/>
+      <point x="39" y="429"/>
+      <point x="63" y="374" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native v vertex flows into an independent palatal branch with a full rounded terminal.</string>
+          <key>donor</key>
+          <string>v</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>vpalatalhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

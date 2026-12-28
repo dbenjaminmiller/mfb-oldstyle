@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arrowheadupmod" format="2">
+  <advance width="300"/>
+  <unicode hex="02C4"/>
+  <anchor x="150" y="767" name="top"/>
+  <anchor x="150" y="544" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="59.133" y="530" type="line"/>
+      <point x="150.461" y="635.276" type="line"/>
+      <point x="242.712" y="530" type="line"/>
+      <point x="275" y="530" type="line"/>
+      <point x="170.756" y="695" type="line"/>
+      <point x="130.166" y="695" type="line"/>
+      <point x="25" y="530" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

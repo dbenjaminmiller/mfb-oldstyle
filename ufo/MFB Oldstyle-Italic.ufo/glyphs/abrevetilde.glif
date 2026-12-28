@@ -2,10 +2,11 @@
 <glyph name="abrevetilde" format="2">
   <advance width="511"/>
   <unicode hex="1EB5"/>
+  <anchor x="513" y="818" name="top"/>
   <outline>
     <component base="a"/>
     <component base="brevecomb" xOffset="94"/>
-    <component base="tildecomb" xOffset="137" yOffset="155"/>
+    <component base="tildecomb" xOffset="154" yOffset="184"/>
   </outline>
   <lib>
     <dict>

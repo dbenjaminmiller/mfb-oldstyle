@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotslashmod" format="2">
+  <advance width="409"/>
+  <unicode hex="A718"/>
+  <anchor x="93" y="564" name="dotbelow"/>
+  <anchor x="353" y="816" name="top"/>
+  <outline>
+    <contour>
+      <point x="388.612" y="804" type="line"/>
+      <point x="307.763" y="804" type="line"/>
+      <point x="75.343" y="555.466" type="line"/>
+      <point x="156.194" y="555.466" type="line"/>
+    </contour>
+    <contour>
+      <point x="37" y="760.368"/>
+      <point x="37" y="736.892" type="curve" smooth="yes"/>
+      <point x="37" y="712.632"/>
+      <point x="56.375" y="696.2"/>
+      <point x="77.3" y="696.2" type="curve" smooth="yes"/>
+      <point x="99" y="696.2"/>
+      <point x="117.6" y="712.632"/>
+      <point x="117.6" y="736.892" type="curve" smooth="yes"/>
+      <point x="117.6" y="760.368"/>
+      <point x="99" y="776.8"/>
+      <point x="77.3" y="776.8" type="curve" smooth="yes"/>
+      <point x="56.375" y="776.8"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>dotslashmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native circular dot unchanged; separate slash now has43-unit normal weight with its original angle, length and flat cuts.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

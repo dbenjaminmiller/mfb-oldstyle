@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eturned" format="2">
+  <advance width="726"/>
+  <unicode hex="018E"/>
+  <anchor x="363" y="0" name="attachcedilla"/>
+  <anchor x="363" y="0" name="bottom"/>
+  <anchor x="363" y="360" name="center"/>
+  <anchor x="363" y="0" name="commaaccentbelow"/>
+  <anchor x="363" y="0" name="dotbelow"/>
+  <anchor x="628" y="0" name="ogonek"/>
+  <anchor x="403.66" y="-12.718" name="palatalhook"/>
+  <anchor x="403.724" y="-12.718" name="retroflexhook"/>
+  <anchor x="363" y="813" name="top"/>
+  <outline>
+    <contour>
+      <point x="95.194" y="209.152" type="curve"/>
+      <point x="43" y="185.428" type="line"/>
+      <point x="112.415" y="0" type="line"/>
+      <point x="694.499" y="0" type="line"/>
+      <point x="694.499" y="43.666" type="line"/>
+      <point x="640.499" y="43.666" type="line" smooth="yes"/>
+      <point x="605.6" y="43.666"/>
+      <point x="598.942" y="53.216"/>
+      <point x="598.942" y="131" type="curve" smooth="yes"/>
+      <point x="598.942" y="599" type="line" smooth="yes"/>
+      <point x="598.942" y="661.975"/>
+      <point x="604.265" y="677.328"/>
+      <point x="639.499" y="677.328" type="curve" smooth="yes"/>
+      <point x="694.499" y="677.328" type="line"/>
+      <point x="694.499" y="721" type="line"/>
+      <point x="129.724" y="721" type="line"/>
+      <point x="66.304" y="545.831" type="line"/>
+      <point x="121.21" y="526.54" type="line"/>
+      <point x="209.505" y="644.437"/>
+      <point x="274.6" y="674.498"/>
+      <point x="378.092" y="674.498" type="curve" smooth="yes"/>
+      <point x="427.801" y="674.498"/>
+      <point x="442.068" y="667.461"/>
+      <point x="442.068" y="615" type="curve" smooth="yes"/>
+      <point x="442.068" y="392.548" type="line"/>
+      <point x="438.378" y="392.548" type="line" smooth="yes"/>
+      <point x="319.962" y="392.548"/>
+      <point x="298.067" y="432.414"/>
+      <point x="279.325" y="517.457" type="curve"/>
+      <point x="205.456" y="517.457" type="line"/>
+      <point x="205.456" y="218.7" type="line"/>
+      <point x="278.356" y="218.7" type="line"/>
+      <point x="295.112" y="303.591"/>
+      <point x="312.624" y="347.459"/>
+      <point x="438.378" y="347.459" type="curve" smooth="yes"/>
+      <point x="441.55" y="347.459" type="line"/>
+      <point x="441.55" y="116" type="line" smooth="yes"/>
+      <point x="441.55" y="56.796"/>
+      <point x="436.673" y="45.508"/>
+      <point x="388.486" y="45.508" type="curve" smooth="yes"/>
+      <point x="239.259" y="45.508"/>
+      <point x="157.063" y="135.521"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.latin-extension.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Horizontally reversed native capital E, retaining cap stroke weights.</string>
+          <key>donor</key>
+          <string>E</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Eturned</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

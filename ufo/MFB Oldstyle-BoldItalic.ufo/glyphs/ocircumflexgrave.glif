@@ -2,6 +2,8 @@
 <glyph name="ocircumflexgrave" format="2">
   <advance width="561"/>
   <unicode hex="1ED3"/>
+  <anchor x="162" y="-5" name="dotbelow"/>
+  <anchor x="575" y="858" name="top"/>
   <outline>
     <component base="o"/>
     <component base="circumflexcomb_gravecomb" xOffset="120"/>

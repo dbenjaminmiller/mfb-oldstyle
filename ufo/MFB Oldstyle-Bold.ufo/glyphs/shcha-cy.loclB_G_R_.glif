@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="shcha-cy.loclBGR" format="2">
+  <advance width="980"/>
+  <anchor x="524" y="-67" name="bottom"/>
+  <anchor x="482" y="238" name="center"/>
+  <anchor x="524" y="-67" name="dotbelow"/>
+  <anchor x="482" y="573" name="top"/>
+  <outline>
+    <contour>
+      <point x="111.737" y="40.366"/>
+      <point x="141.194" y="20.341" type="curve"/>
+      <point x="173.659" y="0.316"/>
+      <point x="242.039" y="-14.232"/>
+      <point x="284.236" y="-14.232" type="curve" smooth="yes"/>
+      <point x="360.028" y="-14.232"/>
+      <point x="402.915" y="30.132"/>
+      <point x="435.581" y="65.189" type="curve"/>
+      <point x="442.252" y="39.221"/>
+      <point x="447.241" y="24.632"/>
+      <point x="453.483" y="20.101" type="curve"/>
+      <point x="483.633" y="0.227"/>
+      <point x="540.975" y="-14.232"/>
+      <point x="585.327" y="-14.232" type="curve" smooth="yes"/>
+      <point x="671.38" y="-14.232"/>
+      <point x="713.234" y="23.718"/>
+      <point x="743.549" y="52.939" type="curve"/>
+      <point x="743.549" y="-9.149" type="line"/>
+      <point x="801.88" y="-5.264"/>
+      <point x="854.359" y="-31.359"/>
+      <point x="881.924" y="-81.326" type="curve"/>
+      <point x="918.756" y="-81.326" type="line"/>
+      <point x="889.819" y="58.47" type="line"/>
+      <point x="878.735" y="55.459"/>
+      <point x="863.054" y="61.09"/>
+      <point x="863.054" y="110.863" type="curve" smooth="yes"/>
+      <point x="863.054" y="497.831" type="line"/>
+      <point x="648.724" y="457.64" type="line"/>
+      <point x="648.724" y="412.845" type="line"/>
+      <point x="721.471" y="402.874"/>
+      <point x="731.599" y="400.311"/>
+      <point x="731.599" y="342.761" type="curve" smooth="yes"/>
+      <point x="731.599" y="138.392" type="line"/>
+      <point x="695.763" y="94.676"/>
+      <point x="657.355" y="65.184"/>
+      <point x="612.058" y="65.184" type="curve" smooth="yes"/>
+      <point x="591.889" y="65.184"/>
+      <point x="570.829" y="71.828"/>
+      <point x="562.447" y="88.774" type="curve"/>
+      <point x="553.675" y="108.175"/>
+      <point x="549.446" y="136.973"/>
+      <point x="549.446" y="171.889" type="curve" smooth="yes"/>
+      <point x="549.446" y="497.831" type="line"/>
+      <point x="335.544" y="457.638" type="line"/>
+      <point x="335.544" y="412.841" type="line"/>
+      <point x="404.633" y="403.343"/>
+      <point x="417.845" y="400.554"/>
+      <point x="416.37" y="353.089" type="curve"/>
+      <point x="416.346" y="351.361"/>
+      <point x="416.815" y="349.649"/>
+      <point x="417.287" y="347.926" type="curve"/>
+      <point x="417.754" y="346.224"/>
+      <point x="418.223" y="344.511"/>
+      <point x="418.223" y="342.761" type="curve" smooth="yes"/>
+      <point x="418.223" y="133.438" type="line"/>
+      <point x="397.015" y="93.115"/>
+      <point x="360.14" y="65.679"/>
+      <point x="298.871" y="65.679" type="curve" smooth="yes"/>
+      <point x="278.224" y="65.679"/>
+      <point x="257.213" y="72.022"/>
+      <point x="249.175" y="88.723" type="curve"/>
+      <point x="240.392" y="108.445"/>
+      <point x="236.231" y="137.078"/>
+      <point x="236.231" y="171.889" type="curve" smooth="yes"/>
+      <point x="236.231" y="497.831" type="line"/>
+      <point x="26" y="457.633" type="line"/>
+      <point x="26" y="412.903" type="line"/>
+      <point x="95.296" y="402.939"/>
+      <point x="104.971" y="400.372"/>
+      <point x="104.971" y="342.761" type="curve" smooth="yes"/>
+      <point x="104.971" y="170.872" type="line" smooth="yes"/>
+      <point x="104.971" y="89.676"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>shcha-cy.loclBGR</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

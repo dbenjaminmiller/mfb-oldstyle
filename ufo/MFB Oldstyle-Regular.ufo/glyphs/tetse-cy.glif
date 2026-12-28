@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tetse-cy" format="2">
+  <advance width="765"/>
+  <unicode hex="04B5"/>
+  <anchor x="382.25" y="558" name="top"/>
+  <anchor x="382.25" y="-66" name="bottom"/>
+  <anchor x="382.25" y="-66" name="dotbelow"/>
+  <anchor x="382.25" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="163.93" y="37.365"/>
+      <point x="131.92" y="37.365" type="curve" smooth="yes"/>
+      <point x="116.4" y="37.365" type="line"/>
+      <point x="116.4" y="0" type="line"/>
+      <point x="643.5" y="0" type="line" smooth="yes"/>
+      <point x="693.5" y="0"/>
+      <point x="711.5" y="-30"/>
+      <point x="734.5" y="-80" type="curve"/>
+      <point x="764.5" y="-80" type="line"/>
+      <point x="739.5" y="42" type="line"/>
+      <point x="730.75" y="42" type="line"/>
+      <point x="730.75" y="43" type="line"/>
+      <point x="688.405" y="43" type="line"/>
+      <point x="675.192" y="49.457"/>
+      <point x="666.75" y="63.228"/>
+      <point x="666.75" y="92.479" type="curve" smooth="yes"/>
+      <point x="666.75" y="374.587" type="line" smooth="yes"/>
+      <point x="666.75" y="426.898"/>
+      <point x="693.75" y="430.635"/>
+      <point x="726.75" y="430.635" type="curve" smooth="yes"/>
+      <point x="734.75" y="430.635" type="line"/>
+      <point x="734.75" y="468" type="line"/>
+      <point x="515.75" y="468" type="line"/>
+      <point x="515.75" y="430.635" type="line"/>
+      <point x="524.75" y="430.635" type="line" smooth="yes"/>
+      <point x="556.75" y="430.635"/>
+      <point x="583.75" y="426.898"/>
+      <point x="583.75" y="374.587" type="curve" smooth="yes"/>
+      <point x="583.75" y="92.479" type="line" smooth="yes"/>
+      <point x="583.75" y="63.228"/>
+      <point x="575.308" y="49.457"/>
+      <point x="562.27" y="43" type="curve"/>
+      <point x="291.466" y="43" type="line"/>
+      <point x="278.819" y="49.457"/>
+      <point x="270.63" y="63.228"/>
+      <point x="270.63" y="92.479" type="curve" smooth="yes"/>
+      <point x="270.63" y="397.94" type="line" smooth="yes"/>
+      <point x="270.63" y="426.898"/>
+      <point x="273.54" y="430.635"/>
+      <point x="291" y="430.635" type="curve" smooth="yes"/>
+      <point x="348.23" y="430.635"/>
+      <point x="385.09" y="388.599"/>
+      <point x="425.83" y="330.683" type="curve"/>
+      <point x="460.75" y="344.695" type="line"/>
+      <point x="421.95" y="468" type="line"/>
+      <point x="38.8" y="468" type="line"/>
+      <point x="0" y="344.695" type="line"/>
+      <point x="34.92" y="330.683" type="line"/>
+      <point x="75.66" y="388.599"/>
+      <point x="112.52" y="430.635"/>
+      <point x="169.75" y="430.635" type="curve" smooth="yes"/>
+      <point x="186.24" y="430.635"/>
+      <point x="190.12" y="426.898"/>
+      <point x="190.12" y="397.94" type="curve" smooth="yes"/>
+      <point x="190.12" y="92.479" type="line" smooth="yes"/>
+      <point x="190.12" y="40.168"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>te-cy</string>
+          <key>recipe</key>
+          <string>Te-tse: native te and one shared right upright, with a connected baseline and short tse foot.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Te-tse: native te and one shared right upright, with a connected baseline and short tse foot.</string>
+          <key>donor</key>
+          <string>te-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

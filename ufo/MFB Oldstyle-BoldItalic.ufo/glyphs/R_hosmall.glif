@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rhosmall" format="2">
+  <advance width="522"/>
+  <unicode hex="1D29"/>
+  <anchor x="179.423" y="-3" name="attachcedilla"/>
+  <anchor x="179.423" y="0" name="bottom"/>
+  <anchor x="243.999" y="241" name="center"/>
+  <anchor x="179.423" y="0" name="commaaccentbelow"/>
+  <anchor x="179.423" y="0" name="dotbelow"/>
+  <anchor x="191.154" y="0" name="ogonek"/>
+  <anchor x="110.7" y="0" name="palatalhook"/>
+  <anchor x="110.7" y="0" name="retroflexhook"/>
+  <anchor x="468" y="494" name="top"/>
+  <outline>
+    <component base="rho.sc" xScale="0.97" yScale="0.934" yxScale="-0.0096" identifier="ED8D39DE"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native optical Italic small capital fitted to lowercase height, retaining its15-degree slant.</string>
+          <key>donor</key>
+          <string>rho.sc</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Rhosmall</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>ED8D39DE</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oBottomhalf" format="2">
+  <advance width="601"/>
+  <unicode hex="1D17"/>
+  <anchor x="301" y="-17" name="attachcedilla"/>
+  <anchor x="301" y="-7" name="bottom"/>
+  <anchor x="301" y="238" name="center"/>
+  <anchor x="301" y="-7" name="commaaccentbelow"/>
+  <anchor x="301" y="-9" name="dotbelow"/>
+  <anchor x="360" y="0" name="ogonek"/>
+  <anchor x="292.119" y="-24.718" name="palatalhook"/>
+  <anchor x="292.183" y="-24.718" name="retroflexhook"/>
+  <anchor x="301" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="181.936" y="125.869"/>
+      <point x="181.936" y="238" type="curve"/>
+      <point x="41.015" y="238" type="line"/>
+      <point x="4.675" y="112.812"/>
+      <point x="96.128" y="-14.232"/>
+      <point x="300.564" y="-14.232" type="curve" smooth="yes"/>
+      <point x="462.843" y="-14.232"/>
+      <point x="559.941" y="104.697"/>
+      <point x="559.941" y="238" type="curve"/>
+      <point x="419.26" y="238" type="line"/>
+      <point x="419.26" y="126.352"/>
+      <point x="380.066" y="32.501"/>
+      <point x="300.564" y="32.501" type="curve" smooth="yes"/>
+      <point x="221.054" y="32.501"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native o lower half, cut at its horizontal centre without changing the curved stress.</string>
+          <key>donor</key>
+          <string>o</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>oBottomhalf</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

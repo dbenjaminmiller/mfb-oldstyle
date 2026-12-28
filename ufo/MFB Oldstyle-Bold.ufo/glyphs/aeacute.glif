@@ -2,6 +2,8 @@
 <glyph name="aeacute" format="2">
   <advance width="849"/>
   <unicode hex="01FD"/>
+  <anchor x="429" y="-10" name="dotbelow"/>
+  <anchor x="448" y="773" name="top"/>
   <outline>
     <component base="ae"/>
     <component base="acutecomb" xOffset="370"/>

@@ -2,9 +2,10 @@
 <glyph name="Vdotbelow" format="2">
   <advance width="632"/>
   <unicode hex="1E7E"/>
+  <anchor x="316" y="-173" name="dotbelow"/>
   <outline>
     <component base="V"/>
-    <component base="dotbelowcomb" xOffset="259"/>
+    <component base="dotbelowcomb" xOffset="259" yOffset="-1"/>
   </outline>
   <lib>
     <dict>

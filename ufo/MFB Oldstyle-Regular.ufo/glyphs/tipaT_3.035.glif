@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaT3.035" format="2">
+  <advance width="300"/>
+  <outline>
+    <contour>
+      <point x="242" y="303"/>
+      <point x="205" y="303" type="curve" smooth="yes"/>
+      <point x="160" y="303"/>
+      <point x="25" y="269"/>
+      <point x="25" y="93" type="curve" smooth="yes"/>
+      <point x="25" y="65" type="line"/>
+      <point x="25.481" y="65" type="line"/>
+      <point x="25.481" y="0" type="line"/>
+      <point x="108" y="0" type="line"/>
+      <point x="108" y="143" type="line" smooth="yes"/>
+      <point x="108" y="209"/>
+      <point x="147" y="238"/>
+      <point x="158" y="238" type="curve" smooth="yes"/>
+      <point x="173" y="238"/>
+      <point x="177" y="191"/>
+      <point x="221" y="191" type="curve" smooth="yes"/>
+      <point x="250" y="191"/>
+      <point x="275" y="212"/>
+      <point x="275" y="244" type="curve" smooth="yes"/>
+      <point x="275" y="280"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>T3:35</string>
+          <key>legacy_name</key>
+          <string>hooktop</string>
+          <key>native_donor</key>
+          <string>jdotless</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

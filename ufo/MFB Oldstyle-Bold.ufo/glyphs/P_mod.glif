@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pmod" format="2">
+  <advance width="412"/>
+  <unicode hex="1D3E"/>
+  <anchor x="206" y="332" name="dotbelow"/>
+  <anchor x="206" y="800" name="top"/>
+  <outline>
+    <contour>
+      <point x="85" y="352.3"/>
+      <point x="37.15" y="350.65" type="curve"/>
+      <point x="37.15" y="327" type="line"/>
+      <point x="220.85" y="327" type="line"/>
+      <point x="220.85" y="350.65" type="line"/>
+      <point x="172.45" y="352.3"/>
+      <point x="171.35" y="362.75"/>
+      <point x="171.35" y="399.05" type="curve" smooth="yes"/>
+      <point x="171.35" y="507.95" type="line"/>
+      <point x="231.3" y="507.95" type="line" smooth="yes"/>
+      <point x="285.75" y="507.95"/>
+      <point x="317.65" y="518.95"/>
+      <point x="341.3" y="540.95" type="curve"/>
+      <point x="364.4" y="562.95"/>
+      <point x="374.85" y="591.55"/>
+      <point x="374.85" y="616.3" type="curve" smooth="yes"/>
+      <point x="374.85" y="649.3"/>
+      <point x="356.7" y="693.85"/>
+      <point x="305" y="713.1" type="curve"/>
+      <point x="276.4" y="723.55"/>
+      <point x="244.5" y="723.55"/>
+      <point x="202.15" y="723.55" type="curve" smooth="yes"/>
+      <point x="37.15" y="723.55" type="line"/>
+      <point x="37.15" y="699.9" type="line"/>
+      <point x="84.45" y="698.25"/>
+      <point x="86.1" y="692.75"/>
+      <point x="86.1" y="656.45" type="curve" smooth="yes"/>
+      <point x="86.1" y="399.05" type="line" smooth="yes"/>
+      <point x="86.1" y="362.75"/>
+    </contour>
+    <contour>
+      <point x="256.6" y="533.8"/>
+      <point x="203.25" y="533.8" type="curve" smooth="yes"/>
+      <point x="171.35" y="533.8" type="line"/>
+      <point x="171.35" y="652.05" type="line" smooth="yes"/>
+      <point x="171.35" y="687.25"/>
+      <point x="179.05" y="700.45"/>
+      <point x="215.35" y="700.45" type="curve" smooth="yes"/>
+      <point x="270.9" y="700.45"/>
+      <point x="283.55" y="669.1"/>
+      <point x="283.55" y="620.15" type="curve" smooth="yes"/>
+      <point x="283.55" y="549.2"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0050 body, 0.55 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>P</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

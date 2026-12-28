@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fengdigraphmod" format="2">
+  <advance width="628"/>
+  <unicode hex="10790"/>
+  <anchor x="234.346" y="206.6" name="dotbelow"/>
+  <anchor x="553" y="848" name="top"/>
+  <outline>
+    <contour>
+      <point x="510.048" y="316.5"/>
+      <point x="518.446" y="347.3" type="curve"/>
+      <point x="546.281" y="449.5"/>
+      <point x="590.85" y="569.2"/>
+      <point x="590.85" y="611.9" type="curve" smooth="yes"/>
+      <point x="590.85" y="640.6"/>
+      <point x="570.55" y="664.4"/>
+      <point x="541.85" y="664.4" type="curve" smooth="yes"/>
+      <point x="482.35" y="664.4"/>
+      <point x="437.55" y="607"/>
+      <point x="399.19" y="537" type="curve"/>
+      <point x="430.385" y="654.6" type="line"/>
+      <point x="291.25" y="654.6" type="line"/>
+      <point x="310.85" y="728.8"/>
+      <point x="329.75" y="788.3"/>
+      <point x="356.35" y="788.3" type="curve" smooth="yes"/>
+      <point x="371.75" y="788.3"/>
+      <point x="384.35" y="769.4"/>
+      <point x="405.35" y="769.4" type="curve" smooth="yes"/>
+      <point x="424.25" y="769.4"/>
+      <point x="436.85" y="784.8"/>
+      <point x="436.85" y="800.9" type="curve" smooth="yes"/>
+      <point x="436.85" y="817.7"/>
+      <point x="423.55" y="833.8"/>
+      <point x="396.95" y="833.8" type="curve" smooth="yes"/>
+      <point x="347.25" y="833.8"/>
+      <point x="274.45" y="779.2"/>
+      <point x="237.35" y="654.6" type="curve"/>
+      <point x="179.95" y="654.6" type="line"/>
+      <point x="171.55" y="624.5" type="line"/>
+      <point x="228.25" y="624.5" type="line"/>
+      <point x="202.35" y="540.5"/>
+      <point x="177.85" y="411.7"/>
+      <point x="151.95" y="305.3" type="curve"/>
+      <point x="146.35" y="282.2"/>
+      <point x="131.65" y="257.7"/>
+      <point x="103.65" y="259.1" type="curve"/>
+      <point x="76.35" y="260.5" type="line"/>
+      <point x="63.05" y="261.2"/>
+      <point x="37.15" y="252.8"/>
+      <point x="37.15" y="223.4" type="curve" smooth="yes"/>
+      <point x="37.15" y="204.5"/>
+      <point x="48.35" y="195.4"/>
+      <point x="67.95" y="195.4" type="curve" smooth="yes"/>
+      <point x="117.65" y="195.4"/>
+      <point x="159.65" y="253.5"/>
+      <point x="184.85" y="301.8" type="curve"/>
+      <point x="234.55" y="397"/>
+      <point x="262.55" y="537.7"/>
+      <point x="284.25" y="624.5" type="curve"/>
+      <point x="361.59" y="624.5" type="line"/>
+      <point x="282.15" y="327" type="line"/>
+      <point x="342.35" y="327" type="line"/>
+      <point x="380.15" y="404"/>
+      <point x="409.55" y="471.9"/>
+      <point x="448.75" y="537.7" type="curve"/>
+      <point x="467.65" y="569.2"/>
+      <point x="500.55" y="620.3"/>
+      <point x="522.95" y="620.3" type="curve" smooth="yes"/>
+      <point x="529.95" y="620.3"/>
+      <point x="533.45" y="614.7"/>
+      <point x="533.45" y="606.3" type="curve" smooth="yes"/>
+      <point x="533.45" y="572"/>
+      <point x="499.992" y="498.5"/>
+      <point x="486.924" y="449.5" type="curve" smooth="yes"/>
+      <point x="440.44" y="275.2" type="line"/>
+      <point x="437.64" y="264.7"/>
+      <point x="429.975" y="243"/>
+      <point x="420.354" y="243" type="curve" smooth="yes"/>
+      <point x="412.108" y="243"/>
+      <point x="399.825" y="260.5"/>
+      <point x="376.46" y="260.5" type="curve" smooth="yes"/>
+      <point x="355.158" y="260.5"/>
+      <point x="346.156" y="246.5"/>
+      <point x="346.073" y="229.7" type="curve"/>
+      <point x="345.963" y="207.3"/>
+      <point x="362.384" y="192.6"/>
+      <point x="389.183" y="192.6" type="curve" smooth="yes"/>
+      <point x="466.148" y="192.6"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+02A9, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>fengdigraph</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native h arch/counter retained with a higher branch connection and full native j return. Feng gains40 units between f and n stems; reversed eng uses a native serif entry instead of a reflected second cursive peak. Live modifiers preserve the same repaired topology.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

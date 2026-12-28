@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glottalinvertedstroke" format="2">
+  <advance width="488"/>
+  <unicode hex="01BE"/>
+  <anchor x="155" y="-3" name="attachcedilla"/>
+  <anchor x="172" y="0" name="bottom"/>
+  <anchor x="238" y="245" name="center"/>
+  <anchor x="172" y="0" name="commaaccentbelow"/>
+  <anchor x="101" y="0" name="dotbelow"/>
+  <anchor x="144" y="0" name="ogonek"/>
+  <anchor x="125.276" y="-0.718" name="palatalhook"/>
+  <anchor x="125.683" y="-0.718" name="retroflexhook"/>
+  <anchor x="483" y="753" name="top"/>
+  <outline>
+    <contour>
+      <point x="349.94" y="420.906"/>
+      <point x="279.94" y="420.906" type="curve"/>
+      <point x="317.191" y="559.929" type="line"/>
+      <point x="397.191" y="559.929" type="line"/>
+      <point x="409.151" y="604.565" type="line"/>
+      <point x="329.151" y="604.565" type="line"/>
+      <point x="334.657" y="625.112" type="line"/>
+      <point x="336.537" y="632.13"/>
+      <point x="341.641" y="648.48"/>
+      <point x="346.747" y="663.805" type="curve"/>
+      <point x="352.987" y="681.138"/>
+      <point x="375.38" y="691.196"/>
+      <point x="449.71" y="691.196" type="curve"/>
+      <point x="463.055" y="741" type="line"/>
+      <point x="163.031" y="741" type="line"/>
+      <point x="149.584" y="690.815" type="line"/>
+      <point x="213.55" y="683.84"/>
+      <point x="227.695" y="676.56"/>
+      <point x="213.917" y="625.137" type="curve"/>
+      <point x="212.275" y="619.011" type="line"/>
+      <point x="208.405" y="604.565" type="line"/>
+      <point x="128.414" y="604.565" type="line"/>
+      <point x="116.454" y="559.929" type="line"/>
+      <point x="196.448" y="559.929" type="line"/>
+      <point x="172.789" y="471.609" type="line"/>
+      <point x="139.055" y="346" type="line"/>
+      <point x="203.055" y="346"/>
+      <point x="277.055" y="336"/>
+      <point x="277.055" y="251" type="curve" smooth="yes"/>
+      <point x="277.055" y="151"/>
+      <point x="227.055" y="62.921"/>
+      <point x="184.964" y="62.921" type="curve" smooth="yes"/>
+      <point x="140.843" y="62.921"/>
+      <point x="173.665" y="138.111"/>
+      <point x="120.671" y="138.111" type="curve" smooth="yes"/>
+      <point x="85.368" y="138.111"/>
+      <point x="46.833" y="112.977"/>
+      <point x="31.698" y="81.304" type="curve"/>
+      <point x="10.476" y="34.702"/>
+      <point x="48.554" y="0"/>
+      <point x="117.636" y="0" type="curve" smooth="yes"/>
+      <point x="257.055" y="0"/>
+      <point x="422.055" y="161"/>
+      <point x="422.055" y="261" type="curve" smooth="yes"/>
+      <point x="422.055" y="371"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic donor with projected horizontal diagnostic stroke; local ink controls its extent.</string>
+          <key>donor</key>
+          <string>662</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Bounded delegated inverted-glottal dependency refresh: new native serif entry;01BE preserves reviewed43-unit diagnostic bar,1DF0E preserves complete reviewed lower crossed curl.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>glottalinvertedstroke</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

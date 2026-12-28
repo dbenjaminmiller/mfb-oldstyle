@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Obarred" format="2">
+  <advance width="706"/>
+  <unicode hex="019F"/>
+  <anchor x="288.987" y="-4" name="bottom"/>
+  <anchor x="386.655" y="360.5" name="center"/>
+  <anchor x="229" y="-4" name="dotbelow"/>
+  <anchor x="603" y="741" name="top"/>
+  <outline>
+    <component base="Obarred-cy" identifier="6642EF7E"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=Obarred-cy</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=Obarred-cy</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>6642EF7E</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

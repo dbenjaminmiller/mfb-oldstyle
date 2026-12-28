@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AEsmall" format="2">
+  <advance width="793"/>
+  <unicode hex="1D01"/>
+  <anchor x="390" y="-3" name="attachcedilla"/>
+  <anchor x="390" y="234" name="center"/>
+  <anchor x="390" y="0" name="commaaccentbelow"/>
+  <anchor x="390" y="0" name="dotbelow"/>
+  <anchor x="666" y="0" name="ogonek"/>
+  <anchor x="500.211" y="-15.718" name="palatalhook"/>
+  <anchor x="500.275" y="-15.718" name="retroflexhook"/>
+  <anchor x="390" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="287.861" y="468" type="line"/>
+      <point x="287.861" y="429.635" type="line"/>
+      <point x="346.659" y="429.635" type="line"/>
+      <point x="116.823" y="109.149" type="line"/>
+      <point x="92.651" y="81.533"/>
+      <point x="56.443" y="42.165"/>
+      <point x="0" y="42.165" type="curve"/>
+      <point x="0" y="0" type="line"/>
+      <point x="214.036" y="0" type="line"/>
+      <point x="214.036" y="39.105" type="line"/>
+      <point x="170.68" y="39.105" type="line" smooth="yes"/>
+      <point x="150.246" y="39.105"/>
+      <point x="140.505" y="42.253"/>
+      <point x="140.505" y="47.641" type="curve" smooth="yes"/>
+      <point x="140.505" y="54.71"/>
+      <point x="156.851" y="78.571"/>
+      <point x="164.12" y="89.118" type="curve"/>
+      <point x="212.189" y="160.605" type="line"/>
+      <point x="365.126" y="160.605" type="line"/>
+      <point x="365.126" y="92.479" type="line" smooth="yes"/>
+      <point x="365.126" y="41.733"/>
+      <point x="350.255" y="39.062"/>
+      <point x="328.882" y="39.062" type="curve" smooth="yes"/>
+      <point x="293.131" y="39.062" type="line"/>
+      <point x="293.131" y="0" type="line"/>
+      <point x="706.115" y="0" type="line"/>
+      <point x="757.651" y="129.756" type="line"/>
+      <point x="710.764" y="150.501" type="line"/>
+      <point x="669.418" y="86.662"/>
+      <point x="619.725" y="41.9"/>
+      <point x="518.447" y="41.9" type="curve" smooth="yes"/>
+      <point x="492.393" y="41.9"/>
+      <point x="491.022" y="48.696"/>
+      <point x="491.022" y="86.874" type="curve" smooth="yes"/>
+      <point x="491.022" y="219.762" type="line"/>
+      <point x="498.077" y="219.762" type="line" smooth="yes"/>
+      <point x="566.905" y="219.762"/>
+      <point x="576.823" y="185.725"/>
+      <point x="588.432" y="134.943" type="curve"/>
+      <point x="660.027" y="134.943" type="line"/>
+      <point x="660.027" y="341.464" type="line"/>
+      <point x="588.517" y="341.464" type="line"/>
+      <point x="576.706" y="295.424"/>
+      <point x="565.688" y="260.381"/>
+      <point x="498.077" y="260.381" type="curve" smooth="yes"/>
+      <point x="488.387" y="260.381" type="line"/>
+      <point x="488.387" y="397.94" type="line" smooth="yes"/>
+      <point x="488.387" y="423.204"/>
+      <point x="499.728" y="426.12"/>
+      <point x="527.177" y="426.12" type="curve" smooth="yes"/>
+      <point x="615.984" y="426.12"/>
+      <point x="649.019" y="387.586"/>
+      <point x="695.292" y="328.084" type="curve"/>
+      <point x="742.231" y="343.549" type="line"/>
+      <point x="694.131" y="468" type="line"/>
+    </contour>
+    <contour>
+      <point x="372.853" y="202.772" type="line"/>
+      <point x="239.778" y="202.772" type="line"/>
+      <point x="372.853" y="388.425" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; ae.sc</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>AEsmall</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

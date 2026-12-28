@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="perthousandzero" format="2">
+  <advance width="325"/>
+  <outline>
+    <contour>
+      <point x="-7" y="312.469"/>
+      <point x="-7" y="200.368" type="curve" smooth="yes"/>
+      <point x="-7" y="88.268"/>
+      <point x="58.837" y="-14.232"/>
+      <point x="140.427" y="-14.232" type="curve" smooth="yes"/>
+      <point x="221.963" y="-14.232"/>
+      <point x="288.897" y="89.302"/>
+      <point x="288.897" y="200.368" type="curve" smooth="yes"/>
+      <point x="288.897" y="310.435"/>
+      <point x="225.98" y="420.51"/>
+      <point x="140.427" y="420.51" type="curve" smooth="yes"/>
+      <point x="55.995" y="420.51"/>
+    </contour>
+    <contour>
+      <point x="195.107" y="324.026"/>
+      <point x="195.107" y="198.333" type="curve" smooth="yes"/>
+      <point x="195.107" y="91.58"/>
+      <point x="187.342" y="20.807"/>
+      <point x="141.465" y="20.807" type="curve" smooth="yes"/>
+      <point x="90.428" y="20.807"/>
+      <point x="86.766" y="107.577"/>
+      <point x="86.766" y="204.436" type="curve" smooth="yes"/>
+      <point x="86.766" y="295.268"/>
+      <point x="89.496" y="379.926"/>
+      <point x="140.427" y="379.926" type="curve" smooth="yes"/>
+      <point x="183" y="379.926"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>perthousandzero</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex-shared</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact last zero from native perthousand, translated by minus percent advance; percent+helper reproduces native perthousand geometry and width.</string>
+          <key>status</key>
+          <string>source refinement candidate; native review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

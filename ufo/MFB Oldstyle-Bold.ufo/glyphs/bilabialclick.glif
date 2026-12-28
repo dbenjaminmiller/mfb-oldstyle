@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bilabialclick" format="2">
+  <advance width="629"/>
+  <unicode hex="0298"/>
+  <anchor x="315" y="-17" name="attachcedilla"/>
+  <anchor x="510" y="374" name="attachhorn"/>
+  <anchor x="314" y="238" name="center"/>
+  <anchor x="315" y="-7" name="commaaccentbelow"/>
+  <anchor x="315" y="-9" name="dotbelow"/>
+  <anchor x="354" y="0" name="ogonek"/>
+  <anchor x="314.57" y="-24.718" name="palatalhook"/>
+  <anchor x="314.634" y="-24.718" name="retroflexhook"/>
+  <anchor x="315" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="41" y="392.959"/>
+      <point x="41" y="241.051" type="curve" smooth="yes"/>
+      <point x="41" y="109.451"/>
+      <point x="142.842" y="-14.232"/>
+      <point x="314.318" y="-14.232" type="curve" smooth="yes"/>
+      <point x="483.344" y="-14.232"/>
+      <point x="587.647" y="107.369"/>
+      <point x="587.647" y="240.034" type="curve" smooth="yes"/>
+      <point x="587.647" y="387.883"/>
+      <point x="458.361" y="489.893"/>
+      <point x="316.562" y="489.893" type="curve" smooth="yes"/>
+      <point x="177.562" y="489.893"/>
+    </contour>
+    <contour>
+      <point x="441.22" y="349.45"/>
+      <point x="441.22" y="239.017" type="curve" smooth="yes"/>
+      <point x="441.22" y="127.639"/>
+      <point x="397.724" y="32.501"/>
+      <point x="314.318" y="32.501" type="curve" smooth="yes"/>
+      <point x="230.882" y="32.501"/>
+      <point x="187.446" y="126.612"/>
+      <point x="187.446" y="238" type="curve" smooth="yes"/>
+      <point x="187.446" y="348.504"/>
+      <point x="229.713" y="443.498"/>
+      <point x="314.318" y="443.498" type="curve" smooth="yes"/>
+      <point x="397.847" y="443.498"/>
+    </contour>
+    <contour>
+      <point x="256.609" y="275.19"/>
+      <point x="256.609" y="238.814" type="curve" smooth="yes"/>
+      <point x="256.609" y="201.958"/>
+      <point x="284.289" y="175.129"/>
+      <point x="314.318" y="175.129" type="curve" smooth="yes"/>
+      <point x="345.3" y="175.129"/>
+      <point x="372.137" y="202.052"/>
+      <point x="372.137" y="238.814" type="curve" smooth="yes"/>
+      <point x="372.137" y="275.087"/>
+      <point x="345.146" y="301.623"/>
+      <point x="314.318" y="301.623" type="curve" smooth="yes"/>
+      <point x="284.434" y="301.623"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native o with the native accent dot centered in the counter.</string>
+          <key>donor</key>
+          <string>o</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>bilabialclick</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

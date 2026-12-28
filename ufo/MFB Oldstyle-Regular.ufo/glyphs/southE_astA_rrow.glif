@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="southEastArrow" format="2">
+  <advance width="880"/>
+  <unicode hex="2198"/>
+  <outline>
+    <contour>
+      <point x="531.491" y="-75.192" type="line"/>
+      <point x="835" y="-110" type="line"/>
+      <point x="800.192" y="193.508" type="line"/>
+      <point x="759.123" y="199.646" type="line"/>
+      <point x="763.002" y="-5.759" type="line"/>
+      <point x="77.244" y="680" type="line"/>
+      <point x="45" y="647.756" type="line"/>
+      <point x="730.758" y="-38.003" type="line"/>
+      <point x="525.354" y="-34.124" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Authored arrow using native bar and accent stroke proportions</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

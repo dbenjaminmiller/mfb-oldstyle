@@ -2,6 +2,8 @@
 <glyph name="pdotaccent" format="2">
   <advance width="588"/>
   <unicode hex="1E57"/>
+  <anchor x="293" y="-179" name="dotbelow"/>
+  <anchor x="294" y="787" name="top"/>
   <outline>
     <component base="p"/>
     <component base="dotaccentcomb" xOffset="218"/>

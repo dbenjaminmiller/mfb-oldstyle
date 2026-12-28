@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ezhcaron" format="2">
+  <advance width="637"/>
+  <unicode hex="01EE"/>
+  <anchor x="318" y="-4" name="bottom"/>
+  <anchor x="318" y="351.5" name="center"/>
+  <anchor x="318" y="-4" name="commaaccentbelow"/>
+  <anchor x="318" y="-4" name="dotbelow"/>
+  <anchor x="318" y="1033" name="top"/>
+  <outline>
+    <component base="Ezh" identifier="F5D0A0DF"/>
+    <component base="caroncomb" xOffset="170" yOffset="255" identifier="E6DE162E"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>E6DE162E</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>F5D0A0DF</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

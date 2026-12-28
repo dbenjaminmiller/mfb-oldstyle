@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clickalveolar" format="2">
+  <advance width="382"/>
+  <unicode hex="01C2"/>
+  <anchor x="91.4" y="0" name="attachcedilla"/>
+  <anchor x="89.091" y="0" name="bottom"/>
+  <anchor x="153.667" y="241" name="center"/>
+  <anchor x="89.091" y="0" name="commaaccentbelow"/>
+  <anchor x="31" y="0" name="dotbelow"/>
+  <anchor x="102.718" y="0" name="ogonek"/>
+  <anchor x="91.235" y="-21" name="palatalhook"/>
+  <anchor x="91.235" y="-21" name="retroflexhook"/>
+  <anchor x="402" y="733" name="top"/>
+  <outline>
+    <contour>
+      <point x="347.374" y="446.5" type="line"/>
+      <point x="242.374" y="446.5" type="line"/>
+      <point x="315.926" y="721" type="line"/>
+      <point x="252.926" y="721" type="line"/>
+      <point x="179.374" y="446.5" type="line"/>
+      <point x="74.374" y="446.5" type="line"/>
+      <point x="62.853" y="403.5" type="line"/>
+      <point x="167.852" y="403.5" type="line"/>
+      <point x="140.522" y="301.5" type="line"/>
+      <point x="35.522" y="301.5" type="line"/>
+      <point x="24" y="258.5" type="line"/>
+      <point x="129" y="258.5" type="line"/>
+      <point x="59.735" y="0" type="line"/>
+      <point x="122.735" y="0" type="line"/>
+      <point x="192" y="258.5" type="line"/>
+      <point x="297" y="258.5" type="line"/>
+      <point x="308.522" y="301.5" type="line"/>
+      <point x="203.522" y="301.5" type="line"/>
+      <point x="230.853" y="403.5" type="line"/>
+      <point x="335.852" y="403.5" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Alveolar click with two clearly projecting diagnostic crossbars of identical weight.</string>
+          <key>donor</key>
+          <string>native43-unit rule</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native63-unit full-size bar weight at15degrees; clear diagnostic crossbar projection, without capital serifs.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

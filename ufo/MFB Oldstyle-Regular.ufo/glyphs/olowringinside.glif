@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="olowringinside" format="2">
+  <advance width="522"/>
+  <unicode hex="2C7A"/>
+  <anchor x="261" y="558" name="top"/>
+  <anchor x="261" y="0" name="dotbelow"/>
+  <anchor x="261" y="0" name="bottom"/>
+  <anchor x="261" y="234" name="center"/>
+  <anchor x="260.9" y="-11" name="palatalhook"/>
+  <anchor x="260.9" y="-11" name="retroflexhook"/>
+  <anchor x="261" y="0" name="commaaccentbelow"/>
+  <anchor x="261" y="-17" name="attachcedilla"/>
+  <anchor x="314.17" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="124" y="-14"/>
+      <point x="261" y="-14" type="curve" smooth="yes"/>
+      <point x="396" y="-14"/>
+      <point x="481" y="107"/>
+      <point x="481" y="236" type="curve" smooth="yes"/>
+      <point x="481" y="380"/>
+      <point x="376" y="482"/>
+      <point x="263" y="482" type="curve" smooth="yes"/>
+      <point x="152" y="482"/>
+      <point x="41" y="385"/>
+      <point x="41" y="237" type="curve" smooth="yes"/>
+      <point x="41" y="109"/>
+    </contour>
+    <contour>
+      <point x="188.817" y="62.686"/>
+      <point x="193.825" y="50.485" type="curve"/>
+      <point x="155.232" y="87.211"/>
+      <point x="135" y="156.697"/>
+      <point x="135" y="234" type="curve" smooth="yes"/>
+      <point x="135" y="347"/>
+      <point x="178" y="445"/>
+      <point x="261" y="445" type="curve" smooth="yes"/>
+      <point x="343" y="445"/>
+      <point x="387" y="348"/>
+      <point x="387" y="235" type="curve" smooth="yes"/>
+      <point x="387" y="157.806"/>
+      <point x="366.825" y="87.949"/>
+      <point x="328.339" y="50.887" type="curve"/>
+      <point x="333.245" y="62.988"/>
+      <point x="336" y="76.604"/>
+      <point x="336" y="91" type="curve" smooth="yes"/>
+      <point x="336" y="141.258"/>
+      <point x="302.421" y="182"/>
+      <point x="261" y="182" type="curve" smooth="yes"/>
+      <point x="219.579" y="182"/>
+      <point x="186" y="141.258"/>
+      <point x="186" y="91" type="curve" smooth="yes"/>
+      <point x="186" y="76.444"/>
+    </contour>
+    <contour>
+      <point x="280.33" y="37"/>
+      <point x="261" y="37" type="curve" smooth="yes"/>
+      <point x="241.67" y="37"/>
+      <point x="226" y="61.177"/>
+      <point x="226" y="91" type="curve" smooth="yes"/>
+      <point x="226" y="120.823"/>
+      <point x="241.67" y="145"/>
+      <point x="261" y="145" type="curve" smooth="yes"/>
+      <point x="280.33" y="145"/>
+      <point x="296" y="120.823"/>
+      <point x="296" y="91" type="curve" smooth="yes"/>
+      <point x="296" y="61.177"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native o with a contrasted low internal ring joined to the bottom hairline.</string>
+          <key>donor</key>
+          <string>o</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iegrave-cy.sc" format="2">
+  <advance width="556"/>
+  <anchor x="248" y="-17" name="attachcedilla"/>
+  <anchor x="263" y="0" name="dotbelow"/>
+  <anchor x="334" y="0" name="ogonek"/>
+  <anchor x="256" y="558" name="top"/>
+  <outline>
+    <component base="ie-cy.sc" identifier="F3D6BC49"/>
+    <component base="gravecomb.sc" xOffset="103" identifier="596ED02A"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked Cyrillic small capital and native small-cap accent.</string>
+          <key>uppercase</key>
+          <string>0400</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked Cyrillic small capital and native small-cap accent.</string>
+          <key>donor</key>
+          <string>ie-cy.sc</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>iegrave-cy.sc</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>596ED02A</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>F3D6BC49</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

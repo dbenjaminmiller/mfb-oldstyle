@@ -2,9 +2,10 @@
 <glyph name="Sdotbelow" format="2">
   <advance width="606"/>
   <unicode hex="1E62"/>
+  <anchor x="303" y="-196" name="dotbelow"/>
   <outline>
     <component base="S"/>
-    <component base="dotbelowcomb" xOffset="215"/>
+    <component base="dotbelowcomb" xOffset="215" yOffset="-13"/>
   </outline>
   <lib>
     <dict>

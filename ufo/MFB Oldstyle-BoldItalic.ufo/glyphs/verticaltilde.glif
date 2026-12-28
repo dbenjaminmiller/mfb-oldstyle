@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="verticaltilde" format="2">
+  <advance width="244"/>
+  <unicode hex="2E2F"/>
+  <anchor x="67.025" y="0" name="bottom"/>
+  <anchor x="136.826" y="260.5" name="center"/>
+  <anchor x="67.025" y="0" name="commaaccentbelow"/>
+  <anchor x="67.025" y="0" name="dotbelow"/>
+  <anchor x="199.392" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="212.541" y="292"/>
+      <point x="221.919" y="327" type="curve"/>
+      <point x="230.494" y="359"/>
+      <point x="190.042" y="384"/>
+      <point x="126.748" y="401" type="curve"/>
+      <point x="103.569" y="366" type="line"/>
+      <point x="124.08" y="361"/>
+      <point x="153.332" y="350"/>
+      <point x="148.241" y="331" type="curve"/>
+      <point x="141.275" y="305"/>
+      <point x="60.842" y="228"/>
+      <point x="51.464" y="193" type="curve" smooth="yes"/>
+      <point x="42.89" y="161"/>
+      <point x="83.609" y="137"/>
+      <point x="146.904" y="120" type="curve"/>
+      <point x="168.932" y="155" type="line"/>
+      <point x="149.572" y="160"/>
+      <point x="120.051" y="170"/>
+      <point x="125.142" y="189" type="curve"/>
+      <point x="132.109" y="215"/>
+    </contour>
+  </outline>
+</glyph>

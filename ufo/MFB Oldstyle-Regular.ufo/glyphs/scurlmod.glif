@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="scurlmod" format="2">
+  <advance width="375"/>
+  <unicode hex="107BA"/>
+  <anchor x="187.5" y="745.708" name="top"/>
+  <anchor x="187.5" y="325.898" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="71.4" y="624.5"/>
+      <point x="71.4" y="569.9" type="curve" smooth="yes"/>
+      <point x="71.4" y="476.8"/>
+      <point x="249.2" y="497.8"/>
+      <point x="254.1" y="404" type="curve"/>
+      <point x="218.4" y="436.9"/>
+      <point x="183.4" y="456.5"/>
+      <point x="142.8" y="456.5" type="curve" smooth="yes"/>
+      <point x="95.9" y="456.5"/>
+      <point x="60.9" y="427.8"/>
+      <point x="60.9" y="388.6" type="curve" smooth="yes"/>
+      <point x="60.9" y="343.8"/>
+      <point x="104.3" y="317.2"/>
+      <point x="165.9" y="317.2" type="curve" smooth="yes"/>
+      <point x="207.9" y="317.2"/>
+      <point x="239.4" y="328.4"/>
+      <point x="263.9" y="345.9" type="curve"/>
+      <point x="273" y="334"/>
+      <point x="281.4" y="320.7"/>
+      <point x="289.1" y="306" type="curve"/>
+      <point x="315" y="319.3" type="line"/>
+      <point x="305.2" y="338.2"/>
+      <point x="295.4" y="353.6"/>
+      <point x="284.9" y="366.2" type="curve"/>
+      <point x="303.1" y="383"/>
+      <point x="313.6" y="401.9"/>
+      <point x="313.6" y="425" type="curve" smooth="yes"/>
+      <point x="313.6" y="548.9"/>
+      <point x="112" y="505.5"/>
+      <point x="112" y="588.1" type="curve" smooth="yes"/>
+      <point x="112" y="614.7"/>
+      <point x="133.7" y="635"/>
+      <point x="166.6" y="635" type="curve" smooth="yes"/>
+      <point x="218.4" y="635"/>
+      <point x="262.5" y="583.2"/>
+      <point x="283.5" y="551.7" type="curve"/>
+      <point x="305.9" y="566.4" type="line"/>
+      <point x="264.6" y="667.2" type="line"/>
+      <point x="252.7" y="659.5"/>
+      <point x="242.2" y="651.1"/>
+      <point x="231" y="651.1" type="curve" smooth="yes"/>
+      <point x="217" y="651.1"/>
+      <point x="198.1" y="664.4"/>
+      <point x="166.6" y="664.4" type="curve" smooth="yes"/>
+      <point x="111.3" y="664.4"/>
+    </contour>
+    <contour>
+      <point x="209.3" y="404"/>
+      <point x="237.3" y="376" type="curve"/>
+      <point x="223.3" y="356.4"/>
+      <point x="197.4" y="344.5"/>
+      <point x="165.2" y="344.5" type="curve" smooth="yes"/>
+      <point x="126.7" y="344.5"/>
+      <point x="101.5" y="364.1"/>
+      <point x="101.5" y="390" type="curve" smooth="yes"/>
+      <point x="101.5" y="414.5"/>
+      <point x="119" y="429.9"/>
+      <point x="144.2" y="429.9" type="curve" smooth="yes"/>
+      <point x="175.7" y="429.9"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+1DF1E body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.curlReturns</key>
+        <string>Regenerated from live corrected s-curl with native modifier weight compensation.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

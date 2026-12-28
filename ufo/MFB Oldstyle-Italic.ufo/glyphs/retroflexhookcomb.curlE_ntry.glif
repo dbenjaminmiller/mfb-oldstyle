@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="retroflexhookcomb.curlEntry" format="2">
+  <advance width="0"/>
+  <anchor x="0" y="0" name="_retroflexhook"/>
+  <anchor x="-21.675" y="-202" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="63" y="-169" type="curve"/>
+      <point x="69" y="-147"/>
+      <point x="60" y="-125"/>
+      <point x="40" y="-125" type="curve" smooth="yes"/>
+      <point x="20" y="-125"/>
+      <point x="7" y="-151"/>
+      <point x="-6" y="-151" type="curve" smooth="yes"/>
+      <point x="-18" y="-151"/>
+      <point x="-15" y="-99"/>
+      <point x="-7" y="-68" type="curve"/>
+      <point x="25" y="48" type="line"/>
+      <point x="-24" y="48" type="line"/>
+      <point x="-54" y="-63"/>
+      <point x="-58" y="-216"/>
+      <point x="7" y="-216" type="curve" smooth="yes"/>
+      <point x="31" y="-216"/>
+      <point x="55" y="-199"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>native directional below hook; final contextual routing pending</string>
+          <key>donor</key>
+          <string>jdotless</string>
+          <key>status</key>
+          <string>initial mark candidate</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>49-unit attachment staff retained; lower palatal/retroflex return deepened and opened with a native-weight round terminal. Incoming anchor and zero advance unchanged; generic helper/cap regeneration required.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.curl-hook-entry</key>
+        <dict>
+          <key>construction</key>
+          <string>Narrow curved entry follows the crossed-curl exit. Lower hook below y=-68 and all anchors retained exactly.</string>
+          <key>donor</key>
+          <string>retroflexhookcomb</string>
+          <key>status</key>
+          <string>Source proposal; source and native context review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

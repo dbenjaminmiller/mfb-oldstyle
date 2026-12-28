@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.004" format="2">
+  <advance width="237"/>
+  <outline>
+    <contour>
+      <point x="395" y="710" type="line"/>
+      <point x="213" y="710" type="line"/>
+      <point x="154" y="487" type="line"/>
+      <point x="336" y="487" type="line"/>
+    </contour>
+    <contour>
+      <point x="298.356" y="538" type="line"/>
+      <point x="218" y="538" type="line"/>
+      <point x="250.644" y="659" type="line"/>
+      <point x="331" y="659" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.004</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>TS3:4</string>
+          <key>legacy_name</key>
+          <string>rectanglesuperscript</string>
+          <key>native_donor</key>
+          <string>native geometric IPA stroke</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

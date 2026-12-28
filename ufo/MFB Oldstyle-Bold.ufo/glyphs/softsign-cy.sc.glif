@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="softsign-cy.sc" format="2">
+  <advance width="582"/>
+  <anchor x="289.318" y="0" name="bottom"/>
+  <anchor x="289.318" y="250" name="center"/>
+  <anchor x="289.318" y="0" name="dotbelow"/>
+  <anchor x="289.318" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="93" y="45"/>
+      <point x="40" y="43" type="curve"/>
+      <point x="40" y="0" type="line"/>
+      <point x="310.159" y="0" type="line" smooth="yes"/>
+      <point x="456.384" y="0"/>
+      <point x="538.636" y="55.177"/>
+      <point x="538.636" y="145.201" type="curve" smooth="yes"/>
+      <point x="538.636" y="238.13"/>
+      <point x="440.238" y="290.403"/>
+      <point x="279.695" y="290.403" type="curve" smooth="yes"/>
+      <point x="234" y="290.403" type="line"/>
+      <point x="234" y="419" type="line" smooth="yes"/>
+      <point x="234" y="467"/>
+      <point x="245" y="465"/>
+      <point x="299" y="467" type="curve"/>
+      <point x="299" y="510" type="line"/>
+      <point x="40" y="510" type="line"/>
+      <point x="40" y="467" type="line"/>
+      <point x="93" y="465"/>
+      <point x="104" y="467"/>
+      <point x="104" y="419" type="curve" smooth="yes"/>
+      <point x="104" y="97" type="line" smooth="yes"/>
+      <point x="104" y="43"/>
+    </contour>
+    <contour>
+      <point x="234" y="65.397"/>
+      <point x="234" y="112.614" type="curve" smooth="yes"/>
+      <point x="234" y="247.403" type="line"/>
+      <point x="279.695" y="247.403" type="line" smooth="yes"/>
+      <point x="358.057" y="247.403"/>
+      <point x="402.136" y="210.642"/>
+      <point x="402.136" y="145.29" type="curve" smooth="yes"/>
+      <point x="402.136" y="79.938"/>
+      <point x="362.187" y="43.177"/>
+      <point x="291.166" y="43.177" type="curve" smooth="yes"/>
+      <point x="252.293" y="43.177"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Native 501-unit Cyrillic small-cap anatomy; 83-unit stems and family serifs.</string>
+          <key>uppercase</key>
+          <string>042C</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native 501-unit Cyrillic small-cap anatomy; 83-unit stems and family serifs.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>softsign-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

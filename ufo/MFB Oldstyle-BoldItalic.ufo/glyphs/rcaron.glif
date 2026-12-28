@@ -2,14 +2,15 @@
 <glyph name="rcaron" format="2">
   <advance width="488"/>
   <unicode hex="0159"/>
+  <anchor x="474" y="716" name="top"/>
   <outline>
     <component base="r"/>
-    <component base="caroncomb" xOffset="91"/>
+    <component base="caroncomb" xOffset="153" yOffset="1"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

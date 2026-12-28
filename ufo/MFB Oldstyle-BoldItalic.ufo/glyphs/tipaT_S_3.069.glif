@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.069" format="2">
+  <advance width="631"/>
+  <anchor x="272" y="-17" name="attachcedilla"/>
+  <anchor x="305" y="238" name="center"/>
+  <anchor x="202" y="0" name="commaaccentbelow"/>
+  <anchor x="202" y="0" name="dotbelow"/>
+  <anchor x="346" y="0" name="ogonek"/>
+  <anchor x="289.15" y="-3.718" name="palatalhook"/>
+  <anchor x="289.557" y="-3.718" name="retroflexhook"/>
+  <anchor x="412" y="739" name="top"/>
+  <outline>
+    <contour>
+      <point x="436.298" y="383.985"/>
+      <point x="447.593" y="428.299" type="curve"/>
+      <point x="488.313" y="588.065" type="line"/>
+      <point x="511.319" y="674.065"/>
+      <point x="521.056" y="681.065"/>
+      <point x="594.431" y="685.065" type="curve"/>
+      <point x="606.327" y="727.065" type="line"/>
+      <point x="304.807" y="727.065" type="line"/>
+      <point x="292.91" y="685.065" type="line"/>
+      <point x="360.106" y="685.065"/>
+      <point x="370.823" y="672.065"/>
+      <point x="369.746" y="643.065" type="curve"/>
+      <point x="369.412" y="634.065"/>
+      <point x="368.402" y="630.065"/>
+      <point x="361.407" y="604.065" type="curve"/>
+      <point x="316.028" y="428.643" type="line"/>
+      <point x="313.044" y="418.879"/>
+      <point x="311.377" y="418.68"/>
+      <point x="295.894" y="418.68" type="curve" smooth="yes"/>
+      <point x="157.444" y="418.68"/>
+      <point x="57.191" y="330.579"/>
+      <point x="57.191" y="191.144" type="curve" smooth="yes"/>
+      <point x="57.191" y="83.181"/>
+      <point x="153.845" y="-14.225"/>
+      <point x="296.905" y="-14.225" type="curve" smooth="yes"/>
+      <point x="374.49" y="-14.225"/>
+      <point x="434.724" y="22.498"/>
+      <point x="434.725" y="65.597" type="curve"/>
+      <point x="434.724" y="103.491"/>
+      <point x="411.91" y="131.72"/>
+      <point x="377.912" y="131.72" type="curve" smooth="yes"/>
+      <point x="316.134" y="131.72"/>
+      <point x="313.138" y="51.714"/>
+      <point x="252.32" y="51.714" type="curve" smooth="yes"/>
+      <point x="206.211" y="51.714"/>
+      <point x="158.892" y="81.923"/>
+      <point x="158.892" y="149.705" type="curve" smooth="yes"/>
+      <point x="158.892" y="234.376"/>
+      <point x="242.453" y="276.256"/>
+      <point x="370.668" y="319.113" type="curve" smooth="yes"/>
+      <point x="428.723" y="338.519"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.069</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.texRefinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Existing turned bowl retained; native bilateral serif/brackets restore the named TIPA variant at the top.</string>
+          <key>status</key>
+          <string>body proposal; source context and native gates open</string>
+        </dict>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>TS3</string>
+          <key>legacy_name</key>
+          <string>glotstopturned</string>
+          <key>native_donor</key>
+          <string>native glottal stop rotated180degrees</string>
+          <key>slot</key>
+          <integer>69</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

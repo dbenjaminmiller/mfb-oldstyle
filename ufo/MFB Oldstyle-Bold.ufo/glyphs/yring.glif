@@ -2,6 +2,8 @@
 <glyph name="yring" format="2">
   <advance width="542"/>
   <unicode hex="1E99"/>
+  <anchor x="269" y="-186" name="dotbelow"/>
+  <anchor x="270" y="811" name="top"/>
   <outline>
     <component base="y"/>
     <component base="ringcomb" xOffset="172"/>

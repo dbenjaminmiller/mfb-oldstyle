@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rhotichookmod" format="2">
+  <advance width="315"/>
+  <unicode hex="02DE"/>
+  <anchor x="79" y="251.504" name="bottom"/>
+  <anchor x="145" y="245" name="center"/>
+  <anchor x="79" y="251.504" name="dotbelow"/>
+  <anchor x="214" y="449.358" name="top"/>
+  <outline>
+    <contour>
+      <point x="289.181" y="297.217" type="curve"/>
+      <point x="264.404" y="314.045" type="line"/>
+      <point x="227.439" y="266.386"/>
+      <point x="168.074" y="247.114"/>
+      <point x="179.765" y="290.747" type="curve"/>
+      <point x="216.557" y="428.054" type="line"/>
+      <point x="193.657" y="437.358" type="line"/>
+      <point x="24" y="331.138" type="line"/>
+      <point x="32.402" y="307.668" type="line"/>
+      <point x="154.183" y="372.52" type="line"/>
+      <point x="130.366" y="283.631" type="line"/>
+      <point x="110.387" y="209.071"/>
+      <point x="244.764" y="233.172"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Conventional inclined rhotic hook with rising entry,43-unit downstroke and an open right return; reviewed against non-Andron anatomy.</string>
+          <key>donor</key>
+          <string>authored native-weight return</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native43-unit inclined rhotic staff with a larger open return and longer rising entry; exact native vowel body preserved and explicit union closes the root.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>rhotichookmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

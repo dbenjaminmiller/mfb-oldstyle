@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ef-cy.sc" format="2">
+  <advance width="596"/>
+  <anchor x="298.024" y="0" name="dotbelow"/>
+  <anchor x="246" y="0" name="ogonek"/>
+  <anchor x="298.024" y="558" name="top"/>
+  <anchor x="254.5" y="0" name="palatalhook"/>
+  <anchor x="254.5" y="0" name="retroflexhook"/>
+  <anchor x="491.5" y="0" name="adscript"/>
+  <anchor x="298.024" y="0" name="bottom"/>
+  <anchor x="298.024" y="250.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="226.588" y="40"/>
+      <point x="197.601" y="40" type="curve" smooth="yes"/>
+      <point x="188.601" y="40" type="line"/>
+      <point x="188.601" y="0" type="line"/>
+      <point x="407.601" y="0" type="line"/>
+      <point x="407.601" y="40" type="line"/>
+      <point x="399.601" y="40" type="line" smooth="yes"/>
+      <point x="369.708" y="40"/>
+      <point x="344.739" y="42.462"/>
+      <point x="340.302" y="84.55" type="curve"/>
+      <point x="459.702" y="87.948"/>
+      <point x="555.202" y="160.991"/>
+      <point x="555.202" y="250.5" type="curve" smooth="yes"/>
+      <point x="555.202" y="339.982"/>
+      <point x="459.759" y="413.008"/>
+      <point x="340.408" y="416.447" type="curve"/>
+      <point x="345.125" y="457.768"/>
+      <point x="369.939" y="461"/>
+      <point x="399.601" y="461" type="curve" smooth="yes"/>
+      <point x="407.601" y="461" type="line"/>
+      <point x="407.601" y="501" type="line"/>
+      <point x="188.601" y="501" type="line"/>
+      <point x="188.601" y="461" type="line"/>
+      <point x="197.601" y="461" type="line" smooth="yes"/>
+      <point x="226.364" y="461"/>
+      <point x="251.087" y="457.768"/>
+      <point x="255.795" y="416.447" type="curve"/>
+      <point x="136.443" y="413.009"/>
+      <point x="41" y="339.983"/>
+      <point x="41" y="250.5" type="curve" smooth="yes"/>
+      <point x="41" y="160.991"/>
+      <point x="136.5" y="87.948"/>
+      <point x="255.901" y="84.55" type="curve"/>
+      <point x="251.472" y="42.462"/>
+    </contour>
+    <contour>
+      <point x="410.745" y="115.915"/>
+      <point x="339.601" y="111.664" type="curve"/>
+      <point x="339.601" y="389.336" type="line"/>
+      <point x="410.745" y="385.085"/>
+      <point x="467.222" y="324.515"/>
+      <point x="467.222" y="250.5" type="curve" smooth="yes"/>
+      <point x="467.222" y="176.485"/>
+    </contour>
+    <contour>
+      <point x="185.457" y="385.085"/>
+      <point x="256.601" y="389.336" type="curve"/>
+      <point x="256.601" y="111.664" type="line"/>
+      <point x="185.457" y="115.915"/>
+      <point x="128.98" y="176.485"/>
+      <point x="128.98" y="250.5" type="curve" smooth="yes"/>
+      <point x="128.98" y="324.515"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=phi.sc</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=phi.sc</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>uppercase</key>
+          <string>0424</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Latin/Greek small-cap master, with independent Cyrillic identity.</string>
+          <key>donor</key>
+          <string>phi.sc</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

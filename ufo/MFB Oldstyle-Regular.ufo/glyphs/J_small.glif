@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Jsmall" format="2">
+  <advance width="282"/>
+  <unicode hex="1D0A"/>
+  <anchor x="111.065" y="558" name="top"/>
+  <anchor x="111.065" y="-89.689" name="dotbelow"/>
+  <anchor x="111.065" y="234" name="center"/>
+  <anchor x="51.2" y="-103" name="palatalhook"/>
+  <anchor x="51.2" y="-103" name="retroflexhook"/>
+  <anchor x="111.065" y="-89.689" name="commaaccentbelow"/>
+  <anchor x="64.913" y="-106.689" name="attachcedilla"/>
+  <anchor x="84.07" y="-89.689" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1.94" y="-103.689"/>
+      <point x="46.56" y="-103.689" type="curve" smooth="yes"/>
+      <point x="116.4" y="-103.689"/>
+      <point x="185.27" y="-56.982"/>
+      <point x="185.27" y="63.521" type="curve" smooth="yes"/>
+      <point x="185.27" y="374.587" type="line" smooth="yes"/>
+      <point x="185.27" y="426.898"/>
+      <point x="211.46" y="430.635"/>
+      <point x="243.47" y="430.635" type="curve" smooth="yes"/>
+      <point x="251.23" y="430.635" type="line"/>
+      <point x="251.23" y="468" type="line"/>
+      <point x="38.8" y="468" type="line"/>
+      <point x="38.8" y="430.635" type="line"/>
+      <point x="47.53" y="430.635" type="line" smooth="yes"/>
+      <point x="78.57" y="430.635"/>
+      <point x="104.76" y="426.898"/>
+      <point x="104.76" y="374.587" type="curve" smooth="yes"/>
+      <point x="104.76" y="0" type="line" smooth="yes"/>
+      <point x="104.76" y="-19.617"/>
+      <point x="104.76" y="-56.982"/>
+      <point x="83.42" y="-56.982" type="curve" smooth="yes"/>
+      <point x="57.23" y="-56.982"/>
+      <point x="68.87" y="-2.802"/>
+      <point x="23.28" y="-2.802" type="curve" smooth="yes"/>
+      <point x="-1.94" y="-2.802"/>
+      <point x="-29.1" y="-19.617"/>
+      <point x="-29.1" y="-49.509" type="curve" smooth="yes"/>
+      <point x="-29.1" y="-82.204"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; j.sc</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

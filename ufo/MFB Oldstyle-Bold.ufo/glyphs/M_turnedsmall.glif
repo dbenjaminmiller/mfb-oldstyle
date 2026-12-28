@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Mturnedsmall" format="2">
+  <advance width="912"/>
+  <unicode hex="A7FA"/>
+  <anchor x="456" y="-3" name="attachcedilla"/>
+  <anchor x="456" y="234" name="center"/>
+  <anchor x="456" y="0" name="commaaccentbelow"/>
+  <anchor x="456" y="0" name="dotbelow"/>
+  <anchor x="810" y="0" name="ogonek"/>
+  <anchor x="456.527" y="-0.718" name="palatalhook"/>
+  <anchor x="456.591" y="-0.718" name="retroflexhook"/>
+  <anchor x="456" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="114.45" y="426.22"/>
+      <point x="114.45" y="374.587" type="curve" smooth="yes"/>
+      <point x="114.45" y="92.479" type="line" smooth="yes"/>
+      <point x="114.45" y="41.733"/>
+      <point x="99.521" y="39.062"/>
+      <point x="78.53" y="39.062" type="curve" smooth="yes"/>
+      <point x="38.8" y="39.062" type="line"/>
+      <point x="38.8" y="0" type="line"/>
+      <point x="873.474" y="0" type="line"/>
+      <point x="873.474" y="39.055" type="line"/>
+      <point x="834.714" y="39.055" type="line" smooth="yes"/>
+      <point x="812.918" y="39.055"/>
+      <point x="797.813" y="41.726"/>
+      <point x="797.813" y="92.479" type="curve" smooth="yes"/>
+      <point x="797.813" y="374.587" type="line" smooth="yes"/>
+      <point x="797.813" y="426.226"/>
+      <point x="812.98" y="428.944"/>
+      <point x="834.714" y="428.944" type="curve" smooth="yes"/>
+      <point x="873.474" y="428.944" type="line"/>
+      <point x="873.474" y="468" type="line"/>
+      <point x="615.074" y="468" type="line"/>
+      <point x="615.074" y="428.937" type="line"/>
+      <point x="636.712" y="428.937" type="line" smooth="yes"/>
+      <point x="658.788" y="428.937"/>
+      <point x="674.694" y="426.22"/>
+      <point x="674.694" y="374.587" type="curve" smooth="yes"/>
+      <point x="674.694" y="92.479" type="line" smooth="yes"/>
+      <point x="674.694" y="42.544"/>
+      <point x="658.999" y="39.915"/>
+      <point x="636.712" y="39.915" type="curve" smooth="yes"/>
+      <point x="556.71" y="39.915" type="line" smooth="yes"/>
+      <point x="533.573" y="39.915"/>
+      <point x="517.691" y="42.544"/>
+      <point x="517.691" y="92.479" type="curve" smooth="yes"/>
+      <point x="517.691" y="374.587" type="line" smooth="yes"/>
+      <point x="517.691" y="426.226"/>
+      <point x="533.784" y="428.944"/>
+      <point x="556.71" y="428.944" type="curve" smooth="yes"/>
+      <point x="577.322" y="428.944" type="line"/>
+      <point x="577.322" y="468" type="line"/>
+      <point x="334.952" y="468" type="line"/>
+      <point x="334.952" y="428.937" type="line"/>
+      <point x="356.59" y="428.937" type="line" smooth="yes"/>
+      <point x="378.666" y="428.937"/>
+      <point x="394.572" y="426.22"/>
+      <point x="394.572" y="374.587" type="curve" smooth="yes"/>
+      <point x="394.572" y="92.479" type="line" smooth="yes"/>
+      <point x="394.572" y="42.544"/>
+      <point x="378.877" y="39.915"/>
+      <point x="356.59" y="39.915" type="curve" smooth="yes"/>
+      <point x="276.588" y="39.915" type="line" smooth="yes"/>
+      <point x="253.451" y="39.915"/>
+      <point x="237.57" y="42.544"/>
+      <point x="237.57" y="92.479" type="curve" smooth="yes"/>
+      <point x="237.57" y="374.587" type="line" smooth="yes"/>
+      <point x="237.57" y="426.226"/>
+      <point x="253.663" y="428.944"/>
+      <point x="276.588" y="428.944" type="curve" smooth="yes"/>
+      <point x="297.201" y="428.944" type="line"/>
+      <point x="297.201" y="468" type="line"/>
+      <point x="38.8" y="468" type="line"/>
+      <point x="38.8" y="428.937" type="line"/>
+      <point x="78.53" y="428.937" type="line" smooth="yes"/>
+      <point x="99.461" y="428.937"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; current independent Cyrillic small-cap sha body</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Mturnedsmall</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

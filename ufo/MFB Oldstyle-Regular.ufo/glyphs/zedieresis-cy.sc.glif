@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zedieresis-cy.sc" format="2">
+  <advance width="447"/>
+  <anchor x="220.909" y="722.407" name="top"/>
+  <anchor x="220.909" y="0" name="bottom"/>
+  <anchor x="220.909" y="-2.593" name="dotbelow"/>
+  <anchor x="220.909" y="250.5" name="center"/>
+  <outline>
+    <component base="ze-cy.sc" identifier="4C87BF14"/>
+    <component base="dieresiscomb.sc" xOffset="82.909" yOffset="-3.593" identifier="70ED0886"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked native small-cap Cyrillic base and family accent.</string>
+          <key>uppercase</key>
+          <string>04DE</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native small-cap Cyrillic base and family accent.</string>
+          <key>donor</key>
+          <string>ze-cy.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>4C87BF14</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>70ED0886</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

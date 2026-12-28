@@ -2,9 +2,11 @@
 <glyph name="sdotbelowdotaccent" format="2">
   <advance width="491"/>
   <unicode hex="1E69"/>
+  <anchor x="245" y="-196" name="dotbelow"/>
+  <anchor x="223" y="787" name="top"/>
   <outline>
     <component base="s"/>
-    <component base="dotbelowcomb" xOffset="158"/>
+    <component base="dotbelowcomb" xOffset="158" yOffset="-10"/>
     <component base="dotaccentcomb" xOffset="147"/>
   </outline>
   <lib>

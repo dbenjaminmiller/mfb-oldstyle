@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jdotlessstrokehook" format="2">
+  <advance width="435"/>
+  <unicode hex="0284"/>
+  <anchor x="100" y="-194" name="attachcedilla"/>
+  <anchor x="217" y="-184" name="bottom"/>
+  <anchor x="220" y="238" name="center"/>
+  <anchor x="217" y="-184" name="commaaccentbelow"/>
+  <anchor x="217" y="-186" name="dotbelow"/>
+  <anchor x="119" y="-177" name="ogonek"/>
+  <anchor x="92.446" y="-177.718" name="palatalhook"/>
+  <anchor x="92.51" y="-177.718" name="retroflexhook"/>
+  <anchor x="226" y="819" name="top"/>
+  <outline>
+    <contour>
+      <point x="3" y="-90.45"/>
+      <point x="3" y="-131.138" type="curve" smooth="yes"/>
+      <point x="3" y="-168.187"/>
+      <point x="42.18" y="-191"/>
+      <point x="86.778" y="-191" type="curve" smooth="yes"/>
+      <point x="139.324" y="-191"/>
+      <point x="262.179" y="-156.549"/>
+      <point x="262.179" y="22.309" type="curve" smooth="yes"/>
+      <point x="262.179" y="170.872" type="line"/>
+      <point x="351.131" y="170.872" type="line"/>
+      <point x="351.131" y="212.573" type="line"/>
+      <point x="258.176" y="212.573" type="line"/>
+      <point x="258.176" y="579.324" type="line" smooth="yes"/>
+      <point x="258.176" y="638.298"/>
+      <point x="292.155" y="663.036"/>
+      <point x="301.009" y="663.036" type="curve" smooth="yes"/>
+      <point x="313.25" y="663.036"/>
+      <point x="316.772" y="613.169"/>
+      <point x="364.009" y="613.169" type="curve" smooth="yes"/>
+      <point x="400.198" y="613.169"/>
+      <point x="431.788" y="639.661"/>
+      <point x="431.788" y="679.429" type="curve" smooth="yes"/>
+      <point x="431.788" y="715.804"/>
+      <point x="392.668" y="738"/>
+      <point x="348.009" y="738" type="curve" smooth="yes"/>
+      <point x="297.907" y="738"/>
+      <point x="135.832" y="704.607"/>
+      <point x="135.832" y="529.74" type="curve" smooth="yes"/>
+      <point x="135.832" y="212.573" type="line"/>
+      <point x="46.131" y="212.573" type="line"/>
+      <point x="46.131" y="170.872" type="line"/>
+      <point x="133.757" y="170.872" type="line"/>
+      <point x="133.757" y="-28.866" type="line" smooth="yes"/>
+      <point x="133.757" y="-54.742"/>
+      <point x="135.618" y="-74.633"/>
+      <point x="136.955" y="-88.928" type="curve"/>
+      <point x="138.746" y="-108.08"/>
+      <point x="139.598" y="-117.188"/>
+      <point x="133.778" y="-117.188" type="curve" smooth="yes"/>
+      <point x="119.374" y="-117.188"/>
+      <point x="118.077" y="-63.387"/>
+      <point x="70.778" y="-63.387" type="curve" smooth="yes"/>
+      <point x="34.572" y="-63.387"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native esh/dotless-j-hook form with39-unit cross stroke.</string>
+          <key>donor</key>
+          <string>esh</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>jdotlessstrokehook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

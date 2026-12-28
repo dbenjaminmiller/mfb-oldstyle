@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="stressAndLowTonemod" format="2">
+  <advance width="448"/>
+  <unicode hex="A721"/>
+  <anchor x="210" y="-162" name="dotbelow"/>
+  <anchor x="210" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="84" y="-131.138" type="line"/>
+      <point x="84" y="24.179" type="line"/>
+      <point x="37" y="24.179" type="line"/>
+      <point x="37" y="-176.487" type="line"/>
+      <point x="410.6" y="-176.487" type="line"/>
+      <point x="410.6" y="-131.138" type="line"/>
+      <point x="220.6" y="-131.138" type="line"/>
+      <point x="220.6" y="24.179" type="line"/>
+      <point x="173.6" y="24.179" type="line"/>
+      <point x="173.6" y="-131.138" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>stressAndLowTonemod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

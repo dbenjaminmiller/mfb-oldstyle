@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gpalatalhook" format="2">
+  <advance width="888"/>
+  <unicode hex="1D83"/>
+  <anchor x="379" y="-246" name="attachcedilla"/>
+  <anchor x="464" y="-236" name="bottom"/>
+  <anchor x="455" y="238" name="center"/>
+  <anchor x="464" y="-236" name="commaaccentbelow"/>
+  <anchor x="450" y="-238" name="dotbelow"/>
+  <anchor x="409" y="-229" name="ogonek"/>
+  <anchor x="344.611" y="-247.718" name="palatalhook"/>
+  <anchor x="344.675" y="-247.718" name="retroflexhook"/>
+  <anchor x="455" y="567" name="top"/>
+  <outline>
+    <contour>
+      <point x="41" y="376.02"/>
+      <point x="41" y="233.932" type="curve" smooth="yes"/>
+      <point x="41" y="99.799"/>
+      <point x="162.66" y="-14.232"/>
+      <point x="299.781" y="-14.232" type="curve" smooth="yes"/>
+      <point x="356.668" y="-14.232"/>
+      <point x="394.008" y="2.401"/>
+      <point x="433.516" y="26.336" type="curve"/>
+      <point x="433.516" y="-58.428" type="line" smooth="yes"/>
+      <point x="433.516" y="-152.652"/>
+      <point x="394.737" y="-190"/>
+      <point x="329.591" y="-190" type="curve" smooth="yes"/>
+      <point x="287.438" y="-190"/>
+      <point x="260.179" y="-177.052"/>
+      <point x="247.772" y="-144.758" type="curve"/>
+      <point x="240.53" y="-126.613"/>
+      <point x="227.27" y="-97.864"/>
+      <point x="181.036" y="-97.864" type="curve" smooth="yes"/>
+      <point x="144.613" y="-97.864"/>
+      <point x="119.284" y="-125.705"/>
+      <point x="119.284" y="-159.602" type="curve" smooth="yes"/>
+      <point x="119.284" y="-208.663"/>
+      <point x="211.482" y="-243"/>
+      <point x="304.954" y="-243" type="curve" smooth="yes"/>
+      <point x="442.001" y="-243"/>
+      <point x="551.821" y="-153.567"/>
+      <point x="560.69" y="0" type="curve"/>
+      <point x="793.841" y="0" type="line"/>
+      <point x="793.841" y="-28" type="line" smooth="yes"/>
+      <point x="793.841" y="-89.568"/>
+      <point x="786.064" y="-116.636"/>
+      <point x="778.321" y="-116.636" type="curve" smooth="yes"/>
+      <point x="763.854" y="-116.636"/>
+      <point x="763.532" y="-60.974"/>
+      <point x="715.321" y="-60.974" type="curve" smooth="yes"/>
+      <point x="676.229" y="-60.974"/>
+      <point x="642.777" y="-87.776"/>
+      <point x="642.777" y="-129" type="curve" smooth="yes"/>
+      <point x="642.777" y="-173.328"/>
+      <point x="685.046" y="-202.773"/>
+      <point x="731.321" y="-202.773" type="curve" smooth="yes"/>
+      <point x="779.158" y="-202.773"/>
+      <point x="855.933" y="-166.37"/>
+      <point x="855.933" y="22" type="curve" smooth="yes"/>
+      <point x="855.933" y="55.718" type="line"/>
+      <point x="561.268" y="55.718" type="line"/>
+      <point x="561.268" y="484.899" type="line"/>
+      <point x="507.017" y="491.877" type="line"/>
+      <point x="459.747" y="438.036" type="line"/>
+      <point x="432.876" y="457.57"/>
+      <point x="386.263" y="489.893"/>
+      <point x="298.934" y="489.893" type="curve" smooth="yes"/>
+      <point x="162.555" y="489.893"/>
+    </contour>
+    <contour>
+      <point x="418.738" y="394.908"/>
+      <point x="430.933" y="369.436" type="curve"/>
+      <point x="430.933" y="116.509" type="line"/>
+      <point x="394.954" y="69.546"/>
+      <point x="354.414" y="49.797"/>
+      <point x="319.67" y="49.797" type="curve" smooth="yes"/>
+      <point x="264.425" y="49.797"/>
+      <point x="192.145" y="92.963"/>
+      <point x="192.145" y="235.966" type="curve" smooth="yes"/>
+      <point x="192.145" y="350.935"/>
+      <point x="241.828" y="427.22"/>
+      <point x="317.366" y="427.22" type="curve" smooth="yes"/>
+      <point x="381.227" y="427.22"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native single-storey g with a separate lateral palatal branch at the bowl/stem junction.</string>
+          <key>donor</key>
+          <string>gsingle</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>gpalatalhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

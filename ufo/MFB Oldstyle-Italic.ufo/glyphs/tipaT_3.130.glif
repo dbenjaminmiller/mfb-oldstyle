@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaT3.130" format="2">
+  <advance width="340"/>
+  <outline>
+    <contour>
+      <point x="368.272" y="-0.828" type="line"/>
+      <point x="0.827" y="388.772" type="line"/>
+      <point x="-28.273" y="361.328" type="line"/>
+      <point x="339.173" y="-28.272" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>T3:130</string>
+          <key>legacy_name</key>
+          <string>longfallingtone2</string>
+          <key>native_donor</key>
+          <string>native geometric IPA stroke</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

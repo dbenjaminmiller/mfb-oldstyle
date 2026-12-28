@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Te-cy" format="2">
+  <advance width="641"/>
+  <unicode hex="0422"/>
+  <anchor x="320.5" y="813" name="top"/>
+  <anchor x="320.5" y="0" name="bottom"/>
+  <anchor x="320.5" y="0" name="dotbelow"/>
+  <anchor x="320.5" y="360" name="center"/>
+  <outline>
+    <contour>
+      <point x="465.2" y="35.049" type="line"/>
+      <point x="447.175" y="35.049" type="line" smooth="yes"/>
+      <point x="430.486" y="35.049"/>
+      <point x="417.133" y="36.383"/>
+      <point x="407.12" y="39.054" type="curve"/>
+      <point x="397.106" y="41.725"/>
+      <point x="389.262" y="46.231"/>
+      <point x="383.587" y="52.573" type="curve" smooth="yes"/>
+      <point x="377.912" y="58.915"/>
+      <point x="374.075" y="67.761"/>
+      <point x="372.072" y="79.11" type="curve"/>
+      <point x="370.068" y="90.458"/>
+      <point x="369.067" y="104.812"/>
+      <point x="369.067" y="122.169" type="curve" smooth="yes"/>
+      <point x="369.067" y="651.904" type="line" smooth="yes"/>
+      <point x="369.067" y="665.256"/>
+      <point x="371.738" y="674.769"/>
+      <point x="377.078" y="680.444" type="curve" smooth="yes"/>
+      <point x="382.418" y="686.119"/>
+      <point x="393.101" y="688.956"/>
+      <point x="409.123" y="688.956" type="curve" smooth="yes"/>
+      <point x="429.15" y="688.956"/>
+      <point x="447.508" y="685.784"/>
+      <point x="464.2" y="679.442" type="curve" smooth="yes"/>
+      <point x="480.889" y="673.101"/>
+      <point x="497.245" y="663.42"/>
+      <point x="513.267" y="650.402" type="curve"/>
+      <point x="529.29" y="637.384"/>
+      <point x="545.478" y="621.362"/>
+      <point x="561.834" y="602.335" type="curve"/>
+      <point x="578.19" y="583.309"/>
+      <point x="596.382" y="561.111"/>
+      <point x="616.41" y="535.743" type="curve"/>
+      <point x="647.454" y="547.76" type="line"/>
+      <point x="588.371" y="721" type="line"/>
+      <point x="52.628" y="721" type="line"/>
+      <point x="-6.454" y="547.76" type="line"/>
+      <point x="24.589" y="535.743" type="line"/>
+      <point x="44.617" y="561.111"/>
+      <point x="62.809" y="583.309"/>
+      <point x="79.164" y="602.335" type="curve" smooth="yes"/>
+      <point x="95.52" y="621.362"/>
+      <point x="111.71" y="637.384"/>
+      <point x="127.732" y="650.402" type="curve" smooth="yes"/>
+      <point x="143.754" y="663.42"/>
+      <point x="160.111" y="673.101"/>
+      <point x="176.8" y="679.442" type="curve"/>
+      <point x="193.49" y="685.784"/>
+      <point x="211.849" y="688.956"/>
+      <point x="231.876" y="688.956" type="curve" smooth="yes"/>
+      <point x="247.899" y="688.956"/>
+      <point x="258.58" y="686.119"/>
+      <point x="263.921" y="680.444" type="curve" smooth="yes"/>
+      <point x="269.262" y="674.769"/>
+      <point x="271.933" y="665.256"/>
+      <point x="271.933" y="651.904" type="curve" smooth="yes"/>
+      <point x="271.933" y="121.168" type="line" smooth="yes"/>
+      <point x="271.933" y="103.811"/>
+      <point x="270.93" y="89.624"/>
+      <point x="268.928" y="78.609" type="curve"/>
+      <point x="266.925" y="67.594"/>
+      <point x="263.253" y="58.915"/>
+      <point x="257.912" y="52.573" type="curve"/>
+      <point x="252.572" y="46.231"/>
+      <point x="244.894" y="41.725"/>
+      <point x="234.88" y="39.054" type="curve"/>
+      <point x="224.867" y="36.383"/>
+      <point x="211.516" y="35.049"/>
+      <point x="194.825" y="35.049" type="curve" smooth="yes"/>
+      <point x="176.8" y="35.049" type="line"/>
+      <point x="176.8" y="0" type="line"/>
+      <point x="465.2" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=T</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=T</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB Cyrillic construction; original Latin/Greek donors unchanged.</string>
+          <key>donor</key>
+          <string>T</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

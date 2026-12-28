@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pedescender-cy.sc" format="2">
+  <advance width="664"/>
+  <anchor x="268" y="-98" name="bottom"/>
+  <anchor x="363" y="258" name="center"/>
+  <anchor x="268" y="-98" name="dotbelow"/>
+  <anchor x="433" y="518" name="top"/>
+  <outline>
+    <contour>
+      <point x="488.561" y="426.062" type="curve"/>
+      <point x="397.212" y="85.143" type="line"/>
+      <point x="386.067" y="43.548"/>
+      <point x="364.41" y="43.548"/>
+      <point x="324.318" y="43.548" type="curve"/>
+      <point x="313.21" y="0" type="line"/>
+      <point x="434.963" y="0" type="line" smooth="yes"/>
+      <point x="486.808" y="0"/>
+      <point x="496.423" y="-35.603"/>
+      <point x="475.953" y="-112" type="curve"/>
+      <point x="517.696" y="-112" type="line"/>
+      <point x="529.397" y="-74.854"/>
+      <point x="568.601" y="-34.051"/>
+      <point x="577.725" y="0" type="curve"/>
+      <point x="600.868" y="63.154" type="line"/>
+      <point x="525.904" y="63.154"/>
+      <point x="514.047" y="67.534"/>
+      <point x="518.741" y="85.052" type="curve"/>
+      <point x="607.153" y="415.013" type="line" smooth="yes"/>
+      <point x="621.737" y="469.44"/>
+      <point x="623.691" y="471.064"/>
+      <point x="699.151" y="474.958" type="curve"/>
+      <point x="710.148" y="516" type="line"/>
+      <point x="127.454" y="516" type="line"/>
+      <point x="116.311" y="472.497" type="line"/>
+      <point x="180.811" y="472.497"/>
+      <point x="201.071" y="463.213"/>
+      <point x="191.121" y="426.078" type="curve"/>
+      <point x="99.761" y="85.118" type="line"/>
+      <point x="88.507" y="43.118"/>
+      <point x="56.615" y="43.079"/>
+      <point x="12.615" y="43.079" type="curve"/>
+      <point x="0" y="0" type="line"/>
+      <point x="270.307" y="0" type="line"/>
+      <point x="283.217" y="43.952" type="line"/>
+      <point x="243.633" y="43.952"/>
+      <point x="213.197" y="52.938"/>
+      <point x="221.771" y="84.938" type="curve"/>
+      <point x="310.174" y="414.862" type="line"/>
+      <point x="323.357" y="470.794"/>
+      <point x="328.755" y="475.547"/>
+      <point x="372.859" y="475.547" type="curve" smooth="yes"/>
+      <point x="442.814" y="475.547" type="line" smooth="yes"/>
+      <point x="473.271" y="475.547"/>
+      <point x="498.743" y="464.062"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>pe-cy.sc</string>
+          <key>smallcap</key>
+          <integer>1</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0525</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>pe-cy.sc</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>pedescender-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="qhook" format="2">
+  <advance width="736"/>
+  <unicode hex="02A0"/>
+  <anchor x="403" y="-187" name="attachcedilla"/>
+  <anchor x="403" y="-177" name="bottom"/>
+  <anchor x="395" y="238" name="center"/>
+  <anchor x="403" y="-177" name="commaaccentbelow"/>
+  <anchor x="377" y="-179" name="dotbelow"/>
+  <anchor x="545" y="-170" name="ogonek"/>
+  <anchor x="469.43" y="-170.718" name="palatalhook"/>
+  <anchor x="469.495" y="-170.718" name="retroflexhook"/>
+  <anchor x="329" y="819" name="top"/>
+  <outline>
+    <contour>
+      <point x="369.926" y="2.135"/>
+      <point x="408.715" y="25.742" type="curve"/>
+      <point x="408.715" y="-83.816" type="line" smooth="yes"/>
+      <point x="408.715" y="-122.223"/>
+      <point x="406.806" y="-140.893"/>
+      <point x="370.54" y="-140.893" type="curve" smooth="yes"/>
+      <point x="330.477" y="-140.893" type="line"/>
+      <point x="330.477" y="-184" type="line"/>
+      <point x="607.604" y="-184" type="line"/>
+      <point x="607.604" y="-133.898" type="line"/>
+      <point x="540.782" y="-133.898"/>
+      <point x="533.162" y="-125.237"/>
+      <point x="533.162" y="-83.359" type="curve" smooth="yes"/>
+      <point x="533.162" y="579.203" type="line" smooth="yes"/>
+      <point x="533.162" y="638.186"/>
+      <point x="567.75" y="663.036"/>
+      <point x="576.604" y="663.036" type="curve" smooth="yes"/>
+      <point x="588.845" y="663.036"/>
+      <point x="592.367" y="613.169"/>
+      <point x="639.604" y="613.169" type="curve" smooth="yes"/>
+      <point x="675.793" y="613.169"/>
+      <point x="707.383" y="639.661"/>
+      <point x="707.383" y="679.429" type="curve" smooth="yes"/>
+      <point x="707.383" y="715.804"/>
+      <point x="668.263" y="738"/>
+      <point x="623.604" y="738" type="curve" smooth="yes"/>
+      <point x="573.517" y="738"/>
+      <point x="411.411" y="704.641"/>
+      <point x="411.411" y="530.131" type="curve" smooth="yes"/>
+      <point x="411.411" y="451.108" type="line"/>
+      <point x="385.327" y="468.326"/>
+      <point x="350.124" y="489.893"/>
+      <point x="294.614" y="489.893" type="curve" smooth="yes"/>
+      <point x="163.528" y="489.893"/>
+      <point x="41" y="375.632"/>
+      <point x="41" y="233.932" type="curve" smooth="yes"/>
+      <point x="41" y="99.91"/>
+      <point x="150.235" y="-14.232"/>
+      <point x="287.961" y="-14.232" type="curve" smooth="yes"/>
+      <point x="339.698" y="-14.232"/>
+    </contour>
+    <contour>
+      <point x="387.847" y="389.289"/>
+      <point x="410.623" y="359.341" type="curve"/>
+      <point x="410.623" y="118.173" type="line"/>
+      <point x="374.901" y="70.253"/>
+      <point x="343.88" y="49.79"/>
+      <point x="308.224" y="49.79" type="curve" smooth="yes"/>
+      <point x="253.804" y="49.79"/>
+      <point x="192.135" y="93.055"/>
+      <point x="192.135" y="235.966" type="curve" smooth="yes"/>
+      <point x="192.135" y="351.374"/>
+      <point x="230.634" y="427.23"/>
+      <point x="305.919" y="427.23" type="curve" smooth="yes"/>
+      <point x="352.003" y="427.23"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native q and turned native j ascender hook.</string>
+          <key>donor</key>
+          <string>q</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>qhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ereversedmod" format="2">
+  <advance width="409"/>
+  <unicode hex="1078E"/>
+  <anchor x="104" y="326" name="dotbelow"/>
+  <anchor x="391" y="682" name="top"/>
+  <outline>
+    <contour>
+      <point x="253.931" y="317.2"/>
+      <point x="176.931" y="317.2" type="curve" smooth="yes"/>
+      <point x="91.531" y="317.2"/>
+      <point x="60.17" y="389.3"/>
+      <point x="36.927" y="424.3" type="curve"/>
+      <point x="75.106" y="444.6" type="line"/>
+      <point x="94.149" y="409.6"/>
+      <point x="120.989" y="357.8"/>
+      <point x="168.589" y="357.8" type="curve" smooth="yes"/>
+      <point x="212.069" y="357.8"/>
+      <point x="253.601" y="429.2"/>
+      <point x="267.142" y="471.9" type="curve"/>
+      <point x="213.631" y="483.8"/>
+      <point x="162.045" y="505.5"/>
+      <point x="139.173" y="537.7" type="curve"/>
+      <point x="127.062" y="555.2"/>
+      <point x="115.477" y="582.5"/>
+      <point x="135.188" y="616.8" type="curve"/>
+      <point x="153.945" y="651.8"/>
+      <point x="199.398" y="670"/>
+      <point x="244.898" y="670" type="curve" smooth="yes"/>
+      <point x="351.998" y="670"/>
+      <point x="408.8" y="546.1"/>
+      <point x="345.778" y="428.5" type="curve"/>
+      <point x="317.267" y="375.3"/>
+    </contour>
+    <contour>
+      <point x="268.747" y="522.3"/>
+      <point x="290.209" y="518.8" type="curve"/>
+      <point x="312.813" y="569.2"/>
+      <point x="299.182" y="638.5"/>
+      <point x="237.117" y="638.5" type="curve" smooth="yes"/>
+      <point x="218.217" y="638.5"/>
+      <point x="208.115" y="630.1"/>
+      <point x="200.988" y="616.8" type="curve"/>
+      <point x="181.227" y="579.7"/>
+      <point x="196.637" y="551"/>
+      <point x="229.286" y="537" type="curve"/>
+      <point x="246.122" y="529.3"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+0258, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>ereversed</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>ereversed</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

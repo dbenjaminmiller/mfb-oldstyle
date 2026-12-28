@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzeabkhasian-cy" format="2">
+  <advance width="469"/>
+  <unicode hex="04E1"/>
+  <anchor x="238" y="558" name="top"/>
+  <anchor x="236" y="-176" name="bottom"/>
+  <anchor x="236" y="-176" name="dotbelow"/>
+  <anchor x="236" y="234" name="center"/>
+  <anchor x="219.3" y="-201" name="palatalhook"/>
+  <anchor x="219.3" y="-201" name="retroflexhook"/>
+  <anchor x="236" y="-176" name="commaaccentbelow"/>
+  <anchor x="236" y="-193" name="attachcedilla"/>
+  <anchor x="279.5" y="-176" name="ogonek"/>
+  <outline>
+    <component base="ezh" identifier="37744B8C"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=ezh</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=ezh</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>ezh</string>
+          <key>recipe</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native family letter; encoding and script remain Cyrillic.</string>
+          <key>donor</key>
+          <string>ezh</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>37744B8C</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

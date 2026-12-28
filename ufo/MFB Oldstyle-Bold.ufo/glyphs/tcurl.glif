@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcurl" format="2">
+  <advance width="468"/>
+  <unicode hex="0236"/>
+  <anchor x="265.762" y="6.503" name="attachcedilla"/>
+  <anchor x="324" y="741" name="caroncombalt"/>
+  <anchor x="240" y="238" name="center"/>
+  <anchor x="268.762" y="23.503" name="commaaccentbelow"/>
+  <anchor x="249" y="-119" name="dotbelow"/>
+  <anchor x="158.762" y="-115.497" name="ogonek"/>
+  <anchor x="88" y="-120" name="palatalhook"/>
+  <anchor x="88" y="-120" name="retroflexhook"/>
+  <anchor x="242" y="697" name="top"/>
+  <outline>
+    <contour>
+      <point x="61" y="465" type="curve"/>
+      <point x="61" y="423" type="line"/>
+      <point x="129" y="423" type="line"/>
+      <point x="129" y="205" type="line" smooth="yes"/>
+      <point x="129" y="139"/>
+      <point x="133" y="87"/>
+      <point x="148" y="52" type="curve"/>
+      <point x="107" y="-9"/>
+      <point x="74" y="-74"/>
+      <point x="60" y="-118" type="curve"/>
+      <point x="116" y="-124" type="line"/>
+      <point x="128" y="-85"/>
+      <point x="151" y="-35"/>
+      <point x="179" y="12" type="curve"/>
+      <point x="202" y="-6"/>
+      <point x="232" y="-14"/>
+      <point x="276" y="-14" type="curve" smooth="yes"/>
+      <point x="351" y="-14"/>
+      <point x="430" y="48"/>
+      <point x="430" y="126" type="curve" smooth="yes"/>
+      <point x="430" y="181"/>
+      <point x="396" y="222"/>
+      <point x="340" y="222" type="curve" smooth="yes"/>
+      <point x="316" y="222"/>
+      <point x="287" y="207"/>
+      <point x="259" y="183" type="curve"/>
+      <point x="259" y="192"/>
+      <point x="259" y="201"/>
+      <point x="259" y="211" type="curve" smooth="yes"/>
+      <point x="259" y="423" type="line"/>
+      <point x="384" y="423" type="line"/>
+      <point x="384" y="476" type="line"/>
+      <point x="259" y="476" type="line"/>
+      <point x="259" y="635" type="line"/>
+      <point x="203" y="635" type="line"/>
+      <point x="184" y="555"/>
+      <point x="170" y="501"/>
+    </contour>
+    <contour>
+      <point x="311" y="167"/>
+      <point x="333" y="167" type="curve" smooth="yes"/>
+      <point x="353" y="167"/>
+      <point x="370" y="148"/>
+      <point x="370" y="117" type="curve" smooth="yes"/>
+      <point x="370" y="77"/>
+      <point x="338" y="49"/>
+      <point x="302" y="49" type="curve" smooth="yes"/>
+      <point x="271" y="49"/>
+      <point x="262" y="62"/>
+      <point x="260" y="124" type="curve"/>
+      <point x="286" y="151"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native donor with its right foot replaced by a continuous curl in Latin stress.</string>
+          <key>donor</key>
+          <string>t</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tcurl</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

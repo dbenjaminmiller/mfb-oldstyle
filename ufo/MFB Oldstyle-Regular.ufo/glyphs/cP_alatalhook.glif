@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cPalatalhook" format="2">
+  <advance width="490"/>
+  <unicode hex="A794"/>
+  <anchor x="246" y="558" name="top"/>
+  <anchor x="246" y="-174" name="dotbelow"/>
+  <anchor x="246" y="-174" name="bottom"/>
+  <anchor x="246" y="234" name="center"/>
+  <anchor x="304.6" y="-174" name="palatalhook"/>
+  <anchor x="304.6" y="-174" name="retroflexhook"/>
+  <anchor x="246" y="-174" name="commaaccentbelow"/>
+  <anchor x="290.013" y="-191" name="attachcedilla"/>
+  <anchor x="331.365" y="-174" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="130" y="-14"/>
+      <point x="249" y="-14" type="curve" smooth="yes"/>
+      <point x="302" y="-14"/>
+      <point x="340" y="6"/>
+      <point x="368" y="34" type="curve"/>
+      <point x="368" y="-28" type="line" smooth="yes"/>
+      <point x="368" y="-94"/>
+      <point x="357" y="-123"/>
+      <point x="346" y="-123" type="curve" smooth="yes"/>
+      <point x="331" y="-123"/>
+      <point x="327" y="-76"/>
+      <point x="283" y="-76" type="curve" smooth="yes"/>
+      <point x="254" y="-76"/>
+      <point x="229" y="-97"/>
+      <point x="229" y="-129" type="curve" smooth="yes"/>
+      <point x="229" y="-165"/>
+      <point x="262" y="-188"/>
+      <point x="299" y="-188" type="curve" smooth="yes"/>
+      <point x="344" y="-188"/>
+      <point x="451" y="-154"/>
+      <point x="451" y="22" type="curve" smooth="yes"/>
+      <point x="451" y="136" type="line"/>
+      <point x="417" y="151" type="line"/>
+      <point x="378" y="81"/>
+      <point x="333" y="43"/>
+      <point x="275" y="43" type="curve" smooth="yes"/>
+      <point x="190" y="43"/>
+      <point x="134" y="125"/>
+      <point x="134" y="249" type="curve" smooth="yes"/>
+      <point x="134" y="363"/>
+      <point x="181" y="442"/>
+      <point x="252" y="442" type="curve" smooth="yes"/>
+      <point x="335" y="442"/>
+      <point x="308" y="336"/>
+      <point x="374" y="336" type="curve" smooth="yes"/>
+      <point x="405" y="336"/>
+      <point x="427" y="360"/>
+      <point x="427" y="387" type="curve" smooth="yes"/>
+      <point x="427" y="436"/>
+      <point x="352" y="482"/>
+      <point x="272" y="482" type="curve" smooth="yes"/>
+      <point x="145" y="482"/>
+      <point x="41" y="364"/>
+      <point x="41" y="219" type="curve" smooth="yes"/>
+      <point x="41" y="84"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native c bowl with its lower mouth redrawn into a continuous palatal hook.</string>
+          <key>donor</key>
+          <string>c</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -2,10 +2,11 @@
 <glyph name="udieresisgrave" format="2">
   <advance width="537"/>
   <unicode hex="01DC"/>
+  <anchor x="269" y="915" name="top"/>
   <outline>
     <component base="u"/>
     <component base="dieresiscomb" xOffset="131"/>
-    <component base="gravecomb" xOffset="138" yOffset="168"/>
+    <component base="gravecomb" xOffset="138" yOffset="161"/>
   </outline>
   <lib>
     <dict>

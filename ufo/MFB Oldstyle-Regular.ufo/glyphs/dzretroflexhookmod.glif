@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzretroflexhookmod" format="2">
+  <advance width="757"/>
+  <unicode hex="10788"/>
+  <anchor x="378" y="913.3" name="top"/>
+  <anchor x="380.514" y="209.4" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="585.1" y="626.6" type="line"/>
+      <point x="388.4" y="348" type="line"/>
+      <point x="388.4" y="327" type="line"/>
+      <point x="580.9" y="327" type="line" smooth="yes"/>
+      <point x="590" y="327"/>
+      <point x="595.6" y="320.7"/>
+      <point x="595.6" y="310.2" type="curve" smooth="yes"/>
+      <point x="595.6" y="229.7"/>
+      <point x="635.5" y="195.4"/>
+      <point x="671.2" y="195.4" type="curve" smooth="yes"/>
+      <point x="697.1" y="195.4"/>
+      <point x="720.2" y="211.5"/>
+      <point x="720.2" y="236.7" type="curve" smooth="yes"/>
+      <point x="720.2" y="259.1"/>
+      <point x="702.7" y="273.8"/>
+      <point x="682.4" y="273.8" type="curve" smooth="yes"/>
+      <point x="651.6" y="273.8"/>
+      <point x="648.8" y="240.9"/>
+      <point x="638.3" y="240.9" type="curve" smooth="yes"/>
+      <point x="630.6" y="240.9"/>
+      <point x="622.9" y="261.2"/>
+      <point x="622.9" y="307.4" type="curve" smooth="yes"/>
+      <point x="622.9" y="341.7"/>
+      <point x="648.1" y="395.6"/>
+      <point x="662.8" y="434.8" type="curve"/>
+      <point x="640.4" y="446" type="line"/>
+      <point x="619.4" y="413.1"/>
+      <point x="594.2" y="388.6"/>
+      <point x="580.9" y="377.4" type="curve"/>
+      <point x="559.9" y="359.9"/>
+      <point x="545.2" y="355"/>
+      <point x="506" y="355" type="curve" smooth="yes"/>
+      <point x="462.6" y="355" type="line"/>
+      <point x="655.1" y="631.5" type="line"/>
+      <point x="648.1" y="654.6" type="line"/>
+      <point x="317" y="654.6" type="line"/>
+      <point x="317" y="837.3" type="line"/>
+      <point x="211.3" y="803.7" type="line"/>
+      <point x="211.3" y="782.7" type="line"/>
+      <point x="251.9" y="776.4"/>
+      <point x="258.9" y="773.6"/>
+      <point x="258.9" y="730.2" type="curve" smooth="yes"/>
+      <point x="258.9" y="623.1" type="line"/>
+      <point x="242.1" y="637.1"/>
+      <point x="211.3" y="664.4"/>
+      <point x="167.9" y="664.4" type="curve" smooth="yes"/>
+      <point x="95.1" y="664.4"/>
+      <point x="37" y="588.8"/>
+      <point x="37" y="492.9" type="curve" smooth="yes"/>
+      <point x="37" y="404.7"/>
+      <point x="86.7" y="317.2"/>
+      <point x="167.9" y="317.2" type="curve" smooth="yes"/>
+      <point x="207.8" y="317.2"/>
+      <point x="237.9" y="338.2"/>
+      <point x="258.9" y="364.1" type="curve"/>
+      <point x="258.9" y="320.7" type="line"/>
+      <point x="360.4" y="327" type="line"/>
+      <point x="360.4" y="352.2" type="line"/>
+      <point x="326.1" y="352.9"/>
+      <point x="317" y="356.4"/>
+      <point x="317" y="403.3" type="curve" smooth="yes"/>
+      <point x="317" y="626.6" type="line"/>
+      <point x="555" y="626.6" type="line"/>
+    </contour>
+    <contour>
+      <point x="244.2" y="601.4"/>
+      <point x="258.9" y="588.1" type="curve"/>
+      <point x="258.9" y="399.8" type="line"/>
+      <point x="237.2" y="370.4"/>
+      <point x="205.7" y="354.3"/>
+      <point x="180.5" y="354.3" type="curve" smooth="yes"/>
+      <point x="145.5" y="354.3"/>
+      <point x="102.8" y="383"/>
+      <point x="102.8" y="483.8" type="curve" smooth="yes"/>
+      <point x="102.8" y="567.8"/>
+      <point x="132.2" y="624.5"/>
+      <point x="184.7" y="624.5" type="curve" smooth="yes"/>
+      <point x="218.3" y="624.5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+AB66 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.retroflexCompoundJoins</key>
+        <string>Regenerated from its live corrected compound parent with native modifier compensation.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

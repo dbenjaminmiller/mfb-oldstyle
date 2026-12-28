@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iTurned" format="2">
+  <advance width="270"/>
+  <unicode hex="1D09"/>
+  <anchor x="130" y="558" name="top"/>
+  <anchor x="130" y="-247" name="bottom"/>
+  <anchor x="130" y="-247" name="dotbelow"/>
+  <anchor x="130" y="234" name="center"/>
+  <anchor x="128.8" y="-247" name="palatalhook"/>
+  <anchor x="128.8" y="-247" name="retroflexhook"/>
+  <anchor x="130" y="-247" name="commaaccentbelow"/>
+  <anchor x="130" y="-264" name="attachcedilla"/>
+  <anchor x="142.934" y="-247" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="174" y="428"/>
+      <point x="228" y="428" type="curve" smooth="yes"/>
+      <point x="236" y="428" type="line"/>
+      <point x="236" y="468" type="line"/>
+      <point x="24" y="468" type="line"/>
+      <point x="24" y="428" type="line"/>
+      <point x="78" y="428"/>
+      <point x="85" y="415"/>
+      <point x="85" y="370" type="curve" smooth="yes"/>
+      <point x="85" y="-22" type="line"/>
+      <point x="236" y="26" type="line"/>
+      <point x="236" y="56" type="line"/>
+      <point x="178" y="65"/>
+      <point x="168" y="69"/>
+      <point x="168" y="131" type="curve" smooth="yes"/>
+      <point x="168" y="370" type="line" smooth="yes"/>
+      <point x="168" y="409"/>
+    </contour>
+    <contour>
+      <point x="159" y="-145"/>
+      <point x="129" y="-145" type="curve" smooth="yes"/>
+      <point x="98" y="-145"/>
+      <point x="71" y="-170"/>
+      <point x="71" y="-204" type="curve" smooth="yes"/>
+      <point x="71" y="-237"/>
+      <point x="98" y="-261"/>
+      <point x="129" y="-261" type="curve" smooth="yes"/>
+      <point x="159" y="-261"/>
+      <point x="187" y="-237"/>
+      <point x="187" y="-204" type="curve" smooth="yes"/>
+      <point x="187" y="-170"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native phonetic donor turned through 180 degrees, including its stress and terminals.</string>
+          <key>donor</key>
+          <string>i</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildedoublecomb.spanstate66" format="2">
+  <advance width="0"/>
+  <anchor x="0" y="494" name="_top"/>
+  <anchor x="58.949" y="714" name="top"/>
+  <outline>
+    <contour>
+      <point x="263.594" y="567"/>
+      <point x="343.31" y="567" type="curve" smooth="yes"/>
+      <point x="445.445" y="567"/>
+      <point x="552.562" y="657.865"/>
+      <point x="570" y="671.162" type="curve"/>
+      <point x="497.758" y="683.351" type="line"/>
+      <point x="465.374" y="662.297"/>
+      <point x="435.48" y="635.703"/>
+      <point x="390.641" y="635.703" type="curve" smooth="yes"/>
+      <point x="325.872" y="635.703"/>
+      <point x="181.388" y="690"/>
+      <point x="99.181" y="690" type="curve" smooth="yes"/>
+      <point x="4.52" y="690"/>
+      <point x="-82.669" y="621.297"/>
+      <point x="-130" y="585.838" type="curve"/>
+      <point x="-57.758" y="573.649" type="line"/>
+      <point x="-17.9" y="600.243"/>
+      <point x="14.484" y="621.297"/>
+      <point x="51.851" y="621.297" type="curve" smooth="yes"/>
+      <point x="111.637" y="621.297"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Intermediate contextual span state; resolved before positioning.</string>
+          <key>donor</key>
+          <string>tildedoublecomb</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

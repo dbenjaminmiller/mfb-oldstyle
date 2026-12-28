@@ -2,6 +2,8 @@
 <glyph name="vtilde" format="2">
   <advance width="539"/>
   <unicode hex="1E7D"/>
+  <anchor x="257" y="-3" name="dotbelow"/>
+  <anchor x="285" y="757" name="top"/>
   <outline>
     <component base="v"/>
     <component base="tildecomb" xOffset="135"/>

@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="taillessphi" format="2">
+  <advance width="576"/>
+  <unicode hex="2C77"/>
+  <anchor x="209.598" y="-17" name="attachcedilla"/>
+  <anchor x="224.142" y="0" name="bottom"/>
+  <anchor x="288.717" y="241" name="center"/>
+  <anchor x="224.142" y="0" name="commaaccentbelow"/>
+  <anchor x="162" y="0" name="dotbelow"/>
+  <anchor x="245.002" y="0" name="ogonek"/>
+  <anchor x="181.1" y="-14" name="palatalhook"/>
+  <anchor x="181.1" y="-14" name="retroflexhook"/>
+  <anchor x="469" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="231.808" y="425"/>
+      <point x="266.096" y="441" type="curve"/>
+      <point x="284.082" y="482" type="line"/>
+      <point x="204.082" y="482"/>
+      <point x="76.085" y="329"/>
+      <point x="31.606" y="163" type="curve" smooth="yes"/>
+      <point x="1.06" y="49"/>
+      <point x="65.179" y="-14"/>
+      <point x="176.179" y="-14" type="curve" smooth="yes"/>
+      <point x="351.179" y="-14"/>
+      <point x="494.051" y="146"/>
+      <point x="536.922" y="306" type="curve"/>
+      <point x="567.201" y="419"/>
+      <point x="543.082" y="482"/>
+      <point x="470.082" y="482" type="curve" smooth="yes"/>
+      <point x="384.082" y="482"/>
+      <point x="310.899" y="444"/>
+      <point x="296.43" y="390" type="curve" smooth="yes"/>
+      <point x="201.04" y="34" type="line"/>
+      <point x="114.04" y="34"/>
+      <point x="97.993" y="101"/>
+      <point x="113.926" y="153" type="curve"/>
+      <point x="150.812" y="272"/>
+    </contour>
+    <contour>
+      <point x="363.504" y="32"/>
+      <point x="298.504" y="32" type="curve"/>
+      <point x="292.968" y="30"/>
+      <point x="286.968" y="30"/>
+      <point x="284.04" y="34" type="curve"/>
+      <point x="373.803" y="369" type="line" smooth="yes"/>
+      <point x="385.861" y="414"/>
+      <point x="425.364" y="442"/>
+      <point x="452.364" y="442" type="curve" smooth="yes"/>
+      <point x="479.364" y="442"/>
+      <point x="479.593" y="413"/>
+      <point x="458.425" y="334" type="curve" smooth="yes"/>
+      <point x="424.395" y="207"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Independent native-stress tailless phi: open left lobe, shared inclined central stroke and closed right lobe; no clipped-oval substitution.</string>
+          <key>donor</key>
+          <string>632</string>
+          <key>status</key>
+          <string>initial anatomy draft; five complete visual cycles pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

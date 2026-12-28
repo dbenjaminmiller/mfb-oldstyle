@@ -2,6 +2,7 @@
 <glyph name="aemacron" format="2">
   <advance width="849"/>
   <unicode hex="01E3"/>
+  <anchor x="429" y="-10" name="dotbelow"/>
   <outline>
     <component base="ae"/>
     <component base="macroncomb" xOffset="312"/>

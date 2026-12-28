@@ -2,6 +2,8 @@
 <glyph name="pacute" format="2">
   <advance width="588"/>
   <unicode hex="1E55"/>
+  <anchor x="293" y="-179" name="dotbelow"/>
+  <anchor x="294" y="773" name="top"/>
   <outline>
     <component base="p"/>
     <component base="acutecomb" xOffset="216"/>

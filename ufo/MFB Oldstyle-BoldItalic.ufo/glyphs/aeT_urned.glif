@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aeTurned" format="2">
+  <advance width="798"/>
+  <unicode hex="1D02"/>
+  <anchor x="480" y="-17" name="attachcedilla"/>
+  <anchor x="337" y="-7" name="bottom"/>
+  <anchor x="404" y="245" name="center"/>
+  <anchor x="337" y="-7" name="commaaccentbelow"/>
+  <anchor x="278" y="-7" name="dotbelow"/>
+  <anchor x="544" y="0" name="ogonek"/>
+  <anchor x="482.544" y="-12.718" name="palatalhook"/>
+  <anchor x="482.951" y="-12.718" name="retroflexhook"/>
+  <anchor x="599" y="516" name="top"/>
+  <outline>
+    <contour>
+      <point x="721.106" y="503.887"/>
+      <point x="659.864" y="503.887" type="curve" smooth="yes"/>
+      <point x="584.232" y="503.887"/>
+      <point x="515.63" y="426.369"/>
+      <point x="478.711" y="374.175" type="curve"/>
+      <point x="465.686" y="456.692"/>
+      <point x="408.99" y="503.887"/>
+      <point x="310.454" y="503.887" type="curve" smooth="yes"/>
+      <point x="243.549" y="503.887"/>
+      <point x="130.5" y="415.935"/>
+      <point x="38.982" y="343.863" type="curve"/>
+      <point x="80.155" y="319.008" type="line"/>
+      <point x="128.785" y="365.942"/>
+      <point x="213.285" y="445.533"/>
+      <point x="282.643" y="445.533" type="curve" smooth="yes"/>
+      <point x="331.497" y="445.533"/>
+      <point x="347.659" y="406.751"/>
+      <point x="347.659" y="366.891" type="curve" smooth="yes"/>
+      <point x="347.659" y="342.284" type="line"/>
+      <point x="162.84" y="242.822"/>
+      <point x="37.001" y="148.489"/>
+      <point x="37" y="76.564" type="curve"/>
+      <point x="37" y="25.719"/>
+      <point x="87.16" y="-1.016"/>
+      <point x="148.24" y="-1.016" type="curve" smooth="yes"/>
+      <point x="225" y="-1.016"/>
+      <point x="299" y="36"/>
+      <point x="340" y="56" type="curve"/>
+      <point x="379" y="10"/>
+      <point x="428" y="-14.225"/>
+      <point x="489.772" y="-14.225" type="curve" smooth="yes"/>
+      <point x="557.944" y="-14.225"/>
+      <point x="673.958" y="66.857"/>
+      <point x="771.287" y="139.533" type="curve"/>
+      <point x="728.964" y="165.081" type="line"/>
+      <point x="679.496" y="117.642"/>
+      <point x="595.661" y="44.626"/>
+      <point x="526.351" y="44.626" type="curve" smooth="yes"/>
+      <point x="479.85" y="44.626"/>
+      <point x="465.153" y="83.617"/>
+      <point x="465.153" y="124.273" type="curve" smooth="yes"/>
+      <point x="465.153" y="149.04" type="line"/>
+      <point x="647.545" y="246.927"/>
+      <point x="771.774" y="340.954"/>
+      <point x="771.774" y="413.382" type="curve"/>
+      <point x="771.775" y="463.949"/>
+    </contour>
+    <contour>
+      <point x="623.592" y="292.838"/>
+      <point x="564.784" y="257.531" type="curve"/>
+      <point x="527.879" y="235.118"/>
+      <point x="495.099" y="222.502"/>
+      <point x="465.173" y="205.903" type="curve"/>
+      <point x="499.02" y="332.224"/>
+      <point x="559.145" y="455.188"/>
+      <point x="640.299" y="455.188" type="curve" smooth="yes"/>
+      <point x="671.201" y="455.188"/>
+      <point x="681.794" y="434.726"/>
+      <point x="681.795" y="413.189" type="curve"/>
+      <point x="681.795" y="345.437"/>
+    </contour>
+    <contour>
+      <point x="185.376" y="197.171"/>
+      <point x="244.167" y="232.469" type="curve"/>
+      <point x="281.09" y="254.893"/>
+      <point x="313.884" y="267.525"/>
+      <point x="343.828" y="284.13" type="curve"/>
+      <point x="310.543" y="159.906"/>
+      <point x="245.567" y="45.154"/>
+      <point x="168.118" y="45.154" type="curve" smooth="yes"/>
+      <point x="137.694" y="45.154"/>
+      <point x="127.199" y="56.409"/>
+      <point x="127.199" y="76.824" type="curve" smooth="yes"/>
+      <point x="127.199" y="144.593"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native Italic body turned180degrees; terminal and stress rotate with the donor.</string>
+          <key>donor</key>
+          <string>ae</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Retained turned-e left body and counter; replaced unsupported closed right o by an open native ae/e bowl and lower return, following SIL topology. Modifier rebuilt from live parent.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>aeTurned</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

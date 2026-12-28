@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowringmod" format="2">
+  <advance width="230"/>
+  <unicode hex="02F3"/>
+  <anchor x="115" y="-209" name="dotbelow"/>
+  <anchor x="115" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="37" y="-96.462"/>
+      <point x="37" y="-146.962" type="curve" smooth="yes"/>
+      <point x="37" y="-196.645"/>
+      <point x="76.045" y="-227.499"/>
+      <point x="114.576" y="-227.499" type="curve" smooth="yes"/>
+      <point x="154.057" y="-227.499"/>
+      <point x="193.02" y="-197.614"/>
+      <point x="193.02" y="-147.845" type="curve" smooth="yes"/>
+      <point x="193.02" y="-97.385"/>
+      <point x="155.165" y="-66.587"/>
+      <point x="116.311" y="-66.587" type="curve" smooth="yes"/>
+      <point x="76.604" y="-66.587"/>
+    </contour>
+    <contour>
+      <point x="153.921" y="-127.296"/>
+      <point x="153.921" y="-147.845" type="curve" smooth="yes"/>
+      <point x="153.921" y="-168.325"/>
+      <point x="138.671" y="-185.633"/>
+      <point x="114.576" y="-185.633" type="curve" smooth="yes"/>
+      <point x="91.327" y="-185.633"/>
+      <point x="76.106" y="-168.324"/>
+      <point x="76.106" y="-147.845" type="curve" smooth="yes"/>
+      <point x="76.106" y="-127.303"/>
+      <point x="92.19" y="-109.143"/>
+      <point x="116.311" y="-109.143" type="curve" smooth="yes"/>
+      <point x="139.526" y="-109.143"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>lowringmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ADE" format="2">
+  <advance width="0"/>
+  <unicode hex="1ADE"/>
+  <anchor x="15" y="558" name="_top"/>
+  <anchor x="15" y="726" name="top"/>
+  <outline>
+    <contour>
+      <point x="66.165" y="631.879"/>
+      <point x="66.165" y="589.776" type="curve" smooth="yes"/>
+      <point x="66.165" y="546.397"/>
+      <point x="101.889" y="514.5"/>
+      <point x="140.165" y="514.5" type="curve" smooth="yes"/>
+      <point x="179.718" y="514.5"/>
+      <point x="214.165" y="546.397"/>
+      <point x="214.165" y="589.776" type="curve" smooth="yes"/>
+      <point x="214.165" y="631.879"/>
+      <point x="179.718" y="662.5"/>
+      <point x="140.165" y="662.5" type="curve" smooth="yes"/>
+      <point x="101.889" y="662.5"/>
+    </contour>
+    <contour>
+      <point x="-164" y="683.012"/>
+      <point x="-164" y="656" type="curve" smooth="yes"/>
+      <point x="-164" y="632.932"/>
+      <point x="-138.702" y="617.838"/>
+      <point x="-113.416" y="603.222" type="curve"/>
+      <point x="24.624" y="521.334" type="line"/>
+      <point x="71.569" y="531.604" type="line"/>
+      <point x="-54.045" y="660.268" type="line"/>
+      <point x="-82.456" y="690.058"/>
+      <point x="-96.854" y="703.215"/>
+      <point x="-113.335" y="703.215" type="curve" smooth="yes"/>
+      <point x="-142.767" y="703.215"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>uni1ADE</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.initial</key>
+        <dict>
+          <key>donor</key>
+          <string>gravecomb</string>
+          <key>status</key>
+          <string>initial review drawing; native export and refinement pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

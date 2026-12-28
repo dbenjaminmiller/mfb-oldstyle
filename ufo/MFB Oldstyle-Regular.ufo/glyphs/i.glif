@@ -2,6 +2,11 @@
 <glyph name="i" format="2">
   <advance width="270"/>
   <unicode hex="0069"/>
+  <anchor x="140" y="234" name="center"/>
+  <anchor x="140" y="0" name="palatalhook"/>
+  <anchor x="140" y="0" name="retroflexhook"/>
+  <anchor x="141" y="0" name="commaaccentbelow"/>
+  <anchor x="141" y="-3" name="attachcedilla"/>
   <outline>
     <component base="idotless"/>
     <component base="dotaccentcomb" xOffset="83" yOffset="64" identifier="9A9205C3"/>

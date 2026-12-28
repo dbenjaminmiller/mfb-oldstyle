@@ -2,6 +2,7 @@
 <glyph name="Bmacronbelow" format="2">
   <advance width="726"/>
   <unicode hex="1E06"/>
+  <anchor x="359" y="-180" name="dotbelow"/>
   <outline>
     <component base="B"/>
     <component base="macronbelowcomb" xOffset="222"/>

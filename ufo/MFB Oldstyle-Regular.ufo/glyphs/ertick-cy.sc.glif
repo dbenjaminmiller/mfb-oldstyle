@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ertick-cy.sc" format="2">
+  <advance width="526"/>
+  <anchor x="267.5" y="558" name="top"/>
+  <anchor x="267.5" y="0" name="bottom"/>
+  <anchor x="267.5" y="0" name="dotbelow"/>
+  <anchor x="267.5" y="250.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="81" y="40"/>
+      <point x="49" y="40" type="curve" smooth="yes"/>
+      <point x="40" y="40" type="line"/>
+      <point x="40" y="0" type="line"/>
+      <point x="267" y="0" type="line"/>
+      <point x="267" y="40" type="line"/>
+      <point x="251" y="40" type="line" smooth="yes"/>
+      <point x="218" y="40"/>
+      <point x="191" y="43"/>
+      <point x="191" y="99" type="curve" smooth="yes"/>
+      <point x="191" y="226" type="line"/>
+      <point x="248.7" y="226"/>
+      <point x="302.549" y="227.675"/>
+      <point x="346.035" y="238.014" type="curve"/>
+      <point x="386.507" y="181.002" type="line"/>
+      <point x="417.493" y="202.998" type="line"/>
+      <point x="383.746" y="250.538" type="line"/>
+      <point x="424.788" y="269.144"/>
+      <point x="450" y="301.607"/>
+      <point x="450" y="358" type="curve" smooth="yes"/>
+      <point x="450" y="401"/>
+      <point x="435" y="437"/>
+      <point x="395" y="465" type="curve" smooth="yes"/>
+      <point x="365" y="486"/>
+      <point x="322" y="501"/>
+      <point x="238" y="501" type="curve" smooth="yes"/>
+      <point x="40" y="501" type="line"/>
+      <point x="40" y="461" type="line"/>
+      <point x="49" y="461" type="line" smooth="yes"/>
+      <point x="81" y="461"/>
+      <point x="108" y="457"/>
+      <point x="108" y="401" type="curve" smooth="yes"/>
+      <point x="108" y="99" type="line" smooth="yes"/>
+      <point x="108" y="43"/>
+    </contour>
+    <contour>
+      <point x="284.164" y="266"/>
+      <point x="264" y="266" type="curve" smooth="yes"/>
+      <point x="191" y="266" type="line"/>
+      <point x="191" y="422" type="line" smooth="yes"/>
+      <point x="191" y="448"/>
+      <point x="200" y="461"/>
+      <point x="248" y="461" type="curve" smooth="yes"/>
+      <point x="331" y="461"/>
+      <point x="360" y="421"/>
+      <point x="360" y="363" type="curve" smooth="yes"/>
+      <point x="360" y="338.64"/>
+      <point x="354.738" y="319.285"/>
+      <point x="345.457" y="304.476" type="curve"/>
+      <point x="302.493" y="364.998" type="line"/>
+      <point x="271.507" y="343.002" type="line"/>
+      <point x="317.517" y="278.187" type="line"/>
+      <point x="302.447" y="269.898"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>uppercase</key>
+          <string>048E</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

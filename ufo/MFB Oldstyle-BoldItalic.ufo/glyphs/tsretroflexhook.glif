@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tsretroflexhook" format="2">
+  <advance width="724"/>
+  <unicode hex="AB67"/>
+  <anchor x="292" y="-217" name="attachcedilla"/>
+  <anchor x="249" y="-217" name="bottom"/>
+  <anchor x="373" y="245" name="center"/>
+  <anchor x="249" y="-217" name="commaaccentbelow"/>
+  <anchor x="179" y="-217" name="dotbelow"/>
+  <anchor x="326" y="-200" name="ogonek"/>
+  <anchor x="303.561" y="-200.718" name="palatalhook"/>
+  <anchor x="303.968" y="-200.718" name="retroflexhook"/>
+  <anchor x="592" y="667" name="top"/>
+  <outline>
+    <contour>
+      <point x="74" y="-14"/>
+      <point x="138" y="-14" type="curve" smooth="yes"/>
+      <point x="202" y="-14"/>
+      <point x="250" y="26"/>
+      <point x="314" y="61" type="curve"/>
+      <point x="271" y="-100" type="line"/>
+      <point x="251" y="-175"/>
+      <point x="277" y="-224"/>
+      <point x="346" y="-224" type="curve" smooth="yes"/>
+      <point x="408" y="-224"/>
+      <point x="464" y="-187"/>
+      <point x="475" y="-146" type="curve"/>
+      <point x="484" y="-112"/>
+      <point x="469" y="-90"/>
+      <point x="439" y="-90" type="curve" smooth="yes"/>
+      <point x="406" y="-90"/>
+      <point x="383" y="-112"/>
+      <point x="377" y="-136" type="curve"/>
+      <point x="373" y="-150"/>
+      <point x="380" y="-157"/>
+      <point x="379" y="-162" type="curve"/>
+      <point x="377" y="-169"/>
+      <point x="367" y="-175"/>
+      <point x="359" y="-175" type="curve" smooth="yes"/>
+      <point x="339" y="-175"/>
+      <point x="340" y="-145"/>
+      <point x="350" y="-108" type="curve"/>
+      <point x="369" y="-37"/>
+      <point x="400" y="-14"/>
+      <point x="442" y="-14" type="curve" smooth="yes"/>
+      <point x="569" y="-14"/>
+      <point x="668" y="60"/>
+      <point x="668" y="146" type="curve" smooth="yes"/>
+      <point x="668" y="280"/>
+      <point x="428" y="303"/>
+      <point x="428" y="384" type="curve" smooth="yes"/>
+      <point x="428" y="413"/>
+      <point x="456" y="438"/>
+      <point x="508" y="438" type="curve" smooth="yes"/>
+      <point x="547" y="438"/>
+      <point x="557" y="410"/>
+      <point x="565" y="387" type="curve"/>
+      <point x="572" y="367"/>
+      <point x="589" y="339"/>
+      <point x="637" y="339" type="curve" smooth="yes"/>
+      <point x="669" y="339"/>
+      <point x="698" y="368"/>
+      <point x="698" y="405" type="curve" smooth="yes"/>
+      <point x="698" y="454"/>
+      <point x="627" y="490"/>
+      <point x="538" y="490" type="curve" smooth="yes"/>
+      <point x="508" y="490"/>
+      <point x="479" y="485"/>
+      <point x="453" y="476" type="curve"/>
+      <point x="295" y="476" type="line"/>
+      <point x="344" y="655" type="line"/>
+      <point x="215" y="655" type="line"/>
+      <point x="165" y="476" type="line"/>
+      <point x="89" y="476" type="line"/>
+      <point x="75" y="431" type="line"/>
+      <point x="152" y="431" type="line"/>
+      <point x="64" y="120" type="line"/>
+      <point x="57" y="95"/>
+      <point x="49" y="66"/>
+      <point x="49" y="48" type="curve" smooth="yes"/>
+      <point x="49" y="15"/>
+    </contour>
+    <contour>
+      <point x="568" y="196"/>
+      <point x="568" y="106" type="curve" smooth="yes"/>
+      <point x="568" y="66"/>
+      <point x="524" y="40"/>
+      <point x="469" y="40" type="curve" smooth="yes"/>
+      <point x="445" y="40"/>
+      <point x="420" y="66"/>
+      <point x="393" y="90" type="curve"/>
+      <point x="378" y="106"/>
+      <point x="373" y="122"/>
+      <point x="364" y="122" type="curve" smooth="yes"/>
+      <point x="355" y="122"/>
+      <point x="348" y="116"/>
+      <point x="341" y="105" type="curve"/>
+      <point x="285" y="91"/>
+      <point x="215" y="60"/>
+      <point x="183" y="60" type="curve" smooth="yes"/>
+      <point x="178" y="60"/>
+      <point x="175" y="63"/>
+      <point x="175" y="65" type="curve" smooth="yes"/>
+      <point x="175" y="77"/>
+      <point x="190" y="100"/>
+      <point x="195" y="118" type="curve"/>
+      <point x="282" y="431" type="line"/>
+      <point x="376" y="431" type="line"/>
+      <point x="351" y="407"/>
+      <point x="335" y="377"/>
+      <point x="335" y="344" type="curve" smooth="yes"/>
+      <point x="335" y="219"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native t and phonetic right body with a shared43-unit crossbar connection; counters and new internal spacing remain initial review items.</string>
+          <key>donor</key>
+          <string>('t', 642)</string>
+          <key>status</key>
+          <string>initial shared-body construction; anatomy/counter/joins and context review pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tsretroflexhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.problematic-repair</key>
+        <dict>
+          <key>construction</key>
+          <string>Reuse the isolated post-native03 repair at proofs/ipa/italic-20261017/retroflex-s-review-04/MFB Oldstyle-Italic.glyphs; remove the10-unit t-bar ledge with a tangent shoulder landing.</string>
+          <key>status</key>
+          <string>isolated source proposal; five-cycle review incomplete</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

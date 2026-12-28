@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clickalveolar" format="2">
+  <advance width="351"/>
+  <unicode hex="01C2"/>
+  <anchor x="175.5" y="797" name="top"/>
+  <anchor x="175.5" y="0" name="dotbelow"/>
+  <anchor x="175.5" y="234" name="center"/>
+  <anchor x="176" y="0" name="palatalhook"/>
+  <anchor x="176" y="0" name="retroflexhook"/>
+  <anchor x="175.5" y="0" name="commaaccentbelow"/>
+  <anchor x="175.5" y="-3" name="attachcedilla"/>
+  <anchor x="183.7" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="303" y="396" type="line"/>
+      <point x="201" y="396" type="line"/>
+      <point x="201" y="721" type="line"/>
+      <point x="152" y="721" type="line"/>
+      <point x="152" y="396" type="line"/>
+      <point x="48" y="396" type="line"/>
+      <point x="48" y="356" type="line"/>
+      <point x="152" y="356" type="line"/>
+      <point x="152" y="286" type="line"/>
+      <point x="48" y="286" type="line"/>
+      <point x="48" y="246" type="line"/>
+      <point x="152" y="246" type="line"/>
+      <point x="152" y="0" type="line"/>
+      <point x="201" y="0" type="line"/>
+      <point x="201" y="246" type="line"/>
+      <point x="303" y="246" type="line"/>
+      <point x="303" y="286" type="line"/>
+      <point x="201" y="286" type="line"/>
+      <point x="201" y="356" type="line"/>
+      <point x="303" y="356" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native-weight alveolar-click stem and two hairline bars.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

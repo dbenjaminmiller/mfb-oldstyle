@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chineseToneYinQumod" format="2">
+  <advance width="367"/>
+  <unicode hex="A704"/>
+  <anchor x="175.588" y="569.466" name="dotbelow"/>
+  <anchor x="220" y="736" name="top"/>
+  <outline>
+    <contour>
+      <point x="284.803" y="667.516"/>
+      <point x="277.371" y="639.777" type="curve"/>
+      <point x="269.872" y="611.793"/>
+      <point x="252.186" y="595.827"/>
+      <point x="214.563" y="595.827" type="curve" smooth="yes"/>
+      <point x="33.989" y="595.827" type="line"/>
+      <point x="23.175" y="555.466" type="line"/>
+      <point x="204.983" y="555.466" type="line" smooth="yes"/>
+      <point x="284.792" y="555.466"/>
+      <point x="324.379" y="584.765"/>
+      <point x="339.12" y="639.777" type="curve"/>
+      <point x="353.595" y="693.801"/>
+      <point x="329.979" y="724.089"/>
+      <point x="250.165" y="724.089" type="curve" smooth="yes"/>
+      <point x="68.358" y="724.089" type="line"/>
+      <point x="57.537" y="683.703" type="line"/>
+      <point x="238.111" y="683.703" type="line" smooth="yes"/>
+      <point x="275.519" y="683.703"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>chineseToneYinQumod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native15-degree geometric axis; horizontal levels, stroke area and original advance retained. Individual reading and pair clearance required.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

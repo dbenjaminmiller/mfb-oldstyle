@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowerrightcorneranglemod" format="2">
+  <advance width="399"/>
+  <unicode hex="A71A"/>
+  <anchor x="200" y="560" name="dotbelow"/>
+  <anchor x="200" y="767" name="top"/>
+  <outline>
+    <contour>
+      <point x="309.509" y="691.337" type="line"/>
+      <point x="309.509" y="599.05" type="line"/>
+      <point x="37" y="599.05" type="line"/>
+      <point x="37" y="555.387" type="line"/>
+      <point x="361.792" y="555.387" type="line"/>
+      <point x="361.792" y="691.337" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB punctuation/accent geometry; optically weighted spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>lowerrightcorneranglemod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

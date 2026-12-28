@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF0F" format="2">
+  <advance width="542"/>
+  <unicode hex="1DF0F"/>
+  <anchor x="246.898" y="-342" name="attachcedilla"/>
+  <anchor x="262" y="-332" name="bottom"/>
+  <anchor x="319" y="238" name="center"/>
+  <anchor x="262" y="-332" name="commaaccentbelow"/>
+  <anchor x="262" y="-334" name="dotbelow"/>
+  <anchor x="241.898" y="-325" name="ogonek"/>
+  <anchor x="272" y="-335" name="palatalhook"/>
+  <anchor x="272" y="-335" name="retroflexhook"/>
+  <anchor x="269" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="41" y="365"/>
+      <point x="41" y="215" type="curve" smooth="yes"/>
+      <point x="41" y="9" type="line" smooth="yes"/>
+      <point x="41" y="-72"/>
+      <point x="76" y="-138"/>
+      <point x="132" y="-178" type="curve"/>
+      <point x="172" y="-207"/>
+      <point x="217" y="-221"/>
+      <point x="261" y="-224" type="curve"/>
+      <point x="253" y="-263"/>
+      <point x="248" y="-301"/>
+      <point x="244" y="-333" type="curve"/>
+      <point x="300" y="-339" type="line"/>
+      <point x="304" y="-303"/>
+      <point x="309" y="-262"/>
+      <point x="315" y="-221" type="curve"/>
+      <point x="410" y="-207"/>
+      <point x="489" y="-141"/>
+      <point x="489" y="-65" type="curve" smooth="yes"/>
+      <point x="489" y="-9"/>
+      <point x="443" y="18"/>
+      <point x="401" y="18" type="curve" smooth="yes"/>
+      <point x="346" y="18"/>
+      <point x="307" y="-55"/>
+      <point x="282" y="-142" type="curve"/>
+      <point x="264" y="-133"/>
+      <point x="247" y="-120"/>
+      <point x="232" y="-101" type="curve"/>
+      <point x="200" y="-60"/>
+      <point x="186" y="5"/>
+      <point x="186" y="69" type="curve" smooth="yes"/>
+      <point x="186" y="275" type="line" smooth="yes"/>
+      <point x="186" y="388"/>
+      <point x="229" y="445"/>
+      <point x="281" y="445" type="curve" smooth="yes"/>
+      <point x="361" y="445"/>
+      <point x="306" y="308"/>
+      <point x="402" y="308" type="curve" smooth="yes"/>
+      <point x="445" y="308"/>
+      <point x="474" y="335"/>
+      <point x="474" y="375" type="curve" smooth="yes"/>
+      <point x="474" y="443"/>
+      <point x="388" y="490"/>
+      <point x="301" y="490" type="curve" smooth="yes"/>
+      <point x="159" y="490"/>
+    </contour>
+    <contour>
+      <point x="364" y="-36"/>
+      <point x="398" y="-36" type="curve" smooth="yes"/>
+      <point x="418" y="-36"/>
+      <point x="429" y="-48"/>
+      <point x="429" y="-73" type="curve" smooth="yes"/>
+      <point x="429" y="-123"/>
+      <point x="381" y="-158"/>
+      <point x="327" y="-154" type="curve"/>
+      <point x="342" y="-87"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native stretched-c upper hook; its own full-weight stem turns continuously into the approved open curl.</string>
+          <key>donor</key>
+          <string>cstretched</string>
+        </dict>
+        <key>com.mfb.ipa.stretched-c</key>
+        <dict>
+          <key>change</key>
+          <string>Native x-height c head; complete descending cup, native stress and continuous terminal.</string>
+          <key>named_TIPA_variants</key>
+          <string>preserved independently</string>
+        </dict>
+        <key>com.mfb.release22.curlReturns</key>
+        <string>Live reviewed c-curl broad eye propagated into the descending stretched c; native c head and stroke contrast retained.</string>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>uni1DF0F</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

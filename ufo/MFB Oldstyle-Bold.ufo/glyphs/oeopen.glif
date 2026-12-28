@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oeopen" format="2">
+  <advance width="920"/>
+  <unicode hex="AB62"/>
+  <anchor x="576.576" y="-17.232" name="attachcedilla"/>
+  <anchor x="451" y="238" name="center"/>
+  <anchor x="451" y="-7" name="commaaccentbelow"/>
+  <anchor x="451" y="-9" name="dotbelow"/>
+  <anchor x="684.552" y="-0.232" name="ogonek"/>
+  <anchor x="608.035" y="-0.718" name="palatalhook"/>
+  <anchor x="608.099" y="-0.718" name="retroflexhook"/>
+  <anchor x="451" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="581.349" y="72.375"/>
+      <point x="550.582" y="109.979" type="curve"/>
+      <point x="523" y="143.7"/>
+      <point x="507.091" y="199"/>
+      <point x="507.091" y="260.376" type="curve"/>
+      <point x="880.605" y="260.376" type="line"/>
+      <point x="889.724" y="376.716"/>
+      <point x="811.185" y="489.893"/>
+      <point x="639.638" y="489.893" type="curve" smooth="yes"/>
+      <point x="552.755" y="489.893"/>
+      <point x="485.262" y="463.589"/>
+      <point x="450.91" y="426.779" type="curve"/>
+      <point x="424.382" y="464.248"/>
+      <point x="351.842" y="489.893"/>
+      <point x="252.47" y="489.893" type="curve" smooth="yes"/>
+      <point x="167.067" y="489.893"/>
+      <point x="83.042" y="424.207"/>
+      <point x="19" y="355.723" type="curve"/>
+      <point x="65.08" y="329.146" type="line"/>
+      <point x="105.923" y="382.115"/>
+      <point x="159.338" y="422.992"/>
+      <point x="223.292" y="422.992" type="curve" smooth="yes"/>
+      <point x="302" y="422.992"/>
+      <point x="360" y="349"/>
+      <point x="360" y="225" type="curve" smooth="yes"/>
+      <point x="360" y="109"/>
+      <point x="312" y="35.524"/>
+      <point x="249.103" y="35.524" type="curve" smooth="yes"/>
+      <point x="157.772" y="35.524"/>
+      <point x="193.303" y="151.054"/>
+      <point x="112.192" y="151.054" type="curve" smooth="yes"/>
+      <point x="74.002" y="151.054"/>
+      <point x="46.248" y="118.378"/>
+      <point x="46.248" y="82.385" type="curve" smooth="yes"/>
+      <point x="46.248" y="28.841"/>
+      <point x="131.953" y="-14.232"/>
+      <point x="226.659" y="-14.232" type="curve" smooth="yes"/>
+      <point x="310.234" y="-14.232"/>
+      <point x="379.923" y="12.506"/>
+      <point x="416.879" y="51.803" type="curve"/>
+      <point x="446.652" y="11.344"/>
+      <point x="528.551" y="-14.232"/>
+      <point x="632.904" y="-14.232" type="curve" smooth="yes"/>
+      <point x="707.892" y="-14.232"/>
+      <point x="801.021" y="40.557"/>
+      <point x="885.154" y="105.722" type="curve"/>
+      <point x="841.306" y="136.631" type="line"/>
+      <point x="785.901" y="83.639"/>
+      <point x="724.995" y="52.987"/>
+      <point x="662.082" y="52.987" type="curve" smooth="yes"/>
+      <point x="620.723" y="52.987"/>
+    </contour>
+    <contour>
+      <point x="568.543" y="443.489"/>
+      <point x="632.904" y="443.489" type="curve" smooth="yes"/>
+      <point x="686.79" y="443.489"/>
+      <point x="731.576" y="411.798"/>
+      <point x="733.935" y="307.162" type="curve"/>
+      <point x="510.012" y="307.162" type="line"/>
+      <point x="520.512" y="402.775"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>oeopen</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.initial</key>
+        <dict>
+          <key>donor</key>
+          <string>c/e</string>
+          <key>status</key>
+          <string>initial review drawing; native export and refinement pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

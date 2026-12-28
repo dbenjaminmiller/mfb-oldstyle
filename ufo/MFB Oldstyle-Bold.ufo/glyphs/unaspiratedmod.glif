@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="unaspiratedmod" format="2">
+  <advance width="396"/>
+  <unicode hex="02ED"/>
+  <anchor x="198" y="559.723" name="dotbelow"/>
+  <anchor x="198" y="751" name="top"/>
+  <outline>
+    <contour>
+      <point x="359" y="545.723" type="line"/>
+      <point x="359" y="589.3" type="line"/>
+      <point x="37" y="589.3" type="line"/>
+      <point x="37" y="545.723" type="line"/>
+    </contour>
+    <contour>
+      <point x="359" y="637.719" type="line"/>
+      <point x="359" y="681.024" type="line"/>
+      <point x="37" y="681.024" type="line"/>
+      <point x="37" y="637.719" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>unaspiratedmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

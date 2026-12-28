@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Msmall" format="2">
+  <advance width="646"/>
+  <unicode hex="1D0D"/>
+  <anchor x="269.269" y="-3" name="attachcedilla"/>
+  <anchor x="279.233" y="0" name="bottom"/>
+  <anchor x="343.809" y="241" name="center"/>
+  <anchor x="279.233" y="0" name="commaaccentbelow"/>
+  <anchor x="218" y="0" name="dotbelow"/>
+  <anchor x="536.474" y="0" name="ogonek"/>
+  <anchor x="459.9" y="0" name="palatalhook"/>
+  <anchor x="459.9" y="0" name="retroflexhook"/>
+  <anchor x="526" y="494" name="top"/>
+  <outline>
+    <component base="m.sc" xScale="0.97" yScale="0.934" yxScale="-0.0096" identifier="E6F35B3E"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native optical Italic small capital fitted to lowercase height, retaining its15-degree slant.</string>
+          <key>donor</key>
+          <string>m.sc</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>E6F35B3E</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.000" format="2">
+  <advance width="250"/>
+  <outline>
+    <contour>
+      <point x="7.849" y="-129.918"/>
+      <point x="-3.814" y="-120.958" type="curve"/>
+      <point x="-37.215" y="-160.757" type="line"/>
+      <point x="-22.943" y="-172.466"/>
+      <point x="8.065" y="-197"/>
+      <point x="57.195" y="-197" type="curve" smooth="yes"/>
+      <point x="127.892" y="-197"/>
+      <point x="160.195" y="-163.395"/>
+      <point x="176.658" y="-132.034" type="curve"/>
+      <point x="214.615" y="-57.024"/>
+      <point x="169.653" y="-17.145"/>
+      <point x="137.151" y="1.926" type="curve"/>
+      <point x="89.35" y="1.926" type="line"/>
+      <point x="118.437" y="-27.235"/>
+      <point x="136.858" y="-62.881"/>
+      <point x="112.951" y="-104.837" type="curve"/>
+      <point x="101.083" y="-125.72"/>
+      <point x="83.064" y="-141.468"/>
+      <point x="51.402" y="-141.468" type="curve" smooth="yes"/>
+      <point x="23.45" y="-141.468"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tipaTS3.000</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>TS3:0</string>
+          <key>legacy_name</key>
+          <string>revpolhook</string>
+          <key>native_donor</key>
+          <string>ogonekcomb</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

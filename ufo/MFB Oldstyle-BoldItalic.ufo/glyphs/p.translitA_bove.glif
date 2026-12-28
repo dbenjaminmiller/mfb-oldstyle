@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="p.translitAbove" format="2">
+  <advance width="621"/>
+  <anchor x="84.605" y="-176.718" name="palatalhook"/>
+  <anchor x="85.011" y="-176.718" name="retroflexhook"/>
+  <anchor x="495" y="494" name="top"/>
+  <outline>
+    <component base="p" identifier="12913301"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>p.translitAbove</string>
+          <key>method</key>
+          <string>exact heavy-native alias</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.transliteration</key>
+        <dict>
+          <key>role</key>
+          <string>contextual macron attachment</string>
+          <key>status</key>
+          <string>refinement candidate; native verification pending</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>12913301</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

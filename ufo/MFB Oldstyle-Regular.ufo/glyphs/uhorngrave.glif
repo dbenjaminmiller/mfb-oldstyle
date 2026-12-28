@@ -2,9 +2,10 @@
 <glyph name="uhorngrave" format="2">
   <advance width="605"/>
   <unicode hex="1EEB"/>
+  <anchor x="269" y="747" name="top"/>
   <outline>
     <component base="uhorn"/>
-    <component base="gravecomb" xOffset="138"/>
+    <component base="gravecomb" xOffset="138" yOffset="117"/>
   </outline>
   <lib>
     <dict>

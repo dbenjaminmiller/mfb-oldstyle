@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clickretroflex" format="2">
+  <advance width="295"/>
+  <unicode hex="01C3"/>
+  <anchor x="147.5" y="234" name="center"/>
+  <anchor x="147.8" y="0" name="palatalhook"/>
+  <anchor x="147.8" y="0" name="retroflexhook"/>
+  <anchor x="147.5" y="811" name="top"/>
+  <anchor x="147.5" y="0" name="dotbelow"/>
+  <anchor x="147.5" y="0" name="commaaccentbelow"/>
+  <anchor x="147.5" y="-17" name="attachcedilla"/>
+  <anchor x="163.3" y="0" name="ogonek"/>
+  <outline>
+    <component base="exclam" identifier="A8F1A290"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=exclam</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=exclam</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Retroflex-click shape linked to the native exclamation mark.</string>
+          <key>donor</key>
+          <string>exclam</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>A8F1A290</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

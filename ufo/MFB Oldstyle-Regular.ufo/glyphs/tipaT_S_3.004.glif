@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaTS3.004" format="2">
+  <advance width="235"/>
+  <outline>
+    <contour>
+      <point x="203" y="480" type="line"/>
+      <point x="203" y="710" type="line"/>
+      <point x="25" y="710" type="line"/>
+      <point x="25" y="480" type="line"/>
+    </contour>
+    <contour>
+      <point x="164" y="519" type="line"/>
+      <point x="64" y="519" type="line"/>
+      <point x="64" y="671" type="line"/>
+      <point x="164" y="671" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>TS3:4</string>
+          <key>legacy_name</key>
+          <string>rectanglesuperscript</string>
+          <key>native_donor</key>
+          <string>native geometric IPA stroke</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

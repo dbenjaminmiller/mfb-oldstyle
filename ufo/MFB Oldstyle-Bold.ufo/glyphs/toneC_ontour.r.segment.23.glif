@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="toneContour.r.segment.23" format="2">
+  <advance width="277"/>
+  <anchor x="209.5" y="0" name="bottom"/>
+  <anchor x="209.5" y="0" name="dotbelow"/>
+  <anchor x="209.5" y="738" name="top"/>
+  <outline>
+    <contour>
+      <point x="381.5" y="341.998"/>
+      <point x="381.5" y="360.5" type="curve" smooth="yes"/>
+      <point x="381.5" y="373.007"/>
+      <point x="374.646" y="383.914"/>
+      <point x="364.489" y="389.668" type="curve"/>
+      <point x="88.515" y="552.562" type="line"/>
+      <point x="83.418" y="555.694"/>
+      <point x="77.42" y="557.5"/>
+      <point x="71" y="557.5" type="curve" smooth="yes"/>
+      <point x="52.498" y="557.5"/>
+      <point x="37.5" y="542.502"/>
+      <point x="37.5" y="524" type="curve" smooth="yes"/>
+      <point x="37.5" y="511.493"/>
+      <point x="44.354" y="500.587"/>
+      <point x="54.511" y="494.832" type="curve"/>
+      <point x="330.486" y="331.937" type="line"/>
+      <point x="335.582" y="328.806"/>
+      <point x="341.58" y="327"/>
+      <point x="348" y="327" type="curve" smooth="yes"/>
+      <point x="366.502" y="327"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Five native-weight Chao level-tone letters; common baseline and staff height721</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.contour-tone</key>
+        <dict>
+          <key>construction</key>
+          <string>Native43-unit contour and44-unit staff; contextual continuous segment.</string>
+          <key>review</key>
+          <string>Source proposal; optical and native checks required.</string>
+        </dict>
+        <key>com.mfb.release22.heavyTone</key>
+        <dict>
+          <key>construction</key>
+          <string>Coherent monoline system from measured heavy native bar cross-section and plus width.</string>
+          <key>contour</key>
+          <integer>67</integer>
+          <key>kind</key>
+          <string>support</string>
+          <key>staff</key>
+          <integer>68</integer>
+          <key>status</key>
+          <string>Source regenerated; native/spacing review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gedescender-cy" format="2">
+  <advance width="447"/>
+  <unicode hex="04F7"/>
+  <anchor x="242.425" y="558" name="top"/>
+  <anchor x="242.425" y="-66" name="bottom"/>
+  <anchor x="242.425" y="-66" name="dotbelow"/>
+  <anchor x="242.425" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="78.57" y="38.084"/>
+      <point x="47.53" y="38.084" type="curve" smooth="yes"/>
+      <point x="38.8" y="38.084" type="line"/>
+      <point x="38.8" y="0" type="line"/>
+      <point x="174.103" y="0" type="line" smooth="yes"/>
+      <point x="213.853" y="0"/>
+      <point x="216.395" y="-24"/>
+      <point x="234.945" y="-80" type="curve"/>
+      <point x="264.865" y="-80" type="line"/>
+      <point x="244.99" y="38.084" type="line"/>
+      <point x="229.47" y="38.084" type="line" smooth="yes"/>
+      <point x="211.46" y="38.084"/>
+      <point x="185.27" y="40.94"/>
+      <point x="185.27" y="94.257" type="curve" smooth="yes"/>
+      <point x="185.27" y="405.593" type="line" smooth="yes"/>
+      <point x="185.27" y="434.156"/>
+      <point x="208.55" y="438.916"/>
+      <point x="243.47" y="438.916" type="curve" smooth="yes"/>
+      <point x="345.04" y="438.916"/>
+      <point x="376.27" y="383.824"/>
+      <point x="410.16" y="315.042" type="curve"/>
+      <point x="446.05" y="329.324" type="line"/>
+      <point x="397.55" y="477" type="line"/>
+      <point x="38.8" y="477" type="line"/>
+      <point x="38.8" y="438.916" type="line"/>
+      <point x="47.53" y="438.916" type="line" smooth="yes"/>
+      <point x="78.57" y="438.916"/>
+      <point x="104.76" y="435.108"/>
+      <point x="104.76" y="381.791" type="curve" smooth="yes"/>
+      <point x="104.76" y="94.257" type="line" smooth="yes"/>
+      <point x="104.76" y="40.94"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>ge-cy</string>
+          <key>recipe</key>
+          <string>Native Cyrillic base with a bracketed short right descender; native baseline serif retained.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Cyrillic base with a bracketed short right descender; native baseline serif retained.</string>
+          <key>donor</key>
+          <string>ge-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Jsmall" format="2">
+  <advance width="324"/>
+  <unicode hex="1D0A"/>
+  <anchor x="76" y="-107" name="attachcedilla"/>
+  <anchor x="122" y="234" name="center"/>
+  <anchor x="122" y="-97" name="commaaccentbelow"/>
+  <anchor x="122" y="-99" name="dotbelow"/>
+  <anchor x="95" y="-90" name="ogonek"/>
+  <anchor x="63.103" y="-107.718" name="palatalhook"/>
+  <anchor x="63.167" y="-107.718" name="retroflexhook"/>
+  <anchor x="122" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="-29.1" y="-11.147"/>
+      <point x="-29.1" y="-49.509" type="curve" smooth="yes"/>
+      <point x="-29.1" y="-82.94"/>
+      <point x="6.231" y="-103.689"/>
+      <point x="57.985" y="-103.689" type="curve" smooth="yes"/>
+      <point x="137.762" y="-103.689"/>
+      <point x="218.308" y="-55.865"/>
+      <point x="218.308" y="63.521" type="curve" smooth="yes"/>
+      <point x="218.308" y="374.587" type="line" smooth="yes"/>
+      <point x="218.308" y="426.226"/>
+      <point x="233.269" y="428.944"/>
+      <point x="254.895" y="428.944" type="curve" smooth="yes"/>
+      <point x="293.655" y="428.944" type="line"/>
+      <point x="293.655" y="468" type="line"/>
+      <point x="19.225" y="468" type="line"/>
+      <point x="19.225" y="428.937" type="line"/>
+      <point x="58.955" y="428.937" type="line" smooth="yes"/>
+      <point x="80.505" y="428.937"/>
+      <point x="96.697" y="426.054"/>
+      <point x="96.697" y="374.587" type="curve" smooth="yes"/>
+      <point x="96.697" y="0" type="line" smooth="yes"/>
+      <point x="96.697" y="-17.969"/>
+      <point x="96.605" y="-51.842"/>
+      <point x="94.845" y="-51.842" type="curve" smooth="yes"/>
+      <point x="68.788" y="-51.842"/>
+      <point x="84.701" y="10.318"/>
+      <point x="34.705" y="10.318" type="curve" smooth="yes"/>
+      <point x="3.889" y="10.318"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; j.sc</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Jsmall</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lbeltmod" format="2">
+  <advance width="309"/>
+  <unicode hex="1079B"/>
+  <anchor x="35" y="331" name="dotbelow"/>
+  <anchor x="361" y="852" name="top"/>
+  <outline>
+    <contour>
+      <point x="104.873" y="317.2"/>
+      <point x="127.273" y="317.2" type="curve" smooth="yes"/>
+      <point x="165.073" y="317.2"/>
+      <point x="197.973" y="361.3"/>
+      <point x="242.073" y="431.3" type="curve"/>
+      <point x="221.073" y="445.3" type="line"/>
+      <point x="200.073" y="415.2"/>
+      <point x="172.073" y="366.9"/>
+      <point x="156.673" y="366.9" type="curve" smooth="yes"/>
+      <point x="151.773" y="366.9"/>
+      <point x="148.273" y="371.1"/>
+      <point x="148.273" y="375.3" type="curve" smooth="yes"/>
+      <point x="148.273" y="383"/>
+      <point x="158.773" y="425"/>
+      <point x="166.473" y="453.7" type="curve"/>
+      <point x="173.796" y="481" type="line"/>
+      <point x="177.309" y="481" type="line" smooth="yes"/>
+      <point x="206.009" y="481"/>
+      <point x="244.586" y="504.8"/>
+      <point x="272.101" y="526.5" type="curve"/>
+      <point x="261.953" y="546.1" type="line"/>
+      <point x="233.551" y="523.7"/>
+      <point x="204.275" y="511.1"/>
+      <point x="185.375" y="511.1" type="curve" smooth="yes"/>
+      <point x="181.87" y="511.1" type="line"/>
+      <point x="269.373" y="837.3" type="line"/>
+      <point x="153.173" y="816.3" type="line"/>
+      <point x="147.573" y="796" type="line"/>
+      <point x="174.173" y="793.9"/>
+      <point x="188.873" y="789.7"/>
+      <point x="188.873" y="770.8" type="curve" smooth="yes"/>
+      <point x="188.873" y="769.89"/>
+      <point x="188.908" y="769.228"/>
+      <point x="188.939" y="768.65" type="curve"/>
+      <point x="189.146" y="764.785"/>
+      <point x="189.153" y="764.674"/>
+      <point x="176.973" y="719" type="curve"/>
+      <point x="154.112" y="633.394" type="line"/>
+      <point x="149.227" y="634.447"/>
+      <point x="144.023" y="635"/>
+      <point x="138.538" y="635" type="curve" smooth="yes"/>
+      <point x="95.24" y="635"/>
+      <point x="50.9" y="600.526"/>
+      <point x="39.506" y="558" type="curve"/>
+      <point x="28.111" y="515.474"/>
+      <point x="53.976" y="481"/>
+      <point x="97.274" y="481" type="curve" smooth="yes"/>
+      <point x="102.807" y="481"/>
+      <point x="108.356" y="481.563"/>
+      <point x="113.852" y="482.634" type="curve"/>
+      <point x="111.173" y="472.6" type="line"/>
+      <point x="97.873" y="422.9"/>
+      <point x="85.973" y="381.6"/>
+      <point x="85.973" y="359.9" type="curve" smooth="yes"/>
+      <point x="85.973" y="332.6"/>
+    </contour>
+    <contour>
+      <point x="146.528" y="608.375"/>
+      <point x="147.418" y="608.327" type="curve"/>
+      <point x="120.54" y="507.678" type="line"/>
+      <point x="119.594" y="507.626"/>
+      <point x="118.647" y="507.6"/>
+      <point x="117.701" y="507.6" type="curve" smooth="yes"/>
+      <point x="89.867" y="507.6"/>
+      <point x="73.348" y="530.165"/>
+      <point x="80.806" y="558" type="curve" smooth="yes"/>
+      <point x="88.264" y="585.835"/>
+      <point x="116.876" y="608.4"/>
+      <point x="144.711" y="608.4" type="curve" smooth="yes"/>
+      <point x="145.626" y="608.4"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+026C, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>lbelt</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Live repaired U+026C body at.70 with5-unit optical compensation,baseline327; obsolete first-draft topology removed.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

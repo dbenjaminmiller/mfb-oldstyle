@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="secondtonechinese" format="2">
+  <advance width="323"/>
+  <unicode hex="02CA"/>
+  <anchor x="162" y="534" name="dotbelow"/>
+  <anchor x="162" y="769" name="top"/>
+  <outline>
+    <contour>
+      <point x="264.144" y="697.291"/>
+      <point x="237.884" y="697.291" type="curve" smooth="yes"/>
+      <point x="211.557" y="697.291"/>
+      <point x="196.109" y="685.749"/>
+      <point x="170.455" y="665.205" type="curve"/>
+      <point x="37" y="540.498" type="line"/>
+      <point x="79.679" y="533.556" type="line"/>
+      <point x="237.217" y="607.736" type="line" smooth="yes"/>
+      <point x="262.175" y="619.488"/>
+      <point x="286.173" y="631.424"/>
+      <point x="286.173" y="662.559" type="curve" smooth="yes"/>
+      <point x="286.173" y="681.501"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>secondtonechinese</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

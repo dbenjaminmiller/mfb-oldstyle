@@ -2,10 +2,11 @@
 <glyph name="omacrongrave" format="2">
   <advance width="445"/>
   <unicode hex="1E51"/>
+  <anchor x="495" y="857" name="top"/>
   <outline>
     <component base="o"/>
     <component base="macroncomb" xOffset="93"/>
-    <component base="gravecomb" xOffset="79" yOffset="165"/>
+    <component base="gravecomb" xOffset="85" yOffset="145"/>
   </outline>
   <lib>
     <dict>

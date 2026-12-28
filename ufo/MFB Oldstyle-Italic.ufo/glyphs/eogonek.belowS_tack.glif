@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eogonek.belowStack" format="2">
+  <advance width="386"/>
+  <anchor x="122" y="0" name="attachcedilla"/>
+  <anchor x="226.991" y="241" name="center"/>
+  <anchor x="125" y="0" name="commaaccentbelow"/>
+  <anchor x="76.769" y="-180" name="dotbelow"/>
+  <anchor x="200" y="0" name="ogonek"/>
+  <anchor x="179.2" y="-196" name="palatalhook"/>
+  <anchor x="179.2" y="-196" name="retroflexhook"/>
+  <anchor x="335" y="494" name="top"/>
+  <outline>
+    <component base="eogonek" identifier="EF18DE0D"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2024-08-06 02:24:23 +0000</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic.belowStack</key>
+        <dict>
+          <key>donor</key>
+          <string>eogonek</string>
+          <key>reason</key>
+          <string>Context-only lower outgoing anchor; original explicit anchor and single-glyph ink remain unchanged.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>EF18DE0D</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

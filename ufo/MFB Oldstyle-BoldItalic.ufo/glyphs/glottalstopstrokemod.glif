@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glottalstopstrokemod" format="2">
+  <advance width="459"/>
+  <unicode hex="107B3"/>
+  <anchor x="112" y="336" name="dotbelow"/>
+  <anchor x="444" y="858" name="top"/>
+  <outline>
+    <contour>
+      <point x="302.887" y="673.258"/>
+      <point x="202.576" y="614.976" type="curve" smooth="yes"/>
+      <point x="166.646" y="594.1"/>
+      <point x="156.613" y="558.969"/>
+      <point x="144.985" y="515.574" type="curve"/>
+      <point x="142.582" y="506.608" type="line"/>
+      <point x="69.069" y="506.608" type="line"/>
+      <point x="60.529" y="474.736" type="line"/>
+      <point x="134.325" y="474.736" type="line"/>
+      <point x="117.562" y="412.392" type="line"/>
+      <point x="116.413" y="408.104" type="line"/>
+      <point x="106.607" y="371.506"/>
+      <point x="93.839" y="366.338"/>
+      <point x="46.469" y="362.058" type="curve"/>
+      <point x="37.075" y="327" type="line"/>
+      <point x="247.092" y="327" type="line"/>
+      <point x="256.434" y="361.863" type="line"/>
+      <point x="207.003" y="361.863"/>
+      <point x="194.636" y="368.691"/>
+      <point x="194.636" y="381.036" type="curve" smooth="yes"/>
+      <point x="194.636" y="384.125"/>
+      <point x="197.142" y="395.817"/>
+      <point x="200.439" y="408.121" type="curve"/>
+      <point x="201.556" y="412.378" type="line"/>
+      <point x="218.265" y="474.736" type="line"/>
+      <point x="302.045" y="474.736" type="line"/>
+      <point x="310.585" y="506.608" type="line"/>
+      <point x="227.237" y="506.608" type="line"/>
+      <point x="230.589" y="519.117" type="line" smooth="yes"/>
+      <point x="235.071" y="535.843"/>
+      <point x="242.967" y="552.86"/>
+      <point x="255.218" y="552.86" type="curve" smooth="yes"/>
+      <point x="350.135" y="552.86"/>
+      <point x="421.925" y="612.148"/>
+      <point x="421.925" y="707.659" type="curve" smooth="yes"/>
+      <point x="421.925" y="779.968"/>
+      <point x="365.495" y="845.7"/>
+      <point x="283.268" y="845.7" type="curve" smooth="yes"/>
+      <point x="232.672" y="845.7"/>
+      <point x="192.613" y="820.947"/>
+      <point x="192.613" y="788.787" type="curve" smooth="yes"/>
+      <point x="192.613" y="766.483"/>
+      <point x="210.018" y="749.022"/>
+      <point x="233.585" y="749.022" type="curve" smooth="yes"/>
+      <point x="270.68" y="749.022"/>
+      <point x="275.911" y="801.655"/>
+      <point x="306.796" y="801.655" type="curve" smooth="yes"/>
+      <point x="329.082" y="801.655"/>
+      <point x="351.059" y="780.603"/>
+      <point x="351.059" y="732.531" type="curve" smooth="yes"/>
+      <point x="351.059" y="707.753"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+02A1, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>glottalstopstroke</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Live repaired U+02A1 body at.70 with5-unit optical compensation,baseline327; obsolete first-draft topology removed.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>glottalstopstroke</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

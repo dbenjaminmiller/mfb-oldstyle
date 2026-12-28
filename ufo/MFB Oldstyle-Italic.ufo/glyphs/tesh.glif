@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tesh" format="2">
+  <advance width="684"/>
+  <unicode hex="02A7"/>
+  <anchor x="142.598" y="-191" name="attachcedilla"/>
+  <anchor x="175.835" y="-174" name="bottom"/>
+  <anchor x="405.265" y="241" name="center"/>
+  <anchor x="175.835" y="-174" name="commaaccentbelow"/>
+  <anchor x="114" y="-174" name="dotbelow"/>
+  <anchor x="156.526" y="-174" name="ogonek"/>
+  <anchor x="138.569" y="-174" name="palatalhook"/>
+  <anchor x="138.569" y="-174" name="retroflexhook"/>
+  <anchor x="478.784" y="736" name="top"/>
+  <outline>
+    <contour>
+      <point x="65" y="-14"/>
+      <point x="107" y="-14" type="curve" smooth="yes"/>
+      <point x="155.978" y="-14"/>
+      <point x="225.456" y="31.978"/>
+      <point x="273.807" y="67.908" type="curve"/>
+      <point x="266.191" y="34.122"/>
+      <point x="258.524" y="0.858"/>
+      <point x="250.769" y="-31" type="curve"/>
+      <point x="242.769" y="-64"/>
+      <point x="221.769" y="-99"/>
+      <point x="181.769" y="-97" type="curve"/>
+      <point x="142.769" y="-95" type="line"/>
+      <point x="123.769" y="-94"/>
+      <point x="86.769" y="-106"/>
+      <point x="86.769" y="-148" type="curve" smooth="yes"/>
+      <point x="86.769" y="-175"/>
+      <point x="102.769" y="-188"/>
+      <point x="130.769" y="-188" type="curve" smooth="yes"/>
+      <point x="201.769" y="-188"/>
+      <point x="261.769" y="-105"/>
+      <point x="297.769" y="-36" type="curve"/>
+      <point x="365.973" y="94.644"/>
+      <point x="405.57" y="285.269"/>
+      <point x="436.063" y="410" type="curve"/>
+      <point x="439.711" y="425" type="line"/>
+      <point x="444.94" y="425" type="line"/>
+      <point x="444.94" y="446.499" type="line"/>
+      <point x="454.304" y="485" type="line"/>
+      <point x="480.721" y="582.943"/>
+      <point x="506.824" y="659"/>
+      <point x="542.769" y="659" type="curve" smooth="yes"/>
+      <point x="564.769" y="659"/>
+      <point x="582.769" y="632"/>
+      <point x="612.769" y="632" type="curve" smooth="yes"/>
+      <point x="639.769" y="632"/>
+      <point x="657.769" y="654"/>
+      <point x="657.769" y="677" type="curve" smooth="yes"/>
+      <point x="657.769" y="701"/>
+      <point x="638.769" y="724"/>
+      <point x="600.769" y="724" type="curve" smooth="yes"/>
+      <point x="532.071" y="724"/>
+      <point x="432.479" y="650.976"/>
+      <point x="378.082" y="485" type="curve"/>
+      <point x="372.907" y="468" type="line"/>
+      <point x="241" y="468" type="line"/>
+      <point x="289" y="648" type="line"/>
+      <point x="202" y="648" type="line"/>
+      <point x="155" y="468" type="line"/>
+      <point x="89" y="468" type="line"/>
+      <point x="77" y="425" type="line"/>
+      <point x="143" y="425" type="line"/>
+      <point x="61" y="117" type="line"/>
+      <point x="55" y="95"/>
+      <point x="49" y="72"/>
+      <point x="49" y="51" type="curve" smooth="yes"/>
+      <point x="49" y="16"/>
+    </contour>
+    <contour>
+      <point x="147" y="117" type="curve"/>
+      <point x="229" y="425" type="line"/>
+      <point x="359.816" y="425" type="line"/>
+      <point x="355.25" y="410" type="line"/>
+      <point x="330.795" y="326.989"/>
+      <point x="307.15" y="217.507"/>
+      <point x="283.143" y="109.627" type="curve"/>
+      <point x="237.259" y="79.158"/>
+      <point x="176.497" y="48"/>
+      <point x="148" y="48" type="curve" smooth="yes"/>
+      <point x="138" y="48"/>
+      <point x="137" y="57"/>
+      <point x="137" y="62" type="curve" smooth="yes"/>
+      <point x="137" y="74"/>
+      <point x="142" y="98"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native t and phonetic right body with a shared43-unit crossbar connection; counters and new internal spacing remain initial review items.</string>
+          <key>donor</key>
+          <string>('t', 643)</string>
+          <key>status</key>
+          <string>initial shared-body construction; anatomy/counter/joins and context review pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native t foot lengthened as one continuous rounded lower connection into the esh upright, following STEP/Gentium; original t upper body and full esh head/descender retained.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

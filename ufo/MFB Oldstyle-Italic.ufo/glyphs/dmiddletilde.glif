@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dmiddletilde" format="2">
+  <advance width="603"/>
+  <unicode hex="1D6D"/>
+  <anchor x="153.753" y="-17" name="attachcedilla"/>
+  <anchor x="202.985" y="0" name="bottom"/>
+  <anchor x="267.561" y="241" name="center"/>
+  <anchor x="202.985" y="0" name="commaaccentbelow"/>
+  <anchor x="155" y="0" name="dotbelow"/>
+  <anchor x="354.323" y="0" name="ogonek"/>
+  <anchor x="341.8" y="0" name="palatalhook"/>
+  <anchor x="341.8" y="0" name="retroflexhook"/>
+  <anchor x="529" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="69" y="-14"/>
+      <point x="139" y="-14" type="curve" smooth="yes"/>
+      <point x="207" y="-14"/>
+      <point x="255" y="41"/>
+      <point x="287" y="94" type="curve"/>
+      <point x="286" y="83"/>
+      <point x="284" y="65"/>
+      <point x="284" y="55" type="curve" smooth="yes"/>
+      <point x="284" y="22"/>
+      <point x="307" y="-8"/>
+      <point x="340" y="-8" type="curve" smooth="yes"/>
+      <point x="401" y="-8"/>
+      <point x="462" y="94"/>
+      <point x="493" y="142" type="curve"/>
+      <point x="462" y="163" type="line"/>
+      <point x="438" y="129"/>
+      <point x="387" y="58"/>
+      <point x="370" y="58" type="curve" smooth="yes"/>
+      <point x="365" y="58"/>
+      <point x="363" y="63"/>
+      <point x="363" y="70" type="curve" smooth="yes"/>
+      <point x="363" y="79"/>
+      <point x="367" y="95"/>
+      <point x="374" y="121" type="curve"/>
+      <point x="479.765" y="515.509" type="line"/>
+      <point x="486.836" y="513.348"/>
+      <point x="493.361" y="512"/>
+      <point x="498.893" y="512" type="curve" smooth="yes"/>
+      <point x="534.645" y="512"/>
+      <point x="572.141" y="569.4"/>
+      <point x="578.245" y="577.8" type="curve"/>
+      <point x="552.957" y="585.5" type="line"/>
+      <point x="541.621" y="572.2"/>
+      <point x="531.157" y="555.4"/>
+      <point x="515.461" y="555.4" type="curve" smooth="yes"/>
+      <point x="509.367" y="555.4"/>
+      <point x="501.256" y="557.878"/>
+      <point x="492.095" y="561.503" type="curve"/>
+      <point x="537" y="729" type="line"/>
+      <point x="361" y="692" type="line"/>
+      <point x="353" y="664" type="line"/>
+      <point x="413" y="657"/>
+      <point x="419" y="649"/>
+      <point x="419" y="623" type="curve" smooth="yes"/>
+      <point x="419" y="615.744"/>
+      <point x="418.473" y="611.647"/>
+      <point x="412.836" y="589.695" type="curve"/>
+      <point x="379.932" y="589.175"/>
+      <point x="349.681" y="546.164"/>
+      <point x="333.213" y="523.9" type="curve"/>
+      <point x="358.501" y="516.2" type="line"/>
+      <point x="372.453" y="533"/>
+      <point x="383.789" y="546.3"/>
+      <point x="396.869" y="546.3" type="curve" smooth="yes"/>
+      <point x="398.211" y="546.3"/>
+      <point x="399.687" y="546.159"/>
+      <point x="401.279" y="545.895" type="curve"/>
+      <point x="376" y="452" type="line"/>
+      <point x="359" y="466"/>
+      <point x="337" y="482"/>
+      <point x="300" y="482" type="curve" smooth="yes"/>
+      <point x="166" y="482"/>
+      <point x="24" y="277"/>
+      <point x="24" y="128" type="curve" smooth="yes"/>
+      <point x="24" y="44"/>
+    </contour>
+    <contour>
+      <point x="227" y="37"/>
+      <point x="162" y="37" type="curve" smooth="yes"/>
+      <point x="123" y="37"/>
+      <point x="117" y="77"/>
+      <point x="117" y="106" type="curve" smooth="yes"/>
+      <point x="117" y="174"/>
+      <point x="149" y="273"/>
+      <point x="178" y="331" type="curve" smooth="yes"/>
+      <point x="196" y="367"/>
+      <point x="240" y="441"/>
+      <point x="301" y="441" type="curve" smooth="yes"/>
+      <point x="332" y="441"/>
+      <point x="348" y="422"/>
+      <point x="348" y="380" type="curve" smooth="yes"/>
+      <point x="348" y="340"/>
+      <point x="333" y="275"/>
+      <point x="307" y="218" type="curve"/>
+      <point x="274" y="146"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic tilde through measured body ink at full accent weight; authored body remains exact outside crossing.</string>
+          <key>donor</key>
+          <string>d</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

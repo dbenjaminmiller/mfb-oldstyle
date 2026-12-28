@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="shha-cy.sc" format="2">
+  <advance width="584"/>
+  <anchor x="294" y="0" name="bottom"/>
+  <anchor x="294" y="250" name="center"/>
+  <anchor x="294" y="0" name="dotbelow"/>
+  <anchor x="294" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="373.296" y="220.729" type="curve" smooth="yes"/>
+      <point x="373.296" y="64.038" type="line" smooth="yes"/>
+      <point x="373.296" y="40"/>
+      <point x="359" y="31.855"/>
+      <point x="335.139" y="31.855" type="curve"/>
+      <point x="322.718" y="31.855" type="line"/>
+      <point x="322.718" y="-2.5" type="line"/>
+      <point x="555.432" y="-2.5" type="line"/>
+      <point x="555.432" y="31.855" type="line"/>
+      <point x="536.002" y="31.855" type="line"/>
+      <point x="511" y="31.855"/>
+      <point x="498.558" y="40"/>
+      <point x="498.558" y="66.1" type="curve" smooth="yes"/>
+      <point x="498.558" y="224.853" type="line" smooth="yes"/>
+      <point x="498.558" y="271.053"/>
+      <point x="484.244" y="303.829"/>
+      <point x="454.968" y="324.054" type="curve"/>
+      <point x="441.469" y="332.98"/>
+      <point x="409.172" y="336.727"/>
+      <point x="355.747" y="336.727" type="curve" smooth="yes"/>
+      <point x="328.976" y="336.727"/>
+      <point x="302.289" y="332.003"/>
+      <point x="275.754" y="322.572" type="curve"/>
+      <point x="250.226" y="313.405"/>
+      <point x="233.591" y="306.021"/>
+      <point x="226.202" y="300.845" type="curve"/>
+      <point x="226.202" y="401" type="line" smooth="yes"/>
+      <point x="226.202" y="456.395"/>
+      <point x="242.057" y="459.31"/>
+      <point x="265.334" y="459.31" type="curve" smooth="yes"/>
+      <point x="306.806" y="459.31" type="line"/>
+      <point x="306.806" y="501" type="line"/>
+      <point x="20.99" y="501" type="line"/>
+      <point x="20.99" y="459.303" type="line"/>
+      <point x="60.99" y="459.303" type="line" smooth="yes"/>
+      <point x="82.855" y="459.303"/>
+      <point x="98.969" y="456.239"/>
+      <point x="98.969" y="401" type="curve" smooth="yes"/>
+      <point x="98.969" y="66.1" type="line" smooth="yes"/>
+      <point x="98.969" y="40"/>
+      <point x="82" y="31.855"/>
+      <point x="64.11" y="31.855" type="curve"/>
+      <point x="36.004" y="31.855" type="line"/>
+      <point x="36.004" y="-2.5" type="line"/>
+      <point x="274.459" y="-2.5" type="line"/>
+      <point x="274.459" y="31.855" type="line"/>
+      <point x="264.044" y="31.855" type="line"/>
+      <point x="240" y="31.855"/>
+      <point x="224.334" y="40"/>
+      <point x="224.334" y="66.1" type="curve" smooth="yes"/>
+      <point x="224.334" y="230.762" type="line"/>
+      <point x="244.63" y="267.985"/>
+      <point x="277.186" y="285.71"/>
+      <point x="324.836" y="285.71" type="curve" smooth="yes"/>
+      <point x="347.251" y="285.71"/>
+      <point x="362.179" y="280.091"/>
+      <point x="369.462" y="268.891" type="curve"/>
+      <point x="372.147" y="264.521"/>
+      <point x="373.296" y="248.631"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>uppercase</key>
+          <string>04BA</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>shha-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="EthSmall" format="2">
+  <advance width="602"/>
+  <unicode hex="1D06"/>
+  <anchor x="298" y="-3" name="attachcedilla"/>
+  <anchor x="298" y="234" name="center"/>
+  <anchor x="298" y="0" name="commaaccentbelow"/>
+  <anchor x="298" y="0" name="dotbelow"/>
+  <anchor x="297" y="0" name="ogonek"/>
+  <anchor x="174.404" y="-0.718" name="palatalhook"/>
+  <anchor x="174.468" y="-0.718" name="retroflexhook"/>
+  <anchor x="298" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="38.8" y="265.359" type="line"/>
+      <point x="38.8" y="223.192" type="line"/>
+      <point x="114.183" y="223.192" type="line"/>
+      <point x="114.183" y="92.479" type="line" smooth="yes"/>
+      <point x="114.183" y="41.733"/>
+      <point x="99.436" y="39.062"/>
+      <point x="78.53" y="39.062" type="curve" smooth="yes"/>
+      <point x="38.8" y="39.062" type="line"/>
+      <point x="38.8" y="0" type="line"/>
+      <point x="281.26" y="0" type="line" smooth="yes"/>
+      <point x="429.121" y="0"/>
+      <point x="563.166" y="82.839"/>
+      <point x="563.166" y="241.006" type="curve" smooth="yes"/>
+      <point x="563.166" y="405.176"/>
+      <point x="420.574" y="468"/>
+      <point x="279.32" y="468" type="curve" smooth="yes"/>
+      <point x="38.8" y="468" type="line"/>
+      <point x="38.8" y="428.937" type="line"/>
+      <point x="78.53" y="428.937" type="line" smooth="yes"/>
+      <point x="99.364" y="428.937"/>
+      <point x="114.155" y="426.22"/>
+      <point x="114.155" y="374.587" type="curve" smooth="yes"/>
+      <point x="114.155" y="265.359" type="line"/>
+    </contour>
+    <contour>
+      <point x="236.93" y="47.04"/>
+      <point x="236.93" y="79.401" type="curve" smooth="yes"/>
+      <point x="236.93" y="223.192" type="line"/>
+      <point x="333.682" y="223.192" type="line"/>
+      <point x="333.682" y="265.359" type="line"/>
+      <point x="236.202" y="265.359" type="line"/>
+      <point x="236.202" y="394.204" type="line" smooth="yes"/>
+      <point x="236.202" y="418.869"/>
+      <point x="239.9" y="427.058"/>
+      <point x="276.41" y="427.058" type="curve" smooth="yes"/>
+      <point x="362.686" y="427.058"/>
+      <point x="428.659" y="394.13"/>
+      <point x="428.659" y="235.401" type="curve" smooth="yes"/>
+      <point x="428.659" y="124.108"/>
+      <point x="398.519" y="41.918"/>
+      <point x="268.65" y="41.918" type="curve" smooth="yes"/>
+      <point x="242.211" y="41.918"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; eth.sc</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>EthSmall</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

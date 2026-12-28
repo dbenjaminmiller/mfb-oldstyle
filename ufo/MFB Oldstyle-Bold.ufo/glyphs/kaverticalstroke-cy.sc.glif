@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kaverticalstroke-cy.sc" format="2">
+  <advance width="595"/>
+  <anchor x="317.755" y="0" name="bottom"/>
+  <anchor x="317.755" y="250" name="center"/>
+  <anchor x="317.755" y="0" name="dotbelow"/>
+  <anchor x="317.755" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="93" y="45"/>
+      <point x="40" y="43" type="curve"/>
+      <point x="40" y="0" type="line"/>
+      <point x="299" y="0" type="line"/>
+      <point x="299" y="43" type="line"/>
+      <point x="246" y="45"/>
+      <point x="234" y="43"/>
+      <point x="234" y="97" type="curve" smooth="yes"/>
+      <point x="234" y="220.013" type="line"/>
+      <point x="267.237" y="242.365" type="line"/>
+      <point x="279.039" y="225.309" type="line"/>
+      <point x="279.039" y="102" type="line"/>
+      <point x="321.561" y="102" type="line"/>
+      <point x="321.561" y="163.857" type="line"/>
+      <point x="384.761" y="72.521" type="line"/>
+      <point x="392.19" y="61.784"/>
+      <point x="407.464" y="58.368"/>
+      <point x="407.464" y="53" type="curve" smooth="yes"/>
+      <point x="407.464" y="45.166"/>
+      <point x="400.489" y="41.792"/>
+      <point x="377.511" y="41.792" type="curve" smooth="yes"/>
+      <point x="348.411" y="41.792" type="line"/>
+      <point x="348.411" y="0" type="line"/>
+      <point x="595.511" y="0" type="line"/>
+      <point x="595.511" y="44.666" type="line"/>
+      <point x="559.963" y="44.666"/>
+      <point x="528.554" y="56.884"/>
+      <point x="514.662" y="84.285" type="curve"/>
+      <point x="364.048" y="324.709" type="line"/>
+      <point x="403.436" y="363.075" type="line" smooth="yes"/>
+      <point x="450.373" y="408.795"/>
+      <point x="463.326" y="454.207"/>
+      <point x="472.061" y="454.207" type="curve" smooth="yes"/>
+      <point x="483.568" y="454.207"/>
+      <point x="484.625" y="408.29"/>
+      <point x="525.611" y="408.29" type="curve" smooth="yes"/>
+      <point x="556.372" y="408.29"/>
+      <point x="583.15" y="430.857"/>
+      <point x="583.15" y="464.85" type="curve" smooth="yes"/>
+      <point x="583.15" y="495.967"/>
+      <point x="549.92" y="515"/>
+      <point x="512.011" y="515" type="curve" smooth="yes"/>
+      <point x="450.79" y="515"/>
+      <point x="391.102" y="417.454"/>
+      <point x="333.432" y="373.697" type="curve"/>
+      <point x="321.561" y="362.251" type="line"/>
+      <point x="321.561" y="408" type="line"/>
+      <point x="279.039" y="408" type="line"/>
+      <point x="279.039" y="321.249" type="line"/>
+      <point x="234" y="277.821" type="line"/>
+      <point x="234" y="419" type="line" smooth="yes"/>
+      <point x="234" y="467"/>
+      <point x="245" y="465"/>
+      <point x="299" y="467" type="curve"/>
+      <point x="299" y="510" type="line"/>
+      <point x="40" y="510" type="line"/>
+      <point x="40" y="467" type="line"/>
+      <point x="93" y="465"/>
+      <point x="104" y="467"/>
+      <point x="104" y="419" type="curve" smooth="yes"/>
+      <point x="104" y="97" type="line" smooth="yes"/>
+      <point x="104" y="43"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>uppercase</key>
+          <string>049C</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Extended Cyrillic construction replayed on native 83-unit small-cap anatomy.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>kaverticalstroke-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

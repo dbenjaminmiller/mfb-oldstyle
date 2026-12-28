@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mSidewaysTurned" format="2">
+  <advance width="558"/>
+  <unicode hex="1D1F"/>
+  <anchor x="279" y="690" name="top"/>
+  <anchor x="279" y="-132" name="bottom"/>
+  <anchor x="279" y="-132" name="dotbelow"/>
+  <anchor x="279" y="234" name="center"/>
+  <anchor x="58.8" y="-133" name="palatalhook"/>
+  <anchor x="58.8" y="-133" name="retroflexhook"/>
+  <anchor x="279" y="-132" name="commaaccentbelow"/>
+  <anchor x="60.693" y="-149.5" name="attachcedilla"/>
+  <anchor x="61.089" y="-132.5" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="74" y="552.5"/>
+      <point x="74" y="606.5" type="curve" smooth="yes"/>
+      <point x="74" y="614.5" type="line"/>
+      <point x="34" y="614.5" type="line"/>
+      <point x="34" y="402.5" type="line"/>
+      <point x="74" y="402.5" type="line"/>
+      <point x="74" y="456.5"/>
+      <point x="92" y="463.5"/>
+      <point x="138" y="463.5" type="curve" smooth="yes"/>
+      <point x="393" y="463.5" type="line"/>
+      <point x="433" y="422.5"/>
+      <point x="459" y="380.5"/>
+      <point x="459" y="343.5" type="curve" smooth="yes"/>
+      <point x="459" y="305.5"/>
+      <point x="435" y="272.5"/>
+      <point x="356" y="272.5" type="curve" smooth="yes"/>
+      <point x="132" y="272.5" type="line" smooth="yes"/>
+      <point x="93" y="272.5"/>
+      <point x="74" y="277.5"/>
+      <point x="74" y="331.5" type="curve" smooth="yes"/>
+      <point x="74" y="333.5" type="line"/>
+      <point x="34" y="333.5" type="line"/>
+      <point x="34" y="127.5" type="line"/>
+      <point x="74" y="127.5" type="line"/>
+      <point x="74" y="181.5"/>
+      <point x="87" y="189.5"/>
+      <point x="132" y="189.5" type="curve" smooth="yes"/>
+      <point x="392" y="189.5" type="line"/>
+      <point x="430" y="151.5"/>
+      <point x="459" y="112.5"/>
+      <point x="459" y="70.5" type="curve" smooth="yes"/>
+      <point x="459" y="32.5"/>
+      <point x="436" y="-1.5"/>
+      <point x="353" y="-1.5" type="curve" smooth="yes"/>
+      <point x="132" y="-1.5" type="line" smooth="yes"/>
+      <point x="93" y="-1.5"/>
+      <point x="74" y="4.5"/>
+      <point x="74" y="58.5" type="curve" smooth="yes"/>
+      <point x="74" y="60.5" type="line"/>
+      <point x="34" y="60.5" type="line"/>
+      <point x="34" y="-146.5" type="line"/>
+      <point x="74" y="-146.5" type="line"/>
+      <point x="74" y="-92.5"/>
+      <point x="87" y="-84.5"/>
+      <point x="132" y="-84.5" type="curve" smooth="yes"/>
+      <point x="368" y="-84.5" type="line" smooth="yes"/>
+      <point x="476" y="-84.5"/>
+      <point x="516" y="-29.5"/>
+      <point x="516" y="39.5" type="curve" smooth="yes"/>
+      <point x="516" y="97.5"/>
+      <point x="488" y="148.5"/>
+      <point x="431" y="195.5" type="curve"/>
+      <point x="467" y="210.5"/>
+      <point x="516" y="244.5"/>
+      <point x="516" y="315.5" type="curve" smooth="yes"/>
+      <point x="516" y="367.5"/>
+      <point x="489" y="419.5"/>
+      <point x="437" y="463.5" type="curve"/>
+      <point x="524" y="463.5" type="line"/>
+      <point x="476" y="614.5" type="line"/>
+      <point x="446" y="614.5" type="line"/>
+      <point x="437" y="556.5"/>
+      <point x="433" y="546.5"/>
+      <point x="371" y="546.5" type="curve" smooth="yes"/>
+      <point x="132" y="546.5" type="line" smooth="yes"/>
+      <point x="93" y="546.5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native donor rotated sideways; its original stem widths and characteristic stress are retained.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

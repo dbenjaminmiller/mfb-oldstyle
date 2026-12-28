@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kahook-cy" format="2">
+  <advance width="596"/>
+  <unicode hex="04C4"/>
+  <anchor x="171.141" y="-148.8" name="bottom"/>
+  <anchor x="274.784" y="238" name="center"/>
+  <anchor x="110" y="-154" name="dotbelow"/>
+  <anchor x="464" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="123" y="282"/>
+      <point x="101" y="213" type="curve" smooth="yes"/>
+      <point x="33.087" y="0" type="line"/>
+      <point x="157.957" y="0" type="line"/>
+      <point x="217" y="185" type="line"/>
+      <point x="243" y="194"/>
+      <point x="271" y="213"/>
+      <point x="291" y="236" type="curve"/>
+      <point x="304.776" y="136"/>
+      <point x="332.817" y="30.8"/>
+      <point x="313.953" y="-39.6" type="curve" smooth="yes"/>
+      <point x="300.984" y="-88"/>
+      <point x="262.403" y="-117.04"/>
+      <point x="224.563" y="-117.04" type="curve" smooth="yes"/>
+      <point x="196.403" y="-117.04"/>
+      <point x="222.1" y="-70.4"/>
+      <point x="178.1" y="-70.4" type="curve" smooth="yes"/>
+      <point x="151.7" y="-70.4"/>
+      <point x="129.62" y="-87.12"/>
+      <point x="123.018" y="-111.76" type="curve" smooth="yes"/>
+      <point x="115.237" y="-140.8"/>
+      <point x="138.382" y="-162.8"/>
+      <point x="182.382" y="-162.8" type="curve" smooth="yes"/>
+      <point x="298.542" y="-162.8"/>
+      <point x="383.159" y="-92.4"/>
+      <point x="400.844" y="-26.4" type="curve" smooth="yes"/>
+      <point x="424.424" y="61.6"/>
+      <point x="407.385" y="182"/>
+      <point x="392" y="282" type="curve"/>
+      <point x="435" y="352"/>
+      <point x="466" y="373"/>
+      <point x="505" y="373" type="curve" smooth="yes"/>
+      <point x="565" y="373"/>
+      <point x="611" y="395"/>
+      <point x="611" y="436.782" type="curve" smooth="yes"/>
+      <point x="611" y="470.452"/>
+      <point x="585.484" y="490"/>
+      <point x="540.242" y="490" type="curve" smooth="yes"/>
+      <point x="484.488" y="490"/>
+      <point x="449.873" y="446.35"/>
+      <point x="361.01" y="338.995" type="curve" smooth="yes"/>
+      <point x="317.356" y="286.257"/>
+      <point x="272.339" y="254.805"/>
+      <point x="235.897" y="240.389" type="curve"/>
+      <point x="264.821" y="321.395"/>
+      <point x="299" y="406.517"/>
+      <point x="299" y="443" type="curve" smooth="yes"/>
+      <point x="299" y="475"/>
+      <point x="255" y="490"/>
+      <point x="219" y="490" type="curve" smooth="yes"/>
+      <point x="146" y="490"/>
+      <point x="66" y="394"/>
+      <point x="13" y="324" type="curve"/>
+      <point x="58" y="300" type="line"/>
+      <point x="90" y="341"/>
+      <point x="153" y="423"/>
+      <point x="172" y="423" type="curve" smooth="yes"/>
+      <point x="175" y="423"/>
+      <point x="179" y="420"/>
+      <point x="179" y="418" type="curve" smooth="yes"/>
+      <point x="179" y="404"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>ka-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04C4</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>ka-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>kahook-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

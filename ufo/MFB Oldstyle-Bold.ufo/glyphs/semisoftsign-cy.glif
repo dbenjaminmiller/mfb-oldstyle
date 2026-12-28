@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="semisoftsign-cy" format="2">
+  <advance width="588"/>
+  <unicode hex="048D"/>
+  <anchor x="284" y="0" name="bottom"/>
+  <anchor x="284" y="238" name="center"/>
+  <anchor x="284" y="0" name="dotbelow"/>
+  <anchor x="272" y="642" name="top"/>
+  <outline>
+    <contour>
+      <point x="545.709" y="67.94"/>
+      <point x="545.709" y="131.114" type="curve" smooth="yes"/>
+      <point x="545.709" y="228.595"/>
+      <point x="424.676" y="274.469"/>
+      <point x="276.747" y="274.469" type="curve" smooth="yes"/>
+      <point x="236.093" y="274.469" type="line"/>
+      <point x="236.093" y="339.709" type="line"/>
+      <point x="236.093" y="424.128" type="line"/>
+      <point x="357" y="424.128" type="line"/>
+      <point x="357" y="468.893" type="line"/>
+      <point x="239.925" y="468.893" type="line"/>
+      <point x="239.925" y="566.303" type="line"/>
+      <point x="107.797" y="566.303" type="line"/>
+      <point x="107.797" y="468.893" type="line"/>
+      <point x="30" y="468.893" type="line"/>
+      <point x="30" y="424.128" type="line"/>
+      <point x="111.841" y="424.128" type="line"/>
+      <point x="111.841" y="339.709" type="line"/>
+      <point x="111.841" y="94.06" type="line" smooth="yes"/>
+      <point x="111.841" y="43.238"/>
+      <point x="90.623" y="40.563"/>
+      <point x="64.478" y="40.563" type="curve" smooth="yes"/>
+      <point x="44.17" y="40.563" type="line"/>
+      <point x="44.17" y="0" type="line"/>
+      <point x="298.518" y="0" type="line" smooth="yes"/>
+      <point x="335.364" y="0"/>
+      <point x="391.504" y="7.205"/>
+      <point x="471.251" y="25.103" type="curve"/>
+      <point x="511.88" y="34.744"/>
+    </contour>
+    <contour>
+      <point x="375.589" y="47.104"/>
+      <point x="280.729" y="47.104" type="curve" smooth="yes"/>
+      <point x="247.175" y="47.104"/>
+      <point x="235.991" y="52.739"/>
+      <point x="235.991" y="94.06" type="curve" smooth="yes"/>
+      <point x="235.991" y="229.322" type="line"/>
+      <point x="274.57" y="229.322" type="line" smooth="yes"/>
+      <point x="346.458" y="229.322"/>
+      <point x="406.104" y="218.735"/>
+      <point x="406.104" y="131.114" type="curve" smooth="yes"/>
+      <point x="406.104" y="70.186"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>softsign-cy</string>
+          <key>recipe</key>
+          <string>Semisoft sign: native soft-sign bowl with raised, crossed left upright; old top serif removed.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Semisoft sign: native soft-sign bowl with raised, crossed left upright; old top serif removed.</string>
+          <key>donor</key>
+          <string>softsign-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>semisoftsign-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

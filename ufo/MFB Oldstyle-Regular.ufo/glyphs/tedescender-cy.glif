@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tedescender-cy" format="2">
+  <advance width="461"/>
+  <unicode hex="04AD"/>
+  <anchor x="230.375" y="558" name="top"/>
+  <anchor x="230.375" y="-66" name="bottom"/>
+  <anchor x="230.375" y="-66" name="dotbelow"/>
+  <anchor x="230.375" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="163.93" y="37.365"/>
+      <point x="131.92" y="37.365" type="curve" smooth="yes"/>
+      <point x="116.4" y="37.365" type="line"/>
+      <point x="116.4" y="0" type="line"/>
+      <point x="253" y="0" type="line" smooth="yes"/>
+      <point x="303" y="0"/>
+      <point x="321" y="-30"/>
+      <point x="344" y="-80" type="curve"/>
+      <point x="374" y="-80" type="line"/>
+      <point x="349" y="42" type="line"/>
+      <point x="293.592" y="42" type="line"/>
+      <point x="279.744" y="47.99"/>
+      <point x="270.63" y="61.62"/>
+      <point x="270.63" y="92.479" type="curve" smooth="yes"/>
+      <point x="270.63" y="397.94" type="line" smooth="yes"/>
+      <point x="270.63" y="426.898"/>
+      <point x="273.54" y="430.635"/>
+      <point x="291" y="430.635" type="curve" smooth="yes"/>
+      <point x="348.23" y="430.635"/>
+      <point x="385.09" y="388.599"/>
+      <point x="425.83" y="330.683" type="curve"/>
+      <point x="460.75" y="344.695" type="line"/>
+      <point x="421.95" y="468" type="line"/>
+      <point x="38.8" y="468" type="line"/>
+      <point x="0" y="344.695" type="line"/>
+      <point x="34.92" y="330.683" type="line"/>
+      <point x="75.66" y="388.599"/>
+      <point x="112.52" y="430.635"/>
+      <point x="169.75" y="430.635" type="curve" smooth="yes"/>
+      <point x="186.24" y="430.635"/>
+      <point x="190.12" y="426.898"/>
+      <point x="190.12" y="397.94" type="curve" smooth="yes"/>
+      <point x="190.12" y="92.479" type="line" smooth="yes"/>
+      <point x="190.12" y="40.168"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>te-cy</string>
+          <key>recipe</key>
+          <string>Native Cyrillic base with a bracketed short right descender; native baseline serif retained.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Cyrillic base with a bracketed short right descender; native baseline serif retained.</string>
+          <key>donor</key>
+          <string>te-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

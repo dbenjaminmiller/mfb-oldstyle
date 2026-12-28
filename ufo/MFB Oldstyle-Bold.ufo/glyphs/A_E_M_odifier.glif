@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AEModifier" format="2">
+  <advance width="680"/>
+  <unicode hex="1D2D"/>
+  <anchor x="340" y="0" name="dotbelow"/>
+  <anchor x="340" y="800" name="top"/>
+  <outline>
+    <contour>
+      <point x="69.95" y="353.95"/>
+      <point x="36.95" y="350.65" type="curve"/>
+      <point x="36.95" y="327" type="line"/>
+      <point x="178.85" y="327" type="line"/>
+      <point x="178.85" y="350.65" type="line"/>
+      <point x="137.6" y="350.65"/>
+      <point x="130.45" y="360.55"/>
+      <point x="130.45" y="371.55" type="curve" smooth="yes"/>
+      <point x="130.45" y="376.5"/>
+      <point x="132.1" y="379.25"/>
+      <point x="140.9" y="393.55" type="curve"/>
+      <point x="183.8" y="463.4" type="line"/>
+      <point x="336.7" y="463.4" type="line"/>
+      <point x="336.7" y="399.05" type="line" smooth="yes"/>
+      <point x="336.7" y="362.75"/>
+      <point x="335.6" y="352.3"/>
+      <point x="285" y="350.65" type="curve"/>
+      <point x="285" y="327" type="line"/>
+      <point x="611.7" y="327" type="line"/>
+      <point x="643.05" y="434.25" type="line"/>
+      <point x="621.6" y="446.35" type="line"/>
+      <point x="585.85" y="397.95"/>
+      <point x="537.45" y="352.3"/>
+      <point x="462.1" y="352.3" type="curve" smooth="yes"/>
+      <point x="426.9" y="352.3"/>
+      <point x="422.5" y="362.2"/>
+      <point x="422.5" y="410.6" type="curve" smooth="yes"/>
+      <point x="422.5" y="515.65" type="line"/>
+      <point x="483.55" y="515.65"/>
+      <point x="514.9" y="505.2"/>
+      <point x="520.95" y="446.35" type="curve"/>
+      <point x="545.7" y="446.35" type="line"/>
+      <point x="545.7" y="606.95" type="line"/>
+      <point x="520.95" y="606.95" type="line"/>
+      <point x="503.9" y="548.65"/>
+      <point x="483.55" y="543.7"/>
+      <point x="422.5" y="543.7" type="curve"/>
+      <point x="422.5" y="648.75" type="line" smooth="yes"/>
+      <point x="422.5" y="685.6"/>
+      <point x="430.2" y="694.4"/>
+      <point x="463.2" y="694.4" type="curve" smooth="yes"/>
+      <point x="541.3" y="694.4"/>
+      <point x="582" y="644.35"/>
+      <point x="611.7" y="603.1" type="curve"/>
+      <point x="633.15" y="615.2" type="line"/>
+      <point x="604" y="723.55" type="line"/>
+      <point x="253.65" y="723.55" type="line"/>
+      <point x="253.65" y="699.9" type="line"/>
+      <point x="288.85" y="699.9"/>
+      <point x="299.85" y="699.35"/>
+      <point x="299.85" y="689.45" type="curve" smooth="yes"/>
+      <point x="299.85" y="683.95"/>
+      <point x="296.55" y="676.8"/>
+      <point x="292.7" y="671.3" type="curve"/>
+      <point x="112.85" y="405.65" type="line"/>
+      <point x="95.25" y="379.8"/>
+    </contour>
+    <contour>
+      <point x="203.05" y="491.45" type="line"/>
+      <point x="336.7" y="691.65" type="line"/>
+      <point x="336.7" y="491.45" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+00C6 body, 0.55 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>AE</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

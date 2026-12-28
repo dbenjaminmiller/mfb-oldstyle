@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaT3.147" format="2">
+  <advance width="290"/>
+  <outline>
+    <contour>
+      <point x="44" y="753" type="line"/>
+      <point x="44" y="-209" type="line"/>
+      <point x="86" y="-209" type="line"/>
+      <point x="86" y="753" type="line"/>
+    </contour>
+    <contour>
+      <point x="204" y="753" type="line"/>
+      <point x="204" y="-209" type="line"/>
+      <point x="246" y="-209" type="line"/>
+      <point x="246" y="753" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.aux</key>
+        <dict>
+          <key>identity</key>
+          <string>T3:147</string>
+          <key>legacy_name</key>
+          <string>uni2551</string>
+          <key>native_donor</key>
+          <string>native bar weight</string>
+          <key>status</key>
+          <string>initial source drawing; no native compilation or acceptance</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

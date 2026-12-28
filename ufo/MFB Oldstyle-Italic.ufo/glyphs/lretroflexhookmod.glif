@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lretroflexhookmod" format="2">
+  <advance width="285"/>
+  <unicode hex="1DA9"/>
+  <anchor x="20.489" y="170.9" name="dotbelow"/>
+  <anchor x="369" y="852" name="top"/>
+  <outline>
+    <contour>
+      <point x="167.9" y="763.8"/>
+      <point x="156" y="719" type="curve"/>
+      <point x="90.2" y="472.6" type="line"/>
+      <point x="83.9" y="449.5" type="line"/>
+      <point x="51" y="327" type="line"/>
+      <point x="43.3" y="298.3"/>
+      <point x="37" y="272.4"/>
+      <point x="37" y="249.3" type="curve" smooth="yes"/>
+      <point x="37" y="207.3"/>
+      <point x="58.7" y="174.4"/>
+      <point x="104.2" y="174.4" type="curve" smooth="yes"/>
+      <point x="146.2" y="174.4"/>
+      <point x="184.7" y="200.3"/>
+      <point x="184.7" y="231.1" type="curve" smooth="yes"/>
+      <point x="184.7" y="245.1"/>
+      <point x="175.6" y="254.9"/>
+      <point x="161.6" y="254.9" type="curve" smooth="yes"/>
+      <point x="137.8" y="254.9"/>
+      <point x="128.7" y="208"/>
+      <point x="107" y="208" type="curve" smooth="yes"/>
+      <point x="95.8" y="208"/>
+      <point x="88.8" y="217.1"/>
+      <point x="88.8" y="232.5" type="curve" smooth="yes"/>
+      <point x="88.8" y="254.9"/>
+      <point x="102.1" y="292.7"/>
+      <point x="111.2" y="327" type="curve"/>
+      <point x="144.1" y="449.5" type="line"/>
+      <point x="145.5" y="453.7" type="line"/>
+      <point x="248.4" y="837.3" type="line"/>
+      <point x="132.2" y="816.3" type="line"/>
+      <point x="126.6" y="796" type="line"/>
+      <point x="153.2" y="793.9"/>
+      <point x="167.9" y="789.7"/>
+      <point x="167.9" y="770.8" type="curve" smooth="yes"/>
+      <point x="167.9" y="768.7" type="line" smooth="yes"/>
+      <point x="167.9" y="765.2"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+026D, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>lhookretroflex</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Live repaired U+026D body at.70 with5-unit optical compensation,baseline327; obsolete first-draft topology removed.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

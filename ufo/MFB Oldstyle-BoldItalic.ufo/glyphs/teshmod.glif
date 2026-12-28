@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="teshmod" format="2">
+  <advance width="571"/>
+  <unicode hex="107AE"/>
+  <anchor x="92" y="200" name="dotbelow"/>
+  <anchor x="459" y="850" name="top"/>
+  <outline>
+    <contour>
+      <point x="54.278" y="317.2"/>
+      <point x="99.078" y="317.2" type="curve" smooth="yes"/>
+      <point x="133.542" y="317.2"/>
+      <point x="192.858" y="349.721"/>
+      <point x="230.439" y="374.928" type="curve"/>
+      <point x="202.319" y="275.2" type="line"/>
+      <point x="200.219" y="267.5"/>
+      <point x="195.319" y="249.3"/>
+      <point x="192.519" y="249.3" type="curve" smooth="yes"/>
+      <point x="185.519" y="249.3"/>
+      <point x="175.019" y="271.7"/>
+      <point x="149.119" y="271.7" type="curve" smooth="yes"/>
+      <point x="119.719" y="271.7"/>
+      <point x="105.019" y="250"/>
+      <point x="105.019" y="226.2" type="curve" smooth="yes"/>
+      <point x="105.019" y="204.5"/>
+      <point x="126.019" y="190.5"/>
+      <point x="159.619" y="190.5" type="curve" smooth="yes"/>
+      <point x="259.019" y="190.5"/>
+      <point x="300.567" y="315.8"/>
+      <point x="309.449" y="347.3" type="curve" smooth="yes"/>
+      <point x="363.925" y="540.5" type="line"/>
+      <point x="372.382" y="571.342"/>
+      <point x="379.071" y="601.831"/>
+      <point x="384.997" y="628.7" type="curve"/>
+      <point x="388.49" y="628.7" type="line"/>
+      <point x="388.49" y="644.449" type="line"/>
+      <point x="389.656" y="649.657"/>
+      <point x="390.798" y="654.683"/>
+      <point x="391.925" y="659.5" type="curve"/>
+      <point x="408.025" y="729.5"/>
+      <point x="424.825" y="784.8"/>
+      <point x="443.725" y="784.8" type="curve" smooth="yes"/>
+      <point x="457.025" y="784.8"/>
+      <point x="469.625" y="764.5"/>
+      <point x="492.025" y="764.5" type="curve" smooth="yes"/>
+      <point x="516.525" y="764.5"/>
+      <point x="534.025" y="786.2"/>
+      <point x="534.025" y="806.5" type="curve" smooth="yes"/>
+      <point x="534.025" y="822.6"/>
+      <point x="520.025" y="838"/>
+      <point x="485.025" y="838" type="curve" smooth="yes"/>
+      <point x="390.393" y="838"/>
+      <point x="342.28" y="750.13"/>
+      <point x="311.718" y="660.2" type="curve"/>
+      <point x="208.978" y="660.2" type="line"/>
+      <point x="243.278" y="785.5" type="line"/>
+      <point x="152.978" y="785.5" type="line"/>
+      <point x="117.978" y="660.2" type="line"/>
+      <point x="64.778" y="660.2" type="line"/>
+      <point x="54.978" y="628.7" type="line"/>
+      <point x="108.878" y="628.7" type="line"/>
+      <point x="47.278" y="411" type="line"/>
+      <point x="42.378" y="393.5"/>
+      <point x="36.778" y="373.2"/>
+      <point x="36.778" y="360.6" type="curve" smooth="yes"/>
+      <point x="36.778" y="337.5"/>
+    </contour>
+    <contour>
+      <point x="135.478" y="397"/>
+      <point x="138.978" y="409.6" type="curve"/>
+      <point x="199.878" y="628.7" type="line"/>
+      <point x="301.669" y="628.7" type="line"/>
+      <point x="292.135" y="597.014"/>
+      <point x="284.385" y="566.333"/>
+      <point x="277.125" y="540.5" type="curve"/>
+      <point x="238.896" y="404.921" type="line"/>
+      <point x="203.253" y="385.478"/>
+      <point x="150.671" y="369"/>
+      <point x="130.578" y="369" type="curve" smooth="yes"/>
+      <point x="127.078" y="369"/>
+      <point x="124.978" y="371.1"/>
+      <point x="124.978" y="372.5" type="curve" smooth="yes"/>
+      <point x="124.978" y="380.9"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+02A7, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>tesh</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Live repaired U+02A7 body at.70 with5-unit optical compensation,baseline327; obsolete first-draft topology removed.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>tesh</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

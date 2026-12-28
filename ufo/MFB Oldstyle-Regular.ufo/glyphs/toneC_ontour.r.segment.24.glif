@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="toneContour.r.segment.24" format="2">
+  <advance width="277"/>
+  <anchor x="197.5" y="738" name="top"/>
+  <anchor x="197.5" y="0" name="bottom"/>
+  <anchor x="197.5" y="0" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="357.5" y="179.126"/>
+      <point x="357.5" y="191" type="curve" smooth="yes"/>
+      <point x="357.5" y="196.217"/>
+      <point x="355.642" y="201"/>
+      <point x="352.551" y="204.724" type="curve"/>
+      <point x="75.765" y="543.462" type="line"/>
+      <point x="75.649" y="543.604" type="line"/>
+      <point x="71.707" y="548.424"/>
+      <point x="65.713" y="551.5"/>
+      <point x="59" y="551.5" type="curve" smooth="yes"/>
+      <point x="47.126" y="551.5"/>
+      <point x="37.5" y="541.874"/>
+      <point x="37.5" y="530" type="curve" smooth="yes"/>
+      <point x="37.5" y="524.838"/>
+      <point x="39.319" y="520.102"/>
+      <point x="42.351" y="516.396" type="curve"/>
+      <point x="42.452" y="516.273" type="line"/>
+      <point x="319.237" y="177.536" type="line"/>
+      <point x="323.178" y="172.636"/>
+      <point x="329.223" y="169.5"/>
+      <point x="336" y="169.5" type="curve" smooth="yes"/>
+      <point x="347.874" y="169.5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Five native-weight Chao level-tone letters; common baseline and staff height721</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.contour-tone</key>
+        <dict>
+          <key>construction</key>
+          <string>Native43-unit contour and44-unit staff; contextual continuous segment.</string>
+          <key>review</key>
+          <string>Source proposal; optical and native checks required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

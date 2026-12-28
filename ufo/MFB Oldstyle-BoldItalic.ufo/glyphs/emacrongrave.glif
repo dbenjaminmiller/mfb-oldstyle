@@ -2,15 +2,17 @@
 <glyph name="emacrongrave" format="2">
   <advance width="476"/>
   <unicode hex="1E15"/>
+  <anchor x="133" y="-5" name="dotbelow"/>
+  <anchor x="558" y="913" name="top"/>
   <outline>
     <component base="e"/>
     <component base="macroncomb" xOffset="125"/>
-    <component base="gravecomb" xOffset="115" yOffset="188"/>
+    <component base="gravecomb" xOffset="118" yOffset="169"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

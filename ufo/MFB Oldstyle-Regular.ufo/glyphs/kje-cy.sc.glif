@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kje-cy.sc" format="2">
+  <advance width="531"/>
+  <anchor x="275" y="0" name="commaaccentbelow"/>
+  <anchor x="275" y="0" name="dotbelow"/>
+  <anchor x="283" y="726" name="top"/>
+  <anchor x="431" y="0" name="palatalhook"/>
+  <anchor x="431" y="0" name="retroflexhook"/>
+  <anchor x="275" y="0" name="bottom"/>
+  <anchor x="265.5" y="250.5" name="center"/>
+  <outline>
+    <component base="ka-cy.sc" identifier="72A57986"/>
+    <component base="acutecomb.sc" xOffset="213" identifier="1A1B22D1"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked Cyrillic small capital and native small-cap accent.</string>
+          <key>uppercase</key>
+          <string>040C</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked Cyrillic small capital and native small-cap accent.</string>
+          <key>donor</key>
+          <string>ka-cy.sc</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>1A1B22D1</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>72A57986</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

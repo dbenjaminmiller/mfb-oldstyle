@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lbar" format="2">
+  <advance width="658"/>
+  <unicode hex="023D"/>
+  <anchor x="350.5" y="0" name="bottom"/>
+  <anchor x="350.5" y="360.5" name="center"/>
+  <anchor x="350.5" y="0" name="commaaccentbelow"/>
+  <anchor x="350.5" y="0" name="dotbelow"/>
+  <anchor x="350.5" y="813" name="top"/>
+  <outline>
+    <contour>
+      <point x="123" y="46"/>
+      <point x="36" y="43" type="curve"/>
+      <point x="36" y="0" type="line"/>
+      <point x="606" y="0" type="line"/>
+      <point x="665" y="194" type="line"/>
+      <point x="631" y="214" type="line"/>
+      <point x="550" y="117"/>
+      <point x="466" y="43"/>
+      <point x="352" y="43" type="curve" smooth="yes"/>
+      <point x="280" y="43"/>
+      <point x="280" y="72"/>
+      <point x="280" y="131" type="curve" smooth="yes"/>
+      <point x="280" y="321" type="line"/>
+      <point x="368" y="321" type="line"/>
+      <point x="368" y="373" type="line"/>
+      <point x="280" y="373" type="line"/>
+      <point x="280" y="599" type="line" smooth="yes"/>
+      <point x="280" y="665"/>
+      <point x="294" y="675"/>
+      <point x="381" y="678" type="curve"/>
+      <point x="381" y="721" type="line"/>
+      <point x="36" y="721" type="line"/>
+      <point x="36" y="678" type="line"/>
+      <point x="122" y="675"/>
+      <point x="125" y="665"/>
+      <point x="125" y="599" type="curve" smooth="yes"/>
+      <point x="125" y="373" type="line"/>
+      <point x="37" y="373" type="line"/>
+      <point x="37" y="321" type="line"/>
+      <point x="125" y="321" type="line"/>
+      <point x="125" y="131" type="line" smooth="yes"/>
+      <point x="125" y="65"/>
+    </contour>
+  </outline>
+</glyph>

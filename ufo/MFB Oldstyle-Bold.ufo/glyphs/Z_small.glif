@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zsmall" format="2">
+  <advance width="488"/>
+  <unicode hex="1D22"/>
+  <anchor x="248" y="-3" name="attachcedilla"/>
+  <anchor x="248" y="234" name="center"/>
+  <anchor x="248" y="0" name="commaaccentbelow"/>
+  <anchor x="248" y="0" name="dotbelow"/>
+  <anchor x="358" y="0" name="ogonek"/>
+  <anchor x="217.659" y="-18.718" name="palatalhook"/>
+  <anchor x="217.723" y="-18.718" name="retroflexhook"/>
+  <anchor x="248" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="452.368" y="468" type="line"/>
+      <point x="106.335" y="468" type="line"/>
+      <point x="57.778" y="344.939" type="line"/>
+      <point x="103.462" y="324.165" type="line"/>
+      <point x="145.826" y="383.832"/>
+      <point x="192.277" y="429.006"/>
+      <point x="276.383" y="429.006" type="curve" smooth="yes"/>
+      <point x="304.086" y="429.006" type="line"/>
+      <point x="28.13" y="19.097" type="line"/>
+      <point x="35.672" y="0" type="line"/>
+      <point x="398.877" y="0" type="line"/>
+      <point x="449.355" y="131.487" type="line"/>
+      <point x="403.741" y="152.231" type="line"/>
+      <point x="356.792" y="83.154"/>
+      <point x="315.199" y="38.965"/>
+      <point x="210.423" y="38.965" type="curve" smooth="yes"/>
+      <point x="183.619" y="38.965" type="line"/>
+      <point x="459.847" y="449.72" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; z.sc</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Zsmall</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

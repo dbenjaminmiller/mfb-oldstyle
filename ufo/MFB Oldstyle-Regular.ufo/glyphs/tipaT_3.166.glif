@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tipaT3.166" format="2">
+  <advance width="422"/>
+  <anchor x="161.5" y="558" name="top"/>
+  <anchor x="161.5" y="-174" name="dotbelow"/>
+  <anchor x="161.5" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="135" y="482"/>
+      <point x="90" y="482" type="curve" smooth="yes"/>
+      <point x="53" y="482"/>
+      <point x="20" y="459"/>
+      <point x="20" y="423" type="curve" smooth="yes"/>
+      <point x="20" y="391"/>
+      <point x="45" y="370"/>
+      <point x="74" y="370" type="curve" smooth="yes"/>
+      <point x="118" y="370"/>
+      <point x="122" y="417"/>
+      <point x="137" y="417" type="curve" smooth="yes"/>
+      <point x="148" y="417"/>
+      <point x="159" y="388"/>
+      <point x="159" y="322" type="curve" smooth="yes"/>
+      <point x="159" y="-90" type="line" smooth="yes"/>
+      <point x="159" y="-129"/>
+      <point x="153" y="-148"/>
+      <point x="99" y="-148" type="curve" smooth="yes"/>
+      <point x="91" y="-148" type="line"/>
+      <point x="91" y="-188" type="line"/>
+      <point x="303" y="-188" type="line"/>
+      <point x="303" y="-148" type="line"/>
+      <point x="249" y="-148"/>
+      <point x="242" y="-135"/>
+      <point x="242" y="-90" type="curve" smooth="yes"/>
+      <point x="242" y="272" type="line" smooth="yes"/>
+      <point x="242" y="448"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.tex.named.letters</key>
+        <dict>
+          <key>encoding</key>
+          <string>T3</string>
+          <key>legacy_name</key>
+          <string>longilefthook</string>
+          <key>native_donor</key>
+          <string>native j upper hook + i foot; x-height to descender</string>
+          <key>slot</key>
+          <integer>166</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

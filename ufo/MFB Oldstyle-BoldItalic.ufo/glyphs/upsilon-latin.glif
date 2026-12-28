@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilon-latin" format="2">
+  <advance width="696"/>
+  <unicode hex="028A"/>
+  <anchor x="284.002" y="-16.775" name="attachcedilla"/>
+  <anchor x="292" y="-7" name="bottom"/>
+  <anchor x="327" y="245" name="center"/>
+  <anchor x="292" y="-7" name="commaaccentbelow"/>
+  <anchor x="225" y="-7" name="dotbelow"/>
+  <anchor x="319.002" y="0.225" name="ogonek"/>
+  <anchor x="259.668" y="-15.493" name="palatalhook"/>
+  <anchor x="260.075" y="-15.493" name="retroflexhook"/>
+  <anchor x="542" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="104.078" y="-14"/>
+      <point x="273.078" y="-14" type="curve" smooth="yes"/>
+      <point x="442.078" y="-14"/>
+      <point x="579.768" y="108"/>
+      <point x="615.941" y="243" type="curve" smooth="yes"/>
+      <point x="637.109" y="322"/>
+      <point x="604.846" y="377"/>
+      <point x="583.832" y="418" type="curve"/>
+      <point x="577.315" y="431"/>
+      <point x="598.53" y="443"/>
+      <point x="657.53" y="443" type="curve"/>
+      <point x="670.124" y="490" type="line"/>
+      <point x="462.124" y="490" type="line"/>
+      <point x="479.277" y="401"/>
+      <point x="489.841" y="321"/>
+      <point x="468.405" y="241" type="curve" smooth="yes"/>
+      <point x="438.662" y="130"/>
+      <point x="368.671" y="33"/>
+      <point x="285.671" y="33" type="curve" smooth="yes"/>
+      <point x="204.671" y="33"/>
+      <point x="194.126" y="128"/>
+      <point x="224.137" y="240" type="curve" smooth="yes"/>
+      <point x="245.573" y="320"/>
+      <point x="298.277" y="401"/>
+      <point x="365.124" y="490" type="curve"/>
+      <point x="157.124" y="490" type="line"/>
+      <point x="144.53" y="443" type="line"/>
+      <point x="208.53" y="443"/>
+      <point x="220.315" y="431"/>
+      <point x="206.832" y="418" type="curve"/>
+      <point x="162.846" y="377"/>
+      <point x="106.841" y="321"/>
+      <point x="85.405" y="241" type="curve" smooth="yes"/>
+      <point x="49.768" y="108"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic optical U bowl with separate inward horseshoe caps.</string>
+          <key>donor</key>
+          <string>u.sc</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>upsilon-latin</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.problematic-repair</key>
+        <dict>
+          <key>construction</key>
+          <string>Rounded Latin upsilon with STEP structural proportions: broader lower cup and a fully weighted rounded right wall; native inclined bowl and inward heads retained.</string>
+          <key>status</key>
+          <string>isolated source proposal; five-cycle review incomplete</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

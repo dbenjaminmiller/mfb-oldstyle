@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hturned" format="2">
+  <advance width="717"/>
+  <unicode hex="A78D"/>
+  <anchor x="288.405" y="0" name="bottom"/>
+  <anchor x="385" y="360.5" name="center"/>
+  <anchor x="224" y="0" name="dotbelow"/>
+  <anchor x="597" y="741" name="top"/>
+  <outline>
+    <component base="Che-cy" identifier="24C33549"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=Che-cy</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=Che-cy</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>24C33549</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

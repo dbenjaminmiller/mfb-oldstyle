@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colontriangularsuperior" format="2">
+  <advance width="189"/>
+  <unicode hex="10781"/>
+  <anchor x="94.5" y="721.9" name="top"/>
+  <anchor x="94.5" y="0" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="94.5" y="546.8" type="line"/>
+      <point x="140.7" y="649" type="line"/>
+      <point x="48.3" y="649" type="line"/>
+    </contour>
+    <contour>
+      <point x="140.7" y="332.6" type="line"/>
+      <point x="94.5" y="434.8" type="line"/>
+      <point x="48.3" y="332.6" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+02D0 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Obarred-cy" format="2">
+  <advance width="771"/>
+  <unicode hex="04E8"/>
+  <anchor x="321" y="-4" name="bottom"/>
+  <anchor x="419" y="360" name="center"/>
+  <anchor x="260" y="-9" name="dotbelow"/>
+  <anchor x="641" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="185" y="-18"/>
+      <point x="351" y="-18" type="curve" smooth="yes"/>
+      <point x="582" y="-18"/>
+      <point x="772" y="239"/>
+      <point x="772" y="444" type="curve" smooth="yes"/>
+      <point x="772" y="589"/>
+      <point x="664" y="739"/>
+      <point x="487" y="739" type="curve" smooth="yes"/>
+      <point x="271" y="739"/>
+      <point x="66" y="501"/>
+      <point x="66" y="271" type="curve" smooth="yes"/>
+      <point x="66" y="108"/>
+    </contour>
+    <contour>
+      <point x="474.611" y="27"/>
+      <point x="347" y="27" type="curve" smooth="yes"/>
+      <point x="255" y="27"/>
+      <point x="218" y="107"/>
+      <point x="218" y="222" type="curve" smooth="yes"/>
+      <point x="218" y="256.217"/>
+      <point x="222.796" y="296.203"/>
+      <point x="231.135" y="338" type="curve"/>
+      <point x="597.251" y="338" type="line"/>
+      <point x="562.41" y="179.898"/>
+    </contour>
+    <contour>
+      <point x="611.194" y="417.969"/>
+      <point x="605.724" y="383" type="curve"/>
+      <point x="241.296" y="383" type="line"/>
+      <point x="265.883" y="480.874"/>
+      <point x="306.848" y="580.894"/>
+      <point x="349" y="635" type="curve"/>
+      <point x="381" y="676"/>
+      <point x="434" y="695"/>
+      <point x="485" y="695" type="curve" smooth="yes"/>
+      <point x="571" y="695"/>
+      <point x="614" y="628"/>
+      <point x="614" y="485" type="curve" smooth="yes"/>
+      <point x="614" y="452.505"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>O-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04E8</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>O-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Obarred-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

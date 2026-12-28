@@ -2,9 +2,11 @@
 <glyph name="ohornacute" format="2">
   <advance width="664"/>
   <unicode hex="1EDB"/>
+  <anchor x="270" y="-9" name="dotbelow"/>
+  <anchor x="343" y="773" name="top"/>
   <outline>
     <component base="ohorn"/>
-    <component base="acutecomb" xOffset="205"/>
+    <component base="acutecomb" xOffset="265" yOffset="160"/>
   </outline>
   <lib>
     <dict>

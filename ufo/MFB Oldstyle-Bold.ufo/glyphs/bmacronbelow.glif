@@ -2,9 +2,10 @@
 <glyph name="bmacronbelow" format="2">
   <advance width="578"/>
   <unicode hex="1E07"/>
+  <anchor x="280" y="-180" name="dotbelow"/>
   <outline>
     <component base="b"/>
-    <component base="macronbelowcomb" xOffset="145"/>
+    <component base="macronbelowcomb" xOffset="145" yOffset="-9"/>
   </outline>
   <lib>
     <dict>

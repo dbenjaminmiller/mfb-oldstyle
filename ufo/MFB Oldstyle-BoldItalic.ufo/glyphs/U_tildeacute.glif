@@ -2,15 +2,17 @@
 <glyph name="Utildeacute" format="2">
   <advance width="794"/>
   <unicode hex="1E78"/>
+  <anchor x="318" y="-9" name="dotbelow"/>
+  <anchor x="810" y="1162" name="top"/>
   <outline>
     <component base="U"/>
     <component base="tildecomb" xOffset="308" yOffset="247"/>
-    <component base="acutecomb" xOffset="443" yOffset="436"/>
+    <component base="acutecomb" xOffset="451" yOffset="443"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:18:37 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

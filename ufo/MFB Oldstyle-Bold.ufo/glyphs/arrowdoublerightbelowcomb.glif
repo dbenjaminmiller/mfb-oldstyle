@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arrowdoublerightbelowcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="0362"/>
+  <anchor x="0" y="0" name="_dotbelow"/>
+  <anchor x="0" y="-218" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="426.626" y="-120.6" type="line"/>
+      <point x="-136" y="-120.6" type="line"/>
+      <point x="-136" y="-171.4" type="line"/>
+      <point x="426.626" y="-171.4" type="line"/>
+      <point x="316.97" y="-204.379" type="line"/>
+      <point x="353.567" y="-236.097" type="line"/>
+      <point x="578.202" y="-146" type="line"/>
+      <point x="353.567" y="-55.903" type="line"/>
+      <point x="316.97" y="-87.621" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB below mark; zero advance; explicit downward stack anchors</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>arrowdoublerightbelowcomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

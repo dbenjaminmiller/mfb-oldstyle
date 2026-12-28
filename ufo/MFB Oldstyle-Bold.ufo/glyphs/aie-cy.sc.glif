@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aie-cy.sc" format="2">
+  <advance width="824"/>
+  <anchor x="395.5" y="0" name="bottom"/>
+  <anchor x="395.5" y="238" name="center"/>
+  <anchor x="395.5" y="0" name="dotbelow"/>
+  <anchor x="519" y="558" name="top"/>
+  <outline>
+    <component base="ae.sc" identifier="635AB277"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked native Latin small-cap donor, independently encoded as Cyrillic.</string>
+          <key>uppercase</key>
+          <string>04D4</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked native Latin small-cap donor, independently encoded as Cyrillic.</string>
+          <key>donor</key>
+          <string>ae.sc</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>aie-cy.sc</string>
+          <key>method</key>
+          <string>exact heavy-native alias</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>635AB277</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

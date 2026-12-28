@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iigrave-cy.sc" format="2">
+  <advance width="616"/>
+  <anchor x="308" y="0" name="bottom"/>
+  <anchor x="308" y="250" name="center"/>
+  <anchor x="308" y="0" name="dotbelow"/>
+  <anchor x="308" y="735" name="top"/>
+  <outline>
+    <component base="ii-cy.sc" identifier="A70D9A2E"/>
+    <component base="gravecomb.sc" xOffset="164" yOffset="9" identifier="B0D2F078"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.smallcaps</key>
+        <dict>
+          <key>recipe</key>
+          <string>Linked Cyrillic small capital and native small-cap accent.</string>
+          <key>uppercase</key>
+          <string>040D</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked Cyrillic small capital and native small-cap accent.</string>
+          <key>donor</key>
+          <string>ii-cy.sc</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>iigrave-cy.sc</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>A70D9A2E</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>B0D2F078</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -2,6 +2,14 @@
 <glyph name="schwa" format="2">
   <advance width="476"/>
   <unicode hex="0259"/>
+  <anchor x="162" y="-14" name="attachcedilla"/>
+  <anchor x="166" y="0" name="bottom"/>
+  <anchor x="235" y="231" name="center"/>
+  <anchor x="166" y="0" name="commaaccentbelow"/>
+  <anchor x="91" y="0" name="dotbelow"/>
+  <anchor x="132" y="-25" name="palatalhook"/>
+  <anchor x="132" y="-25" name="retroflexhook"/>
+  <anchor x="416" y="494" name="top"/>
   <outline>
     <component base="e" xScale="-1" yScale="-1" xOffset="476" yOffset="476" identifier="F34E7BD2"/>
   </outline>

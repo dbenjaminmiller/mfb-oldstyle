@@ -2,6 +2,7 @@
 <glyph name="Hdieresis" format="2">
   <advance width="805"/>
   <unicode hex="1E26"/>
+  <anchor x="400" y="1009" name="top"/>
   <outline>
     <component base="H"/>
     <component base="dieresiscomb" xOffset="249" yOffset="255"/>

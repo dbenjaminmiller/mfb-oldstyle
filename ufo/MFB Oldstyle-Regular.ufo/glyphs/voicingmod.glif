@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="voicingmod" format="2">
+  <advance width="324"/>
+  <unicode hex="02EC"/>
+  <anchor x="162" y="558" name="top"/>
+  <anchor x="162" y="-152" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="254.712" y="-16" type="line"/>
+      <point x="162.461" y="-111.706" type="line"/>
+      <point x="71.133" y="-16" type="line"/>
+      <point x="37" y="-16" type="line"/>
+      <point x="142.166" y="-166" type="line"/>
+      <point x="182.756" y="-166" type="line"/>
+      <point x="287" y="-16" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

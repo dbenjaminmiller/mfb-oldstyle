@@ -2,6 +2,14 @@
 <glyph name="ordfeminine" format="2">
   <advance width="347"/>
   <unicode hex="00AA"/>
+  <anchor x="167.128" y="399" name="attachcedilla"/>
+  <anchor x="173.534" y="241" name="center"/>
+  <anchor x="108.958" y="0" name="commaaccentbelow"/>
+  <anchor x="108.958" y="0" name="dotbelow"/>
+  <anchor x="108.958" y="0" name="ogonek"/>
+  <anchor x="305" y="398" name="palatalhook"/>
+  <anchor x="305" y="398" name="retroflexhook"/>
+  <anchor x="300.542" y="715" name="top"/>
   <outline>
     <contour>
       <point x="175" y="402" type="curve" smooth="yes"/>

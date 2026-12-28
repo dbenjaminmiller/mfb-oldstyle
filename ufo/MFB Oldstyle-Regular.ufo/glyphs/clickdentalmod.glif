@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clickdentalmod" format="2">
+  <advance width="108"/>
+  <unicode hex="107B6"/>
+  <anchor x="54" y="910.2" name="top"/>
+  <anchor x="54" y="338.5" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="37" y="831.7" type="line"/>
+      <point x="37" y="327" type="line"/>
+      <point x="71.3" y="327" type="line"/>
+      <point x="71.3" y="831.7" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+01C0 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

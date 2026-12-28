@@ -2,6 +2,8 @@
 <glyph name="ecircumflexacute" format="2">
   <advance width="476"/>
   <unicode hex="1EBF"/>
+  <anchor x="133" y="-5" name="dotbelow"/>
+  <anchor x="550" y="859" name="top"/>
   <outline>
     <component base="e"/>
     <component base="circumflexcomb_acutecomb" xOffset="95"/>

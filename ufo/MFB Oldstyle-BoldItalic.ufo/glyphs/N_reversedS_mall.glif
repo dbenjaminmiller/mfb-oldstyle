@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="NreversedSmall" format="2">
+  <advance width="603"/>
+  <unicode hex="1D0E"/>
+  <anchor x="32.631" y="-15.142" name="attachcedilla"/>
+  <anchor x="223.556" y="0" name="bottom"/>
+  <anchor x="288.132" y="241" name="center"/>
+  <anchor x="223.556" y="0" name="commaaccentbelow"/>
+  <anchor x="146" y="-3" name="dotbelow"/>
+  <anchor x="395" y="0" name="ogonek"/>
+  <anchor x="353.024" y="-6.718" name="palatalhook"/>
+  <anchor x="353.43" y="-6.718" name="retroflexhook"/>
+  <anchor x="460" y="494" name="top"/>
+  <outline>
+    <component base="n.sc" xScale="-0.97" yScale="0.934" yxScale="0.5101" xOffset="479.258" identifier="D0B2055E"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native optical Italic small capital fitted to lowercase height, then reversed within the slanted coordinate system.</string>
+          <key>donor</key>
+          <string>n.sc</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>NreversedSmall</string>
+          <key>method</key>
+          <string>Target-native component construction</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>D0B2055E</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zedescender-cy" format="2">
+  <advance width="626"/>
+  <unicode hex="0498"/>
+  <anchor x="231.513" y="-198" name="bottom"/>
+  <anchor x="381.162" y="360.5" name="center"/>
+  <anchor x="169" y="-198" name="dotbelow"/>
+  <anchor x="596" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="266.516" y="-212"/>
+      <point x="314.516" y="-212" type="curve" smooth="yes"/>
+      <point x="383.516" y="-212"/>
+      <point x="433.516" y="-172"/>
+      <point x="433.516" y="-125" type="curve" smooth="yes"/>
+      <point x="433.516" y="-85"/>
+      <point x="397.516" y="-58"/>
+      <point x="363.516" y="-58" type="curve" smooth="yes"/>
+      <point x="350.516" y="-58"/>
+      <point x="339.516" y="-62"/>
+      <point x="329.516" y="-65" type="curve"/>
+      <point x="350.557" y="-16.514" type="line"/>
+      <point x="483.574" y="-3.719"/>
+      <point x="565.184" y="90.726"/>
+      <point x="602.502" y="230" type="curve" smooth="yes"/>
+      <point x="628.225" y="326"/>
+      <point x="579.839" y="378"/>
+      <point x="458.619" y="394" type="curve"/>
+      <point x="546.362" y="411"/>
+      <point x="644.148" y="470"/>
+      <point x="661.565" y="535" type="curve" smooth="yes"/>
+      <point x="692.379" y="650"/>
+      <point x="589.731" y="739"/>
+      <point x="470.757" y="739" type="curve" smooth="yes"/>
+      <point x="391.441" y="739"/>
+      <point x="321.887" y="712"/>
+      <point x="266.198" y="686" type="curve"/>
+      <point x="216.656" y="721" type="line"/>
+      <point x="164.942" y="528" type="line"/>
+      <point x="199.326" y="521" type="line"/>
+      <point x="324.683" y="659"/>
+      <point x="392.054" y="699"/>
+      <point x="460.039" y="699" type="curve" smooth="yes"/>
+      <point x="528.024" y="699"/>
+      <point x="581.54" y="645"/>
+      <point x="557.424" y="555" type="curve" smooth="yes"/>
+      <point x="536.792" y="478"/>
+      <point x="474.052" y="413"/>
+      <point x="355.079" y="413" type="curve" smooth="yes"/>
+      <point x="275.763" y="413" type="line"/>
+      <point x="266.117" y="377" type="line"/>
+      <point x="338.634" y="377" type="line" smooth="yes"/>
+      <point x="459.874" y="377"/>
+      <point x="518.725" y="326"/>
+      <point x="494.878" y="237" type="curve" smooth="yes"/>
+      <point x="459.777" y="106"/>
+      <point x="403.299" y="39"/>
+      <point x="283.193" y="39" type="curve" smooth="yes"/>
+      <point x="176.683" y="39"/>
+      <point x="172.929" y="113"/>
+      <point x="115.97" y="193" type="curve"/>
+      <point x="71.16" y="178" type="line"/>
+      <point x="117.434" y="64.266"/>
+      <point x="182.633" y="-17.616"/>
+      <point x="317.956" y="-17.999" type="curve"/>
+      <point x="285.516" y="-94" type="line"/>
+      <point x="322.516" y="-92" type="line"/>
+      <point x="350.516" y="-92"/>
+      <point x="364.516" y="-103"/>
+      <point x="364.516" y="-129" type="curve" smooth="yes"/>
+      <point x="364.516" y="-168"/>
+      <point x="334.516" y="-175"/>
+      <point x="309.516" y="-175" type="curve" smooth="yes"/>
+      <point x="277.516" y="-175"/>
+      <point x="254.516" y="-163"/>
+      <point x="230.516" y="-153" type="curve"/>
+      <point x="211.516" y="-183" type="line"/>
+      <point x="234.516" y="-193"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>Ze-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0498</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>Ze-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

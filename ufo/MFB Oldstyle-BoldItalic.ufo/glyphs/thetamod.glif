@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thetamod" format="2">
+  <advance width="453"/>
+  <unicode hex="1DBF"/>
+  <anchor x="95" y="326" name="dotbelow"/>
+  <anchor x="430" y="859" name="top"/>
+  <outline>
+    <contour>
+      <point x="287.26" y="368.798"/>
+      <point x="326.471" y="422.339" type="curve"/>
+      <point x="378.136" y="492.887"/>
+      <point x="407.376" y="583.201"/>
+      <point x="414.909" y="667.313" type="curve"/>
+      <point x="415.635" y="675.423"/>
+      <point x="415.991" y="683.371"/>
+      <point x="415.991" y="691.132" type="curve" smooth="yes"/>
+      <point x="415.991" y="781.957"/>
+      <point x="367.217" y="847.1"/>
+      <point x="292.409" y="847.1" type="curve" smooth="yes"/>
+      <point x="254.609" y="847.1"/>
+      <point x="215.809" y="828.181"/>
+      <point x="177.101" y="794.531" type="curve"/>
+      <point x="111.808" y="737.766"/>
+      <point x="49.284" y="617.897"/>
+      <point x="38.079" y="492.782" type="curve"/>
+      <point x="37.359" y="484.753"/>
+      <point x="37.008" y="476.918"/>
+      <point x="37.008" y="469.295" type="curve" smooth="yes"/>
+      <point x="37.008" y="378.09"/>
+      <point x="87.365" y="317.2"/>
+      <point x="161.655" y="317.2" type="curve" smooth="yes"/>
+      <point x="230.956" y="317.2"/>
+    </contour>
+    <contour>
+      <point x="125.207" y="440.62"/>
+      <point x="125.975" y="448.675" type="curve"/>
+      <point x="132.084" y="512.774"/>
+      <point x="168.251" y="635.555"/>
+      <point x="200.966" y="721.371" type="curve"/>
+      <point x="223.333" y="780.048"/>
+      <point x="251.846" y="807.2"/>
+      <point x="285.447" y="807.2" type="curve" smooth="yes"/>
+      <point x="313.467" y="807.2"/>
+      <point x="329.221" y="784.162"/>
+      <point x="329.221" y="740.235" type="curve" smooth="yes"/>
+      <point x="329.221" y="733.685"/>
+      <point x="328.87" y="726.671"/>
+      <point x="328.159" y="719.198" type="curve"/>
+      <point x="324.327" y="679"/>
+      <point x="284.42" y="539.953"/>
+      <point x="258.714" y="460.625" type="curve"/>
+      <point x="235.837" y="390.022"/>
+      <point x="206.982" y="358.5"/>
+      <point x="168.482" y="358.5" type="curve" smooth="yes"/>
+      <point x="132.618" y="358.5"/>
+      <point x="124.632" y="390.897"/>
+      <point x="124.632" y="423.242" type="curve" smooth="yes"/>
+      <point x="124.632" y="431.933"/>
+    </contour>
+    <contour>
+      <point x="123.856" y="567.1" type="line"/>
+      <point x="352.755" y="567.1" type="line"/>
+      <point x="363.956" y="609.1" type="line"/>
+      <point x="135.055" y="609.1" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+03B8, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>theta</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>theta</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

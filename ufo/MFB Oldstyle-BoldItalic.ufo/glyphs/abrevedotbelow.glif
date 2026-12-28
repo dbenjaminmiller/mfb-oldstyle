@@ -2,15 +2,17 @@
 <glyph name="abrevedotbelow" format="2">
   <advance width="636"/>
   <unicode hex="1EB7"/>
+  <anchor x="148" y="-190" name="dotbelow"/>
+  <anchor x="560" y="697" name="top"/>
   <outline>
     <component base="a"/>
-    <component base="dotbelowcomb" xOffset="108"/>
+    <component base="dotbelowcomb" xOffset="75" yOffset="-5"/>
     <component base="brevecomb" xOffset="162"/>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2024-08-01 23:39:41 +0000</string>
+      <string>2026-12-28 18:54:08 +0000</string>
     </dict>
   </lib>
 </glyph>

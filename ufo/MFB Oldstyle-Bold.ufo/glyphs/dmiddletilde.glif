@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dmiddletilde" format="2">
+  <advance width="705"/>
+  <unicode hex="1D6D"/>
+  <anchor x="297" y="-17" name="attachcedilla"/>
+  <anchor x="341" y="-7" name="bottom"/>
+  <anchor x="341" y="238" name="center"/>
+  <anchor x="341" y="-7" name="commaaccentbelow"/>
+  <anchor x="358" y="-9" name="dotbelow"/>
+  <anchor x="552" y="0" name="ogonek"/>
+  <anchor x="514.098" y="-0.718" name="palatalhook"/>
+  <anchor x="514.162" y="-0.718" name="retroflexhook"/>
+  <anchor x="355" y="819" name="top"/>
+  <outline>
+    <contour>
+      <point x="40" y="382.334"/>
+      <point x="40" y="241.051" type="curve" smooth="yes"/>
+      <point x="40" y="111.446"/>
+      <point x="127.591" y="-14.232"/>
+      <point x="275.095" y="-14.232" type="curve" smooth="yes"/>
+      <point x="345.706" y="-14.232"/>
+      <point x="391.441" y="10.227"/>
+      <point x="417.866" y="39.572" type="curve"/>
+      <point x="417.866" y="-9.149" type="line"/>
+      <point x="609.551" y="0" type="line"/>
+      <point x="609.551" y="45.321" type="line"/>
+      <point x="547.938" y="46.187"/>
+      <point x="533.772" y="48.604"/>
+      <point x="533.772" y="110.979" type="curve" smooth="yes"/>
+      <point x="533.772" y="497.065" type="line"/>
+      <point x="550.409" y="493.097"/>
+      <point x="561.779" y="490.407"/>
+      <point x="566.214" y="490.407" type="curve" smooth="yes"/>
+      <point x="576.612" y="490.407"/>
+      <point x="618.685" y="542.93"/>
+      <point x="679.867" y="619.696" type="curve"/>
+      <point x="619.535" y="635.718" type="line"/>
+      <point x="610.954" y="612.812"/>
+      <point x="595.471" y="579.952"/>
+      <point x="571.299" y="579.952" type="curve" smooth="yes"/>
+      <point x="564.186" y="579.952"/>
+      <point x="548.511" y="590.811"/>
+      <point x="533.772" y="598.635" type="curve"/>
+      <point x="533.772" y="735" type="line"/>
+      <point x="328.558" y="706.353" type="line"/>
+      <point x="328.558" y="654.66" type="line"/>
+      <point x="394.851" y="646.946"/>
+      <point x="415.909" y="643.262"/>
+      <point x="413.843" y="626.038" type="curve"/>
+      <point x="408.868" y="626.994"/>
+      <point x="399.771" y="627.724"/>
+      <point x="383.628" y="627.724" type="curve" smooth="yes"/>
+      <point x="363.085" y="627.724"/>
+      <point x="326.244" y="583.521"/>
+      <point x="273.342" y="519.009" type="curve"/>
+      <point x="332.038" y="504.378" type="line"/>
+      <point x="340.66" y="520.293"/>
+      <point x="354.349" y="544.657"/>
+      <point x="378.356" y="544.657" type="curve" smooth="yes"/>
+      <point x="385.876" y="544.657"/>
+      <point x="393.681" y="536.359"/>
+      <point x="407.024" y="530.4" type="curve"/>
+      <point x="407.024" y="447.305" type="line"/>
+      <point x="388.037" y="461.689"/>
+      <point x="344.318" y="489.893"/>
+      <point x="282.644" y="489.893" type="curve" smooth="yes"/>
+      <point x="155.132" y="489.893"/>
+    </contour>
+    <contour>
+      <point x="384.254" y="382.255"/>
+      <point x="407.024" y="357.765" type="curve"/>
+      <point x="407.024" y="128.256" type="line"/>
+      <point x="378.548" y="75.915"/>
+      <point x="335.562" y="48.767"/>
+      <point x="295.879" y="48.767" type="curve" smooth="yes"/>
+      <point x="247.928" y="48.767"/>
+      <point x="191.131" y="88.051"/>
+      <point x="191.131" y="227.829" type="curve" smooth="yes"/>
+      <point x="191.131" y="344.263"/>
+      <point x="231.236" y="423.037"/>
+      <point x="302.807" y="423.037" type="curve" smooth="yes"/>
+      <point x="345.468" y="423.037"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native letter crossed by a full-weight native tilde, independently fitted to its stem or body.</string>
+          <key>donor</key>
+          <string>d</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>dmiddletilde</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.middleTildeRefinement</key>
+        <dict>
+          <key>center</key>
+          <array>
+            <integer>398</integer>
+            <integer>555</integer>
+          </array>
+          <key>donor</key>
+          <string>d</string>
+          <key>height</key>
+          <integer>117</integer>
+          <key>native_body_preserved_up_to_translation</key>
+          <integer>1</integer>
+          <key>native_tilde</key>
+          <string>tildecomb</string>
+          <key>reason</key>
+          <string>Broader native wave with open end projection; p has90-unit vertical extent to clear its foot and bowl.</string>
+          <key>span</key>
+          <integer>360</integer>
+          <key>whole_body_translation</key>
+          <integer>0</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

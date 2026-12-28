@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eshpalatalhook" format="2">
+  <advance width="468"/>
+  <unicode hex="1D8B"/>
+  <anchor x="219.5" y="813" name="top"/>
+  <anchor x="219.5" y="-174" name="bottom"/>
+  <anchor x="219.5" y="-174" name="dotbelow"/>
+  <anchor x="219.5" y="234" name="center"/>
+  <anchor x="313.1" y="-174" name="palatalhook"/>
+  <anchor x="313.1" y="-174" name="retroflexhook"/>
+  <anchor x="219.5" y="-174" name="commaaccentbelow"/>
+  <anchor x="301.825" y="-191" name="attachcedilla"/>
+  <anchor x="335.47" y="-174" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="36" y="-188"/>
+      <point x="73" y="-188" type="curve" smooth="yes"/>
+      <point x="118" y="-188"/>
+      <point x="225" y="-154"/>
+      <point x="225" y="22" type="curve" smooth="yes"/>
+      <point x="225" y="70" type="line"/>
+      <point x="380" y="70" type="line"/>
+      <point x="380" y="-28" type="line" smooth="yes"/>
+      <point x="380" y="-94"/>
+      <point x="369" y="-123"/>
+      <point x="358" y="-123" type="curve" smooth="yes"/>
+      <point x="343" y="-123"/>
+      <point x="339" y="-76"/>
+      <point x="295" y="-76" type="curve" smooth="yes"/>
+      <point x="266" y="-76"/>
+      <point x="241" y="-97"/>
+      <point x="241" y="-129" type="curve" smooth="yes"/>
+      <point x="241" y="-165"/>
+      <point x="274" y="-188"/>
+      <point x="311" y="-188" type="curve" smooth="yes"/>
+      <point x="356" y="-188"/>
+      <point x="436" y="-154"/>
+      <point x="436" y="22" type="curve" smooth="yes"/>
+      <point x="436" y="110" type="line"/>
+      <point x="225" y="110" type="line"/>
+      <point x="225" y="572" type="line" smooth="yes"/>
+      <point x="225" y="638"/>
+      <point x="276" y="667"/>
+      <point x="287" y="667" type="curve" smooth="yes"/>
+      <point x="302" y="667"/>
+      <point x="306" y="620"/>
+      <point x="350" y="620" type="curve" smooth="yes"/>
+      <point x="379" y="620"/>
+      <point x="404" y="641"/>
+      <point x="404" y="673" type="curve" smooth="yes"/>
+      <point x="404" y="709"/>
+      <point x="371" y="732"/>
+      <point x="334" y="732" type="curve" smooth="yes"/>
+      <point x="289" y="732"/>
+      <point x="142" y="698"/>
+      <point x="142" y="522" type="curve" smooth="yes"/>
+      <point x="142" y="-28" type="line" smooth="yes"/>
+      <point x="142" y="-94"/>
+      <point x="131" y="-123"/>
+      <point x="120" y="-123" type="curve" smooth="yes"/>
+      <point x="105" y="-123"/>
+      <point x="101" y="-76"/>
+      <point x="57" y="-76" type="curve" smooth="yes"/>
+      <point x="28" y="-76"/>
+      <point x="3" y="-97"/>
+      <point x="3" y="-129" type="curve" smooth="yes"/>
+      <point x="3" y="-165"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native esh with a lateral palatal branch above its existing lower return.</string>
+          <key>donor</key>
+          <string>esh</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -2,7 +2,14 @@
 <glyph name="eth" format="2">
   <advance width="445"/>
   <unicode hex="00F0"/>
+  <anchor x="148.847" y="-17" name="attachcedilla"/>
+  <anchor x="203.657" y="241" name="center"/>
+  <anchor x="145" y="0" name="commaaccentbelow"/>
   <anchor x="145" y="0" name="dotbelow"/>
+  <anchor x="206.029" y="0" name="ogonek"/>
+  <anchor x="167.7" y="-26" name="palatalhook"/>
+  <anchor x="167.7" y="-26" name="retroflexhook"/>
+  <anchor x="348.885" y="783" name="top"/>
   <outline>
     <contour>
       <point x="166" y="-14" type="curve" smooth="yes"/>

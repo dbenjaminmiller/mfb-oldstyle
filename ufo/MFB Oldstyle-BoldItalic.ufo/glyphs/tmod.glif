@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tmod" format="2">
+  <advance width="321"/>
+  <unicode hex="1D57"/>
+  <anchor x="27" y="326" name="dotbelow"/>
+  <anchor x="346" y="798" name="top"/>
+  <outline>
+    <contour>
+      <point x="54.45" y="317.2"/>
+      <point x="99.25" y="317.2" type="curve" smooth="yes"/>
+      <point x="138.45" y="317.2"/>
+      <point x="190.25" y="360.6"/>
+      <point x="238.55" y="436.9" type="curve"/>
+      <point x="213.35" y="450.9" type="line"/>
+      <point x="187.45" y="415.2"/>
+      <point x="149.65" y="369"/>
+      <point x="130.75" y="369" type="curve" smooth="yes"/>
+      <point x="127.25" y="369"/>
+      <point x="125.15" y="371.1"/>
+      <point x="125.15" y="372.5" type="curve" smooth="yes"/>
+      <point x="125.15" y="380.9"/>
+      <point x="135.65" y="397"/>
+      <point x="139.15" y="409.6" type="curve"/>
+      <point x="200.05" y="628.7" type="line"/>
+      <point x="275.65" y="628.7" type="line"/>
+      <point x="284.05" y="660.2" type="line"/>
+      <point x="209.15" y="660.2" type="line"/>
+      <point x="243.45" y="785.5" type="line"/>
+      <point x="153.15" y="785.5" type="line"/>
+      <point x="118.15" y="660.2" type="line"/>
+      <point x="64.95" y="660.2" type="line"/>
+      <point x="55.15" y="628.7" type="line"/>
+      <point x="109.05" y="628.7" type="line"/>
+      <point x="47.45" y="411" type="line"/>
+      <point x="42.55" y="393.5"/>
+      <point x="36.95" y="373.2"/>
+      <point x="36.95" y="360.6" type="curve" smooth="yes"/>
+      <point x="36.95" y="337.5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+0074, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>t</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>t</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

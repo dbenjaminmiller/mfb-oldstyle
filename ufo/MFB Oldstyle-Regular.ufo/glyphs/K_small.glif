@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ksmall" format="2">
+  <advance width="515"/>
+  <unicode hex="1D0B"/>
+  <anchor x="277.42" y="558" name="top"/>
+  <anchor x="277.42" y="0" name="dotbelow"/>
+  <anchor x="277.42" y="234" name="center"/>
+  <anchor x="418.1" y="0" name="palatalhook"/>
+  <anchor x="418.1" y="0" name="retroflexhook"/>
+  <anchor x="277.42" y="0" name="commaaccentbelow"/>
+  <anchor x="231.23" y="-3" name="attachcedilla"/>
+  <anchor x="484.04" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="78.57" y="37.365"/>
+      <point x="47.53" y="37.365" type="curve" smooth="yes"/>
+      <point x="38.8" y="37.365" type="line"/>
+      <point x="38.8" y="0" type="line"/>
+      <point x="251.23" y="0" type="line"/>
+      <point x="251.23" y="37.365" type="line"/>
+      <point x="243.47" y="37.365" type="line" smooth="yes"/>
+      <point x="211.46" y="37.365"/>
+      <point x="185.27" y="40.168"/>
+      <point x="185.27" y="92.479" type="curve" smooth="yes"/>
+      <point x="185.27" y="184.024" type="line"/>
+      <point x="248.32" y="241.94" type="line"/>
+      <point x="355.02" y="75.665" type="line"/>
+      <point x="369.638" y="52.789"/>
+      <point x="369.627" y="52.288"/>
+      <point x="369.576" y="49.965" type="curve"/>
+      <point x="369.573" y="49.822"/>
+      <point x="369.57" y="49.672"/>
+      <point x="369.57" y="49.509" type="curve" smooth="yes"/>
+      <point x="369.57" y="40.168"/>
+      <point x="361.81" y="37.365"/>
+      <point x="334.65" y="37.365" type="curve" smooth="yes"/>
+      <point x="320.1" y="37.365" type="line"/>
+      <point x="320.1" y="0" type="line"/>
+      <point x="516.04" y="0" type="line"/>
+      <point x="516.04" y="37.365" type="line"/>
+      <point x="491.79" y="37.365"/>
+      <point x="465.6" y="48.575"/>
+      <point x="452.02" y="69.126" type="curve"/>
+      <point x="305.55" y="290.515" type="line"/>
+      <point x="401.58" y="382.994" type="line" smooth="yes"/>
+      <point x="442.32" y="422.228"/>
+      <point x="459.78" y="430.635"/>
+      <point x="492.76" y="430.635" type="curve"/>
+      <point x="492.76" y="468" type="line"/>
+      <point x="315.25" y="468" type="line"/>
+      <point x="315.25" y="430.635" type="line"/>
+      <point x="341.44" y="430.635" type="line" smooth="yes"/>
+      <point x="359.87" y="430.635"/>
+      <point x="365.69" y="424.096"/>
+      <point x="365.69" y="416.623" type="curve" smooth="yes"/>
+      <point x="365.69" y="406.347"/>
+      <point x="354.05" y="391.401"/>
+      <point x="345.32" y="382.994" type="curve"/>
+      <point x="185.27" y="234.467" type="line"/>
+      <point x="185.27" y="374.587" type="line" smooth="yes"/>
+      <point x="185.27" y="426.898"/>
+      <point x="211.46" y="430.635"/>
+      <point x="243.47" y="430.635" type="curve" smooth="yes"/>
+      <point x="251.23" y="430.635" type="line"/>
+      <point x="251.23" y="468" type="line"/>
+      <point x="38.8" y="468" type="line"/>
+      <point x="38.8" y="430.635" type="line"/>
+      <point x="47.53" y="430.635" type="line" smooth="yes"/>
+      <point x="78.57" y="430.635"/>
+      <point x="104.76" y="426.898"/>
+      <point x="104.76" y="374.587" type="curve" smooth="yes"/>
+      <point x="104.76" y="92.479" type="line" smooth="yes"/>
+      <point x="104.76" y="40.168"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; k.sc</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

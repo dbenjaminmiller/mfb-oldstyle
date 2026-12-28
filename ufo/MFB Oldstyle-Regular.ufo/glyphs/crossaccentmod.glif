@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="crossaccentmod" format="2">
+  <advance width="281"/>
+  <unicode hex="02DF"/>
+  <anchor x="140.5" y="799" name="top"/>
+  <anchor x="140.5" y="534" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="63.938" y="726.84" type="line"/>
+      <point x="37.16" y="700.062" type="line"/>
+      <point x="113.562" y="623.66" type="line"/>
+      <point x="37" y="547.098" type="line"/>
+      <point x="64.098" y="520" type="line"/>
+      <point x="140.66" y="596.562" type="line"/>
+      <point x="217.062" y="520.16" type="line"/>
+      <point x="243.84" y="546.938" type="line"/>
+      <point x="167.438" y="623.34" type="line"/>
+      <point x="244" y="699.902" type="line"/>
+      <point x="216.902" y="727" type="line"/>
+      <point x="140.34" y="650.439" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native MFB spacing modifier</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

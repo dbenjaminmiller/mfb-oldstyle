@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sha-cy.sc" format="2">
+  <advance width="869"/>
+  <anchor x="389" y="0" name="bottom"/>
+  <anchor x="458" y="258" name="center"/>
+  <anchor x="389" y="0" name="dotbelow"/>
+  <anchor x="528" y="518" name="top"/>
+  <outline>
+    <contour>
+      <point x="55.343" y="42.257"/>
+      <point x="11.343" y="42.257" type="curve"/>
+      <point x="-1" y="0" type="line"/>
+      <point x="789.694" y="0" type="line"/>
+      <point x="801.469" y="43.948" type="line"/>
+      <point x="754.268" y="43.948"/>
+      <point x="717.481" y="52.996"/>
+      <point x="726.054" y="84.996" type="curve"/>
+      <point x="814.486" y="415.029" type="line" smooth="yes"/>
+      <point x="829.202" y="469.948"/>
+      <point x="831.016" y="471.147"/>
+      <point x="905.196" y="474.955" type="curve"/>
+      <point x="917.766" y="516" type="line"/>
+      <point x="661.482" y="516" type="line"/>
+      <point x="650.793" y="472.455" type="line"/>
+      <point x="702.256" y="472.455"/>
+      <point x="704.6" y="463.17"/>
+      <point x="694.649" y="426.032" type="curve" smooth="yes"/>
+      <point x="603.264" y="84.979" type="line" smooth="yes"/>
+      <point x="594.829" y="53.5"/>
+      <point x="583.577" y="41.5"/>
+      <point x="556.673" y="41.5" type="curve" smooth="yes"/>
+      <point x="497.143" y="41.5" type="line" smooth="yes"/>
+      <point x="470.238" y="41.5"/>
+      <point x="465.417" y="53.5"/>
+      <point x="473.856" y="84.996" type="curve"/>
+      <point x="562.289" y="415.03" type="line"/>
+      <point x="576.977" y="469.849"/>
+      <point x="578.143" y="471.073"/>
+      <point x="620.032" y="473.981" type="curve"/>
+      <point x="633.043" y="516" type="line"/>
+      <point x="409.27" y="516" type="line"/>
+      <point x="398.56" y="472.454" type="line"/>
+      <point x="449.964" y="472.454"/>
+      <point x="452.361" y="463.17"/>
+      <point x="442.41" y="426.033" type="curve" smooth="yes"/>
+      <point x="351.025" y="84.979" type="line" smooth="yes"/>
+      <point x="342.59" y="53.5"/>
+      <point x="331.339" y="41.5"/>
+      <point x="304.436" y="41.5" type="curve" smooth="yes"/>
+      <point x="244.91" y="41.5" type="line" smooth="yes"/>
+      <point x="218.007" y="41.5"/>
+      <point x="213.186" y="53.5"/>
+      <point x="221.626" y="84.996" type="curve"/>
+      <point x="310.058" y="415.03" type="line" smooth="yes"/>
+      <point x="324.745" y="469.843"/>
+      <point x="325.913" y="471.07"/>
+      <point x="367.798" y="473.98" type="curve"/>
+      <point x="380.847" y="516" type="line"/>
+      <point x="126.056" y="516" type="line"/>
+      <point x="115.27" y="472.497" type="line"/>
+      <point x="181.245" y="472.497"/>
+      <point x="200.288" y="463.204"/>
+      <point x="190.328" y="426.032" type="curve" smooth="yes"/>
+      <point x="98.943" y="84.979" type="line" smooth="yes"/>
+      <point x="87.689" y="42.979"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>i.sc</string>
+          <key>smallcap</key>
+          <integer>1</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0448</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>i.sc</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>sha-cy.sc</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ccurl" format="2">
+  <advance width="506"/>
+  <unicode hex="0255"/>
+  <anchor x="251.758" y="-135.754" name="attachcedilla"/>
+  <anchor x="249" y="-132" name="bottom"/>
+  <anchor x="300.5" y="245" name="center"/>
+  <anchor x="249" y="-132" name="commaaccentbelow"/>
+  <anchor x="104" y="-132" name="dotbelow"/>
+  <anchor x="251.758" y="-118.754" name="ogonek"/>
+  <anchor x="180" y="-130" name="palatalhook"/>
+  <anchor x="180" y="-130" name="retroflexhook"/>
+  <anchor x="447" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="24" y="250"/>
+      <point x="24" y="148" type="curve" smooth="yes"/>
+      <point x="24" y="77"/>
+      <point x="68" y="20"/>
+      <point x="135" y="-3" type="curve"/>
+      <point x="150" y="-8"/>
+      <point x="170" y="-10"/>
+      <point x="192" y="-10" type="curve"/>
+      <point x="176" y="-51"/>
+      <point x="163" y="-91"/>
+      <point x="152" y="-124" type="curve"/>
+      <point x="207" y="-139" type="line"/>
+      <point x="220" y="-98"/>
+      <point x="234" y="-50"/>
+      <point x="249" y="-4" type="curve"/>
+      <point x="340" y="13"/>
+      <point x="439" y="66"/>
+      <point x="439" y="148" type="curve" smooth="yes"/>
+      <point x="439" y="191"/>
+      <point x="407" y="218"/>
+      <point x="365" y="218" type="curve" smooth="yes"/>
+      <point x="307" y="218"/>
+      <point x="256" y="137"/>
+      <point x="215" y="45" type="curve"/>
+      <point x="200" y="47"/>
+      <point x="188" y="52"/>
+      <point x="180" y="60" type="curve"/>
+      <point x="168" y="73"/>
+      <point x="162" y="93"/>
+      <point x="162" y="117" type="curve" smooth="yes"/>
+      <point x="162" y="152"/>
+      <point x="182" y="231"/>
+      <point x="213" y="313" type="curve"/>
+      <point x="239" y="382"/>
+      <point x="272" y="442"/>
+      <point x="333" y="442" type="curve" smooth="yes"/>
+      <point x="344" y="442"/>
+      <point x="352" y="440"/>
+      <point x="352" y="431" type="curve" smooth="yes"/>
+      <point x="352" y="422"/>
+      <point x="347" y="414"/>
+      <point x="347" y="403" type="curve" smooth="yes"/>
+      <point x="347" y="372"/>
+      <point x="366" y="336"/>
+      <point x="412" y="336" type="curve" smooth="yes"/>
+      <point x="446" y="336"/>
+      <point x="479" y="367"/>
+      <point x="479" y="408" type="curve" smooth="yes"/>
+      <point x="479" y="450"/>
+      <point x="436" y="490"/>
+      <point x="348" y="490" type="curve" smooth="yes"/>
+      <point x="266" y="490"/>
+      <point x="200" y="451"/>
+      <point x="149" y="407" type="curve"/>
+      <point x="75" y="344"/>
+    </contour>
+    <contour>
+      <point x="320" y="167"/>
+      <point x="353" y="167" type="curve" smooth="yes"/>
+      <point x="373" y="167"/>
+      <point x="383" y="155"/>
+      <point x="383" y="140" type="curve" smooth="yes"/>
+      <point x="383" y="92"/>
+      <point x="323" y="58"/>
+      <point x="267" y="47" type="curve"/>
+      <point x="292" y="115"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Complete native c bowl with its outgoing lower arm continued into a broad right curl and short inclined descent; no l-foot substitution. Encoded stretched form retains the x-height head and descends with its complete cup.</string>
+          <key>donor</key>
+          <string>c</string>
+          <key>status</key>
+          <string>initial continuous curl; complete five-pass visual review pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native upper body preserved; lower curl redrawn with a broader lower eye and more diagonal through-tail, replacing the former steep pinched crossing. Live c-curl supplies the TC right body.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ccurl</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

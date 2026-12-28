@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="taillessphi" format="2">
+  <advance width="797"/>
+  <unicode hex="2C77"/>
+  <anchor x="398" y="-17" name="attachcedilla"/>
+  <anchor x="398" y="-8" name="bottom"/>
+  <anchor x="398" y="238" name="center"/>
+  <anchor x="398" y="-8" name="commaaccentbelow"/>
+  <anchor x="398" y="-9" name="dotbelow"/>
+  <anchor x="504" y="0" name="ogonek"/>
+  <anchor x="401.901" y="-0.718" name="palatalhook"/>
+  <anchor x="401.966" y="-0.718" name="retroflexhook"/>
+  <anchor x="398" y="558" name="top"/>
+  <outline>
+    <contour>
+      <point x="230.338" y="416.227"/>
+      <point x="301.946" y="433.724" type="curve"/>
+      <point x="301.946" y="489.893" type="line"/>
+      <point x="145.662" y="436.231"/>
+      <point x="47" y="349.542"/>
+      <point x="47" y="232.915" type="curve" smooth="yes"/>
+      <point x="47" y="97.116"/>
+      <point x="155.402" y="4.058"/>
+      <point x="354.363" y="-12.408" type="curve"/>
+      <point x="387.511" y="-14.849"/>
+      <point x="420.673" y="-14.849"/>
+      <point x="453.847" y="-12.251" type="curve"/>
+      <point x="638.918" y="4.291"/>
+      <point x="749.567" y="93.261"/>
+      <point x="749.567" y="236.983" type="curve" smooth="yes"/>
+      <point x="749.567" y="379.291"/>
+      <point x="649.277" y="489.893"/>
+      <point x="512.705" y="489.893" type="curve" smooth="yes"/>
+      <point x="407.609" y="489.893"/>
+      <point x="337.866" y="433.524"/>
+      <point x="337.866" y="315.299" type="curve" smooth="yes"/>
+      <point x="337.866" y="46.575" type="line"/>
+      <point x="245.878" y="59.48"/>
+      <point x="198.066" y="151.592"/>
+      <point x="198.066" y="259.359" type="curve" smooth="yes"/>
+      <point x="198.066" y="350.635"/>
+    </contour>
+    <contour>
+      <point x="598.393" y="359.014"/>
+      <point x="598.393" y="241.051" type="curve" smooth="yes"/>
+      <point x="598.393" y="136.584"/>
+      <point x="555.099" y="64.581"/>
+      <point x="469.742" y="49.61" type="curve"/>
+      <point x="469.742" y="324.453" type="line" smooth="yes"/>
+      <point x="469.742" y="411.257"/>
+      <point x="470.776" y="437.338"/>
+      <point x="489.122" y="437.338" type="curve" smooth="yes"/>
+      <point x="540.342" y="437.338"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Tailless phi: native o round and full-weight middle stroke, with two upper lobes and an open central notch; no projecting stem.</string>
+          <key>donor</key>
+          <string>o</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>taillessphi</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.openCups</key>
+        <string>Native Greek phi bowl, rounded upper return, open left entrance and middle stem, with the descender replaced by a smooth lower-bowl continuation; no sharp V-notch.</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

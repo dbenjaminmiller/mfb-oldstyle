@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="smiddletilde" format="2">
+  <advance width="460"/>
+  <unicode hex="1D74"/>
+  <anchor x="220" y="562" name="top"/>
+  <anchor x="220" y="-4" name="bottom"/>
+  <anchor x="220" y="-4" name="dotbelow"/>
+  <anchor x="220" y="234" name="center"/>
+  <anchor x="258.4" y="-20" name="palatalhook"/>
+  <anchor x="258.4" y="-20" name="retroflexhook"/>
+  <anchor x="220" y="-4" name="commaaccentbelow"/>
+  <anchor x="257.121" y="-21" name="attachcedilla"/>
+  <anchor x="292.543" y="-4" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="94" y="112"/>
+      <point x="69" y="160" type="curve"/>
+      <point x="36" y="144" type="line"/>
+      <point x="99" y="-18" type="line"/>
+      <point x="123" y="-4"/>
+      <point x="128" y="5"/>
+      <point x="152" y="5" type="curve" smooth="yes"/>
+      <point x="187" y="5"/>
+      <point x="220" y="-14"/>
+      <point x="263" y="-14" type="curve" smooth="yes"/>
+      <point x="343" y="-14"/>
+      <point x="404" y="50"/>
+      <point x="404" y="136" type="curve" smooth="yes"/>
+      <point x="404" y="165.352"/>
+      <point x="396.833" y="188.44"/>
+      <point x="384.738" y="206.952" type="curve"/>
+      <point x="401.469" y="224.312"/>
+      <point x="415.773" y="247.943"/>
+      <point x="427.5" y="275.5" type="curve"/>
+      <point x="375.81" y="287.5" type="line"/>
+      <point x="370.377" y="273.522"/>
+      <point x="360.148" y="254.672"/>
+      <point x="343.947" y="245.685" type="curve"/>
+      <point x="257.955" y="299.689"/>
+      <point x="110" y="289.291"/>
+      <point x="110" y="373" type="curve" smooth="yes"/>
+      <point x="110" y="411"/>
+      <point x="141" y="440"/>
+      <point x="188" y="440" type="curve" smooth="yes"/>
+      <point x="262" y="440"/>
+      <point x="325" y="366"/>
+      <point x="355" y="321" type="curve"/>
+      <point x="387" y="342" type="line"/>
+      <point x="328" y="486" type="line"/>
+      <point x="311" y="475"/>
+      <point x="296" y="463"/>
+      <point x="280" y="463" type="curve" smooth="yes"/>
+      <point x="260" y="463"/>
+      <point x="233" y="482"/>
+      <point x="188" y="482" type="curve" smooth="yes"/>
+      <point x="109" y="482"/>
+      <point x="52" y="425"/>
+      <point x="52" y="347" type="curve" smooth="yes"/>
+      <point x="52" y="318.501"/>
+      <point x="59.767" y="295.493"/>
+      <point x="72.503" y="276.737" type="curve"/>
+      <point x="48.169" y="259.591"/>
+      <point x="28.29" y="229.605"/>
+      <point x="12.5" y="192.5" type="curve"/>
+      <point x="64.19" y="181.5" type="line"/>
+      <point x="71.575" y="199.5"/>
+      <point x="86.343" y="227.5"/>
+      <point x="114.404" y="227.5" type="curve" smooth="yes"/>
+      <point x="120.54" y="227.5"/>
+      <point x="128.599" y="226.172"/>
+      <point x="138.022" y="223.941" type="curve"/>
+      <point x="179.54" y="203.818"/>
+      <point x="226.956" y="194.467"/>
+      <point x="258" y="186" type="curve"/>
+      <point x="287" y="178"/>
+      <point x="339" y="160"/>
+      <point x="339" y="108" type="curve" smooth="yes"/>
+      <point x="339" y="70"/>
+      <point x="312" y="28"/>
+      <point x="256" y="28" type="curve" smooth="yes"/>
+      <point x="176" y="28"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native letter crossed by a full-weight native tilde, independently fitted to its stem or body.</string>
+          <key>donor</key>
+          <string>s</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowleftarrowmod" format="2">
+  <advance width="716"/>
+  <unicode hex="02FF"/>
+  <anchor x="376" y="-224" name="dotbelow"/>
+  <anchor x="313" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="678.758" y="-164.412" type="line"/>
+      <point x="678.758" y="-119.385" type="line"/>
+      <point x="218.538" y="-119.385" type="line"/>
+      <point x="376.927" y="-72.087" type="line"/>
+      <point x="307.347" y="-45.722" type="line"/>
+      <point x="37" y="-129.879" type="line"/>
+      <point x="347.25" y="-238" type="line"/>
+      <point x="384.511" y="-211.805" type="line"/>
+      <point x="221.98" y="-164.412" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>lowleftarrowmod</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

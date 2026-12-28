@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwa.latn.sc" format="2">
+  <advance width="508"/>
+  <anchor x="252" y="-17" name="attachcedilla"/>
+  <anchor x="252" y="0" name="bottom"/>
+  <anchor x="252" y="250" name="center"/>
+  <anchor x="252" y="0" name="commaaccentbelow"/>
+  <anchor x="252" y="0" name="dotbelow"/>
+  <anchor x="292.841" y="0" name="ogonek"/>
+  <anchor x="242.308" y="-30.718" name="palatalhook"/>
+  <anchor x="242.372" y="-30.718" name="retroflexhook"/>
+  <anchor x="252" y="558" name="top"/>
+  <outline>
+    <component base="schwa-cy.sc" identifier="F7395624"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>schwa.latn.sc</string>
+          <key>method</key>
+          <string>exact heavy-native alias</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.transliteration.regular</key>
+        <dict>
+          <key>donor</key>
+          <string>schwa-cy.sc</string>
+          <key>role</key>
+          <string>native optical smallcap</string>
+          <key>status</key>
+          <string>source draft; native/context review pending</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>F7395624</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

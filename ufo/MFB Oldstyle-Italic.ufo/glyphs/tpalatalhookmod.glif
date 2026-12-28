@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tpalatalhookmod" format="2">
+  <advance width="276"/>
+  <unicode hex="1DB5"/>
+  <anchor x="6.829" y="204.5" name="dotbelow"/>
+  <anchor x="319" y="793" name="top"/>
+  <outline>
+    <contour>
+      <point x="48.226" y="317.2"/>
+      <point x="77.626" y="317.2" type="curve" smooth="yes"/>
+      <point x="101.6" y="317.2"/>
+      <point x="123.601" y="334"/>
+      <point x="145.891" y="357.1" type="curve"/>
+      <point x="123.758" y="274.5" type="line"/>
+      <point x="116.819" y="248.6"/>
+      <point x="110.505" y="238.1"/>
+      <point x="102.105" y="238.1" type="curve" smooth="yes"/>
+      <point x="93.705" y="238.1"/>
+      <point x="88.969" y="257"/>
+      <point x="72.869" y="257" type="curve" smooth="yes"/>
+      <point x="55.369" y="257"/>
+      <point x="41.818" y="243"/>
+      <point x="41.004" y="226.9" type="curve"/>
+      <point x="39.902" y="204.5"/>
+      <point x="52.251" y="190.5"/>
+      <point x="74.651" y="190.5" type="curve" smooth="yes"/>
+      <point x="125.751" y="190.5"/>
+      <point x="162.911" y="310.9"/>
+      <point x="192.426" y="420.1" type="curve"/>
+      <point x="172.126" y="434.8" type="line"/>
+      <point x="154.626" y="406.8"/>
+      <point x="124.526" y="360.6"/>
+      <point x="106.326" y="360.6" type="curve" smooth="yes"/>
+      <point x="99.326" y="360.6"/>
+      <point x="98.626" y="366.9"/>
+      <point x="98.626" y="370.4" type="curve" smooth="yes"/>
+      <point x="98.626" y="378.8"/>
+      <point x="102.126" y="395.6"/>
+      <point x="105.626" y="408.9" type="curve"/>
+      <point x="163.026" y="624.5" type="line"/>
+      <point x="230.926" y="624.5" type="line"/>
+      <point x="238.626" y="654.6" type="line"/>
+      <point x="171.426" y="654.6" type="line"/>
+      <point x="205.026" y="780.6" type="line"/>
+      <point x="144.126" y="780.6" type="line"/>
+      <point x="111.226" y="654.6" type="line"/>
+      <point x="65.026" y="654.6" type="line"/>
+      <point x="56.626" y="624.5" type="line"/>
+      <point x="102.826" y="624.5" type="line"/>
+      <point x="45.426" y="408.9" type="line"/>
+      <point x="41.226" y="393.5"/>
+      <point x="37.026" y="377.4"/>
+      <point x="37.026" y="362.7" type="curve" smooth="yes"/>
+      <point x="37.026" y="338.2"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+01AB, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>tpalatalhook</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Live repaired U+01AB body at.70 with5-unit optical compensation,baseline327; obsolete first-draft topology removed.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

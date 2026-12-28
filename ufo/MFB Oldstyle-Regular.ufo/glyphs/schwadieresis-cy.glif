@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwadieresis-cy" format="2">
+  <advance width="510"/>
+  <unicode hex="04DB"/>
+  <anchor x="244" y="-17" name="attachcedilla"/>
+  <anchor x="270" y="0" name="dotbelow"/>
+  <anchor x="329" y="0" name="ogonek"/>
+  <anchor x="270" y="726" name="top"/>
+  <anchor x="258" y="234" name="center"/>
+  <anchor x="245.5" y="-25" name="palatalhook"/>
+  <anchor x="245.5" y="-25" name="retroflexhook"/>
+  <anchor x="270" y="0" name="commaaccentbelow"/>
+  <anchor x="270" y="0" name="bottom"/>
+  <outline>
+    <component base="schwa-cy" identifier="E30CDAB4"/>
+    <component base="dieresiscomb" xOffset="132" identifier="D327D0FE"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>schwa-cy</string>
+          <key>recipe</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+          <key>donor</key>
+          <string>schwa-cy</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>D327D0FE</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>E30CDAB4</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

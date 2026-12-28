@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pemiddlehook-cy" format="2">
+  <advance width="690"/>
+  <unicode hex="04A7"/>
+  <anchor x="252.764" y="-150" name="bottom"/>
+  <anchor x="355.656" y="234" name="center"/>
+  <anchor x="193" y="-150" name="dotbelow"/>
+  <anchor x="540" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="367.388" y="207.855"/>
+      <point x="364.64" y="200" type="curve"/>
+      <point x="343.673" y="140"/>
+      <point x="324.827" y="70"/>
+      <point x="306.071" y="0" type="curve"/>
+      <point x="392.016" y="0" type="line"/>
+      <point x="410.772" y="70"/>
+      <point x="429.933" y="140"/>
+      <point x="450.63" y="200" type="curve"/>
+      <point x="454.857" y="212.257"/>
+      <point x="458.846" y="223.845"/>
+      <point x="462.601" y="234.811" type="curve"/>
+      <point x="573.253" y="246.282"/>
+      <point x="623.914" y="226.154"/>
+      <point x="597.71" y="128.36" type="curve" smooth="yes"/>
+      <point x="548.579" y="-55"/>
+      <point x="462.09" y="-124"/>
+      <point x="263.25" y="-124" type="curve"/>
+      <point x="254.532" y="-164" type="line"/>
+      <point x="471.372" y="-164"/>
+      <point x="626.024" y="-72"/>
+      <point x="679.71" y="128.36" type="curve" smooth="yes"/>
+      <point x="714.771" y="259.209"/>
+      <point x="620.718" y="293.85"/>
+      <point x="477.442" y="278.607" type="curve"/>
+      <point x="500.519" y="347.743"/>
+      <point x="511" y="385.861"/>
+      <point x="511" y="412" type="curve" smooth="yes"/>
+      <point x="511" y="452"/>
+      <point x="487" y="482"/>
+      <point x="450" y="482" type="curve" smooth="yes"/>
+      <point x="394" y="482"/>
+      <point x="331" y="411"/>
+      <point x="296" y="361" type="curve" smooth="yes"/>
+      <point x="268" y="321"/>
+      <point x="224" y="259"/>
+      <point x="194" y="202" type="curve"/>
+      <point x="218" y="267"/>
+      <point x="249" y="362"/>
+      <point x="249" y="418" type="curve" smooth="yes"/>
+      <point x="249" y="462"/>
+      <point x="230" y="482"/>
+      <point x="201" y="482" type="curve" smooth="yes"/>
+      <point x="136" y="482"/>
+      <point x="75" y="383"/>
+      <point x="25" y="315" type="curve"/>
+      <point x="55" y="294" type="line"/>
+      <point x="93" y="350"/>
+      <point x="142" y="416"/>
+      <point x="160" y="416" type="curve" smooth="yes"/>
+      <point x="165" y="416"/>
+      <point x="170" y="412"/>
+      <point x="170" y="401" type="curve" smooth="yes"/>
+      <point x="170" y="375.932"/>
+      <point x="142.113" y="291.373"/>
+      <point x="113.227" y="203.784" type="curve"/>
+      <point x="112.152" y="200.526"/>
+      <point x="111.076" y="197.264"/>
+      <point x="110" y="194" type="curve"/>
+      <point x="87" y="125"/>
+      <point x="68" y="71"/>
+      <point x="39" y="0" type="curve"/>
+      <point x="125" y="0" type="line"/>
+      <point x="178" y="99"/>
+      <point x="238" y="213"/>
+      <point x="302" y="303" type="curve"/>
+      <point x="327" y="338"/>
+      <point x="381" y="417"/>
+      <point x="411" y="417" type="curve" smooth="yes"/>
+      <point x="420" y="417"/>
+      <point x="426" y="410"/>
+      <point x="426" y="401" type="curve" smooth="yes"/>
+      <point x="426" y="381"/>
+      <point x="398" y="296"/>
+      <point x="373" y="224" type="curve"/>
+      <point x="370.183" y="215.862"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>pe-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04A7</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>pe-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

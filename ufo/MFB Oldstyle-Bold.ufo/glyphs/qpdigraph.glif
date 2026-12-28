@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="qpdigraph" format="2">
+  <advance width="941"/>
+  <unicode hex="0239"/>
+  <anchor x="471" y="-187" name="attachcedilla"/>
+  <anchor x="471" y="-177" name="bottom"/>
+  <anchor x="471" y="238" name="center"/>
+  <anchor x="471" y="-177" name="commaaccentbelow"/>
+  <anchor x="471" y="-179" name="dotbelow"/>
+  <anchor x="551" y="-170" name="ogonek"/>
+  <anchor x="473.904" y="-170.718" name="palatalhook"/>
+  <anchor x="473.968" y="-170.718" name="retroflexhook"/>
+  <anchor x="471" y="573" name="top"/>
+  <outline>
+    <contour>
+      <point x="369.937" y="1.897"/>
+      <point x="408.129" y="25.139" type="curve"/>
+      <point x="408.129" y="-83.832" type="line" smooth="yes"/>
+      <point x="408.129" y="-122.277"/>
+      <point x="406.268" y="-140.886"/>
+      <point x="370.91" y="-140.886" type="curve" smooth="yes"/>
+      <point x="330.763" y="-140.886" type="line"/>
+      <point x="330.763" y="-184" type="line"/>
+      <point x="616.264" y="-184" type="line"/>
+      <point x="616.264" y="-140.897" type="line"/>
+      <point x="578.146" y="-140.897" type="line" smooth="yes"/>
+      <point x="541.99" y="-140.897"/>
+      <point x="538.86" y="-129.045"/>
+      <point x="538.86" y="-83.834" type="curve" smooth="yes"/>
+      <point x="538.86" y="23.719" type="line"/>
+      <point x="565.101" y="4.869"/>
+      <point x="595.824" y="-14.232"/>
+      <point x="653.341" y="-14.232" type="curve" smooth="yes"/>
+      <point x="784.933" y="-14.232"/>
+      <point x="900.35" y="95.07"/>
+      <point x="900.35" y="238" type="curve" smooth="yes"/>
+      <point x="900.35" y="378.777"/>
+      <point x="801.514" y="489.893"/>
+      <point x="664.015" y="489.893" type="curve" smooth="yes"/>
+      <point x="606.208" y="489.893"/>
+      <point x="561.819" y="469.78"/>
+      <point x="529.441" y="446.581" type="curve"/>
+      <point x="529.441" y="497.831" type="line"/>
+      <point x="503.728" y="491.425" type="line"/>
+      <point x="486.764" y="489.362" type="line"/>
+      <point x="422.353" y="471.555" type="line"/>
+      <point x="422.353" y="446.265" type="line"/>
+      <point x="392.824" y="465.691"/>
+      <point x="348.472" y="489.893"/>
+      <point x="287.67" y="489.893" type="curve" smooth="yes"/>
+      <point x="150.682" y="489.893"/>
+      <point x="41" y="375.837"/>
+      <point x="41" y="233.932" type="curve" smooth="yes"/>
+      <point x="41" y="99.897"/>
+      <point x="150.312" y="-14.232"/>
+      <point x="288.159" y="-14.232" type="curve" smooth="yes"/>
+      <point x="340.082" y="-14.232"/>
+    </contour>
+    <contour>
+      <point x="388.024" y="391.196"/>
+      <point x="408.483" y="362.637" type="curve"/>
+      <point x="408.483" y="115.867" type="line"/>
+      <point x="373.766" y="69.516"/>
+      <point x="343.56" y="49.79"/>
+      <point x="308.464" y="49.79" type="curve" smooth="yes"/>
+      <point x="253.935" y="49.79"/>
+      <point x="192.143" y="93.052"/>
+      <point x="192.143" y="235.966" type="curve" smooth="yes"/>
+      <point x="192.143" y="350.96"/>
+      <point x="231.455" y="427.228"/>
+      <point x="306.154" y="427.228" type="curve" smooth="yes"/>
+      <point x="354.522" y="427.228"/>
+    </contour>
+    <contour>
+      <point x="749.209" y="385.194"/>
+      <point x="749.209" y="240.034" type="curve" smooth="yes"/>
+      <point x="749.209" y="105.4"/>
+      <point x="706.419" y="50.815"/>
+      <point x="635.112" y="50.815" type="curve" smooth="yes"/>
+      <point x="588.036" y="50.815"/>
+      <point x="564.284" y="75.782"/>
+      <point x="538.483" y="104.049" type="curve"/>
+      <point x="538.483" y="363.154" type="line"/>
+      <point x="563.537" y="401.886"/>
+      <point x="592.814" y="429.253"/>
+      <point x="636.268" y="429.253" type="curve" smooth="yes"/>
+      <point x="698.56" y="429.253"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native q and p bowls share one 83-unit central descender; the internal p head wing is removed from the q shoulder.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>qpdigraph</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

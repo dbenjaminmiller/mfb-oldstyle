@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcrossedtail" format="2">
+  <advance width="507"/>
+  <unicode hex="029D"/>
+  <anchor x="82.392" y="-249" name="attachcedilla"/>
+  <anchor x="115.238" y="-242" name="bottom"/>
+  <anchor x="272.857" y="241" name="center"/>
+  <anchor x="115.238" y="-242" name="commaaccentbelow"/>
+  <anchor x="115.238" y="-242" name="dotbelow"/>
+  <anchor x="321.192" y="-242" name="ogonek"/>
+  <anchor x="108" y="-267" name="palatalhook"/>
+  <anchor x="108" y="-267" name="retroflexhook"/>
+  <anchor x="376.005" y="738" name="top"/>
+  <outline>
+    <contour>
+      <point x="343" y="376"/>
+      <point x="339" y="361" type="curve"/>
+      <point x="269" y="100" type="line"/>
+      <point x="242" y="0" type="line"/>
+      <point x="236" y="-23"/>
+      <point x="230" y="-45"/>
+      <point x="224" y="-66" type="curve"/>
+      <point x="192" y="-41"/>
+      <point x="157" y="-23"/>
+      <point x="123" y="-23" type="curve" smooth="yes"/>
+      <point x="62" y="-23"/>
+      <point x="25" y="-65"/>
+      <point x="25" y="-139" type="curve" smooth="yes"/>
+      <point x="25" y="-196"/>
+      <point x="65" y="-244"/>
+      <point x="119" y="-244" type="curve" smooth="yes"/>
+      <point x="184" y="-244"/>
+      <point x="228" y="-220"/>
+      <point x="263" y="-167" type="curve"/>
+      <point x="281" y="-188"/>
+      <point x="298" y="-210"/>
+      <point x="311" y="-229" type="curve"/>
+      <point x="341" y="-199" type="line"/>
+      <point x="328" y="-178"/>
+      <point x="309" y="-151"/>
+      <point x="286" y="-125" type="curve"/>
+      <point x="301" y="-92"/>
+      <point x="315" y="-50"/>
+      <point x="328" y="0" type="curve"/>
+      <point x="355" y="100" type="line"/>
+      <point x="424" y="352" type="line"/>
+      <point x="430" y="374"/>
+      <point x="436" y="399"/>
+      <point x="436" y="417" type="curve" smooth="yes"/>
+      <point x="436" y="453"/>
+      <point x="412" y="482"/>
+      <point x="381" y="482" type="curve" smooth="yes"/>
+      <point x="322" y="482"/>
+      <point x="243" y="373"/>
+      <point x="208" y="318" type="curve"/>
+      <point x="242" y="292" type="line"/>
+      <point x="268" y="332"/>
+      <point x="325" y="410"/>
+      <point x="345" y="410" type="curve" smooth="yes"/>
+      <point x="349" y="410"/>
+      <point x="349" y="406"/>
+      <point x="349" y="403" type="curve" smooth="yes"/>
+      <point x="349" y="396"/>
+    </contour>
+    <contour>
+      <point x="179" y="-85"/>
+      <point x="210" y="-113" type="curve"/>
+      <point x="191" y="-166"/>
+      <point x="165" y="-202"/>
+      <point x="119" y="-202" type="curve" smooth="yes"/>
+      <point x="90" y="-202"/>
+      <point x="72" y="-178"/>
+      <point x="72" y="-141" type="curve" smooth="yes"/>
+      <point x="72" y="-92"/>
+      <point x="92" y="-65"/>
+      <point x="123" y="-65" type="curve" smooth="yes"/>
+      <point x="148" y="-65"/>
+    </contour>
+    <contour>
+      <point x="377" y="705"/>
+      <point x="377" y="675" type="curve" smooth="yes"/>
+      <point x="377" y="644"/>
+      <point x="402" y="623"/>
+      <point x="429" y="623" type="curve" smooth="yes"/>
+      <point x="457" y="623"/>
+      <point x="481" y="644"/>
+      <point x="481" y="675" type="curve" smooth="yes"/>
+      <point x="481" y="705"/>
+      <point x="457" y="726"/>
+      <point x="429" y="726" type="curve" smooth="yes"/>
+      <point x="402" y="726"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic upper body with one authored leaning crossed descent; broad lower eye and continuous outgoing stroke replace the former low return.</string>
+          <key>donor</key>
+          <string>j</string>
+          <key>status</key>
+          <string>initial continuous curl; complete five-pass visual review pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Retained native upper esh/j; lower crossed eye deepened along the inclined axis for a fuller opening and stronger lower round. Exit follows the same continuous enlarged lower trajectory.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

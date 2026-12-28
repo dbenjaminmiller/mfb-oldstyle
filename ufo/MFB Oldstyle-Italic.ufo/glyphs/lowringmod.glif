@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowringmod" format="2">
+  <advance width="224"/>
+  <unicode hex="02F3"/>
+  <anchor x="112" y="-206" name="dotbelow"/>
+  <anchor x="94.851" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="74.283" y="-220"/>
+      <point x="111.566" y="-220" type="curve" smooth="yes"/>
+      <point x="149.717" y="-220"/>
+      <point x="187" y="-192.254"/>
+      <point x="187" y="-145.434" type="curve" smooth="yes"/>
+      <point x="187" y="-98.613"/>
+      <point x="150.584" y="-70"/>
+      <point x="113.301" y="-70" type="curve" smooth="yes"/>
+      <point x="75.15" y="-70"/>
+      <point x="37" y="-96.879"/>
+      <point x="37" y="-144.566" type="curve" smooth="yes"/>
+      <point x="37" y="-191.387"/>
+    </contour>
+    <contour>
+      <point x="137.578" y="-187.052"/>
+      <point x="111.566" y="-187.052" type="curve" smooth="yes"/>
+      <point x="86.422" y="-187.052"/>
+      <point x="69.948" y="-167.977"/>
+      <point x="69.948" y="-145.434" type="curve" smooth="yes"/>
+      <point x="69.948" y="-122.89"/>
+      <point x="87.289" y="-102.948"/>
+      <point x="113.301" y="-102.948" type="curve" smooth="yes"/>
+      <point x="138.445" y="-102.948"/>
+      <point x="154.052" y="-122.89"/>
+      <point x="154.052" y="-145.434" type="curve" smooth="yes"/>
+      <point x="154.052" y="-167.977"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Spacing sign from native Italic accent or shared geometric43-unit stroke.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Osmall" format="2">
+  <advance width="514"/>
+  <unicode hex="1D0F"/>
+  <anchor x="257.05" y="558" name="top"/>
+  <anchor x="257.05" y="0" name="dotbelow"/>
+  <anchor x="257.05" y="234" name="center"/>
+  <anchor x="257.1" y="-28" name="palatalhook"/>
+  <anchor x="257.1" y="-28" name="retroflexhook"/>
+  <anchor x="257.05" y="0" name="commaaccentbelow"/>
+  <anchor x="257.05" y="-16.078" name="attachcedilla"/>
+  <anchor x="304.138" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="137.74" y="-13.078"/>
+      <point x="257.05" y="-13.078" type="curve" smooth="yes"/>
+      <point x="376.36" y="-13.078"/>
+      <point x="474.33" y="98.084"/>
+      <point x="474.33" y="234.467" type="curve" smooth="yes"/>
+      <point x="474.33" y="370.85"/>
+      <point x="376.36" y="481.078"/>
+      <point x="257.05" y="481.078" type="curve" smooth="yes"/>
+      <point x="137.74" y="481.078"/>
+      <point x="39.77" y="370.85"/>
+      <point x="39.77" y="234.467" type="curve" smooth="yes"/>
+      <point x="39.77" y="98.084"/>
+    </contour>
+    <contour>
+      <point x="330.77" y="20.551"/>
+      <point x="257.05" y="20.551" type="curve" smooth="yes"/>
+      <point x="184.3" y="20.551"/>
+      <point x="127.07" y="100.886"/>
+      <point x="127.07" y="235.401" type="curve" smooth="yes"/>
+      <point x="127.07" y="368.048"/>
+      <point x="183.33" y="447.449"/>
+      <point x="257.05" y="447.449" type="curve" smooth="yes"/>
+      <point x="330.77" y="447.449"/>
+      <point x="387.03" y="368.982"/>
+      <point x="387.03" y="235.401" type="curve" smooth="yes"/>
+      <point x="387.03" y="101.82"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; o.sc</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringhalfleftbelowcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="031C"/>
+  <anchor x="2" y="0" name="_dotbelow"/>
+  <anchor x="-58" y="-223" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="-29.167" y="-232"/>
+      <point x="18.796" y="-232" type="curve"/>
+      <point x="23.981" y="-207.056" type="line"/>
+      <point x="-2.593" y="-198.966"/>
+      <point x="-12.963" y="-180.764"/>
+      <point x="-12.963" y="-159.191" type="curve" smooth="yes"/>
+      <point x="-12.963" y="-153.798"/>
+      <point x="-12.315" y="-148.404"/>
+      <point x="-11.019" y="-141.663" type="curve"/>
+      <point x="-5.185" y="-112.674"/>
+      <point x="11.019" y="-87.056"/>
+      <point x="47.963" y="-77.618" type="curve"/>
+      <point x="52.5" y="-52" type="line"/>
+      <point x="-8.426" y="-52"/>
+      <point x="-52.5" y="-109.978"/>
+      <point x="-52.5" y="-159.865" type="curve" smooth="yes"/>
+      <point x="-52.5" y="-196.27"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic below accent/sign; uniform compact-sign stroke43 and explicit downward anchor.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

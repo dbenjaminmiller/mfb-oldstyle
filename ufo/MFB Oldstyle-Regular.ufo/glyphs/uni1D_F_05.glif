@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF05" format="2">
+  <advance width="618"/>
+  <unicode hex="1DF05"/>
+  <anchor x="299" y="813" name="top"/>
+  <anchor x="305" y="-344" name="dotbelow"/>
+  <anchor x="320.207" y="-344" name="bottom"/>
+  <anchor x="268" y="234" name="center"/>
+  <anchor x="320.207" y="-344" name="commaaccentbelow"/>
+  <anchor x="294.606" y="-344" name="palatalhook"/>
+  <anchor x="294.606" y="-344" name="retroflexhook"/>
+  <anchor x="309.193" y="-361" name="attachcedilla"/>
+  <anchor x="319.469" y="-344" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="37" y="40" type="curve" smooth="yes"/>
+      <point x="28" y="40" type="line"/>
+      <point x="28" y="0" type="line"/>
+      <point x="241" y="0" type="line"/>
+      <point x="241" y="40" type="line"/>
+      <point x="187" y="40"/>
+      <point x="179" y="53"/>
+      <point x="179" y="98" type="curve" smooth="yes"/>
+      <point x="179" y="424" type="line" smooth="yes"/>
+      <point x="179" y="431"/>
+      <point x="387" y="428"/>
+      <point x="411" y="428" type="curve" smooth="yes"/>
+      <point x="454" y="428" type="line"/>
+      <point x="287.377" y="192" type="line"/>
+      <point x="302.377" y="165" type="line"/>
+      <point x="334" y="185"/>
+      <point x="364" y="196"/>
+      <point x="401" y="196" type="curve" smooth="yes"/>
+      <point x="463" y="196"/>
+      <point x="485" y="133"/>
+      <point x="485" y="41" type="curve" smooth="yes"/>
+      <point x="485" y="28.641"/>
+      <point x="484.593" y="16.664"/>
+      <point x="483.781" y="5.134" type="curve"/>
+      <point x="483.66" y="3.413"/>
+      <point x="483.53" y="1.701"/>
+      <point x="483.39" y="0" type="curve"/>
+      <point x="475.931" y="-91.084"/>
+      <point x="442.578" y="-153"/>
+      <point x="384" y="-153" type="curve" smooth="yes"/>
+      <point x="313" y="-153"/>
+      <point x="256" y="-115"/>
+      <point x="227" y="-80" type="curve"/>
+      <point x="204" y="-52"/>
+      <point x="167" y="-54"/>
+      <point x="167" y="-90" type="curve" smooth="yes"/>
+      <point x="167" y="-148" type="line" smooth="yes"/>
+      <point x="167" y="-324"/>
+      <point x="240" y="-358"/>
+      <point x="285" y="-358" type="curve" smooth="yes"/>
+      <point x="322" y="-358"/>
+      <point x="355" y="-335"/>
+      <point x="355" y="-299" type="curve" smooth="yes"/>
+      <point x="355" y="-267"/>
+      <point x="330" y="-246"/>
+      <point x="301" y="-246" type="curve" smooth="yes"/>
+      <point x="257" y="-246"/>
+      <point x="253" y="-293"/>
+      <point x="238" y="-293" type="curve" smooth="yes"/>
+      <point x="227" y="-293"/>
+      <point x="216" y="-264"/>
+      <point x="216" y="-198" type="curve" smooth="yes"/>
+      <point x="216" y="-157" type="line"/>
+      <point x="250" y="-179"/>
+      <point x="318" y="-190"/>
+      <point x="379" y="-190" type="curve" smooth="yes"/>
+      <point x="482.939" y="-190"/>
+      <point x="561.186" y="-111.32"/>
+      <point x="576.334" y="0" type="curve"/>
+      <point x="576.345" y="0.083"/>
+      <point x="576.357" y="0.167"/>
+      <point x="576.368" y="0.25" type="curve"/>
+      <point x="578.104" y="13.09"/>
+      <point x="579" y="26.364"/>
+      <point x="579" y="40" type="curve" smooth="yes"/>
+      <point x="579" y="164"/>
+      <point x="506" y="233"/>
+      <point x="425" y="233" type="curve" smooth="yes"/>
+      <point x="417" y="233"/>
+      <point x="412" y="230"/>
+      <point x="407.797" y="225" type="curve"/>
+      <point x="554" y="435" type="line"/>
+      <point x="544" y="468" type="line"/>
+      <point x="250" y="468" type="line"/>
+      <point x="179" y="468" type="line"/>
+      <point x="179" y="729" type="line"/>
+      <point x="28" y="681" type="line"/>
+      <point x="28" y="651" type="line"/>
+      <point x="86" y="642"/>
+      <point x="96" y="638"/>
+      <point x="96" y="576" type="curve" smooth="yes"/>
+      <point x="96" y="98" type="line" smooth="yes"/>
+      <point x="96" y="59"/>
+      <point x="91" y="40"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native l and ezh; the l retroflex return passes below the complete ezh bowl with its own open counter.</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.ipa.retroflex.ezh.repair</key>
+        <dict>
+          <key>construction</key>
+          <string>Shared native l upright and ezh lower-left return continue into a single retroflex hook.</string>
+          <key>mark_program_refresh_required</key>
+          <integer>1</integer>
+          <key>source</key>
+          <string>https://www.unicode.org/L2/L2021/21004-dezh-retroflex-hook.pdf</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

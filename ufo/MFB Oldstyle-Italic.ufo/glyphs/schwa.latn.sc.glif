@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwa.latn.sc" format="2">
+  <advance width="538"/>
+  <anchor x="221.154" y="-21" name="attachcedilla"/>
+  <anchor x="221.154" y="-4" name="bottom"/>
+  <anchor x="291.357" y="258" name="center"/>
+  <anchor x="221.154" y="-4" name="commaaccentbelow"/>
+  <anchor x="221.154" y="-4" name="dotbelow"/>
+  <anchor x="287.997" y="-4" name="ogonek"/>
+  <anchor x="239.6" y="-22" name="palatalhook"/>
+  <anchor x="239.6" y="-22" name="retroflexhook"/>
+  <anchor x="361.023" y="518" name="top"/>
+  <outline>
+    <component base="schwa-cy.sc" identifier="C81CB4E4"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>=schwa-cy.sc</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>=schwa-cy.sc</string>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.transliteration.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live optical small-cap Schwa shared with Cyrillic through a distinct Latin alias.</string>
+          <key>donor</key>
+          <string>schwa-cy.sc</string>
+          <key>status</key>
+          <string>initial baseline; five review rounds pending</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>C81CB4E4</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

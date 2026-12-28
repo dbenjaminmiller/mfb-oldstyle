@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pedescender-cy" format="2">
+  <advance width="833"/>
+  <unicode hex="0524"/>
+  <anchor x="328" y="-131" name="bottom"/>
+  <anchor x="460" y="360" name="center"/>
+  <anchor x="258" y="-136" name="dotbelow"/>
+  <anchor x="673" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="656.338" y="66.52"/>
+      <point x="656.338" y="82.122" type="curve"/>
+      <point x="656.338" y="88.494"/>
+      <point x="658.728" y="102.034"/>
+      <point x="661.914" y="113.982" type="curve"/>
+      <point x="787.857" y="584.005" type="line" smooth="yes"/>
+      <point x="810.763" y="669.491"/>
+      <point x="818.407" y="673.535"/>
+      <point x="904.825" y="678.04" type="curve"/>
+      <point x="915.547" y="721" type="line"/>
+      <point x="161.833" y="721" type="line"/>
+      <point x="149.695" y="675.699" type="line"/>
+      <point x="236.798" y="675.699"/>
+      <point x="242.663" y="664.931"/>
+      <point x="242.663" y="634.034" type="curve" smooth="yes"/>
+      <point x="242.663" y="626.182"/>
+      <point x="241.791" y="622.693"/>
+      <point x="235.684" y="600.01" type="curve"/>
+      <point x="105.437" y="113.921" type="line" smooth="yes"/>
+      <point x="89.074" y="52.854"/>
+      <point x="70.85" y="46.615"/>
+      <point x="-4.429" y="43.184" type="curve"/>
+      <point x="-16" y="0" type="line"/>
+      <point x="327.326" y="0" type="line"/>
+      <point x="339.454" y="45.262" type="line"/>
+      <point x="261.329" y="45.262"/>
+      <point x="251.405" y="56.083"/>
+      <point x="251.405" y="78.599" type="curve"/>
+      <point x="251.405" y="85.677"/>
+      <point x="254.059" y="100.716"/>
+      <point x="257.598" y="113.987" type="curve"/>
+      <point x="383.52" y="583.936" type="line" smooth="yes"/>
+      <point x="406.12" y="668.279"/>
+      <point x="412.06" y="678.662"/>
+      <point x="472.054" y="678.662" type="curve" smooth="yes"/>
+      <point x="582.607" y="678.662" type="line" smooth="yes"/>
+      <point x="641.141" y="678.662"/>
+      <point x="648.412" y="665.657"/>
+      <point x="648.412" y="640.248" type="curve"/>
+      <point x="648.412" y="630.911"/>
+      <point x="647.374" y="626.761"/>
+      <point x="640.112" y="599.787" type="curve"/>
+      <point x="509.932" y="113.948" type="line" smooth="yes"/>
+      <point x="493.639" y="53.141"/>
+      <point x="476.448" y="46.674"/>
+      <point x="405.668" y="43.579" type="curve"/>
+      <point x="393.991" y="0" type="line"/>
+      <point x="557.472" y="0" type="line" smooth="yes"/>
+      <point x="622.163" y="0"/>
+      <point x="640.292" y="-46.658"/>
+      <point x="613.941" y="-145" type="curve"/>
+      <point x="661.342" y="-145" type="line"/>
+      <point x="676.233" y="-97.508"/>
+      <point x="724.874" y="-44.632"/>
+      <point x="736.833" y="0" type="curve" smooth="yes"/>
+      <point x="753.651" y="62.764" type="line"/>
+      <point x="662.438" y="62.764"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>Pe-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0524</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>Pe-cy</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>Pedescender-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>uc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

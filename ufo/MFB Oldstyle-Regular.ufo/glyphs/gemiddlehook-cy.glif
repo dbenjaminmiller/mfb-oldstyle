@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gemiddlehook-cy" format="2">
+  <advance width="453"/>
+  <unicode hex="0495"/>
+  <anchor x="245.4" y="558" name="top"/>
+  <anchor x="245.4" y="-164.365" name="bottom"/>
+  <anchor x="245.4" y="-164.365" name="dotbelow"/>
+  <anchor x="245.4" y="234" name="center"/>
+  <outline>
+    <contour>
+      <point x="78.57" y="38.084"/>
+      <point x="47.53" y="38.084" type="curve" smooth="yes"/>
+      <point x="38.8" y="38.084" type="line"/>
+      <point x="38.8" y="0" type="line"/>
+      <point x="244.99" y="0" type="line"/>
+      <point x="244.99" y="38.084" type="line"/>
+      <point x="229.47" y="38.084" type="line" smooth="yes"/>
+      <point x="211.46" y="38.084"/>
+      <point x="185.27" y="40.94"/>
+      <point x="185.27" y="94.257" type="curve" smooth="yes"/>
+      <point x="185.27" y="245.763" type="line"/>
+      <point x="292.204" y="258.541"/>
+      <point x="369" y="231.339"/>
+      <point x="369" y="129.809" type="curve" smooth="yes"/>
+      <point x="369" y="-29.558"/>
+      <point x="294" y="-139.635"/>
+      <point x="163" y="-139.635" type="curve"/>
+      <point x="157" y="-178.365" type="line"/>
+      <point x="356" y="-178.365"/>
+      <point x="452" y="-66.25"/>
+      <point x="452" y="127.771" type="curve" smooth="yes"/>
+      <point x="452" y="264.685"/>
+      <point x="348.191" y="316.2"/>
+      <point x="185.27" y="290.776" type="curve"/>
+      <point x="185.27" y="405.593" type="line" smooth="yes"/>
+      <point x="185.27" y="434.156"/>
+      <point x="208.55" y="438.916"/>
+      <point x="243.47" y="438.916" type="curve" smooth="yes"/>
+      <point x="345.04" y="438.916"/>
+      <point x="376.27" y="383.824"/>
+      <point x="410.16" y="315.042" type="curve"/>
+      <point x="446.05" y="329.324" type="line"/>
+      <point x="397.55" y="477" type="line"/>
+      <point x="38.8" y="477" type="line"/>
+      <point x="38.8" y="438.916" type="line"/>
+      <point x="47.53" y="438.916" type="line" smooth="yes"/>
+      <point x="78.57" y="438.916"/>
+      <point x="104.76" y="435.108"/>
+      <point x="104.76" y="381.791" type="curve" smooth="yes"/>
+      <point x="104.76" y="94.257" type="line" smooth="yes"/>
+      <point x="104.76" y="40.94"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>ge-cy</string>
+          <key>recipe</key>
+          <string>Ghe with a separately drawn open middle hook and native round terminal.</string>
+        </dict>
+        <key>com.mfb.cyrillic.regular.release22refinement</key>
+        <dict>
+          <key>recipe</key>
+          <string>Broad open middle hook with native side weight and a full cut left return.</string>
+          <key>review</key>
+          <string>root-focus-01</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Ghe with a separately drawn open middle hook and native round terminal.</string>
+          <key>donor</key>
+          <string>ge-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

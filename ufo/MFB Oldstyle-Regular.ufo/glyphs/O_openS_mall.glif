@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="OopenSmall" format="2">
+  <advance width="487"/>
+  <unicode hex="1D10"/>
+  <anchor x="246.44" y="558" name="top"/>
+  <anchor x="246.44" y="0" name="dotbelow"/>
+  <anchor x="246.44" y="234" name="center"/>
+  <anchor x="240.9" y="-7" name="palatalhook"/>
+  <anchor x="240.9" y="-7" name="retroflexhook"/>
+  <anchor x="246.44" y="0" name="commaaccentbelow"/>
+  <anchor x="246.44" y="-16.078" name="attachcedilla"/>
+  <anchor x="292.157" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="146.53" y="-13.078"/>
+      <point x="240.62" y="-13.078" type="curve" smooth="yes"/>
+      <point x="361.87" y="-13.078"/>
+      <point x="447.23" y="83.138"/>
+      <point x="447.23" y="211.114" type="curve" smooth="yes"/>
+      <point x="447.23" y="340.958"/>
+      <point x="359.93" y="481.078"/>
+      <point x="228.98" y="481.078" type="curve" smooth="yes"/>
+      <point x="177.57" y="481.078"/>
+      <point x="154.29" y="459.593"/>
+      <point x="138.77" y="459.593" type="curve" smooth="yes"/>
+      <point x="129.07" y="459.593"/>
+      <point x="100.94" y="470.802"/>
+      <point x="89.3" y="473.605" type="curve"/>
+      <point x="45.65" y="341.892" type="line"/>
+      <point x="81.54" y="327.88" type="line"/>
+      <point x="98.03" y="369.916"/>
+      <point x="158.17" y="447.449"/>
+      <point x="230.92" y="447.449" type="curve" smooth="yes"/>
+      <point x="302.7" y="447.449"/>
+      <point x="361.87" y="372.719"/>
+      <point x="361.87" y="243.808" type="curve" smooth="yes"/>
+      <point x="361.87" y="101.82"/>
+      <point x="290.09" y="41.102"/>
+      <point x="212.49" y="41.102" type="curve" smooth="yes"/>
+      <point x="141.68" y="41.102"/>
+      <point x="101.91" y="92.479"/>
+      <point x="81.54" y="146.659" type="curve"/>
+      <point x="45.65" y="132.647" type="line"/>
+      <point x="74.75" y="45.772"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native phonetic small-cap body at468 units; c.sc</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

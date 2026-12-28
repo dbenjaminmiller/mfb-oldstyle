@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tretroflexhook" format="2">
+  <advance width="351"/>
+  <unicode hex="0288"/>
+  <anchor x="161" y="706" name="top"/>
+  <anchor x="178" y="-174" name="bottom"/>
+  <anchor x="178" y="-174" name="dotbelow"/>
+  <anchor x="178" y="234" name="center"/>
+  <anchor x="246.3" y="-174" name="palatalhook"/>
+  <anchor x="246.3" y="-174" name="retroflexhook"/>
+  <anchor x="178" y="-174" name="commaaccentbelow"/>
+  <anchor x="238.6" y="-191" name="attachcedilla"/>
+  <anchor x="271.3" y="-174" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="183" y="-94"/>
+      <point x="183" y="-28" type="curve" smooth="yes"/>
+      <point x="183" y="425" type="line"/>
+      <point x="315" y="425" type="line"/>
+      <point x="315" y="468" type="line"/>
+      <point x="183" y="468" type="line"/>
+      <point x="183" y="630" type="line"/>
+      <point x="142" y="630" type="line"/>
+      <point x="128" y="512"/>
+      <point x="76" y="472"/>
+      <point x="34" y="458" type="curve"/>
+      <point x="34" y="425" type="line"/>
+      <point x="99" y="425" type="line"/>
+      <point x="99" y="22" type="line" smooth="yes"/>
+      <point x="99" y="-154"/>
+      <point x="207" y="-188"/>
+      <point x="252" y="-188" type="curve" smooth="yes"/>
+      <point x="289" y="-188"/>
+      <point x="322" y="-165"/>
+      <point x="322" y="-129" type="curve" smooth="yes"/>
+      <point x="322" y="-97"/>
+      <point x="297" y="-76"/>
+      <point x="268" y="-76" type="curve" smooth="yes"/>
+      <point x="224" y="-76"/>
+      <point x="220" y="-123"/>
+      <point x="205" y="-123" type="curve" smooth="yes"/>
+      <point x="194" y="-123"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native body with full-width continuous retroflex tail; donor body retained above the join.</string>
+          <key>donor</key>
+          <string>t</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

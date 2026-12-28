@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Geupturn-cy" format="2">
+  <advance width="614"/>
+  <unicode hex="0490"/>
+  <anchor x="320" y="957.2" name="top"/>
+  <anchor x="320" y="0" name="bottom"/>
+  <anchor x="320" y="0" name="dotbelow"/>
+  <anchor x="320" y="360.5" name="center"/>
+  <outline>
+    <contour>
+      <point x="327.51" y="35.049" type="line"/>
+      <point x="306.815" y="35.717"/>
+      <point x="289.791" y="37.051"/>
+      <point x="276.439" y="39.054" type="curve"/>
+      <point x="263.088" y="41.057"/>
+      <point x="252.74" y="44.729"/>
+      <point x="245.396" y="50.069" type="curve"/>
+      <point x="238.053" y="55.41"/>
+      <point x="232.879" y="62.92"/>
+      <point x="229.875" y="72.601" type="curve"/>
+      <point x="226.871" y="82.281"/>
+      <point x="225.369" y="94.798"/>
+      <point x="225.369" y="110.153" type="curve" smooth="yes"/>
+      <point x="225.369" y="609.846" type="line" smooth="yes"/>
+      <point x="225.369" y="626.536"/>
+      <point x="226.871" y="640.388"/>
+      <point x="229.875" y="651.403" type="curve"/>
+      <point x="232.879" y="662.419"/>
+      <point x="238.219" y="671.098"/>
+      <point x="245.897" y="677.44" type="curve"/>
+      <point x="253.575" y="683.781"/>
+      <point x="263.922" y="688.121"/>
+      <point x="276.94" y="690.458" type="curve"/>
+      <point x="289.958" y="692.794"/>
+      <point x="306.815" y="693.962"/>
+      <point x="327.51" y="693.962" type="curve" smooth="yes"/>
+      <point x="354.881" y="693.962"/>
+      <point x="379.415" y="691.292"/>
+      <point x="401.112" y="685.951" type="curve"/>
+      <point x="422.809" y="680.611"/>
+      <point x="443.504" y="671.932"/>
+      <point x="463.198" y="659.915" type="curve"/>
+      <point x="482.893" y="647.899"/>
+      <point x="501.919" y="632.377"/>
+      <point x="520.278" y="613.351" type="curve"/>
+      <point x="538.636" y="594.324"/>
+      <point x="558.163" y="571.46"/>
+      <point x="578.859" y="544.756" type="curve"/>
+      <point x="606.898" y="555.771" type="line"/>
+      <point x="472.712" y="865.2" type="line"/>
+      <point x="393.602" y="865.2" type="line"/>
+      <point x="457.691" y="721" type="line"/>
+      <point x="33.102" y="721" type="line"/>
+      <point x="33.102" y="684.95" type="line"/>
+      <point x="47.121" y="684.95" type="line" smooth="yes"/>
+      <point x="65.814" y="684.95"/>
+      <point x="80.501" y="683.781"/>
+      <point x="91.182" y="681.445" type="curve"/>
+      <point x="101.864" y="679.109"/>
+      <point x="109.875" y="674.603"/>
+      <point x="115.216" y="667.926" type="curve"/>
+      <point x="120.556" y="661.25"/>
+      <point x="123.895" y="652.071"/>
+      <point x="125.23" y="640.388" type="curve" smooth="yes"/>
+      <point x="126.565" y="628.705"/>
+      <point x="127.232" y="613.518"/>
+      <point x="127.232" y="594.825" type="curve" smooth="yes"/>
+      <point x="127.232" y="124.172" type="line" smooth="yes"/>
+      <point x="127.232" y="106.147"/>
+      <point x="126.398" y="91.294"/>
+      <point x="124.729" y="79.61" type="curve"/>
+      <point x="123.06" y="67.927"/>
+      <point x="118.888" y="58.748"/>
+      <point x="112.212" y="52.072" type="curve"/>
+      <point x="105.535" y="45.396"/>
+      <point x="96.022" y="40.89"/>
+      <point x="83.672" y="38.553" type="curve"/>
+      <point x="71.322" y="36.217"/>
+      <point x="54.465" y="35.049"/>
+      <point x="33.102" y="35.049" type="curve"/>
+      <point x="33.102" y="0" type="line"/>
+      <point x="327.51" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>Ge-cy</string>
+          <key>recipe</key>
+          <string>Ghe upturn follows the supplied Regular reference: angled continuation of the native Gamma terminal above the top bar.</string>
+        </dict>
+        <key>com.mfb.cyrillic.regular.release22refinement</key>
+        <dict>
+          <key>recipe</key>
+          <string>Clean upward-only Ghe terminal; native stem, brackets and baseline preserved.</string>
+          <key>review</key>
+          <string>root-focus-01</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Ghe upturn follows the supplied Regular reference: angled continuation of the native Gamma terminal above the top bar.</string>
+          <key>donor</key>
+          <string>Ge-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

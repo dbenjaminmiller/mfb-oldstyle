@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thstrikethrough" format="2">
+  <advance width="1013"/>
+  <unicode hex="1D7A"/>
+  <anchor x="170" y="-48" name="attachcedilla"/>
+  <anchor x="357" y="-69" name="bottom"/>
+  <anchor x="473" y="245" name="center"/>
+  <anchor x="357" y="-69" name="commaaccentbelow"/>
+  <anchor x="364" y="-69" name="dotbelow"/>
+  <anchor x="173" y="-30" name="ogonek"/>
+  <anchor x="177.251" y="-30.718" name="palatalhook"/>
+  <anchor x="177.658" y="-30.718" name="retroflexhook"/>
+  <anchor x="776" y="775" name="top"/>
+  <outline>
+    <contour>
+      <point x="74" y="-14"/>
+      <point x="138" y="-14" type="curve"/>
+      <point x="116" y="-40" type="line"/>
+      <point x="158" y="-76" type="line"/>
+      <point x="219" y="-4" type="line"/>
+      <point x="284" y="14"/>
+      <point x="358" y="69"/>
+      <point x="413" y="107" type="curve"/>
+      <point x="382" y="0" type="line"/>
+      <point x="510" y="0" type="line"/>
+      <point x="571" y="111"/>
+      <point x="610" y="212"/>
+      <point x="674" y="306" type="curve"/>
+      <point x="704" y="350"/>
+      <point x="757" y="420"/>
+      <point x="800" y="420" type="curve" smooth="yes"/>
+      <point x="811" y="420"/>
+      <point x="816" y="414"/>
+      <point x="816" y="405" type="curve" smooth="yes"/>
+      <point x="816" y="375"/>
+      <point x="768" y="275"/>
+      <point x="746" y="210" type="curve"/>
+      <point x="714" y="116"/>
+      <point x="700" y="75"/>
+      <point x="700" y="44" type="curve" smooth="yes"/>
+      <point x="700" y="7"/>
+      <point x="748" y="-14"/>
+      <point x="788" y="-14" type="curve" smooth="yes"/>
+      <point x="844" y="-14"/>
+      <point x="918" y="48"/>
+      <point x="987" y="157" type="curve"/>
+      <point x="951" y="177" type="line"/>
+      <point x="914" y="126"/>
+      <point x="860" y="60"/>
+      <point x="833" y="60" type="curve" smooth="yes"/>
+      <point x="828" y="60"/>
+      <point x="825" y="63"/>
+      <point x="825" y="65" type="curve" smooth="yes"/>
+      <point x="825" y="79"/>
+      <point x="846" y="126"/>
+      <point x="863" y="175" type="curve"/>
+      <point x="896" y="268"/>
+      <point x="936" y="380"/>
+      <point x="936" y="417" type="curve" smooth="yes"/>
+      <point x="936" y="458"/>
+      <point x="894" y="490"/>
+      <point x="832" y="490" type="curve" smooth="yes"/>
+      <point x="761" y="490"/>
+      <point x="701" y="422"/>
+      <point x="660" y="366" type="curve"/>
+      <point x="629" y="324"/>
+      <point x="602" y="278"/>
+      <point x="578" y="239" type="curve"/>
+      <point x="649" y="501" type="line"/>
+      <point x="856" y="745" type="line"/>
+      <point x="810" y="777" type="line"/>
+      <point x="670" y="612" type="line"/>
+      <point x="707" y="735" type="line"/>
+      <point x="504" y="711" type="line"/>
+      <point x="492" y="663" type="line"/>
+      <point x="531" y="661"/>
+      <point x="563" y="656"/>
+      <point x="563" y="634" type="curve" smooth="yes"/>
+      <point x="563" y="621"/>
+      <point x="555" y="591"/>
+      <point x="548" y="567" type="curve"/>
+      <point x="500" y="412" type="line"/>
+      <point x="229" y="93" type="line"/>
+      <point x="214" y="74"/>
+      <point x="196" y="60"/>
+      <point x="183" y="60" type="curve" smooth="yes"/>
+      <point x="178" y="60"/>
+      <point x="175" y="63"/>
+      <point x="175" y="65" type="curve" smooth="yes"/>
+      <point x="175" y="77"/>
+      <point x="190" y="100"/>
+      <point x="195" y="118" type="curve"/>
+      <point x="282" y="431" type="line"/>
+      <point x="390" y="431" type="line"/>
+      <point x="402" y="476" type="line"/>
+      <point x="295" y="476" type="line"/>
+      <point x="344" y="655" type="line"/>
+      <point x="215" y="655" type="line"/>
+      <point x="165" y="476" type="line"/>
+      <point x="89" y="476" type="line"/>
+      <point x="75" y="431" type="line"/>
+      <point x="152" y="431" type="line"/>
+      <point x="64" y="120" type="line"/>
+      <point x="57" y="95"/>
+      <point x="49" y="66"/>
+      <point x="49" y="48" type="curve" smooth="yes"/>
+      <point x="49" y="15"/>
+    </contour>
+    <contour>
+      <point x="321" y="116" type="curve"/>
+      <point x="467" y="288" type="line"/>
+      <point x="434" y="179" type="line"/>
+      <point x="397" y="157"/>
+      <point x="356" y="129"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native t/h ligature with a single projecting horizontal43-unit strike; overlap of native exits remains a first-review concern.</string>
+          <key>donor</key>
+          <string>('t', 'h')</string>
+          <key>status</key>
+          <string>complete-scope initial drawing; all refinement and native review remain pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>thstrikethrough</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.problematic-repair</key>
+        <dict>
+          <key>construction</key>
+          <string>Native t/h compound with one rising diagonal diagnostic stroke,43-unit perpendicular weight and clear projection across both letters.</string>
+          <key>status</key>
+          <string>isolated source proposal; five-cycle review incomplete</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

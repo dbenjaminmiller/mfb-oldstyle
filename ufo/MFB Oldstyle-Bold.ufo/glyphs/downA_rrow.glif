@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="downArrow" format="2">
+  <advance width="517"/>
+  <unicode hex="2193"/>
+  <outline>
+    <contour>
+      <point x="233.8" y="686.132" type="line"/>
+      <point x="233.8" y="21.611" type="line"/>
+      <point x="73.892" y="190.515" type="line"/>
+      <point x="45" y="150.801" type="line"/>
+      <point x="258.6" y="-122.674" type="line"/>
+      <point x="472.201" y="150.801" type="line"/>
+      <point x="443.309" y="190.515" type="line"/>
+      <point x="283.4" y="21.611" type="line"/>
+      <point x="283.4" y="686.132" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Authored arrow using native bar and accent stroke proportions</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>downArrow</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

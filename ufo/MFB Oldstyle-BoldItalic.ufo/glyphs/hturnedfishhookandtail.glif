@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hturnedfishhookandtail" format="2">
+  <advance width="684"/>
+  <unicode hex="02AF"/>
+  <anchor x="432.373" y="-270" name="attachcedilla"/>
+  <anchor x="282" y="-260" name="bottom"/>
+  <anchor x="391" y="245" name="center"/>
+  <anchor x="282" y="-260" name="commaaccentbelow"/>
+  <anchor x="162" y="-260" name="dotbelow"/>
+  <anchor x="500.373" y="-253" name="ogonek"/>
+  <anchor x="461.137" y="-247.718" name="palatalhook"/>
+  <anchor x="461.544" y="-247.718" name="retroflexhook"/>
+  <anchor x="542" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="276.532" y="216.627"/>
+      <point x="297.191" y="281.08" type="curve"/>
+      <point x="299.905" y="289.461"/>
+      <point x="302.372" y="297.447"/>
+      <point x="304.875" y="305.046" type="curve"/>
+      <point x="309.8" y="329.129" type="line"/>
+      <point x="331.23" y="441.205"/>
+      <point x="231.35" y="490"/>
+      <point x="131.784" y="490" type="curve" smooth="yes"/>
+      <point x="75" y="490"/>
+      <point x="28" y="472"/>
+      <point x="28" y="429" type="curve" smooth="yes"/>
+      <point x="28" y="399"/>
+      <point x="48" y="382"/>
+      <point x="77" y="382" type="curve" smooth="yes"/>
+      <point x="106" y="382"/>
+      <point x="126" y="402"/>
+      <point x="126" y="424" type="curve" smooth="yes"/>
+      <point x="126" y="438"/>
+      <point x="146" y="437.293"/>
+      <point x="171.922" y="437.293" type="curve" smooth="yes"/>
+      <point x="215.506" y="437.293"/>
+      <point x="206.567" y="390.62"/>
+      <point x="189.909" y="328.452" type="curve"/>
+      <point x="182.684" y="305.545" type="line"/>
+      <point x="151.895" y="215.923"/>
+      <point x="116.271" y="111.431"/>
+      <point x="116.271" y="72.424" type="curve" smooth="yes"/>
+      <point x="116.271" y="32.041"/>
+      <point x="158.495" y="0"/>
+      <point x="219.369" y="0" type="curve" smooth="yes"/>
+      <point x="280.47" y="0"/>
+      <point x="344.404" y="67.412"/>
+      <point x="391.427" y="123.809" type="curve"/>
+      <point x="406.073" y="141.07"/>
+      <point x="442.594" y="202.997"/>
+      <point x="475.153" y="258.589" type="curve"/>
+      <point x="372.371" y="-125" type="line" smooth="yes"/>
+      <point x="347.371" y="-218.3"/>
+      <point x="339.373" y="-267"/>
+      <point x="458.727" y="-267" type="curve" smooth="yes"/>
+      <point x="529.421" y="-267"/>
+      <point x="594.954" y="-229.287"/>
+      <point x="606.932" y="-184.583" type="curve" smooth="yes"/>
+      <point x="615.179" y="-153.804"/>
+      <point x="604.842" y="-127.778"/>
+      <point x="566.032" y="-127.778" type="curve" smooth="yes"/>
+      <point x="528.48" y="-127.778"/>
+      <point x="500.901" y="-210.432"/>
+      <point x="470.885" y="-210.432" type="curve" smooth="yes"/>
+      <point x="462.373" y="-210.432"/>
+      <point x="479.122" y="-179.5"/>
+      <point x="492.519" y="-129.5" type="curve" smooth="yes"/>
+      <point x="658.514" y="490" type="line"/>
+      <point x="536.155" y="490" type="line"/>
+      <point x="472.438" y="379.547"/>
+      <point x="447.451" y="269.739"/>
+      <point x="370.88" y="185.357" type="curve"/>
+      <point x="331.738" y="140.978"/>
+      <point x="269.208" y="70.505"/>
+      <point x="250.851" y="70.505" type="curve" smooth="yes"/>
+      <point x="239.201" y="70.505"/>
+      <point x="233.446" y="76.505"/>
+      <point x="233.446" y="85.641" type="curve" smooth="yes"/>
+      <point x="233.446" y="116.057"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Fishhook turned h with its right descender continued into the right-returning native tail, instead of the serifed ending.</string>
+          <key>donor</key>
+          <string>686</string>
+          <key>status</key>
+          <string>complete-scope initial drawing; all refinement and native review remain pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Retained native upper body with a deeper, more open rightward retroflex return; terminal dimensions kept independent of stem width, and both stem tangents fitted at the measured splice. Modifier regenerated from the same live family.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>hturnedfishhookandtail</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

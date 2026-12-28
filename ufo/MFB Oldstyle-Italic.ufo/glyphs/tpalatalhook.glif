@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tpalatalhook" format="2">
+  <advance width="353"/>
+  <unicode hex="01AB"/>
+  <anchor x="74.109" y="-198" name="attachcedilla"/>
+  <anchor x="73.53" y="-181" name="bottom"/>
+  <anchor x="191.243" y="241" name="center"/>
+  <anchor x="73.53" y="-181" name="commaaccentbelow"/>
+  <anchor x="-16" y="-181" name="dotbelow"/>
+  <anchor x="101.066" y="-181" name="ogonek"/>
+  <anchor x="85.358" y="-181" name="palatalhook"/>
+  <anchor x="85.358" y="-181" name="retroflexhook"/>
+  <anchor x="384" y="660" name="top"/>
+  <outline>
+    <contour>
+      <point x="54.519" y="-14"/>
+      <point x="96.519" y="-14" type="curve" smooth="yes"/>
+      <point x="130.768" y="-14"/>
+      <point x="162.198" y="10"/>
+      <point x="194.041" y="43" type="curve"/>
+      <point x="162.423" y="-75" type="line" smooth="yes"/>
+      <point x="152.509" y="-112"/>
+      <point x="143.489" y="-127"/>
+      <point x="131.489" y="-127" type="curve" smooth="yes"/>
+      <point x="119.489" y="-127"/>
+      <point x="112.724" y="-100"/>
+      <point x="89.724" y="-100" type="curve" smooth="yes"/>
+      <point x="64.724" y="-100"/>
+      <point x="45.365" y="-120"/>
+      <point x="44.202" y="-143" type="curve"/>
+      <point x="42.628" y="-175"/>
+      <point x="60.269" y="-195"/>
+      <point x="92.269" y="-195" type="curve" smooth="yes"/>
+      <point x="165.269" y="-195"/>
+      <point x="218.356" y="-23"/>
+      <point x="260.519" y="133" type="curve"/>
+      <point x="231.519" y="154" type="line"/>
+      <point x="206.519" y="114"/>
+      <point x="163.519" y="48"/>
+      <point x="137.519" y="48" type="curve" smooth="yes"/>
+      <point x="127.519" y="48"/>
+      <point x="126.519" y="57"/>
+      <point x="126.519" y="62" type="curve" smooth="yes"/>
+      <point x="126.519" y="74"/>
+      <point x="131.519" y="98"/>
+      <point x="136.519" y="117" type="curve"/>
+      <point x="218.519" y="425" type="line"/>
+      <point x="315.519" y="425" type="line"/>
+      <point x="326.519" y="468" type="line"/>
+      <point x="230.519" y="468" type="line"/>
+      <point x="278.519" y="648" type="line"/>
+      <point x="191.519" y="648" type="line"/>
+      <point x="144.519" y="468" type="line"/>
+      <point x="78.519" y="468" type="line"/>
+      <point x="66.519" y="425" type="line"/>
+      <point x="132.519" y="425" type="line"/>
+      <point x="50.519" y="117" type="line"/>
+      <point x="44.519" y="95"/>
+      <point x="38.519" y="72"/>
+      <point x="38.519" y="51" type="curve" smooth="yes"/>
+      <point x="38.519" y="16"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with measured leftward native-j return; joined at its own lower ink. Baseline terminal overlap requires optical review.</string>
+          <key>donor</key>
+          <string>t</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact native t above the foot, with a low continuous landing into the full native j-derived palatal return. The former high second knob is removed.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

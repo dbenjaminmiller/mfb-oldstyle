@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tonebarlowmod" format="2">
+  <advance width="373"/>
+  <unicode hex="02E8"/>
+  <anchor x="186.5" y="793" name="top"/>
+  <anchor x="186.5" y="0" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="292" y="0" type="line"/>
+      <point x="336" y="0" type="line"/>
+      <point x="336" y="721" type="line"/>
+      <point x="292" y="721" type="line"/>
+      <point x="292" y="212" type="line"/>
+      <point x="37" y="212" type="line"/>
+      <point x="37" y="169" type="line"/>
+      <point x="292" y="169" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Five native-weight Chao level-tone letters; common baseline and staff height721</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

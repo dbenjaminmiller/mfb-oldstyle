@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ustraightstroke-cy" format="2">
+  <advance width="516"/>
+  <unicode hex="04B1"/>
+  <anchor x="169" y="-176" name="bottom"/>
+  <anchor x="266" y="238" name="center"/>
+  <anchor x="94" y="-181" name="dotbelow"/>
+  <anchor x="454" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="133.337" y="391.749"/>
+      <point x="134.612" y="386.477" type="curve"/>
+      <point x="221.822" y="15.855" type="line"/>
+      <point x="219.717" y="8" type="line"/>
+      <point x="101.522" y="8" type="line"/>
+      <point x="90" y="-35" type="line"/>
+      <point x="208.195" y="-35" type="line"/>
+      <point x="189.439" y="-105" type="line" smooth="yes"/>
+      <point x="179.257" y="-143"/>
+      <point x="153" y="-148"/>
+      <point x="125" y="-148" type="curve"/>
+      <point x="113.746" y="-190" type="line"/>
+      <point x="361.113" y="-190" type="line"/>
+      <point x="372.367" y="-148" type="line"/>
+      <point x="325" y="-148"/>
+      <point x="296.446" y="-133"/>
+      <point x="303.949" y="-105" type="curve"/>
+      <point x="322.705" y="-35" type="line"/>
+      <point x="452" y="-35" type="line"/>
+      <point x="463.522" y="8" type="line"/>
+      <point x="334.227" y="8" type="line"/>
+      <point x="353.795" y="81.029" type="line" smooth="yes"/>
+      <point x="367.275" y="131.337"/>
+      <point x="394.591" y="154.146"/>
+      <point x="430.247" y="224.231" type="curve"/>
+      <point x="472.361" y="308.268"/>
+      <point x="503.192" y="380.742"/>
+      <point x="503.191" y="422.421" type="curve"/>
+      <point x="503.191" y="471.235"/>
+      <point x="472.51" y="490"/>
+      <point x="426.844" y="490" type="curve" smooth="yes"/>
+      <point x="386.499" y="490"/>
+      <point x="361.923" y="466.293"/>
+      <point x="361.923" y="433.56" type="curve"/>
+      <point x="361.922" y="411.22"/>
+      <point x="374.924" y="393.213"/>
+      <point x="387.074" y="376.386" type="curve"/>
+      <point x="397.729" y="361.629"/>
+      <point x="407.729" y="347.78"/>
+      <point x="407.729" y="332.712" type="curve"/>
+      <point x="407.73" y="299.656"/>
+      <point x="387.579" y="261.765"/>
+      <point x="369.044" y="232.341" type="curve"/>
+      <point x="308.372" y="135.499" type="line"/>
+      <point x="255.508" y="374.477" type="line"/>
+      <point x="239.939" y="460.547"/>
+      <point x="213.952" y="487.967"/>
+      <point x="167.172" y="487.967" type="curve" smooth="yes"/>
+      <point x="113.131" y="487.967"/>
+      <point x="71.164" y="429.85"/>
+      <point x="25" y="318.837" type="curve"/>
+      <point x="68.329" y="303.703" type="line"/>
+      <point x="77.176" y="323.748"/>
+      <point x="110.733" y="398.743"/>
+      <point x="128.758" y="398.743" type="curve" smooth="yes"/>
+      <point x="131.496" y="398.743"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>y</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04B1</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>y</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ustraightstroke-cy</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

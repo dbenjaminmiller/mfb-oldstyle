@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lsmallmod" format="2">
+  <advance width="427"/>
+  <unicode hex="1DAB"/>
+  <anchor x="138" y="336" name="dotbelow"/>
+  <anchor x="423" y="682" name="top"/>
+  <outline>
+    <contour>
+      <point x="74.792" y="355.113"/>
+      <point x="44.93" y="353.806" type="curve"/>
+      <point x="37.058" y="327" type="line"/>
+      <point x="346.003" y="327" type="line"/>
+      <point x="389.942" y="411.994" type="line"/>
+      <point x="357.148" y="431.608" type="line"/>
+      <point x="314.748" y="394.995"/>
+      <point x="277.794" y="357.075"/>
+      <point x="203.783" y="357.075" type="curve" smooth="yes"/>
+      <point x="184.771" y="357.075"/>
+      <point x="184.736" y="360.344"/>
+      <point x="184.683" y="365.574" type="curve"/>
+      <point x="184.595" y="374.074"/>
+      <point x="186.585" y="378.65"/>
+      <point x="188.548" y="385.842" type="curve"/>
+      <point x="246.757" y="601.596" type="line"/>
+      <point x="257.869" y="643.439"/>
+      <point x="270.784" y="642.132"/>
+      <point x="304.72" y="643.439" type="curve"/>
+      <point x="312.592" y="670.245" type="line"/>
+      <point x="124.509" y="670.245" type="line"/>
+      <point x="116.637" y="643.439" type="line"/>
+      <point x="164.167" y="643.439"/>
+      <point x="164.261" y="634.286"/>
+      <point x="164.342" y="626.44" type="curve" smooth="yes"/>
+      <point x="164.369" y="623.825"/>
+      <point x="164.369" y="623.825"/>
+      <point x="160.443" y="609.442" type="curve"/>
+      <point x="99.613" y="384.534" type="line"/>
+      <point x="93.071" y="360.344"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+029F, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>Lsmall</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>Lsmall</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

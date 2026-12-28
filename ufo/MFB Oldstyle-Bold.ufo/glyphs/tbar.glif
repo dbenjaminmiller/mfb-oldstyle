@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tbar" format="2">
+  <advance width="407"/>
+  <unicode hex="0167"/>
+  <anchor x="224" y="-17" name="attachcedilla"/>
+  <anchor x="325" y="741" name="caroncombalt"/>
+  <anchor x="226" y="238" name="center"/>
+  <anchor x="224" y="0" name="commaaccentbelow"/>
+  <anchor x="227" y="-17" name="dotbelow"/>
+  <anchor x="291" y="0" name="ogonek"/>
+  <anchor x="237.703" y="-3.718" name="palatalhook"/>
+  <anchor x="237.767" y="-3.718" name="retroflexhook"/>
+  <anchor x="223" y="699" name="top"/>
+  <outline>
+    <contour>
+      <point x="34" y="294.957" type="line"/>
+      <point x="34" y="254.274" type="line"/>
+      <point x="103.414" y="254.274" type="line"/>
+      <point x="103.414" y="130.188" type="line" smooth="yes"/>
+      <point x="103.414" y="73.538"/>
+      <point x="110.362" y="-14.232"/>
+      <point x="242.378" y="-14.232" type="curve" smooth="yes"/>
+      <point x="299.054" y="-14.232"/>
+      <point x="357.281" y="19.962"/>
+      <point x="420.598" y="71.974" type="curve"/>
+      <point x="375.607" y="102.908" type="line"/>
+      <point x="339.308" y="72.89"/>
+      <point x="314.491" y="52.977"/>
+      <point x="278.289" y="52.977" type="curve" smooth="yes"/>
+      <point x="256.08" y="52.977"/>
+      <point x="235.637" y="62.965"/>
+      <point x="235.637" y="150.53" type="curve" smooth="yes"/>
+      <point x="235.637" y="254.274" type="line"/>
+      <point x="352" y="254.274" type="line"/>
+      <point x="352" y="294.957" type="line"/>
+      <point x="235.128" y="294.957" type="line"/>
+      <point x="235.128" y="431.248" type="line"/>
+      <point x="378.528" y="431.248" type="line"/>
+      <point x="378.528" y="476" type="line"/>
+      <point x="226.444" y="476" type="line"/>
+      <point x="226.444" y="636.759" type="line"/>
+      <point x="167.715" y="636.759" type="line"/>
+      <point x="151.82" y="525.829"/>
+      <point x="84.312" y="480.392"/>
+      <point x="35.528" y="466.028" type="curve"/>
+      <point x="35.528" y="429.849" type="line"/>
+      <point x="103.739" y="429.849" type="line"/>
+      <point x="103.739" y="294.957" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native donor and hairline stroke.</string>
+          <key>donor</key>
+          <string>t</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>tbar</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

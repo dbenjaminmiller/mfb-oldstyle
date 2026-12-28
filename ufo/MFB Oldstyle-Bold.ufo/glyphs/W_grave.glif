@@ -2,6 +2,8 @@
 <glyph name="Wgrave" format="2">
   <advance width="968"/>
   <unicode hex="1E80"/>
+  <anchor x="456" y="-7" name="dotbelow"/>
+  <anchor x="493" y="1028" name="top"/>
   <outline>
     <component base="W"/>
     <component base="gravecomb" xOffset="349" yOffset="255"/>

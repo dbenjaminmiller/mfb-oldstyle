@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kturned" format="2">
+  <advance width="643"/>
+  <unicode hex="029E"/>
+  <anchor x="425" y="-253" name="attachcedilla"/>
+  <anchor x="255" y="-243" name="bottom"/>
+  <anchor x="353" y="245" name="center"/>
+  <anchor x="255" y="-243" name="commaaccentbelow"/>
+  <anchor x="143" y="-243" name="dotbelow"/>
+  <anchor x="473" y="-236" name="ogonek"/>
+  <anchor x="335.964" y="-236.718" name="palatalhook"/>
+  <anchor x="336.723" y="-236.718" name="retroflexhook"/>
+  <anchor x="523" y="516" name="top"/>
+  <outline>
+    <contour>
+      <point x="617.274" y="490" type="line"/>
+      <point x="493.564" y="490" type="line"/>
+      <point x="444.883" y="308.319" type="line"/>
+      <point x="341.045" y="294.31" type="line"/>
+      <point x="292.734" y="468.959"/>
+      <point x="261.868" y="503.887"/>
+      <point x="205.389" y="503.887" type="curve" smooth="yes"/>
+      <point x="117.67" y="503.887"/>
+      <point x="65.352" y="428.389"/>
+      <point x="43.688" y="338.999" type="curve"/>
+      <point x="95.793" y="320.184" type="line"/>
+      <point x="107.784" y="350.467"/>
+      <point x="144.66" y="421.553"/>
+      <point x="166.178" y="421.553" type="curve" smooth="yes"/>
+      <point x="186.826" y="421.553"/>
+      <point x="210.796" y="318.913"/>
+      <point x="221.185" y="272.488" type="curve"/>
+      <point x="115.017" y="233.044"/>
+      <point x="24" y="167.619"/>
+      <point x="24" y="88.248" type="curve" smooth="yes"/>
+      <point x="24" y="38.688"/>
+      <point x="76.136" y="0"/>
+      <point x="166.465" y="0" type="curve" smooth="yes"/>
+      <point x="279.608" y="0"/>
+      <point x="343.101" y="43.221"/>
+      <point x="376.882" y="79.888" type="curve"/>
+      <point x="288.489" y="-250" type="line"/>
+      <point x="513.183" y="-213" type="line"/>
+      <point x="521.55" y="-178.096" type="line"/>
+      <point x="474.304" y="-174.179"/>
+      <point x="450.545" y="-169.122"/>
+      <point x="450.545" y="-142.597" type="curve"/>
+      <point x="450.546" y="-133.501"/>
+      <point x="454.509" y="-117.448"/>
+      <point x="465.252" y="-77.356" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="152.845" y="86.782"/>
+      <point x="152.845" y="110.403" type="curve"/>
+      <point x="152.846" y="178.939"/>
+      <point x="301.606" y="240.61"/>
+      <point x="427.416" y="257.594" type="curve"/>
+      <point x="370.68" y="111.905"/>
+      <point x="248.146" y="66.854"/>
+      <point x="202.543" y="66.854" type="curve" smooth="yes"/>
+      <point x="172.852" y="66.854"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic letter turned180 degrees about its lowercase body; slant and pen stress turn with the letter.</string>
+          <key>donor</key>
+          <string>k</string>
+          <key>status</key>
+          <string>candidate; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Turned reviewed open-k skeleton, retaining native stem/upper return and replacing the unsupported closed lower loop with a native-weight open diagonal. Ordinary k is untouched.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>kturned</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.user-reopened</key>
+        <dict>
+          <key>construction</key>
+          <string>Exact original italic k half-turn, translated to24-unit left bearing; no reconstructed arm, loop or terminal.</string>
+          <key>status</key>
+          <string>New isolated source proposal; all affected review cycles reopened.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kahook-cy" format="2">
+  <advance width="787"/>
+  <unicode hex="04C3"/>
+  <anchor x="231.208" y="-171" name="bottom"/>
+  <anchor x="373.623" y="360.5" name="center"/>
+  <anchor x="171" y="-171" name="dotbelow"/>
+  <anchor x="590" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="64" y="43"/>
+      <point x="-5" y="40" type="curve"/>
+      <point x="-16" y="0" type="line"/>
+      <point x="272" y="0" type="line"/>
+      <point x="283" y="40" type="line"/>
+      <point x="212" y="40"/>
+      <point x="194" y="53"/>
+      <point x="194" y="74" type="curve" smooth="yes"/>
+      <point x="194" y="82"/>
+      <point x="197" y="99"/>
+      <point x="201" y="114" type="curve"/>
+      <point x="244" y="274" type="line"/>
+      <point x="365" y="384" type="line"/>
+      <point x="421.749" y="230.72" type="line" smooth="yes"/>
+      <point x="451.367" y="150.72"/>
+      <point x="464.306" y="35"/>
+      <point x="442.87" y="-45" type="curve" smooth="yes"/>
+      <point x="428.133" y="-100"/>
+      <point x="381.611" y="-143"/>
+      <point x="338.611" y="-143" type="curve" smooth="yes"/>
+      <point x="306.611" y="-143"/>
+      <point x="328.492" y="-80"/>
+      <point x="288.492" y="-80" type="curve" smooth="yes"/>
+      <point x="264.492" y="-80"/>
+      <point x="243.401" y="-99"/>
+      <point x="235.898" y="-127" type="curve"/>
+      <point x="227.056" y="-160"/>
+      <point x="243.357" y="-185"/>
+      <point x="293.357" y="-185" type="curve" smooth="yes"/>
+      <point x="425.357" y="-185"/>
+      <point x="519.604" y="-105"/>
+      <point x="539.701" y="-30" type="curve"/>
+      <point x="561.136" y="50"/>
+      <point x="546.655" y="160.72"/>
+      <point x="520.485" y="230.72" type="curve" smooth="yes"/>
+      <point x="440" y="446" type="line"/>
+      <point x="562" y="556" type="line"/>
+      <point x="622" y="610"/>
+      <point x="677" y="667"/>
+      <point x="768" y="681" type="curve"/>
+      <point x="778" y="721" type="line"/>
+      <point x="533" y="721" type="line"/>
+      <point x="522" y="681" type="line"/>
+      <point x="584" y="681"/>
+      <point x="591" y="670"/>
+      <point x="591" y="659" type="curve" smooth="yes"/>
+      <point x="591" y="642"/>
+      <point x="573" y="624"/>
+      <point x="555" y="608" type="curve"/>
+      <point x="266" y="352" type="line"/>
+      <point x="328" y="584" type="line"/>
+      <point x="351" y="670"/>
+      <point x="361" y="677"/>
+      <point x="440" y="681" type="curve"/>
+      <point x="451" y="721" type="line"/>
+      <point x="162" y="721" type="line"/>
+      <point x="151" y="681" type="line"/>
+      <point x="227" y="681"/>
+      <point x="239" y="668"/>
+      <point x="239" y="639" type="curve" smooth="yes"/>
+      <point x="239" y="630"/>
+      <point x="238" y="626"/>
+      <point x="231" y="600" type="curve"/>
+      <point x="101" y="114" type="line"/>
+      <point x="85" y="53"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>Ka-cy</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>04C3</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>Ka-cy</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

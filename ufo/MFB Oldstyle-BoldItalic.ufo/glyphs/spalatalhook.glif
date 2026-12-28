@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="spalatalhook" format="2">
+  <advance width="484"/>
+  <unicode hex="1D8A"/>
+  <anchor x="191" y="-198" name="attachcedilla"/>
+  <anchor x="177" y="-188" name="bottom"/>
+  <anchor x="273" y="245" name="center"/>
+  <anchor x="177" y="-188" name="commaaccentbelow"/>
+  <anchor x="93" y="-188" name="dotbelow"/>
+  <anchor x="215" y="-181" name="ogonek"/>
+  <anchor x="192.234" y="-181.718" name="palatalhook"/>
+  <anchor x="192.641" y="-181.718" name="retroflexhook"/>
+  <anchor x="454" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="152.966" y="-195"/>
+      <point x="198.362" y="-195" type="curve" smooth="yes"/>
+      <point x="340" y="-195"/>
+      <point x="430.011" y="30"/>
+      <point x="430.011" y="145.933" type="curve" smooth="yes"/>
+      <point x="430.011" y="278.108"/>
+      <point x="185.615" y="301.197"/>
+      <point x="185.615" y="384.049" type="curve" smooth="yes"/>
+      <point x="185.615" y="412.446"/>
+      <point x="213.954" y="438.3"/>
+      <point x="265.783" y="438.3" type="curve" smooth="yes"/>
+      <point x="311.665" y="438.3"/>
+      <point x="321.952" y="411.199"/>
+      <point x="329.569" y="389.125" type="curve"/>
+      <point x="337.338" y="367.231"/>
+      <point x="354.567" y="339.437"/>
+      <point x="396.991" y="339.437" type="curve" smooth="yes"/>
+      <point x="429.218" y="339.437"/>
+      <point x="458.003" y="367.874"/>
+      <point x="458.002" y="404.674" type="curve"/>
+      <point x="458.003" y="453.099"/>
+      <point x="386.124" y="490"/>
+      <point x="296.592" y="490" type="curve" smooth="yes"/>
+      <point x="190.318" y="490"/>
+      <point x="96.997" y="425.76"/>
+      <point x="96.997" y="344.311" type="curve" smooth="yes"/>
+      <point x="96.997" y="219.698"/>
+      <point x="335.398" y="198.467"/>
+      <point x="335.398" y="106.522" type="curve" smooth="yes"/>
+      <point x="335.398" y="68.216"/>
+      <point x="290.02" y="40.998"/>
+      <point x="235.628" y="40.998" type="curve" smooth="yes"/>
+      <point x="191.632" y="40.998"/>
+      <point x="174.655" y="53.407"/>
+      <point x="168.441" y="68.542" type="curve"/>
+      <point x="158.753" y="93.836"/>
+      <point x="134.675" y="154.396"/>
+      <point x="91.354" y="154.396" type="curve" smooth="yes"/>
+      <point x="57.636" y="154.396"/>
+      <point x="24" y="125.491"/>
+      <point x="24" y="81.901" type="curve"/>
+      <point x="24.001" y="28.985"/>
+      <point x="116.663" y="-14.225"/>
+      <point x="214.746" y="-14.225" type="curve" smooth="yes"/>
+      <point x="234.916" y="-14.225"/>
+      <point x="255.12" y="-11.48"/>
+      <point x="275.6" y="-6.444" type="curve"/>
+      <point x="257.132" y="-75.367" type="line"/>
+      <point x="253.697" y="-88.189"/>
+      <point x="246.365" y="-114.433"/>
+      <point x="240.674" y="-114.433" type="curve" smooth="yes"/>
+      <point x="231.895" y="-114.433"/>
+      <point x="220.677" y="-85.445"/>
+      <point x="191.45" y="-85.445" type="curve" smooth="yes"/>
+      <point x="160.342" y="-85.445"/>
+      <point x="140.464" y="-112.55"/>
+      <point x="133.366" y="-144.259" type="curve"/>
+      <point x="127.955" y="-174.217"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with measured leftward native-j return; joined at its own lower ink. Baseline terminal overlap requires optical review.</string>
+          <key>donor</key>
+          <string>s</string>
+          <key>status</key>
+          <string>initial tail anatomy; stress/junction/context review pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Reuse bounded post-native03 source correction from cycle2-joins-04; current references/curves/context must be reviewed afresh.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>spalatalhook</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glottalstopstroke" format="2">
+  <advance width="600"/>
+  <unicode hex="02A1"/>
+  <anchor x="187" y="-3" name="attachcedilla"/>
+  <anchor x="186" y="0" name="bottom"/>
+  <anchor x="252" y="245" name="center"/>
+  <anchor x="186" y="0" name="commaaccentbelow"/>
+  <anchor x="186" y="0" name="dotbelow"/>
+  <anchor x="284" y="0" name="ogonek"/>
+  <anchor x="172.427" y="-0.718" name="palatalhook"/>
+  <anchor x="172.833" y="-0.718" name="retroflexhook"/>
+  <anchor x="541" y="753" name="top"/>
+  <outline>
+    <contour>
+      <point x="403.732" y="494.655"/>
+      <point x="260.43" y="411.395" type="curve" smooth="yes"/>
+      <point x="209.101" y="381.572"/>
+      <point x="194.768" y="331.385"/>
+      <point x="178.157" y="269.391" type="curve"/>
+      <point x="174.725" y="256.583" type="line"/>
+      <point x="69.706" y="256.583" type="line"/>
+      <point x="57.506" y="211.052" type="line"/>
+      <point x="162.928" y="211.052" type="line"/>
+      <point x="138.982" y="121.989" type="line"/>
+      <point x="137.34" y="115.863" type="line"/>
+      <point x="123.331" y="63.58"/>
+      <point x="105.091" y="56.197"/>
+      <point x="37.42" y="50.083" type="curve"/>
+      <point x="24" y="0" type="line"/>
+      <point x="324.025" y="0" type="line"/>
+      <point x="337.37" y="49.804" type="line"/>
+      <point x="266.755" y="49.804"/>
+      <point x="249.087" y="59.559"/>
+      <point x="249.087" y="77.195" type="curve" smooth="yes"/>
+      <point x="249.087" y="81.607"/>
+      <point x="252.667" y="98.31"/>
+      <point x="257.377" y="115.887" type="curve"/>
+      <point x="258.973" y="121.969" type="line"/>
+      <point x="282.843" y="211.052" type="line"/>
+      <point x="402.529" y="211.052" type="line"/>
+      <point x="414.729" y="256.583" type="line"/>
+      <point x="295.66" y="256.583" type="line"/>
+      <point x="300.448" y="274.453" type="line"/>
+      <point x="306.851" y="298.347"/>
+      <point x="318.132" y="322.657"/>
+      <point x="335.633" y="322.657" type="curve" smooth="yes"/>
+      <point x="471.228" y="322.657"/>
+      <point x="573.786" y="407.354"/>
+      <point x="573.786" y="543.798" type="curve" smooth="yes"/>
+      <point x="573.786" y="647.097"/>
+      <point x="493.171" y="741"/>
+      <point x="375.705" y="741" type="curve" smooth="yes"/>
+      <point x="303.424" y="741"/>
+      <point x="246.197" y="705.639"/>
+      <point x="246.197" y="659.696" type="curve" smooth="yes"/>
+      <point x="246.197" y="627.833"/>
+      <point x="271.061" y="602.889"/>
+      <point x="304.729" y="602.889" type="curve" smooth="yes"/>
+      <point x="357.722" y="602.889"/>
+      <point x="365.195" y="678.079"/>
+      <point x="409.316" y="678.079" type="curve" smooth="yes"/>
+      <point x="441.153" y="678.079"/>
+      <point x="472.548" y="648.004"/>
+      <point x="472.548" y="579.33" type="curve" smooth="yes"/>
+      <point x="472.548" y="543.933"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic donor with projected horizontal diagnostic stroke; local ink controls its extent.</string>
+          <key>donor</key>
+          <string>660</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native question-derived head with smoothly aligned neck, native I-derived serif foot/entry in full forms, projected43-unit bars, and optically rebalanced shortened-staff modifiers.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>glottalstopstroke</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

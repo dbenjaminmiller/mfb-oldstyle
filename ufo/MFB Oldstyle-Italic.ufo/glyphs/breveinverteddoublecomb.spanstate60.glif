@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breveinverteddoublecomb.spanstate60" format="2">
+  <advance width="0"/>
+  <anchor x="0" y="494" name="_top"/>
+  <anchor x="58.681" y="713" name="top"/>
+  <outline>
+    <contour>
+      <point x="-16.678" y="635.1"/>
+      <point x="-115" y="535" type="curve"/>
+      <point x="-85" y="535" type="line"/>
+      <point x="6.256" y="599.4"/>
+      <point x="117.651" y="627"/>
+      <point x="234.651" y="627" type="curve" smooth="yes"/>
+      <point x="351.651" y="627"/>
+      <point x="448.256" y="599.4"/>
+      <point x="505" y="535" type="curve"/>
+      <point x="535" y="535" type="line"/>
+      <point x="490.322" y="635.1"/>
+      <point x="387.764" y="689"/>
+      <point x="251.264" y="689" type="curve" smooth="yes"/>
+      <point x="114.764" y="689"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Intermediate contextual span state; resolved before positioning.</string>
+          <key>donor</key>
+          <string>breveinverteddoublecomb</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

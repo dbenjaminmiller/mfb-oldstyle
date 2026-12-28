@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zhebreve-cy.loclBGR" format="2">
+  <advance width="811"/>
+  <anchor x="405.5" y="990" name="top"/>
+  <anchor x="405.5" y="0" name="bottom"/>
+  <anchor x="405.5" y="0" name="dotbelow"/>
+  <anchor x="405.5" y="234" name="center"/>
+  <outline>
+    <component base="zhe-cy.loclBGR" identifier="F904E582"/>
+    <component base="brevecomb" xOffset="272.5" yOffset="264" identifier="B6D2021D"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.regular</key>
+        <dict>
+          <key>base</key>
+          <string>zhe-cy</string>
+          <key>recipe</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Linked canonical Cyrillic base and native family accent.</string>
+          <key>donor</key>
+          <string>zhe-cy</string>
+        </dict>
+      </dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>B6D2021D</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+        <key>F904E582</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

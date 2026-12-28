@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clickalveolar" format="2">
+  <advance width="398"/>
+  <unicode hex="01C2"/>
+  <anchor x="98" y="0" name="attachcedilla"/>
+  <anchor x="95" y="0" name="bottom"/>
+  <anchor x="160" y="241" name="center"/>
+  <anchor x="95" y="0" name="commaaccentbelow"/>
+  <anchor x="37" y="-1" name="dotbelow"/>
+  <anchor x="109" y="0" name="ogonek"/>
+  <anchor x="98" y="-21" name="palatalhook"/>
+  <anchor x="98" y="-21" name="retroflexhook"/>
+  <anchor x="415" y="735" name="top"/>
+  <outline>
+    <contour>
+      <point x="323.603" y="309.015" type="line"/>
+      <point x="215.449" y="309.015" type="line"/>
+      <point x="241.888" y="407.686" type="line"/>
+      <point x="350.042" y="407.686" type="line"/>
+      <point x="363.101" y="456.422" type="line"/>
+      <point x="254.947" y="456.422" type="line"/>
+      <point x="330.107" y="736.923" type="line"/>
+      <point x="259.87" y="736.923" type="line"/>
+      <point x="184.71" y="456.422" type="line"/>
+      <point x="76.556" y="456.422" type="line"/>
+      <point x="63.497" y="407.686" type="line"/>
+      <point x="171.651" y="407.686" type="line"/>
+      <point x="145.212" y="309.015" type="line"/>
+      <point x="37.058" y="309.015" type="line"/>
+      <point x="24" y="260.28" type="line"/>
+      <point x="132.154" y="260.28" type="line"/>
+      <point x="59.711" y="-10.082" type="line"/>
+      <point x="129.948" y="-10.082" type="line"/>
+      <point x="202.391" y="260.28" type="line"/>
+      <point x="310.545" y="260.28" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Alveolar click with two clearly projecting diagnostic crossbars of identical weight.</string>
+          <key>donor</key>
+          <string>native43-unit rule</string>
+          <key>status</key>
+          <string>initial source draft; five visual passes and native validation pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>clickalveolar</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+        <key>com.mfb.release22.refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native63-unit full-size bar weight at15degrees; clear diagnostic crossbar projection, without capital serifs.</string>
+          <key>status</key>
+          <string>isolated source proposal; actual five-cycle review required</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

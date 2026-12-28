@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fengdigraph" format="2">
+  <advance width="841"/>
+  <unicode hex="02A9"/>
+  <anchor x="517.692" y="-195" name="attachcedilla"/>
+  <anchor x="300.531" y="-178" name="bottom"/>
+  <anchor x="412.801" y="241" name="center"/>
+  <anchor x="300.531" y="-178" name="commaaccentbelow"/>
+  <anchor x="300.531" y="-178" name="dotbelow"/>
+  <anchor x="553.982" y="-178" name="ogonek"/>
+  <anchor x="531.1" y="-178" name="palatalhook"/>
+  <anchor x="531.1" y="-178" name="retroflexhook"/>
+  <anchor x="694" y="736" name="top"/>
+  <outline>
+    <contour>
+      <point x="699.569" y="-15"/>
+      <point x="711.565" y="29" type="curve"/>
+      <point x="751.33" y="175"/>
+      <point x="815" y="346"/>
+      <point x="815" y="407" type="curve" smooth="yes"/>
+      <point x="815" y="448"/>
+      <point x="786" y="482"/>
+      <point x="745" y="482" type="curve" smooth="yes"/>
+      <point x="660" y="482"/>
+      <point x="596" y="400"/>
+      <point x="541.2" y="300" type="curve"/>
+      <point x="585.765" y="468" type="line"/>
+      <point x="387" y="468" type="line"/>
+      <point x="415" y="574"/>
+      <point x="442" y="659"/>
+      <point x="480" y="659" type="curve" smooth="yes"/>
+      <point x="502" y="659"/>
+      <point x="520" y="632"/>
+      <point x="550" y="632" type="curve" smooth="yes"/>
+      <point x="577" y="632"/>
+      <point x="595" y="654"/>
+      <point x="595" y="677" type="curve" smooth="yes"/>
+      <point x="595" y="701"/>
+      <point x="576" y="724"/>
+      <point x="538" y="724" type="curve" smooth="yes"/>
+      <point x="467" y="724"/>
+      <point x="363" y="646"/>
+      <point x="310" y="468" type="curve"/>
+      <point x="228" y="468" type="line"/>
+      <point x="216" y="425" type="line"/>
+      <point x="297" y="425" type="line"/>
+      <point x="260" y="305"/>
+      <point x="225" y="121"/>
+      <point x="188" y="-31" type="curve"/>
+      <point x="180" y="-64"/>
+      <point x="159" y="-99"/>
+      <point x="119" y="-97" type="curve"/>
+      <point x="80" y="-95" type="line"/>
+      <point x="61" y="-94"/>
+      <point x="24" y="-106"/>
+      <point x="24" y="-148" type="curve" smooth="yes"/>
+      <point x="24" y="-175"/>
+      <point x="40" y="-188"/>
+      <point x="68" y="-188" type="curve" smooth="yes"/>
+      <point x="139" y="-188"/>
+      <point x="199" y="-105"/>
+      <point x="235" y="-36" type="curve"/>
+      <point x="306" y="100"/>
+      <point x="346" y="301"/>
+      <point x="377" y="425" type="curve"/>
+      <point x="487.486" y="425" type="line"/>
+      <point x="374" y="0" type="line"/>
+      <point x="460" y="0" type="line"/>
+      <point x="514" y="110"/>
+      <point x="556" y="207"/>
+      <point x="612" y="301" type="curve"/>
+      <point x="639" y="346"/>
+      <point x="686" y="419"/>
+      <point x="718" y="419" type="curve" smooth="yes"/>
+      <point x="728" y="419"/>
+      <point x="733" y="411"/>
+      <point x="733" y="399" type="curve" smooth="yes"/>
+      <point x="733" y="350"/>
+      <point x="685.203" y="245"/>
+      <point x="666.535" y="175" type="curve"/>
+      <point x="600.129" y="-74" type="line"/>
+      <point x="596.129" y="-89"/>
+      <point x="585.178" y="-120"/>
+      <point x="571.435" y="-120" type="curve" smooth="yes"/>
+      <point x="559.654" y="-120"/>
+      <point x="542.107" y="-95"/>
+      <point x="508.729" y="-95" type="curve" smooth="yes"/>
+      <point x="478.297" y="-95"/>
+      <point x="465.437" y="-115"/>
+      <point x="465.319" y="-139" type="curve"/>
+      <point x="465.162" y="-171"/>
+      <point x="488.62" y="-192"/>
+      <point x="526.905" y="-192" type="curve" smooth="yes"/>
+      <point x="636.854" y="-192"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native f crossbar continues into the short middle eng upright; native h supplies its straight stem/shoulder and native j the descending right return. The unrelated cursive n entry is removed; source/context/native review remains required.</string>
+          <key>donor</key>
+          <string>('f', 'h', 'jdotless')</string>
+          <key>status</key>
+          <string>initial shared-body construction; anatomy/counter/joins and context review pending</string>
+        </dict>
+        <key>com.mfb.release22.anatomy-refinement</key>
+        <dict>
+          <key>construction</key>
+          <string>Native h arch/counter retained with a higher branch connection and full native j return. Feng gains40 units between f and n stems; reversed eng uses a native serif entry instead of a reflected second cursive peak. Live modifiers preserve the same repaired topology.</string>
+          <key>status</key>
+          <string>isolated proposal; current individual review and native fifth pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

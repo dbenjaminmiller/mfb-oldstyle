@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="E-cy" format="2">
+  <advance width="675"/>
+  <unicode hex="0404"/>
+  <anchor x="283.82" y="-4" name="bottom"/>
+  <anchor x="381.487" y="360.5" name="center"/>
+  <anchor x="224" y="-4" name="dotbelow"/>
+  <anchor x="598" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="172" y="-18"/>
+      <point x="333" y="-18" type="curve" smooth="yes"/>
+      <point x="472" y="-18"/>
+      <point x="573" y="74"/>
+      <point x="644" y="199" type="curve"/>
+      <point x="610" y="221" type="line"/>
+      <point x="556" y="136"/>
+      <point x="481" y="54"/>
+      <point x="363" y="54" type="curve" smooth="yes"/>
+      <point x="239" y="54"/>
+      <point x="175" y="146"/>
+      <point x="175" y="276" type="curve" smooth="yes"/>
+      <point x="175" y="298.298"/>
+      <point x="176.906" y="321.482"/>
+      <point x="180.557" y="345" type="curve"/>
+      <point x="503.12" y="345" type="line"/>
+      <point x="516.25" y="394" type="line"/>
+      <point x="190.559" y="394" type="line"/>
+      <point x="229.275" y="547.483"/>
+      <point x="336.378" y="699"/>
+      <point x="468" y="699" type="curve" smooth="yes"/>
+      <point x="565" y="699"/>
+      <point x="619" y="616"/>
+      <point x="657" y="517" type="curve"/>
+      <point x="699" y="523" type="line"/>
+      <point x="671" y="729" type="line"/>
+      <point x="649" y="718"/>
+      <point x="624" y="703"/>
+      <point x="603" y="703" type="curve" smooth="yes"/>
+      <point x="571" y="703"/>
+      <point x="534" y="739"/>
+      <point x="460" y="739" type="curve" smooth="yes"/>
+      <point x="263" y="739"/>
+      <point x="65" y="488"/>
+      <point x="65" y="267" type="curve" smooth="yes"/>
+      <point x="65" y="104"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>C</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0404</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>C</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

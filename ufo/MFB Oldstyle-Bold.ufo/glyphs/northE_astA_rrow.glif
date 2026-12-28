@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="northEastArrow" format="2">
+  <advance width="891"/>
+  <unicode hex="2197"/>
+  <outline>
+    <contour>
+      <point x="45" y="-82.77" type="line"/>
+      <point x="80.072" y="-118.423" type="line"/>
+      <point x="767.35" y="575.534" type="line"/>
+      <point x="763.402" y="367.927" type="line"/>
+      <point x="810.137" y="375.031" type="line"/>
+      <point x="846.398" y="684.599" type="line"/>
+      <point x="518.385" y="649.618" type="line"/>
+      <point x="511.57" y="605.461" type="line"/>
+      <point x="732.277" y="609.497" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Authored arrow using native bar and accent stroke proportions</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>northEastArrow</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>other</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

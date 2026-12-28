@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bridgebelowcomb" format="2">
+  <advance width="0"/>
+  <unicode hex="032A"/>
+  <anchor x="-24" y="0" name="_dotbelow"/>
+  <anchor x="-81" y="-211" name="dotbelow"/>
+  <outline>
+    <contour>
+      <point x="119.616" y="-70.195" type="line"/>
+      <point x="-141.994" y="-70.195" type="line"/>
+      <point x="-178.054" y="-204.773" type="line"/>
+      <point x="-123.444" y="-204.773" type="line"/>
+      <point x="-102.016" y="-124.805" type="line"/>
+      <point x="50.374" y="-124.805" type="line"/>
+      <point x="28.946" y="-204.773" type="line"/>
+      <point x="83.556" y="-204.773" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic below accent/sign; uniform compact-sign stroke43 and explicit downward anchor.</string>
+          <key>donor</key>
+          <string>native Italic accent or geometric sign</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>bridgebelowcomb</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>mark</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

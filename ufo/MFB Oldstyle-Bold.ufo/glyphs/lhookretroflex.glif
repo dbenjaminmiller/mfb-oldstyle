@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lhookretroflex" format="2">
+  <advance width="392"/>
+  <unicode hex="026D"/>
+  <anchor x="266" y="-194" name="attachcedilla"/>
+  <anchor x="204" y="-184" name="bottom"/>
+  <anchor x="208" y="238" name="center"/>
+  <anchor x="204" y="-184" name="commaaccentbelow"/>
+  <anchor x="204" y="-186" name="dotbelow"/>
+  <anchor x="299" y="-177" name="ogonek"/>
+  <anchor x="274.694" y="-177.718" name="palatalhook"/>
+  <anchor x="274.758" y="-177.718" name="retroflexhook"/>
+  <anchor x="192" y="819" name="top"/>
+  <outline>
+    <contour>
+      <point x="246.635" y="-117.188"/>
+      <point x="232.231" y="-117.188" type="curve" smooth="yes"/>
+      <point x="230.132" y="-117.188"/>
+      <point x="227.459" y="-89.959"/>
+      <point x="227.459" y="-28.65" type="curve" smooth="yes"/>
+      <point x="227.459" y="735" type="line"/>
+      <point x="28" y="706.353" type="line"/>
+      <point x="28" y="653.229" type="line"/>
+      <point x="96.71" y="641.764"/>
+      <point x="106.562" y="638.983"/>
+      <point x="106.562" y="583.261" type="curve" smooth="yes"/>
+      <point x="106.562" y="22.335" type="line" smooth="yes"/>
+      <point x="106.562" y="-156.956"/>
+      <point x="227.153" y="-191"/>
+      <point x="279.231" y="-191" type="curve" smooth="yes"/>
+      <point x="323.829" y="-191"/>
+      <point x="363.009" y="-168.187"/>
+      <point x="363.009" y="-131.138" type="curve" smooth="yes"/>
+      <point x="363.009" y="-90.45"/>
+      <point x="331.437" y="-63.387"/>
+      <point x="295.231" y="-63.387" type="curve" smooth="yes"/>
+      <point x="247.932" y="-63.387"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native body with full-width continuous retroflex tail; donor body retained above the join.</string>
+          <key>donor</key>
+          <string>l</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>lhookretroflex</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilonmod" format="2">
+  <advance width="490"/>
+  <unicode hex="1DB7"/>
+  <anchor x="120" y="326" name="dotbelow"/>
+  <anchor x="407" y="682" name="top"/>
+  <outline>
+    <contour>
+      <point x="57.118" y="317.2"/>
+      <point x="175.418" y="317.2" type="curve" smooth="yes"/>
+      <point x="293.718" y="317.2"/>
+      <point x="390.101" y="402.6"/>
+      <point x="415.422" y="497.1" type="curve" smooth="yes"/>
+      <point x="430.24" y="552.4"/>
+      <point x="407.656" y="590.9"/>
+      <point x="392.946" y="619.6" type="curve"/>
+      <point x="388.384" y="628.7"/>
+      <point x="403.235" y="637.1"/>
+      <point x="444.535" y="637.1" type="curve"/>
+      <point x="453.351" y="670" type="line"/>
+      <point x="307.751" y="670" type="line"/>
+      <point x="319.758" y="607.7"/>
+      <point x="327.152" y="551.7"/>
+      <point x="312.147" y="495.7" type="curve" smooth="yes"/>
+      <point x="291.327" y="418"/>
+      <point x="242.333" y="350.1"/>
+      <point x="184.233" y="350.1" type="curve" smooth="yes"/>
+      <point x="127.533" y="350.1"/>
+      <point x="120.152" y="416.6"/>
+      <point x="141.16" y="495" type="curve"/>
+      <point x="156.165" y="551"/>
+      <point x="193.058" y="607.7"/>
+      <point x="239.851" y="670" type="curve"/>
+      <point x="94.251" y="670" type="line"/>
+      <point x="85.435" y="637.1" type="line"/>
+      <point x="130.235" y="637.1"/>
+      <point x="138.484" y="628.7"/>
+      <point x="129.046" y="619.6" type="curve"/>
+      <point x="98.256" y="590.9"/>
+      <point x="59.052" y="551.7"/>
+      <point x="44.047" y="495.7" type="curve" smooth="yes"/>
+      <point x="19.101" y="402.6"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Live native Italic U+028A, uniform0.70 reduction,5-unit optical compensation; baseline327.</string>
+          <key>donor</key>
+          <string>upsilon-latin</string>
+          <key>status</key>
+          <string>baseline draft; five visual rounds pending</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>upsilon-latin</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+        <key>com.mfb.release22.upsilon-dependent</key>
+        <dict>
+          <key>donor</key>
+          <string>U028A reviewed reopened12</string>
+          <key>recipe</key>
+          <string>.70 reduction +5 optical compensation,baseline327</string>
+          <key>status</key>
+          <string>source proposal; actual five-cycle review pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

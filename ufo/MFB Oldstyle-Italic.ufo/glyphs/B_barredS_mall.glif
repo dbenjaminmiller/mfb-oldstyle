@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="BbarredSmall" format="2">
+  <advance width="588"/>
+  <unicode hex="1D03"/>
+  <anchor x="227.163" y="-3" name="attachcedilla"/>
+  <anchor x="227.163" y="0" name="bottom"/>
+  <anchor x="291.739" y="241" name="center"/>
+  <anchor x="227.163" y="0" name="commaaccentbelow"/>
+  <anchor x="227.163" y="0" name="dotbelow"/>
+  <anchor x="276.035" y="0" name="ogonek"/>
+  <anchor x="143.1" y="0" name="palatalhook"/>
+  <anchor x="143.1" y="0" name="retroflexhook"/>
+  <anchor x="500" y="494" name="top"/>
+  <outline>
+    <contour>
+      <point x="65.205" y="37.364"/>
+      <point x="30.295" y="36.43" type="curve"/>
+      <point x="20" y="0" type="line"/>
+      <point x="226.61" y="0" type="line" smooth="yes"/>
+      <point x="266.38" y="0"/>
+      <point x="341.032" y="3.736"/>
+      <point x="383.567" y="17.748" type="curve"/>
+      <point x="417.402" y="28.957"/>
+      <point x="488.759" y="70.058"/>
+      <point x="487.97" y="146.655" type="curve" smooth="yes"/>
+      <point x="487.642" y="178.527"/>
+      <point x="474.683" y="202.236"/>
+      <point x="456.406" y="219.5" type="curve"/>
+      <point x="563.478" y="219.5" type="line"/>
+      <point x="563.478" y="262.5" type="line"/>
+      <point x="412.43" y="262.5" type="line"/>
+      <point x="475.04" y="280.003"/>
+      <point x="524.06" y="315.709"/>
+      <point x="523.473" y="372.709" type="curve" smooth="yes"/>
+      <point x="523.165" y="402.601"/>
+      <point x="513.618" y="482"/>
+      <point x="314.768" y="482" type="curve" smooth="yes"/>
+      <point x="138.228" y="482" type="line"/>
+      <point x="128.903" y="445.57" type="line"/>
+      <point x="178.373" y="445.57"/>
+      <point x="192.951" y="442.767"/>
+      <point x="193.163" y="422.217" type="curve"/>
+      <point x="193.202" y="418.481"/>
+      <point x="193.24" y="414.744"/>
+      <point x="188.563" y="397.93" type="curve"/>
+      <point x="152.428" y="262.5" type="line"/>
+      <point x="91.424" y="262.5" type="line"/>
+      <point x="91.424" y="219.5" type="line"/>
+      <point x="140.955" y="219.5" type="line"/>
+      <point x="103.573" y="79.399" type="line"/>
+      <point x="91.405" y="36.43"/>
+    </contour>
+    <contour>
+      <point x="269.885" y="36.43"/>
+      <point x="240.785" y="36.43" type="curve" smooth="yes"/>
+      <point x="207.805" y="36.43"/>
+      <point x="182.556" y="39.233"/>
+      <point x="182.393" y="55.112" type="curve"/>
+      <point x="182.354" y="58.849"/>
+      <point x="183.218" y="69.124"/>
+      <point x="186.023" y="79.399" type="curve"/>
+      <point x="224.179" y="219.5" type="line"/>
+      <point x="377.45" y="219.5" type="line"/>
+      <point x="391.995" y="209.577"/>
+      <point x="402.122" y="194.112"/>
+      <point x="402.37" y="170.008" type="curve"/>
+      <point x="402.754" y="132.643"/>
+      <point x="383.797" y="89.674"/>
+      <point x="361.708" y="68.19" type="curve"/>
+      <point x="330.015" y="37.364"/>
+    </contour>
+    <contour>
+      <point x="292.662" y="273.694"/>
+      <point x="238.342" y="273.694" type="curve"/>
+      <point x="269.179" y="387.655" type="line"/>
+      <point x="285.082" y="444.636"/>
+      <point x="295.752" y="444.636"/>
+      <point x="338.432" y="444.636" type="curve" smooth="yes"/>
+      <point x="374.322" y="444.636"/>
+      <point x="436.441" y="440.899"/>
+      <point x="437.037" y="382.984" type="curve" smooth="yes"/>
+      <point x="437.335" y="354.027"/>
+      <point x="419.559" y="290.508"/>
+      <point x="344.994" y="278.364" type="curve"/>
+      <point x="315.942" y="273.694"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.italic</key>
+        <dict>
+          <key>construction</key>
+          <string>Native Italic body with native-weight diagnostic cross-stroke; projection measured from its local ink, clear of the entering head, and bearings retained.</string>
+          <key>donor</key>
+          <string>665</string>
+          <key>status</key>
+          <string>baseline draft; anatomy/optical review and native shaping pending</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

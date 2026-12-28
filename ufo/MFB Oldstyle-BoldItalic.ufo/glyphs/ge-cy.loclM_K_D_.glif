@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ge-cy.loclMKD" format="2">
+  <advance width="411"/>
+  <anchor x="124" y="0" name="bottom"/>
+  <anchor x="188" y="238" name="center"/>
+  <anchor x="124" y="0" name="dotbelow"/>
+  <anchor x="288" y="612" name="top"/>
+  <outline>
+    <contour>
+      <point x="88.662" y="67.719"/>
+      <point x="88.663" y="43.608" type="curve"/>
+      <point x="88.662" y="6.528"/>
+      <point x="129.701" y="-14.225"/>
+      <point x="171.274" y="-14.225" type="curve" smooth="yes"/>
+      <point x="227.51" y="-14.225"/>
+      <point x="300.319" y="48.231"/>
+      <point x="368.89" y="157.258" type="curve"/>
+      <point x="332.933" y="177.34" type="line"/>
+      <point x="296.143" y="125.978"/>
+      <point x="241.667" y="60.178"/>
+      <point x="215.609" y="60.178" type="curve" smooth="yes"/>
+      <point x="210.198" y="60.178"/>
+      <point x="207.485" y="63.168"/>
+      <point x="207.485" y="65.561" type="curve"/>
+      <point x="207.484" y="69.109"/>
+      <point x="210.972" y="78.379"/>
+      <point x="215.761" y="91.107" type="curve"/>
+      <point x="219.985" y="102.332"/>
+      <point x="225.22" y="116.247"/>
+      <point x="229.967" y="131.298" type="curve"/>
+      <point x="235.669" y="149.352"/>
+      <point x="241.956" y="169.279"/>
+      <point x="246.83" y="185.767" type="curve"/>
+      <point x="256.298" y="217.694"/>
+      <point x="269.765" y="251.395"/>
+      <point x="280.947" y="284.072" type="curve"/>
+      <point x="280.947" y="284.074" type="line"/>
+      <point x="302.303" y="346.601"/>
+      <point x="322.112" y="405.385"/>
+      <point x="322.112" y="443.606" type="curve" smooth="yes"/>
+      <point x="322.112" y="475.616"/>
+      <point x="284.007" y="490"/>
+      <point x="247.294" y="490" type="curve" smooth="yes"/>
+      <point x="152.413" y="490"/>
+      <point x="79.669" y="392.755"/>
+      <point x="34" y="327.532" type="curve"/>
+      <point x="92.109" y="296.577" type="line"/>
+      <point x="128.612" y="339.354"/>
+      <point x="200.111" y="423.14"/>
+      <point x="200.201" y="423.14" type="curve" smooth="yes"/>
+      <point x="203.705" y="423.14"/>
+      <point x="207.323" y="419.904"/>
+      <point x="207.323" y="417.43" type="curve" smooth="yes"/>
+      <point x="207.323" y="408.301"/>
+      <point x="185.834" y="355.676"/>
+      <point x="166.959" y="300.978" type="curve"/>
+      <point x="166.954" y="300.964" type="line"/>
+      <point x="152.381" y="258.714"/>
+      <point x="137.42" y="215.336"/>
+      <point x="136.304" y="211.856" type="curve"/>
+      <point x="129.175" y="188.814"/>
+      <point x="126.24" y="179.975"/>
+      <point x="123.367" y="171.359" type="curve"/>
+      <point x="123.361" y="171.343" type="line"/>
+      <point x="106.677" y="121.753"/>
+    </contour>
+    <contour>
+      <point x="440.508" y="556.457" type="line"/>
+      <point x="452.203" y="600.101" type="line"/>
+      <point x="53.473" y="600.101" type="line"/>
+      <point x="41.778" y="556.457" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.cyrillic.italic</key>
+        <dict>
+          <key>donor</key>
+          <string>idotless</string>
+          <key>smallcap</key>
+          <integer>0</integer>
+          <key>status</key>
+          <string>initial draft; whole-scope review pending</string>
+          <key>unicode_base</key>
+          <string>0433</string>
+        </dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Initial native Italic Cyrillic review draft; no acceptance implied.</string>
+          <key>donor</key>
+          <string>idotless</string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>light_source_name</key>
+          <string>ge-cy.loclMKD</string>
+          <key>method</key>
+          <string>native-calibrated isolated contour fit</string>
+          <key>role</key>
+          <string>lc</string>
+          <key>status</key>
+          <string>Initial heavy-style draft; source/native review required.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

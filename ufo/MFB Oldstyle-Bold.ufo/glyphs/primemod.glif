@@ -2,6 +2,8 @@
 <glyph name="primemod" format="2">
   <advance width="253"/>
   <unicode hex="02B9"/>
+  <anchor x="126" y="503" name="dotbelow"/>
+  <anchor x="126" y="793" name="top"/>
   <outline>
     <component base="numeral-greek"/>
   </outline>

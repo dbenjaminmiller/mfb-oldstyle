@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tmod" format="2">
+  <advance width="319"/>
+  <unicode hex="1D57"/>
+  <anchor x="159" y="322" name="dotbelow"/>
+  <anchor x="159" y="848" name="top"/>
+  <outline>
+    <contour>
+      <point x="101.4" y="317.2"/>
+      <point x="171.4" y="317.2" type="curve" smooth="yes"/>
+      <point x="228.8" y="317.2"/>
+      <point x="261.7" y="345.9"/>
+      <point x="282" y="371.1" type="curve"/>
+      <point x="263.1" y="391.4" type="line"/>
+      <point x="253.3" y="383"/>
+      <point x="234.4" y="366.2"/>
+      <point x="211.3" y="366.2" type="curve" smooth="yes"/>
+      <point x="175.6" y="366.2"/>
+      <point x="175.6" y="405.4"/>
+      <point x="175.6" y="432" type="curve" smooth="yes"/>
+      <point x="175.6" y="623.1" type="line"/>
+      <point x="263.1" y="623.1" type="line"/>
+      <point x="263.1" y="660.2" type="line"/>
+      <point x="175.6" y="660.2" type="line"/>
+      <point x="175.6" y="771.5" type="line"/>
+      <point x="136.4" y="771.5" type="line"/>
+      <point x="123.1" y="715.5"/>
+      <point x="113.3" y="677.7"/>
+      <point x="37" y="652.5" type="curve"/>
+      <point x="37" y="623.1" type="line"/>
+      <point x="84.6" y="623.1" type="line"/>
+      <point x="84.6" y="405.4" type="line" smooth="yes"/>
+      <point x="84.6" y="360.6"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>com.mfb.ipa.regular</key>
+        <dict>
+          <key>construction</key>
+          <string>Native U+0074 body, 0.70 scale, 5-unit optical compensation, baseline327</string>
+          <key>donor</key>
+          <string></string>
+        </dict>
+        <key>com.mfb.release22.heavyDraft</key>
+        <dict>
+          <key>donor</key>
+          <string>t</string>
+          <key>method</key>
+          <string>Live heavy donor optical reduction; no independent outline fit</string>
+          <key>status</key>
+          <string>Initial draft; optical review pending.</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
